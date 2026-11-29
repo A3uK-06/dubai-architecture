@@ -245,6 +245,7 @@ export const DISTRICTS: District[] = [
     urbanConcept:
       "Engineered through vibro-compaction of 94 million cubic meters of marine sand and 7 million tons of quarried Hajar mountain rock. The masterplan comprises a central 2 km Trunk, 16 residential Fronds, and an 11 km breakwater Crescent connected via a 6-lane sub-sea vehicular tunnel. Adds 78 kilometers of private beachfront to Dubai's coastline.",
     keyLandmarks: [
+      "Como Residences (300 m water droplet supertall by Shaun Killa)",
       "Atlantis The Royal (KPF / WET Design)",
       "Burj Al Arab (adjacent Jumeirah coastline)",
       "The Palm Tower & AURA Skypool (240 m)",

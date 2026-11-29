@@ -1927,5 +1927,83 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       elevatorPeakWaitReality: "候梯时间少于15秒，配备直达入户的私人专属超高速电梯。",
       hiddenOperatingCosts: "约38 AED/平方英尺的物业管理费用于保障全天候海岛特勤安保、50米泳池、地中海园林养护及宝格丽酒店级私享服务。"
     }
+  },
+  "como-residences": {
+    en: {
+      honestVerdict: "Como Residences is Nakheel's definitive ultra-prime triumph on Palm Jumeirah. Rising 300 meters with an organic water droplet form by Shaun Killa, it stands as the tallest residential tower on the entire island. With only 76 homes across 71 storeys and a world-record 500M AED ($136M USD) penthouse sale, the project rivals the most elite branded residences on Earth. The combination of private elevators, cantilevered pools on private terraces, and an open-air 360-degree infinity pool at Level 71 creates unparalleled owner-occupier prestige. Prospective buyers should consider the substantial capital commitment (entry >21M AED), delivery horizon in Q3 2027, and peak weekend traffic at the base of the Palm Jumeirah trunk.",
+      strengths: [
+        "Tallest residential skyscraper on Palm Jumeirah at 300 meters, securing unassailable skyline dominance.",
+        "Visionary water droplet architecture by Shaun Killa (architect of the Museum of the Future).",
+        "World-record pedigree: site of Dubai's all-time record 500M AED ($136M) Sky Penthouse transaction.",
+        "Ultra-low density with just 76 residences, private elevators, and private cantilevered pools on expansive wrap-around terraces."
+      ],
+      pitfallsAndWeaknesses: [
+        "High capital barrier with entry valuations starting from 21M AED ($5.72M USD).",
+        "Handover slated for Q3 2027 requiring off-plan milestone monitoring.",
+        "Trunk entry congestion during weekend evenings and holiday tourist peak hours."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly controlled; short-term holiday rentals prohibited under residential bylaws to protect resident privacy, with exclusive long-term leases and managed luxury tenancies only.",
+      guestParkingReality: "Multi-level subterranean private bays with dedicated multi-vehicle allocations per residence, 24/7 VIP valet, and private chauffeur lounge.",
+      soundproofingRating: "STC 58 dB (Marine-grade acoustic curtain wall eliminating marine wind and Palm traffic noise).",
+      elevatorPeakWaitReality: "< 20 seconds via dedicated private elevators opening directly into private residential foyers.",
+      hiddenOperatingCosts: "Empower district cooling charges; 32 AED/sq.ft luxury service charge maintaining private cantilevered pools, 71st-floor sky pool, and private sandy beach."
+    },
+    ru: {
+      honestVerdict: "Como Residences — триумфальный флагман ультрароскоши от Nakheel на острове Palm Jumeirah. 300-метровый супертолл органической формы капли воды от Шона Киллы (Killa Design) является самым высоким жилым зданием на всем острове. Всего 76 резиденций на 71 этаже и рекордная для всего Дубая продажа пентхауса за 500 млн AED ($136 млн USD) ставят проект в один ряд с лучшими частными резиденциями планеты. Приватные лифты, консольные бассейны на террасах и парящий инфинити-бассейн с 360-градусным обзором на 71 этаже создают статус высшей пробы. Инвесторам важно учитывать высокий порог входа (от 21 млн AED), сдачу в 3 кв. 2027 года и плотный трафик на въезде на ствол Пальмы в выходные дни.",
+      strengths: [
+        "Самый высокий жилой небоскреб на Palm Jumeirah (300 метров), абсолютная доминанта скайлайна Пальмы.",
+        "Скульптурная биофильная архитектура «капли воды» от Шона Киллы (автора Музея Будущего).",
+        "Мировой рекорд стоимости: рекордная сделка в истории Дубая на 500 млн AED ($136 млн) за пентхаус Sky Penthouse.",
+        "Клубная низкая плотность: всего 76 квартир, персональные лифты и консольные инфинити-бассейны на балконах."
+      ],
+      pitfallsAndWeaknesses: [
+        "Высокий инвестиционный порог: стартовая стоимость от 21 млн AED ($5.72 млн USD).",
+        "Сдача объекта запланирована на Q3 2027 года (off-plan контроль платежей и стройки).",
+        "Периодические пробки на стволе Пальмы Джумейра в пятничные вечера и праздники."
+      ],
+      airbnbHolidayHomesPolicy: "Строго регламентировано уставом резиденции; краткосрочная посуточная аренда запрещена ради приватности владельцев.",
+      guestParkingReality: "Подземный охраняемый паркинг с мульти-парковочными местами для каждого владельца, 24/7 VIP-валет и лаундж для личных водителей.",
+      soundproofingRating: "STC 58 dB (Морской энергоэффективный акустический стеклопакет, полностью отсекающий шум волн и транспорта).",
+      elevatorPeakWaitReality: "< 20 секунд благодаря скоростным лифтам с прямым доступом в персональный холл резиденции.",
+      hiddenOperatingCosts: "Оплата охлаждения Empower; сервисный сбор 32 AED/кв. фут на обслуживание частных бассейнов, 71-го этажа и пляжной полосы."
+    },
+    ar: {
+      honestVerdict: "يمثل كومو ريزيدنسز (Como Residences) قمة الفخامة الاستثنائية التي طورتها شركة نخيل في نخلة جميرا. يرتفع هذا الصرح المعماري الفريد 300 متر بتصميم عضوي على شكل قطرة ماء صممه المعماري شون كيلا (مبتكر متحف المستقبل)، ليصبح أطول برج سكني على كامل نخلة جميرا. يضم 76 مسكناً فقط موزعة على 71 طابقاً، وحقق بيع بنتهاوس تاريخي بقيمة 500 مليون درهم (136 مليون دولار) كأغلى صفقة بنتهاوس في تاريخ دبي. تشمل المزايا مصاعد خاصة، وأحواض سباحة خاصة على التراسات الكابولية، ومسبحاً لا متناهياً بإطلالة 360 درجة في الطابق 71.",
+      strengths: [
+        "أطول ناطحة سحاب سكنية في نخلة جميرا بارتفاع 300 متر، مع هيمنة معمارية مطلقة على الأفق.",
+        "تصميم استثنائي مستوحى من قطرات الماء وأمواج البحر بتوقيع المعماري شون كيلا (Killa Design).",
+        "سجل تاريخي عالمي لصفقة بيع بنتهاوس الأغلى في دبي بقيمة 500 مليون درهم (136 مليون دولار).",
+        "كثافة سكنية شديدة الانخفاض تقتصر على 76 مسكناً فقط مع مصاعد خاصة ومسابح معلقة على الشرفات."
+      ],
+      pitfallsAndWeaknesses: [
+        "حاجز مالي مرتفع للغاية لدخول المشروع بأسعار تبدأ من 21 مليون درهم (5.72 مليون دولار).",
+        "موعد التسليم المقرر في الربع الثالث من 2027 يتطلب متابعة مراحل الإنشاء للمشاريع قيد الإنجاز.",
+        "ازدحام مروري عند مدخل جذع نخلة جميرا خلال عطلات نهاية الأسبوع والمواسم السياحية."
+      ],
+      airbnbHolidayHomesPolicy: "ممنوع تماماً بموجب لائحة المبنى؛ يُحظر التأجير السياحي قصير الأجل لحماية خصوصية الملاك والهدوء.",
+      guestParkingReality: "مواقف سيارات خاصة تحت الأرض متعددة الحصص لكل شقة، وخدمة ركن السيارات VIP البيضاء، وصالة انتظار للسائقين.",
+      soundproofingRating: "STC 58 dB (واجهات زجاجية بحرية عازلة للصوت تمنح هدوءاً فائقاً بمستوى المنتجعات الخاصة).",
+      elevatorPeakWaitReality: "أقل من 20 ثانية عبر مصاعد خاصة تفتح مباشرة داخل البهو الخاص بكل شقة.",
+      hiddenOperatingCosts: "رسوم تبريد إمباور؛ ورسوم صيانة تبلغ 32 درهماً/قدم² لتغطية صيانة المسابح المعلقة ومسبح الطابق 71 والشاطئ الخاص."
+    },
+    zh: {
+      honestVerdict: "科莫官邸（Como Residences）是开发商Nakheel在朱美拉棕榈岛打造的终极传世地标。这座高300米的摩天大楼由未来博物馆的主创建筑师Shaun Killa担纲设计，以水滴和海洋波浪的有机流体为形态，是整座棕榈岛上最高的纯住宅大楼。全栋71层仅规划76席限量奢华大宅，其顶层复式空中别墅更以5亿迪拉姆（约1.36亿美元）创下迪拜住宅单套成交的全新历史最高纪录。户户配备私家直达电梯、空中悬挑私属泳池与环幕露台，71层顶峰更拥有360度全景无边际天际泳池。准买家需注意2100万迪拉姆起的极高门槛、2027年第三季度的期房交付期，以及棕榈岛主干道周末出行的高峰车流。",
+      strengths: [
+        "朱美拉棕榈岛第一高度纯住宅（300米），拥有不可替代的海岛视觉制空权。",
+        "未来博物馆主创建筑大师Shaun Killa打造的仿生水滴流线型传世雕塑立面。",
+        "曾以5亿迪拉姆成交顶层豪宅，刷新迪拜房地产历史最高成交天花板。",
+        "全栋仅限量76户极致纯粹低密，专享私家入户电梯与悬挑私属无边泳池。"
+      ],
+      pitfallsAndWeaknesses: [
+        "门槛极高，起步总价从2100万迪拉姆（约572万美元）起。",
+        "预计交付时间为2027年第三季度，期房阶段需关注工程节点。",
+        "周末及节假日棕榈岛主干道（Trunk）出入口交通流量较为集中。"
+      ],
+      airbnbHolidayHomesPolicy: "业主公约严格禁止短租民宿经营，仅支持高端自住与符合资质的长期租赁，保障私密性。",
+      guestParkingReality: "配备多层封闭式私家地下车库（每户多车位配比）、全天候VIP代客泊车及专属司机休息厅。",
+      soundproofingRating: "STC 58 dB（海洋级特制双层夹胶隔音幕墙，完全隔绝海潮波浪与城市交通杂音）。",
+      elevatorPeakWaitReality: "候梯时间少于20秒，尊享直达入户的私人高速专属电梯。",
+      hiddenOperatingCosts: "Empower集中供冷账单；约32 AED/平方英尺的物业维护费用于支撑空中悬挑泳池群、71层天际泳池及私属沙滩。"
+    }
   }
 };

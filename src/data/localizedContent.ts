@@ -611,6 +611,23 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Венчающий жилой флагман острова Jumeira Bay в форме морского конька; в 2023 году пентхаус башни был продан за рекордные в истории Дубая 410 млн AED ($112 млн).",
       "structuralSystem": "Высокопрочный монолитный железобетон морского класса с композитными пилонами, антикоррозийной защитой и консольными изогнутыми плитами террас"
+  },
+  "como-residences": {
+      "name": "Комо Резиденсес (Como Residences)",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "Палм Джумейра (Palm Jumeirah)",
+      "type": "Ультрароскошный жилой супертолл",
+      "description": "Монументальный 71-этажный жилой небоскреб высотой 300 метров на острове Palm Jumeirah — самый высокий жилой небоскреб на Пальме и архитектурный триумф девелопера Nakheel. Проект спроектирован знаменитым архитектором Шоном Киллой (Killa Design, создатель Музея Будущего). Силуэт башни вдохновлен органической формой капли воды и накатывающих морских волн. В здании всего 76 эксклюзивных резиденций с приватными лифтами (от 2 до 6 спален, дуплексы и венчающий 5-комнатный Sky Penthouse, проданный за рекордные 500 млн AED / $136 млн USD — абсолютный исторический рекорд Дубая). Резиденции оборудованы круговыми террасами с консольными приватными бассейнами, а на 71 этаже обустроена 360-градусная смотровая площадка с парящим инфинити-бассейном.",
+      "architecturalHighlights": [
+          "Самый высокий жилой небоскреб острова Palm Jumeirah (300 метров, 71 этаж)",
+          "Органический силуэт в виде капли воды от архитектора Музея Будущего Шона Киллы (Killa Design)",
+          "Клубный ультра-люкс формат: всего 76 резиденций на всю 300-метровую башню",
+          "Рекордная продажа пентхауса Sky Penthouse за 500 млн AED ($136 млн USD) — рекорд Дубая всех времен",
+          "Парящий инфинити-бассейн и смотровая площадка с 360-градусным обзором на 71 этаже"
+      ],
+      "historicalNote": "Флагманский ультрароскошный небоскреб от Nakheel на стволе Palm Jumeirah; в конце 2023 года установил абсолютный исторический рекорд Дубая по продаже пентхауса за 500 млн AED ($136 млн).",
+      "structuralSystem": "Аэродинамическое высокопрочное монолитное ЖБ-ядро с наклонными композитными колоннами и консольными волнообразными плитами перекрытий"
   }
 };
 
@@ -1004,6 +1021,23 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "الجوهرة السكنية لجزيرة جميرا باي المصممة على شكل فرس البحر؛ سجل أعلى صفقة بيع بنتهاوس في تاريخ دبي بقيمة 410 ملايين درهم (112 مليون دولار) في عام 2023.",
       "structuralSystem": "هيكل خرساني مسلح عالي المتانة ومقاوم للبيئة البحرية مع بلاطات لاحقة الشد وشرفات كابولية منحنية عريضة"
+  },
+  "como-residences": {
+      "name": "كومو ريزيدنسز (Como Residences)",
+      "architect": "شون كيلا (Killa Design)",
+      "developer": "نخيل (Nakheel)",
+      "district": "نخلة جميرا (Palm Jumeirah)",
+      "type": "ناطحة سحاب سكنية فائقة الفخامة",
+      "description": "صرح معماري استثنائي بارتفاع 300 متر (71 طابقاً) في نخلة جميرا، يُعد أطول برج سكني على الجزيرة وتحفة معمارية لشركة نخيل من تصميم شون كيلا (مبتكر متحف المستقبل). مستوحى من انسيابية قطرات الماء وأمواج البحر المتلاطمة، ويضم 76 مسكناً حصرياً فقط بمصاعد خاصة وشرفات بانورامية واسعة تضم مسابح خاصة معلقة. وتتوج البرج فيلا سماوية فاخرة (Sky Penthouse) حققت رقماً قياسياً تاريخياً لبيع أغلى بنتهاوس في تاريخ دبي بقيمة 500 مليون درهم (136 مليون دولار)، بالإضافة إلى مسبح لا متناهي ومنصة مشاهدة 360 درجة في الطابق 71.",
+      "architecturalHighlights": [
+          "أطول ناطحة سحاب سكنية في نخلة جميرا بارتفاع 300 متر و71 طابقاً",
+          "تصميم استثنائي يحاكي قطرة الماء بتوقيع المعماري العالمي شون كيلا (Killa Design)",
+          "كثافة منخفضة نادرة تضم 76 مسكناً فقط موزعة على كامل البرج",
+          "سجل بيع بنتهاوس تاريخي بقيمة 500 مليون درهم (136 مليون دولار) كأغلى بنتهاوس في تاريخ دبي",
+          "مسبح لا متناهي ومنصة مراقبة بانورامية 360 درجة في الطابق 71 تطل على الخليج العربي"
+      ],
+      "historicalNote": "المعلم السكني الأبرز لشركة نخيل على جذع نخلة جميرا؛ سجل أعلى صفقة بيع بنتهاوس في تاريخ دبي والشرق الأوسط بقيمة 500 مليون درهم في أواخر عام 2023.",
+      "structuralSystem": "نواة خرسانية مسلحة ديناميكية هوائية مع أعمدة مائلة مركبة وألواح شرفات مموجة لاحقة الشد"
   }
 };
 
@@ -1481,6 +1515,23 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "作为海马形状朱美拉湾岛的住宅旗舰皇冠，其顶层九居室复式豪宅于2023年以4.1亿迪拉姆（约1.12亿美元）成交，一举刷新迪拜全历史住宅成交纪录。",
       "structuralSystem": "海洋耐久级高强度后张预应力混凝土核心筒，配备外围复合剪力柱与超大悬挑圆弧景观露台"
+  },
+  "como-residences": {
+      "name": "科莫官邸 (Como Residences)",
+      "architect": "Shaun Killa (Killa Design建筑事务所)",
+      "developer": "Nakheel (迪拜棕榈岛主开发商)",
+      "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+      "type": "传世水滴海岛纯住宅摩天大厦",
+      "description": "科莫官邸（Como Residences）巍然耸立于朱美拉棕榈岛主干之上，高度达300米（71层），是整座棕榈岛的第一高度住宅地标，也是主开发商Nakheel联袂未来博物馆主创建筑大师Shaun Killa倾力打造的划时代建筑孤品。建筑外观以水滴的流体张力与海浪波纹为灵感，整栋大楼仅规划76席极度稀缺的纯私人定制大宅。户户配备私家高速电梯、环幕观景阳台与悬挑私属泳池。其顶层双层天空别墅（Sky Penthouse）以5亿迪拉姆（约1.36亿美元）成交，一举创下迪拜全历史最昂贵顶层公寓销售纪录。71层顶峰更拥有360度全景观景台与棕榈岛最高无边际天际泳池。",
+      "architecturalHighlights": [
+          "朱美拉棕榈岛最高纯住宅摩天大楼（300米，71层），无可撼动的海岛天际线灯塔",
+          "未来博物馆主创建筑大师Shaun Killa亲自操刀，演绎仿生水滴与海浪律动",
+          "整栋300米超高层仅限量规划76席超奢宅邸，独享私家电梯直达入户",
+          "以5亿迪拉姆成交顶峰空中别墅，刷新迪拜房地产历史最高单套成交纪录",
+          "71层顶层打造360度天际观景台与全岛最高无边际无界天幕泳池"
+      ],
+      "historicalNote": "Nakheel在朱美拉棕榈岛主干轴线上的旗舰地标；2023年底其顶层复式豪宅以5亿迪拉姆（约1.36亿美元）售出，创下迪拜历史第一成交天价。",
+      "structuralSystem": "流体空气动力学高强钢筋混凝土核心筒结构，搭配外围斜向钢骨复合巨柱与后张预应力悬挑波浪楼板"
   }
 };
 
@@ -1958,6 +2009,23 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Die krönende Landmarke auf der seepferdchenförmigen Jumeira Bay Island; stellte 2023 mit einem 410-Millionen-AED-Verkauf ($112M) den absoluten Allzeit-Rekord für Penthäuser in Dubai auf.",
       "structuralSystem": "Maritimer Hochleistungsbeton mit Verbundstützen, kathodischem Korrosionsschutz und weit auskragenden Terrassenplatten"
+  },
+  "como-residences": {
+      "name": "Como Residences",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "Palm Jumeirah",
+      "type": "Ultra-Luxus-Wohnwolkenkratzer",
+      "description": "Mit über 300 Metern Höhe (71 Stockwerke) ist Como Residences von Nakheel der höchste reine Wohnturm auf Palm Jumeirah und ein architektonisches Meisterwerk von Shaun Killa (Killa Design, Schöpfer des Museum of the Future). Inspiriert von der organischen Form eines Wassertropfens und sanften Meereswellen beherbergt der Turm lediglich 76 exklusive Residenzen mit privaten Aufzügen, weitläufigen Panoramaterrassen und auskragenden Privatpools. Das krönende Sky Penthouse erzielte mit 500 Mio. AED (136 Mio. USD) den Allzeit-Rekord für das teuerste Penthouse in der Geschichte Dubais. Auf Ebene 71 bietet ein 360-Grad-Aussichtsdeck mit schwebendem Infinity-Pool atemberaubende Ausblicke über die gesamte Insel.",
+      "architecturalHighlights": [
+          "Höchster Wohn-Wolkenkratzer auf Palm Jumeirah (300 Meter, 71 Etagen)",
+          "Skulpturales Tropfen-Design vom Architekten des Museum of the Future Shaun Killa (Killa Design)",
+          "Ultra-geringe Dichte mit lediglich 76 Residenzen im gesamten Turm",
+          "Historischer Dubai-Verkaufsrekord von 500 Mio. AED ($136M) für das Sky Penthouse",
+          "Freiluft-Aussichtsplattform und 360-Grad-Infinity-Pool auf Ebene 71"
+      ],
+      "historicalNote": "Das Wohn-Flaggschiff von Nakheel auf dem Stamm von Palm Jumeirah; brach Ende 2023 mit dem 500-Millionen-AED-Verkauf seines Sky Penthouses alle bisherigen Immobilienrekorde Dubais.",
+      "structuralSystem": "Aerodynamischer Stahlbetonkern mit geneigten Verbundsäulen und weit auskragenden wellenförmigen Spannbetondecken"
   }
 };
 
@@ -2435,6 +2503,23 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Point d'orgue résidentiel de l'île en forme d'hippocampe Jumeira Bay ; a établi en 2023 le record historique absolu de vente de penthouse à Dubaï à 410 millions d'AED (112 millions USD).",
       "structuralSystem": "Béton armé post-tensionné de qualité marine avec colonnes composites, protection cathodique et vastes dalles de terrasses en porte-à-faux"
+  },
+  "como-residences": {
+      "name": "Como Residences",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "Palm Jumeirah",
+      "type": "Gratte-ciel résidentiel d'ultra-luxe",
+      "description": "S'élevant à plus de 300 mètres (71 étages) au-dessus de Palm Jumeirah, Como Residences est la tour résidentielle la plus haute de l'île et le chef-d'œuvre de Nakheel conçu par l'architecte Shaun Killa (Killa Design, créateur du Musée du Futur). Inspirée par la fluidité d'une goutte d'eau et les vagues marines, cette silhouette sculpturale ne compte que 76 résidences d'exception avec ascenseurs privés, terrasses panoramiques ondulantes et piscines privées suspendues. Le Sky Penthouse sommital a établi le record historique absolu de vente à Dubaï avec 500 millions d'AED (136 millions USD). Au 71e étage, une terrasse d'observation à 360 degrés et une piscine à débordement céleste dominent tout l'archipel.",
+      "architecturalHighlights": [
+          "Plus haute tour résidentielle de Palm Jumeirah (300 mètres, 71 étages)",
+          "Architecture biomorphique en goutte d'eau signée Shaun Killa (Musée du Futur)",
+          "Ultra-basse densité avec seulement 76 résidences pour toute la tour",
+          "Vente record du Sky Penthouse à 500 millions d'AED (136M USD), record absolu à Dubaï",
+          "Piscine à débordement suspendue et observatoire panoramique 360° au 71e étage"
+      ],
+      "historicalNote": "Le joyau résidentiel de Nakheel sur le tronc de Palm Jumeirah; a battu fin 2023 le record historique de vente immobilière à Dubaï avec son penthouse à 500M AED.",
+      "structuralSystem": "Noyau aérodynamique en béton armé haute résistance, colonnes mixtes inclinées et dalles de terrasse en porte-à-faux ondulé"
   }
 };
 
@@ -2912,6 +2997,23 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Fiore all'occhiello dell'isola a forma di cavalluccio marino Jumeira Bay; ha stabilito nel 2023 il record assoluto di vendita per un attico a Dubai con 410 milioni di AED (112 milioni di dollari).",
       "structuralSystem": "Nucleo in calcestruzzo armato post-teso per ambiente marino con colonne composite, barriere catodiche anticorrosione e terrazze a sbalzo sagomate"
+  },
+  "como-residences": {
+      "name": "Como Residences",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "Palm Jumeirah",
+      "type": "Grattacielo residenziale ultra-lusso",
+      "description": "Con oltre 300 metri di altezza (71 piani) su Palm Jumeirah, Como Residences è la torre residenziale più alta dell'isola e la punta di diamante di Nakheel, ideata da Shaun Killa (Killa Design, autore del Museo del Futuro). Ispirata alla forma fluida di una goccia d'acqua e alle onde marine, ospita solo 76 residenze su misura con ascensori privati, terrazze avvolgenti e piscine private a sbalzo. Il monumentale Sky Penthouse ha stabilito il record storico di vendita a Dubai con 500 milioni di AED (136 milioni di dollari). Al 71° piano, una piscina a sfioro e un ponte di osservazione a 360 gradi offrono una vista ineguagliabile sul Golfo Arabico e sullo skyline.",
+      "architecturalHighlights": [
+          "Grattacielo residenziale più alto di Palm Jumeirah (300 metri, 71 piani)",
+          "Forma organica a goccia d'acqua progettata da Shaun Killa (Killa Design)",
+          "Bassissima densità con appena 76 residenze esclusive nell'intera torre",
+          "Vendita record dello Sky Penthouse per 500 milioni di AED ($136M USD), primato assoluto a Dubai",
+          "Piscina panoramica a sfioro sul tetto e belvedere a 360 gradi al 71° piano"
+      ],
+      "historicalNote": "Progetto residenziale di punta di Nakheel sul tronco di Palm Jumeirah; a fine 2023 ha registrato la vendita più cara della storia di Dubai con il superattico da 500 milioni di AED.",
+      "structuralSystem": "Nucleo monolitico in calcestruzzo armato aerodinamico con mega-colonne composite inclinate e solai ondulati post-tesi a sbalzo"
   }
 };
 
@@ -3389,6 +3491,23 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Denizatı formundaki Jumeira Bay Adası'nın başyapıtı; 2023 yılında 410 milyon AED ($112 milyon USD) bedelle Dubai tarihinin tüm zamanların en pahalı penthouse satış rekorunu kırmıştır.",
       "structuralSystem": "Deniz ortamına dayanıklı yüksek mukavemetli ard-germeli betonarme çekirdek, kompozit kolonlar, katodik koruma ve konsol kavisli teras plakaları"
+  },
+  "como-residences": {
+      "name": "Como Residences",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "Palm Jumeirah",
+      "type": "Ultra lüks konut gökdeleni",
+      "description": "Palm Jumeirah üzerinde 300 metreye (71 kat) yükselen Como Residences, adanın en yüksek konut kulesi olup Geleceğin Müzesi'nin mimarı Shaun Killa (Killa Design) ve ana geliştirici Nakheel ortaklığının başyapıtıdır. Su damlası ve okyanus dalgalarının organik akışkanlığından ilham alan kule, yalnızca 76 seçkin rezidansa ev sahipliği yapar. Dairelerde özel asansörler, geniş dalga terasları ve konsol özel yüzme havuzları yer alır. Zirvedeki Sky Penthouse 500 milyon AED (136 milyon USD) bedelle satılarak Dubai tarihinin tüm zamanların en pahalı çatı dairesi rekorunu kırmıştır. 71. katta 360 derece seyir terası ve sonsuzluk havuzu bulunur.",
+      "architecturalHighlights": [
+          "Palm Jumeirah'ın en yüksek konut gökdeleni (300 metre, 71 kat)",
+          "Geleceğin Müzesi mimarı Shaun Killa imzalı akışkan su damlası silueti",
+          "Tüm kulede sadece 76 ultra lüks rezidans barındıran butik yoğunluk",
+          "500 milyon AED ($136M USD) ile Dubai tarihinin en pahalı penthouse satış rekoru",
+          "71. katta 360 derece seyir terası ve adanın en yüksek sonsuzluk havuzu"
+      ],
+      "historicalNote": "Nakheel'in Palm Jumeirah gövdesindeki en prestijli konut projesi; 2023 sonunda 500 milyon AED bedelli çatı katı satışıyla Dubai emlak tarihine geçmiştir.",
+      "structuralSystem": "Yüksek mukavemetli aerodinamik betonarme çekirdek, eğimli kompozit kolonlar ve konsol dalga döşemeleri"
   }
 };
 
@@ -3866,6 +3985,23 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "समुद्री घोड़े के आकार वाले जुमेराह बे द्वीप का आवासीय मुकुट; 2023 में 410 मिलियन एईडी ($112 मिलियन अमरीकी डालर) में बिककर दुबई का सर्वकालिक सबसे महंगा पेंटहाउस बना।",
       "structuralSystem": "समुद्री संक्षारण रोधी पोस्ट-टेंशन कंक्रीट कोर, समग्र कॉलम और बड़े कैंटिलीवर घुमावदार टेरेस स्लैब"
+  },
+  "como-residences": {
+      "name": "कोमो रेजिडेंस (Como Residences)",
+      "architect": "Shaun Killa (Killa Design)",
+      "developer": "Nakheel",
+      "district": "पाम जुमेराह (Palm Jumeirah)",
+      "type": "अल्ट्रा-लक्जरी आवासीय सुपरटॉल",
+      "description": "पाम जुमेराह पर 300 मीटर (71 मंजिल) ऊंचा कोमो रेजिडेंस द्वीप का सबसे ऊंचा आवासीय टॉवर और नाखिल (Nakheel) का वास्तुशिल्प गौरव है, जिसे म्‍यूजियम ऑफ द फ्यूचर के वास्तुकार Shaun Killa द्वारा डिजाइन किया गया है। पानी की बूंद और समुद्र की लहरों से प्रेरित इस टॉवर में केवल 76 विशिष्ट आवास हैं, जिनमें निजी लिफ्ट, घुमावदार स्काई टैरेस और निजी इन्फिनिटी पूल हैं। इसके शीर्ष स्काई पेंटहाउस ने 500M AED ($136M USD) में बिककर दुबई के इतिहास का सबसे महंगा पेंटहाउस बनने का सर्वकालिक रिकॉर्ड बनाया। 71वीं मंजिल पर 360-डिग्री व्यूइंग डेक और रूफटॉप इन्फिनिटी पूल स्थित है।",
+      "architecturalHighlights": [
+          "पाम जुमेराह का सबसे ऊंचा आवासीय गगनचुंबी टॉवर (300 मीटर, 71 मंजिल)",
+          "शॉन किला (Killa Design) द्वारा डिजाइन किया गया अनूठा पानी की बूंद जैसा रूप",
+          "केवल 76 सीमित संस्करण आवासों का अत्यधिक अनन्य संग्रह",
+          "500M AED ($136M USD) में स्काई पेंटहाउस की रिकॉर्ड तोड़ ऐतिहासिक बिक्री",
+          "71वीं मंजिल पर 360-डिग्री रूफटॉप इन्फिनिटी पूल और व्यूइंग डेक"
+      ],
+      "historicalNote": "पाम जुमेराह के ट्रंक पर नाखिल का शिखर लक्जरी प्रोजेक्ट; 2023 के अंत में 500 मिलियन एईडी ($136 मिलियन) में पेंटहाउस बेचकर दुबई का सर्वकालिक रिकॉर्ड बनाया।",
+      "structuralSystem": "वायुगतिकीय उच्च शक्ति कंक्रीट कोर, झुके हुए समग्र कॉलम और पोस्ट-टेंशन कैंटिलीवर स्लैब"
   }
 };
 
@@ -4343,6 +4479,23 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "سمندری گھوڑے کی شکل کے جمیرہ بے جزیرے کا مرکزی رہائشی تاج؛ 2023 میں 410 ملین درہم (112 ملین ڈالر) میں فروخت ہو کر دبئی کی تاریخ کا سب سے مہنگا پینٹ ہاؤس بنا۔",
       "structuralSystem": "سمندری موسم سے محفوظ انتہائی مضبوط کنکریٹ کور، کمپوزٹ شیئر کالمز اور کینٹی لیورڈ محرابی ٹیرس سلیبس"
+  },
+  "como-residences": {
+      "name": "کومو ریزیڈنسز (Como Residences)",
+      "architect": "شان کلا (Killa Design)",
+      "developer": "نخیل (Nakheel)",
+      "district": "پام جمیرہ (Palm Jumeirah)",
+      "type": "انتہائی پرتعیش رہائشی فلک بوس عمارت",
+      "description": "پام جمیرہ پر 300 میٹر (71 منزلیں) بلند کومو ریزیڈنسز جزیرے کا بلند ترین رہائشی ٹاور اور نخیل کا شاہکار ہے، جسے میوزیم آف دی فیوچر کے معمار شان کلا نے تخلیق کیا ہے۔ پانی کے قطرے اور سمندری لہروں سے متاثر اس عمارت میں صرف 76 انتہائی نایاب رہائش گاہیں ہیں جن میں نجی لفٹس، کشادہ محرابی بالکنیاں اور نجی پولز شامل ہیں۔ اس کے اسکائی پینٹ ہاؤس نے 500 ملین درہم (136 ملین ڈالر) میں فروخت ہو کر دبئی کی تاریخ کے سب سے مہنگے پینٹ ہاؤس کا تاریخی ریکارڈ قائم کیا۔ 71 ویں منزل پر 360 ڈگری ویونگ ڈیک اور انفینٹی پول واقع ہے۔",
+      "architecturalHighlights": [
+          "پام جمیرہ کا سب سے اونچا رہائشی ٹاور (300 میٹر، 71 منزلیں)",
+          "شان کلا کا تیار کردہ پانی کے قطرے جیسا شاندار آرگینک ڈیزائن",
+          "پوری عمارت میں صرف 76 انتہائی پرتعیش اور نایاب گھر",
+          "500 ملین درہم ($136M) میں فروخت ہو کر دبئی کی تاریخ کا مہنگا ترین پینٹ ہاؤس",
+          "71ویں منزل پر 360 ڈگری روف ٹاپ انفینٹی پول اور آبزرویشن ڈیک"
+      ],
+      "historicalNote": "پام جمیرہ کے ٹرنک پر نخیل کا سب سے باوقار پراجیکٹ؛ 2023 کے اختتام پر 500 ملین درہم میں پینٹ ہاؤس فروخت کر کے تاریخی ریکارڈ بنایا۔",
+      "structuralSystem": "ایروڈائنامک اعلیٰ طاقت کا کنکریٹ کور، مائل کمپوزٹ کالمز اور کینٹی لیورڈ محرابی سلیبس"
   }
 };
 

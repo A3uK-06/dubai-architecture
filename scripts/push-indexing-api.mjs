@@ -124,6 +124,7 @@ function computeUrlPriorityScore(url) {
     "tiger-sky-tower",
     "six-senses-residences-dubai-marina",
     "bulgari-lighthouse",
+    "como-residences",
     "baccarat-residences",
     "emirates-towers",
     "burj-al-arab",

@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (41 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (42 TOWERS)
 ================================================================================
 
 ---
@@ -673,6 +673,22 @@ Service Charge (Mollak): 38 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Rising 27 storeys above the secluded waters of Jumeira Bay Island ('Billionaires' Island'), Bulgari Lighthouse is Dubai's ultimate monument to bespoke Italian craftsmanship, oceanic serenity, and ultra-prime privacy. Masterminded by world-renowned Milanese architects Antonio Citterio Patricia Viel (ACPV Architects) and developed by Meraas in collaboration with legendary Roman jeweler Bulgari, this sculptural beacon comprises just 31 ultra-exclusive 4-to-5-bedroom penthouses crowned by a monumental 3-tier, 9-bedroom Sky Villa. Surrounded by Mediterranean gardens, private yacht berths, and panoramic vistas of the Arabian Gulf and Downtown Dubai skyline, the tower reinterprets the maritime lighthouse motif through layered horizontal curved louvers, handcrafted Italian marble, private infinity pools, and bespoke white-glove hospitality curated by Bulgari Hotels & Resorts.
 
+---
+Tower: Como Residences
+Slug: como-residences
+URL: https://dubai-architecture.info/buildings/como-residences/
+Architectural Height: 300 m (984 ft)
+Floors: 71
+Completion Year: 2027
+District: Palm Jumeirah
+Architect: Shaun Killa (Killa Design)
+Developer: Nakheel
+Structural System: High-performance reinforced concrete aerodynamic core with perimeter composite mega-columns, post-tensioned cantilevered wave slabs, and tuned mass damping
+Estimated Gross Yield: 6.0% - 7.4%
+Service Charge (Mollak): 32 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Soaring over 300 meters (71 storeys) above Palm Jumeirah, Como Residences is Nakheel's architectural tour de force, conceived by visionary architect Shaun Killa (Killa Design, author of the Museum of the Future). Inspired by the fluid motion of ocean waves and the organic geometry of a water droplet, this monumental supertall redefines ultra-luxury island living. The tower accommodates an exclusive collection of only 76 limited-edition residences—ranging from expansive 2-to-6-bedroom apartments and 7-bedroom duplexes to a crowning 5-bedroom duplex Sky Penthouse that achieved a historic sale of 500,000,000 AED ($136,000,000 USD), making it Dubai's most expensive penthouse transaction of all time. Every residence is an expansive single-tier or multi-tier sanctuary featuring private elevator access, wrap-around 180-to-360-degree panoramic sky terraces, and cantilevered private swimming pools. At Level 71, a 360-degree open-air observation deck and rooftop infinity pool offer peerless vistas spanning the entirety of Palm Jumeirah, Ain Dubai, Burj Al Arab, and the Dubai Marina skyline.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (14 DISTRICTS)
 ================================================================================
@@ -710,7 +726,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---

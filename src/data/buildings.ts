@@ -3610,6 +3610,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "High service charges (~38 AED/sq.ft) funding private island security, 50m pool, landscape irrigation, and five-star Bulgari concierge service."
     },
   },
+  {
+    id: "como-residences",
+    legacyId: "DUB-042",
+    slug: "como-residences",
+    image: "/images/buildings/como-residences.webp",
+    name: "Como Residences",
+    heightMeters: 300,
+    heightFeet: 984,
+    floors: 71,
+    yearBuilt: 2027,
+    architect: "Shaun Killa (Killa Design)",
+    architectFirm: "Killa Design",
+    developer: "Nakheel",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Under Construction",
+    rating: 5.0,
+    featured: true,
+    investmentYield: "6.0% - 7.4%",
+    startingPriceAed: "21,000,000 AED",
+    startingPriceUsd: "$5,720,000",
+    description:
+      "Soaring over 300 meters (71 storeys) above Palm Jumeirah, Como Residences is Nakheel's architectural tour de force, conceived by visionary architect Shaun Killa (Killa Design, author of the Museum of the Future). Inspired by the fluid motion of ocean waves and the organic geometry of a water droplet, this monumental supertall redefines ultra-luxury island living. The tower accommodates an exclusive collection of only 76 limited-edition residences—ranging from expansive 2-to-6-bedroom apartments and 7-bedroom duplexes to a crowning 5-bedroom duplex Sky Penthouse that achieved a historic sale of 500,000,000 AED ($136,000,000 USD), making it Dubai's most expensive penthouse transaction of all time. Every residence is an expansive single-tier or multi-tier sanctuary featuring private elevator access, wrap-around 180-to-360-degree panoramic sky terraces, and cantilevered private swimming pools. At Level 71, a 360-degree open-air observation deck and rooftop infinity pool offer peerless vistas spanning the entirety of Palm Jumeirah, Ain Dubai, Burj Al Arab, and the Dubai Marina skyline.",
+    architecturalHighlights: [
+      "Iconic 300-meter (71-storey) water droplet and ocean wave silhouette designed by Shaun Killa (Killa Design)",
+      "Ultra-exclusive low-density development containing just 76 bespoke residences across 71 levels",
+      "Record-shattering 500M AED ($136M USD) crowning Sky Penthouse, setting Dubai's all-time historical sales record",
+      "Spectacular 360-degree rooftop infinity pool and viewing platform at Level 71, highest on Palm Jumeirah",
+    ],
+    historicalNote: "Conceived as Nakheel's pinnacle ultra-luxury residential skyscraper on the Palm Jumeirah trunk; made global real estate headlines in late 2023 with the record sale of its 5-bedroom Sky Penthouse for 500M AED ($136M).",
+    structuralSystem: "High-performance reinforced concrete aerodynamic core with perimeter composite mega-columns, post-tensioned cantilevered wave slabs, and tuned mass damping",
+    mainContractor: "ALEC Engineering and Contracting",
+    structuralEngineer: "WSP Middle East",
+    mepEngineer: "Buro Happold",
+    urbanIntegration: "Prime location on the Palm Jumeirah trunk with direct private beach access, private marina berths, and instant connection to Sheikh Zayed Road via the Palm Gateway flyover",
+    foundation: {
+      pilesCount: 220,
+      pileDepthMeters: 55,
+      pileDiameterMeters: "1.5 m - 2.2 m",
+      raftThicknessMeters: "3.5 m solid reinforced concrete mat with crystalline cathodic waterproofing",
+      bedrockType: "Deep marine calcarenite bedrock with specialized vibro-replacement ground improvement and sulphate-resistant marine concrete",
+    },
+    windStructural: {
+      lateralSystem: "Aerodynamic fluid core wall paired with perimeter inclined composite mega-columns and outrigger cantilevered decks",
+      dampingMechanism: "Viscous tuned liquid column dampers (TLCD) and aerodynamic curvilinear slab edges mitigating high-altitude vortex shedding over the open sea",
+      maxApexSwayMeters: "± 0.22 m under 50-year marine design wind loads",
+      concreteStrengthGrade: "C80 / C90 High-Performance Marine Durability Self-Compacting Concrete",
+    },
+    facade: {
+      glazingType: "Curved unitized double-glazed Low-E acoustic curtain wall with high-performance solar reflective coatings and marine-grade aluminum composite fins",
+      shgcSolarCoefficient: "SHGC 0.19 (rejects 81% of direct marine solar heat)",
+      uValueWPerM2K: "1.22 W/m²K",
+      bmuCleaningSystem: "Concealed rooftop articulated crane BMU with telescopic arm navigating undulating curvilinear contours",
+      cleaningCycleDays: "45 days full facade cycle",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis SkyRise High-Speed",
+      totalElevators: 10,
+      maxSpeedMs: 6.0,
+      doubleDeckCars: false,
+      zoningStrategy: "Direct private express lifts opening into private residential sky lobbies with separate service and freight shafts",
+      peakWaitingSeconds: "< 20 seconds via dedicated private lift allocations",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Jumeirah Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 32.0,
+      acousticRatingDb: "STC 58 dB (High-spec acoustic laminated glazing blocking coastal breeze and marine traffic noise)",
+      slabToSlabHeightMeters: 4.0,
+      clearCeilingHeightMeters: 3.5,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "88% - 91%",
+      balconyUsability: "Deep sinuous wrap-around wave terraces with private cantilevered plunge pools and outdoor entertainment lounges",
+    },
+    auditReview: {
+      honestVerdict: "Como Residences is Nakheel's definitive ultra-prime triumph on Palm Jumeirah. Rising 300 meters with an organic water droplet form by Shaun Killa, it stands as the tallest residential tower on the entire island. With only 76 homes across 71 storeys and a world-record 500M AED ($136M USD) penthouse sale, the project rivals the most elite branded residences on Earth. The combination of private elevators, cantilevered pools on private terraces, and an open-air 360-degree infinity pool at Level 71 creates unparalleled owner-occupier prestige. Prospective buyers should consider the substantial capital commitment (entry >21M AED), delivery horizon in Q3 2027, and peak weekend traffic at the base of the Palm Jumeirah trunk.",
+      strengths: [
+        "Tallest residential skyscraper on Palm Jumeirah at 300 meters, securing unassailable skyline dominance.",
+        "Visionary water droplet architecture by Shaun Killa (architect of the Museum of the Future).",
+        "World-record pedigree: site of Dubai's all-time record 500M AED ($136M) Sky Penthouse transaction.",
+        "Ultra-low density with just 76 residences, private elevators, and private cantilevered pools on expansive wrap-around terraces."
+      ],
+      pitfallsAndWeaknesses: [
+        "High capital barrier with entry valuations starting from 21M AED ($5.72M USD).",
+        "Handover slated for Q3 2027 requiring off-plan milestone monitoring.",
+        "Trunk entry congestion during weekend evenings and holiday tourist peak hours."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly controlled; short-term holiday rentals prohibited under residential bylaws to protect resident privacy, with exclusive long-term leases and managed luxury tenancies only.",
+      guestParkingReality: "Multi-level subterranean private bays with dedicated multi-vehicle allocations per residence, 24/7 VIP valet, and private chauffeur lounge.",
+      soundproofingRating: "STC 58 dB (Marine-grade acoustic curtain wall eliminating marine wind and Palm traffic noise).",
+      elevatorPeakWaitReality: "< 20 seconds via dedicated private elevators opening directly into private residential foyers.",
+      hiddenOperatingCosts: "Empower district cooling charges; 32 AED/sq.ft luxury service charge maintaining private cantilevered pools, 71st-floor sky pool, and private sandy beach."
+    },
+  },
 ];
 
 /**

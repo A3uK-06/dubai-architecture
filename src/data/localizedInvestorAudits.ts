@@ -2448,6 +2448,68 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         dailyEssentialsOnFoot: "В шаговой доступности: яхт-клуб Bulgari Marina, мишленовские рестораны (Il Ristorante - Niko Romito, Hoseki), спа-комплекс Bulgari Spa, частные песчаные пляжи и набережная."
       }
     }
+  },
+  "como-residences": {
+    en: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Permanent Unobstructed 360° Palm Jumeirah & Gulf Views",
+        assessment: "Standing 300 meters tall directly on the Palm Jumeirah trunk, Como Residences dramatically overshoots all neighboring mid-rise resort developments. Residences from Level 10 and above enjoy permanently protected panoramic vistas across the Palm fronds, the outer Crescent, the Burj Al Arab sail, Ain Dubai, and the Dubai Marina skyline.",
+        protectedOrientations: [
+          "North / North-West (Palm Jumeirah fronds, Atlantis The Royal, & open Arabian Gulf - 100% Permanently Protected)",
+          "East (Burj Al Arab & Dubai coastline skyline horizon - Permanently Protected)",
+          "South / South-West (Dubai Marina canal, Ain Dubai & Bluewaters Island)"
+        ],
+        threatOrientations: [
+          "None (Tower's 300-meter height permanently clears all low-and-mid-rise trunk developments)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "North & North-West (Pleasant sea breezes, soft natural daylight, and sunset views over the Palm archipelago)",
+        harshAspect: "South-East (Direct morning desert sun; fully counteracted by deep fluid wrap-around cantilevered terraces and Low-E glass)",
+        coolingEnergyImpact: "Low (-16% due to undulating aerodynamic self-shading terrace overhangs and Empower District Cooling)",
+        solarHeatGainRating: "Superior (Curved double-laminated acoustic Low-E glass with high-efficiency solar reflectance, SHGC 0.19)",
+        residentTip: "North-West facing suites offer the ultimate sunset panoramas over the Palm fronds without intense solar heat; East suites capture glorious sunrises behind Burj Al Arab."
+      },
+      walkability: {
+        score: 78,
+        category: "Very Walkable",
+        metroStation: "Al Ittihad Park Monorail Station & Nakheel Mall",
+        metroDistanceMinutes: 3,
+        metroAccessType: "Direct Covered Walkway",
+        dailyEssentialsOnFoot: "Direct pedestrian connectivity to Nakheel Mall (over 300 luxury shops, Michelin-starred dining, cinema), Al Ittihad Park jogging track, and West Beach promenade."
+      }
+    },
+    ru: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Вечно защищенная 360° панорама Пальмы Джумейра и залива",
+        assessment: "Возвышаясь на 300 метров на стволе острова Palm Jumeirah, Como Residences многократно превосходит по высоте всю окружающую курортную застройку. Начиная с 10 этажа резиденциям гарантирован вечный 360-градусный обзор на все ветви Пальмы, отели Atlantis The Royal, силуэт Бурдж-Аль-Араб, колесо Ain Dubai и скайлайн Дубай Марина.",
+        protectedOrientations: [
+          "Север / Северо-Запад (Ветви Пальмы Джумейра, отели Atlantis и открытый Персидский залив — 100% вечная защита)",
+          "Восток (Панорама побережья и Бурдж-Аль-Араб через залив — вечная защита)",
+          "Юг / Юго-Запад (Скайлайн Dubai Marina, Ain Dubai и остров Bluewaters)"
+        ],
+        threatOrientations: [
+          "Отсутствуют (300-метровая высота гарантирует полное доминирование над малоэтажным окружением)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "Север и Северо-Запад (Освежающий морской бриз, мягкий дневной свет и закаты над архипелагом Пальмы)",
+        harshAspect: "Юго-Восток (Прямое утреннее солнце, полностью нейтрализованное глубокими волнообразными консолями)",
+        coolingEnergyImpact: "Низкое (-16% благодаря самозатенению криволинейных террас и центральному охлаждению Empower)",
+        solarHeatGainRating: "Превосходный (Моллированный двухкамерный Low-E стеклопакет с солнцезащитным напылением, SHGC 0.19)",
+        residentTip: "Северо-западные резиденции обеспечивают лучший вид на закат над ветвями Пальмы без перегрева; восточные террасы дарят вид на восход солнца над Бурдж-Аль-Араб."
+      },
+      walkability: {
+        score: 78,
+        category: "Высокая пешеходная доступность",
+        metroStation: "Станция монорельса Al Ittihad Park и молл Nakheel Mall",
+        metroDistanceMinutes: 3,
+        metroAccessType: "Прямой крытый переход",
+        dailyEssentialsOnFoot: "Прямой пешеходный доступ к торговому центру Nakheel Mall (более 300 бутиков и ресторанов), парку Al Ittihad Park с беговыми дорожками и пляжному променаду Palm West Beach."
+      }
+    }
   }
 };
 
