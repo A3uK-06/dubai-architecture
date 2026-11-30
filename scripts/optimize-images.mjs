@@ -67,7 +67,7 @@ async function optimizeImages() {
       }
 
       // Also ensure the JPEG is reasonable size (< 250 KB) for social/og:image scrapers
-      if (srcStat.size > 250 * 1024 || entry.name === 'hero-dubai-skyline.jpg') {
+      if (srcStat.size > 250 * 1024) {
         try {
           const tempJpg = path.join(dir, `${baseName}.tmp.jpg`);
           await sharp(fullPath)
@@ -77,7 +77,7 @@ async function optimizeImages() {
             .toFile(tempJpg);
 
           const tempStat = fs.statSync(tempJpg);
-          if (tempStat.size < srcStat.size || entry.name === 'hero-dubai-skyline.jpg') {
+          if (tempStat.size < srcStat.size) {
             fs.renameSync(tempJpg, fullPath);
             optimizedJpgCount++;
             console.log(`  [Optimized JPG] ${entry.name}: ${(srcStat.size / 1024).toFixed(0)} KB -> ${(tempStat.size / 1024).toFixed(0)} KB`);

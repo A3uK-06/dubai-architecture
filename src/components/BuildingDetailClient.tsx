@@ -15,6 +15,7 @@ import LeadModal from "@/components/LeadModal";
 import FloorPlansExplorer from "@/components/FloorPlansExplorer";
 import DldTransactionLedger from "@/components/DldTransactionLedger";
 import DossierViewerModal from "@/components/DossierViewerModal";
+import ImageLightboxModal from "@/components/ImageLightboxModal";
 import AiQuickFactsAndCitations from "@/components/AiQuickFactsAndCitations";
 import InvestorRealityAudit from "@/components/InvestorRealityAudit";
 import ExplosiveInvestorAudit from "@/components/ExplosiveInvestorAudit";
@@ -32,6 +33,7 @@ export default function BuildingDetailClient({
 
   const [isLeadModalOpen, setIsLeadModalOpen] = useState(false);
   const [isDossierOpen, setIsDossierOpen] = useState(false);
+  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [modalAction, setModalAction] = useState({ title: "", subtitle: "" });
 
   const building = useMemo(() => {
@@ -250,17 +252,56 @@ export default function BuildingDetailClient({
 
       {/* Main Content Layout */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
-        {/* Architectural Photography Showcase */}
-        <div className="relative w-full h-80 sm:h-96 lg:h-[480px] rounded-3xl overflow-hidden border border-[#E2E8F0] shadow-float-card mb-12 bg-[#0F172A] photo-gold-sheen">
+        {/* Architectural Photography Showcase (Interactive Lightbox) */}
+        <div
+          role="button"
+          tabIndex={0}
+          aria-label={`View full size architectural photo of ${building.name}`}
+          onClick={() => {
+            setIsLightboxOpen(true);
+            trackEvent("building_photo_expand", {
+              building: building.slug,
+              name: building.name,
+            });
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setIsLightboxOpen(true);
+            }
+          }}
+          className="relative w-full h-80 sm:h-96 lg:h-[480px] rounded-3xl overflow-hidden border border-[#E2E8F0] shadow-float-card mb-12 bg-[#0F172A] photo-gold-sheen cursor-pointer group select-none"
+        >
           <Image
             src={building.image}
             alt={building.name}
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
-            className="object-cover object-center"
+            className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-black/20 pointer-events-none group-hover:via-black/40 transition-colors" />
+
+          {/* Expand Badge Prompt */}
+          <div className="absolute top-4 right-4 z-20 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/60 group-hover:bg-amber-500 text-white group-hover:text-black text-xs font-mono font-bold backdrop-blur-md border border-white/20 group-hover:border-amber-400 transition-all shadow-lg">
+            <svg
+              className="w-3.5 h-3.5 transition-transform group-hover:scale-110"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"
+              />
+            </svg>
+            <span className="tracking-wider uppercase text-[10px] sm:text-xs">
+              {lang === "ru" ? "Увеличить" : "Expand Photo"}
+            </span>
+          </div>
+
           <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-end justify-between gap-4 z-10">
             <div className="space-y-2 max-w-2xl">
               <span className="inline-block text-xs uppercase font-mono font-bold tracking-wider bg-black/75 text-amber-300 px-3.5 py-1.5 rounded-full border border-amber-400/40 backdrop-blur-md shadow-md">
@@ -953,6 +994,21 @@ export default function BuildingDetailClient({
         isOpen={isDossierOpen}
         onClose={() => setIsDossierOpen(false)}
         building={building}
+      />
+      <ImageLightboxModal
+        isOpen={isLightboxOpen}
+        onClose={() => setIsLightboxOpen(false)}
+        src={building.image}
+        alt={building.name}
+        title={building.name}
+        subtitle={`${building.district} • ${building.heightMeters}m (${building.floors} fl) • ${building.developer}`}
+        badges={[
+          building.type,
+          `${building.heightMeters}m Height`,
+          `${building.floors} Floors`,
+          `Year: ${building.yearBuilt}`,
+          `ROI: ${building.investmentYield}`,
+        ]}
       />
     </article>
   );
