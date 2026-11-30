@@ -687,5 +687,61 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "investmentRisks": [
       "距离传统市中心（Downtown）约30分钟车程，客群高度聚焦于南部航空大走廊相关产业链。"
     ]
+  },
+  "jumeirah-bay-island": {
+    "name": "朱美拉湾岛 (Jumeirah Bay Island)",
+    "developer": "Meraas",
+    "overview": "迪拜极致奢华的私人海马形“亿万富豪之岛”，坐落于朱美拉2区海域。占地600万平方英尺，汇聚宝格丽度假村与公寓、宝格丽游艇俱乐部及临海定制超级豪宅。",
+    "description": "朱美拉湾岛雄踞中东地区豪宅单价榜首，顶层复式住宅成交纪录突破1.1亿美元（4.1亿迪拉姆），海滨地块成交刷新全球顶级资产保值标杆。全岛仅通过一座300米专属私人大桥连通大陆，安保严密，被誉为超级家族财富传承的终极避风港。",
+    "urbanConcept": "由Meraas开发为极低容积率的专属群岛，平面如海马造型（Gorgonia）。全岛由私人洁白沙滩、深水游艇泊位及宝格丽码头环绕，杜绝一切过境社会车流，为全球顶级家族提供绝对的地缘与生活私密性。",
+    "keyLandmarks": [
+      "宝格丽灯塔 (Bulgari Lighthouse - ACPV设计，110米/27层珊瑚状地标)",
+      "迪拜宝格丽度假村及公寓 (Antonio Citterio 设计)",
+      "宝格丽游艇俱乐部 (Bulgari Marina & Yacht Club - 46个超级游艇泊位)",
+      "阿马尔菲别墅区 (Villa Amalfi - 精品公园低密度住宅)",
+      "滨海定制奢华庄园 (Billionaires' Row)"
+    ],
+    "subZones": [
+      {
+        "name": "宝格丽度假村、码头与公寓区",
+        "character": "奢华品牌度假天堂、ACPV名师定制豪宅、灯塔地标及私人游艇泊位。",
+        "pricePerSqFtAed": "8,500 - 18,000+ 迪拉姆/平方英尺",
+        "bestFor": "全球超高净值人士 (UHNWI)、皇室家族及传奇品牌建筑收藏家。"
+      },
+      {
+        "name": "临海定制超级庄园地块",
+        "character": "一线滨海直通私人沙滩与专属游艇码头，享有360度开阔海景与迪拜天际线全景。",
+        "pricePerSqFtAed": "10,000 - 22,000+ 迪拉姆/平方英尺",
+        "bestFor": "世代家族府邸、定制私人宫殿及标志性定制建筑开发。"
+      },
+      {
+        "name": "Villa Amalfi 与中央公园区",
+        "character": "现代地中海风格低层别墅群，环绕景观花园、网球场与私人会所配套。",
+        "pricePerSqFtAed": "4,200 - 6,800 迪拉姆/平方英尺",
+        "bestFor": "追求岛屿隐逸与高品质公园绿意常住的尊贵家庭。"
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "专属私人桥梁直达朱美拉海滩路 (D94)；10分钟抵市中心金融中心路 (D71)，15分钟通达迪拜国际机场 (DXB)。",
+      "rushHourBottleneck": "大桥入口设有24小时专属安保岗哨查验；周末傍晚朱美拉海滩路有轻微沿海缓行。",
+      "publicTransit": "岛内无公共交通；全依赖专属私人司机、超跑接送或豪华游艇接驳。",
+      "walkabilityScore": "中等（仅限居住组团内步行）"
+    },
+    "infrastructureAudit": {
+      "chillerType": "局部高能效海事级冷水机组配钛合金热交换器及高端去中心化VRF系统。",
+      "stormwaterResilience": "顶级：高基准面填海（标高高于平均海平面3.8米），围筑巨石防波堤及自动重力排海泵站系统。",
+      "serviceChargeRangeAed": "35 - 75 迪拉姆/平方英尺（含宝格丽酒店级管家安保、码头水域清淤及岛屿环境维护）。",
+      "occupancyRate": "88% - 93%（大部分为跨国富豪避寒度假居所及家族保留资产）。",
+      "targetTenantProfile": "亿万富翁、主权基金掌门人、全球对冲基金领袖及知名跨国科技巨头创始人。"
+    },
+    "investmentPros": [
+      "绝对的地理稀缺性：严格锁定的海岛规划，物理上绝无任何填海扩建可能。",
+      "持续保持迪拜最高单价与历史最高单套公寓交易纪录（1.1亿美元以上）。",
+      "拥有一流宝格丽46泊位深水超级游艇码头，直通阿拉伯湾公海。"
+    ],
+    "investmentRisks": [
+      "超高资金准入门槛（1500万至1亿美元以上）仅限全球财富金字塔顶端买家流通。",
+      "高盐度海洋微气候对建筑外立面及金属构件提出严苛的定期预防性维护标准。"
+    ]
   }
 };

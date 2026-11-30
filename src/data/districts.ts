@@ -903,4 +903,68 @@ export const DISTRICTS: District[] = [
       "Located 30 minutes south of Downtown Dubai, catering primarily to an aviation and southern corridor demographic.",
     ],
   },
+  {
+    id: "jumeirah-bay-island",
+    slug: "jumeirah-bay-island",
+    image: "/images/districts/jumeirah-bay-island.webp",
+    name: "Jumeirah Bay Island",
+    developer: "Meraas",
+    overview:
+      "Dubai's ultra-exclusive 'Billionaires' Island' sculpted in the shape of a seahorse off the coast of Jumeirah 2. A 6-million-sq.ft private maritime sanctuary home to Bulgari Resort & Residences, bespoke waterfront mansions, and elite superyacht moorings.",
+    urbanConcept:
+      "Master-planned by Meraas as a hyper-exclusive, low-density private archipelago connected to mainland Jumeirah via a single dedicated 300-meter vehicular bridge. Shaped like a seahorse (Gorgonia), the island is rimmed with private white-sand beaches and deep-water berthing, engineered around the world-famous Bulgari Marina & Yacht Club, ensuring zero through-traffic and complete geopolitical and physical privacy for high-net-worth families.",
+    keyLandmarks: [
+      "Bulgari Lighthouse (110 m / 27-storey Coral Beacon by ACPV Architects)",
+      "Bulgari Resort & Residences Dubai (Antonio Citterio Patricia Viel)",
+      "Bulgari Marina & Yacht Club (46-berth superyacht harbor)",
+      "Villa Amalfi (Boutique luxury parkside villas)",
+      "Private Seafront Custom Mansions (Billionaires' Row)",
+    ],
+    averageRoi: "5.2% - 6.8%",
+    iconicTowersCount: 1,
+    description:
+      "Jumeirah Bay Island commands the highest price per square foot in the Middle East, with penthouse resales exceeding $110M+ (410M+ AED) and custom beachfront plots trading at unprecedented global records. Positioned strictly as a generational wealth preservation enclave, its restricted finite landmass and private bridge access deliver unparalleled exclusivity, outperforming broader prime residential indices in capital preservation.",
+    subZones: [
+      {
+        name: "Bulgari Resort, Marina & Residences Enclave",
+        character: "Branded hospitality sanctuary, Antonio Citterio-designed luxury residences, Bulgari Lighthouse, and private yacht club.",
+        pricePerSqFtAed: "8,500 - 18,000+ AED/sq.ft",
+        bestFor: "Global UHNWIs, royal dynasties, and collectors of trophy branded architectural residences.",
+      },
+      {
+        name: "Waterfront Custom Mansions (Seafront Plots)",
+        character: "Direct beachfront and private mooring estates with 360-degree open sea and skyline views.",
+        pricePerSqFtAed: "10,000 - 22,000+ AED/sq.ft",
+        bestFor: "Generational family compounds, custom private palaces, and bespoke architectural commissions.",
+      },
+      {
+        name: "Villa Amalfi & Central Park",
+        character: "Low-rise contemporary Mediterranean-style luxury villas centered around landscaped gardens, tennis courts, and private pools.",
+        pricePerSqFtAed: "4,200 - 6,800 AED/sq.ft",
+        bestFor: "Permanent high-privacy family living with private island community infrastructure.",
+      },
+    ],
+    transitAnalysis: {
+      highwayAccess: "Direct private bridge connection to Jumeirah Beach Road (D94); 10 minutes to Downtown Dubai (D71 Financial Centre Rd) and 15 minutes to DXB International Airport.",
+      rushHourBottleneck: "Strict manned 24/7 security gatehouse clearance on the bridge; minor Jumeirah Beach Road coastal traffic during holiday evenings.",
+      publicTransit: "No public transit on the private island; exclusively accessed via private chauffeur, high-end limousine service, or private yacht tender.",
+      walkabilityScore: "Moderate (Within clusters only)",
+    },
+    infrastructureAudit: {
+      chillerType: "Localized marine-grade high-efficiency chiller plants with titanium heat exchangers and decentralized VRF systems.",
+      stormwaterResilience: "Elite: High datum reclamation (+3.8 m above MSL) with perimeter rock revetment and automated gravity/pumping drainage systems.",
+      serviceChargeRangeAed: "35 - 75 AED / sq.ft (Reflecting white-glove Bulgari hospitality, marina upkeep, and island-wide security).",
+      occupancyRate: "88% - 93% (High share of global secondary trophy residences and winter retreat estates).",
+      targetTenantProfile: "Centi-millionaires, international sovereign families, hedge fund principals, and tech founders.",
+    },
+    investmentPros: [
+      "Ultimate geographic scarcity: Strictly finite island masterplan with zero possibility of land expansion.",
+      "Consistently holds Dubai's record for highest price per square foot and highest single-penthouse transaction ($110M+).",
+      "World-class private marina accommodating 46 superyachts with direct open navigation to the Arabian Gulf.",
+    ],
+    investmentRisks: [
+      "Ultra-high capital barrier to entry ($15M - $100M+) limits resale liquidity strictly to the world's top wealth bracket.",
+      "Saline maritime micro-climate demands continuous marine-grade maintenance for facade metallurgy and outdoor installations.",
+    ],
+  },
 ];

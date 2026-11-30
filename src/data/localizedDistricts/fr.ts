@@ -687,5 +687,61 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "investmentRisks": [
       "Situé à 30 minutes au sud de Downtown ; s'adresse en priorité aux actifs du pôle aéroportuaire et logistique sud."
     ]
+  },
+  "jumeirah-bay-island": {
+    "name": "Jumeirah Bay Island",
+    "developer": "Meraas",
+    "overview": "L'« Île des Milliardaires », sanctuaire privé ultra-exclusif en forme d'hippocampe au large de Jumeirah 2. 6 millions de pieds carrés abritant le Bulgari Resort & Residences, des manoirs pieds dans l'eau et un port de superyachts.",
+    "description": "Jumeirah Bay Island détient les records absolus de valorisation au Moyen-Orient, avec des ventes de penthouses dépassant les 110M$ (410M AED). Véritable coffre-fort immobilier pour les dynasties fortunées, l'île garantit une confidentialité totale grâce à son pont privé filtré 24h/24.",
+    "urbanConcept": "Conçu par Meraas comme un archipel privé à très faible densité, relié à la terre ferme par un pont de 300 mètres sous haute sécurité. Sa morphologie en hippocampe offre des plages de sable immaculé et des anneaux de mouillage autour du Bulgari Marina & Yacht Club, garantissant l'absence de tout trafic de transit.",
+    "keyLandmarks": [
+      "Bulgari Lighthouse (phare résidentiel de 110 m / 27 étages par ACPV Architects)",
+      "Bulgari Resort & Residences Dubai (conçu par Antonio Citterio)",
+      "Bulgari Marina & Yacht Club (port privé de 46 superyachts)",
+      "Villa Amalfi (villas d'exception autour du parc central)",
+      "Manoirs privés en front de mer (Billionaires' Row)"
+    ],
+    "subZones": [
+      {
+        "name": "Enclave Bulgari Resort, Marina & Résidences",
+        "character": "Havre hôtelier de prestige, appartements Antonio Citterio, phare Bulgari Lighthouse et yacht-club privé.",
+        "pricePerSqFtAed": "8 500 - 18 000+ AED / sq.ft",
+        "bestFor": "Grandes fortunes mondiales (UHNWI), familles royales et collectionneurs d'architecture de luxe."
+      },
+      {
+        "name": "Parcelles et Manoirs en Front de Mer",
+        "character": "Domaines exclusifs en bord de plage avec anneaux d'amarrage privés et vue imprenable sur le Golfe.",
+        "pricePerSqFtAed": "10 000 - 22 000+ AED / sq.ft",
+        "bestFor": "Palais familiaux, résidences souveraines et réalisations architecturales sur-mesure."
+      },
+      {
+        "name": "Villa Amalfi & Parc Central",
+        "character": "Villas contemporaines d'inspiration méditerranéenne autour de parcs paysagers et courts de tennis.",
+        "pricePerSqFtAed": "4 200 - 6 800 AED / sq.ft",
+        "bestFor": "Résidence familiale principale alliant sécurité insulaire et sérénité verdoyante."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Pont d'accès direct sur Jumeirah Beach Road (D94) ; 10 min de Downtown Dubai (D71) et 15 min de l'aéroport international DXB.",
+      "rushHourBottleneck": "Poste de contrôle de sécurité strict 24h/24 sur le pont ; ralentissements modérés sur Jumeirah Beach Road les soirs de week-end.",
+      "publicTransit": "Aucun transport public sur l'île ; déplacements exclusifs en chauffeur privé, berline de luxe ou yacht privé.",
+      "walkabilityScore": "Modérée (Au sein des enclaves résidentielles uniquement)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Groupes froids marins haute performance avec échangeurs en titane et climatisation décentralisée VRF.",
+      "stormwaterResilience": "Élite : Élévation de remblai (+3,8 m au-dessus du niveau de la mer), enrochement de protection et pompes d'évacuation gravitaire.",
+      "serviceChargeRangeAed": "35 - 75 AED / sq.ft (Comprend conciergerie Bulgari, sécurité armée de l'île et entretien de la marina).",
+      "occupancyRate": "88% - 93% (Prépondérance de villégiatures d'hiver haut de gamme et d'actifs patrimoniaux).",
+      "targetTenantProfile": "Centimillionnaires, dynasties internationales, dirigeants de hedge funds et leaders de la tech."
+    },
+    "investmentPros": [
+      "Rareté géographique absolue : Domaine insulaire fini sans aucune possibilité d'extension future.",
+      "Record historique des EAU pour le prix au pied carré et les transactions de penthouses (> 110M$).",
+      "Marina privée Bulgari de renommée mondiale pour 46 superyachts avec accès direct au large."
+    ],
+    "investmentRisks": [
+      "Seuil d'entrée financier colossal (15M$ à 100M+$) limitant la liquidité au cercle fermé des super-milliardaires.",
+      "Exposition à l'air marin salin nécessitant un entretien préventif certifié rigoureux des façades."
+    ]
   }
 };

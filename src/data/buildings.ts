@@ -3527,7 +3527,7 @@ export const BUILDINGS: Building[] = [
     architectFirm: "Antonio Citterio Patricia Viel / ACPV Architects",
     developer: "Meraas",
     district: "Jumeirah Bay Island",
-    districtSlug: "city-walk",
+    districtSlug: "jumeirah-bay-island",
     type: "Residential",
     status: "Under Construction",
     rating: 5.0,

@@ -687,5 +687,61 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "investmentRisks": [
       "30 Minuten südlich von Downtown Dubai gelegen; Ausrichtung vor allem auf den südlichen Korridor und den Luftfahrtsektor."
     ]
+  },
+  "jumeirah-bay-island": {
+    "name": "Jumeirah Bay Island",
+    "developer": "Meraas",
+    "overview": "Dubais hochexklusive, seepferdchenförmige 'Milliardärsinsel' vor der Küste von Jumeirah 2. Ein 6 Millionen Quadratfuß großes privates Refugium mit Bulgari Resort & Residences, Strandpalästen und Superyachthafen.",
+    "description": "Jumeirah Bay Island erzielt die höchsten Quadratfußpreise im Nahen Osten, mit Rekord-Penthouse-Verkäufen von über 110 Mio. USD (410 Mio. AED). Als Refugium zur generationenübergreifenden Vermögenserhaltung garantiert die Insel dank einer einzigen bewachten Zufahrtsbrücke absolute Diskretion und globale Exklusivität.",
+    "urbanConcept": "Von Meraas als exklusiver Inselarchipel mit geringer Baudichte konzipiert, verbunden mit dem Festland über eine 300 Meter lange Privatbrücke. Die Gorgonia-Seepferdchen-Geometrie bietet private Sandstrände, Tiefwasser-Yachtliegeplätze rund um den Bulgari Marina & Yacht Club und schließt jeden Durchgangsverkehr kategorisch aus.",
+    "keyLandmarks": [
+      "Bulgari Lighthouse (110 m / 27 Etagen Luxusleuchtturm von ACPV Architects)",
+      "Bulgari Resort & Residences Dubai (Antonio Citterio)",
+      "Bulgari Marina & Yacht Club (46 Liegeplätze für Superyachten)",
+      "Villa Amalfi (Boutique-Villencluster am Zentralpark)",
+      "Private Strandpaläste (Billionaires' Row)"
+    ],
+    "subZones": [
+      {
+        "name": "Bulgari Resort, Marina & Residenzen",
+        "character": "Marken-Luxusenklave, von Antonio Citterio gestaltete Suiten, Bulgari Lighthouse und privater Yachtclub.",
+        "pricePerSqFtAed": "8.500 - 18.000+ AED / sq.ft",
+        "bestFor": "UHNW-Familien, Monarchen und Sammler ikonischer Luxusarchitektur."
+      },
+      {
+        "name": "Strandgrundstücke für Privatpaläste",
+        "character": "Grundstücke in erster Wasserlinie mit direktem Zugang zum Strand, privaten Anlegestellen und Panoramablick.",
+        "pricePerSqFtAed": "10.000 - 22.000+ AED / sq.ft",
+        "bestFor": "Familienresidenzen, private Luxuspaläste und maßgeschneiderte Architekturprojekte."
+      },
+      {
+        "name": "Villa Amalfi & Central Park",
+        "character": "Mediterrane Premiumvillen rund um Parkanlagen, Tennisplätze und Clubhausräume.",
+        "pricePerSqFtAed": "4.200 - 6.800 AED / sq.ft",
+        "bestFor": "Dauerhafter Familienwohnsitz mit diskreter Inselinfrastruktur."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Direkte Zufahrtsbrücke zur Jumeirah Beach Road (D94); 10 Minuten nach Downtown Dubai (D71) und 15 Minuten zum DXB Airport.",
+      "rushHourBottleneck": "Permanente 24/7-Sicherheitskontrolle an der Brücke; saisonaler Wochenendverkehr auf der Jumeirah Beach Road.",
+      "publicTransit": "Kein öffentlicher Nahverkehr auf der Insel; Erreichbarkeit ausschließlich per Chauffeur, Limousine oder privater Yacht.",
+      "walkabilityScore": "Moderat (Nur innerhalb der Wohncluster)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Lokale seewasserresistente Kälteanlagen mit Titan-Wärmetauschern und moderne dezentrale VRF-Systeme.",
+      "stormwaterResilience": "Elite: Hohe Geländehöhe (+3,8 m über NN), massive Wellenbrecher-Verbauung und Pumpwerke.",
+      "serviceChargeRangeAed": "35 - 75 AED / sq.ft (Beinhaltet Bulgari-Hotelservice, Inselrundumsicherung und Marinawartung).",
+      "occupancyRate": "88% - 93% (Hoher Anteil an luxuriösen Winterwohnsitzen und Vermögensanlagen).",
+      "targetTenantProfile": "Milliardäre, internationale Unternehmerfamilien, Hedgefonds-Manager und Tech-Gründer."
+    },
+    "investmentPros": [
+      "Absolute geografische Verknappung: Begrenzte Inselfläche ohne jede Erweiterungsmöglichkeit.",
+      "Hält historische Preisrekorde der VAE für Quadratfußpreise und Penthäuser (110M+ USD).",
+      "Erstklassiger privater Bulgari-Yachthafen mit 46 Liegeplätzen und direktem Seeweg."
+    ],
+    "investmentRisks": [
+      "Extrem hohe Einstiegspreise (15 Mio. bis 100+ Mio. USD) begrenzen Käuferkreis auf das oberste globale Vermögenssegment.",
+      "Maritimes Salzklima erfordert kontinuierlichen Schutz und zertifizierte Wartung metallischer Fassadenteile."
+    ]
   }
 };

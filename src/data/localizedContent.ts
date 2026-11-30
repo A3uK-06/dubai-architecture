@@ -4691,6 +4691,18 @@ export const DISTRICT_LOCALIZED_NAMES: Record<string, Partial<Record<LanguageCod
     "ur": "دبئی ساؤتھ اور ایکسپو سٹی",
     "it": "Dubai South & Expo City",
     "tr": "Dubai South & Expo City"
+  },
+  "jumeirah-bay-island": {
+    "en": "Jumeirah Bay Island",
+    "ru": "Джумейра Бэй Айленд",
+    "ar": "جزيرة جميرا باي",
+    "zh": "朱美拉湾岛 (Jumeirah Bay Island)",
+    "de": "Jumeirah Bay Island",
+    "fr": "Jumeirah Bay Island",
+    "hi": "जुमेराह बे आइलैंड",
+    "ur": "جمیرا بے آئی لینڈ",
+    "it": "Jumeirah Bay Island",
+    "tr": "Jumeirah Bay Island"
   }
 };
 

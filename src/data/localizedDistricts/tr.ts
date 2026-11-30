@@ -742,5 +742,61 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
     "investmentRisks": [
       "Downtown Dubai'ye yaklaşık 30 dakika mesafede olup, öncelikle güney havacılık koridoruna hizmet etmesi."
     ]
+  },
+  "jumeirah-bay-island": {
+    "name": "Jumeirah Bay Island",
+    "developer": "Meraas",
+    "overview": "Dubai'nin Jumeirah 2 açıklarındaki denizatı formundaki ultra lüks 'Milyarderler Adası'. 6 milyon metrekarelik özel deniz sığınağı: Bulgari Resort & Residences, özel sahil malikaneleri ve süperyat marinası.",
+    "description": "Jumeirah Bay Island, 110 milyon doları (410 milyon AED) aşan çatı katı satışları ve rekor kıran arsa fiyatlarıyla Orta Doğu'nun en yüksek metrekare birim değerine sahiptir. Tek bir özel köprü ile anakaraya bağlanan ada, küresel servet koruma amaçlı en prestijli adrestir.",
+    "urbanConcept": "Meraas tarafından düşük yoğunluklu özel bir ada topluluğu olarak planlanmış ve 300 metrelik özel güvenlikli köprü ile bağlanmıştır. Denizatı formu, beyaz kumlu plajları ve Bulgari Marina & Yacht Club etrafında şekillenen derin su iskeleleri ile transit trafiğe tamamen kapalıdır.",
+    "keyLandmarks": [
+      "Bulgari Lighthouse (ACPV Architects imzalı 110 m / 27 katlı ikonik fener kulesi)",
+      "Bulgari Resort & Residences Dubai (Antonio Citterio tasarımı)",
+      "Bulgari Marina & Yacht Club (46 süperyat kapasiteli özel marina)",
+      "Villa Amalfi (Merkezi park etrafındaki butik lüks villalar)",
+      "Özel Sahil Malikaneleri (Billionaires' Row)"
+    ],
+    "subZones": [
+      {
+        "name": "Bulgari Resort, Marina ve Rezidanslar",
+        "character": "Markalı lüks yaşam alanı, Antonio Citterio tasarımlı süitler, Bulgari Lighthouse ve özel yat kulübü.",
+        "pricePerSqFtAed": "8.500 - 18.000+ AED / sq.ft",
+        "bestFor": "Ultra yüksek servet sahibi aileler (UHNWI), hanedanlar ve lüks mimari koleksiyoncuları."
+      },
+      {
+        "name": "Denize Sıfır Özel Malikane Arsaları",
+        "character": "Doğrudan plaj erişimi, özel tekne bağlama yeri ve 360 derece kesintisiz deniz manzarası.",
+        "pricePerSqFtAed": "10.000 - 22.000+ AED / sq.ft",
+        "bestFor": "Nesiller boyu kalacak aile sarayları ve kişiye özel mimari projeler."
+      },
+      {
+        "name": "Villa Amalfi & Merkez Parkı",
+        "character": "Geniş peyzajlı bahçeler, tenis kortları ve özel kulüp tesisleri etrafındaki Akdeniz tarzı villalar.",
+        "pricePerSqFtAed": "4.200 - 6.800 AED / sq.ft",
+        "bestFor": "Ada güvenliği ve yeşil park ortamında daimi aile yaşamı."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Özel köprü ile Jumeirah Beach Road'a (D94) doğrudan bağlantı; Downtown Dubai'ye (D71) 10 dakika, DXB Havalimanı'na 15 dakika.",
+      "rushHourBottleneck": "Köprüde 7/24 özel güvenlik kontrolü; hafta sonu akşamları Jumeirah sahil yolunda hafif yoğunluk.",
+      "publicTransit": "Ada içinde toplu taşıma bulunmamaktadır; yalnızca özel şoförlü araçlar, limuzinler ve özel yatlarla ulaşım sağlanır.",
+      "walkabilityScore": "Orta (Yalnızca yerleşim kümeleri içerisinde)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Deniz suyuna dayanıklı titanyum eşanjörlü yüksek verimli soğutma tesisleri ve merkezi olmayan VRF sistemleri.",
+      "stormwaterResilience": "Elit: Deniz seviyesinden +3,8 m yüksek dolgu zemini, koruyucu dalgakıranlar ve tahliye pompa istasyonları.",
+      "serviceChargeRangeAed": "35 - 75 AED / sq.ft (Bulgari otel hizmetleri, ada güvenliği ve marina bakımını kapsar).",
+      "occupancyRate": "88% - 93% (Ağırlıklı olarak uluslararası elitlerin kışlık tatil rezidansları).",
+      "targetTenantProfile": "Yüz milyon dolar üzeri servete sahip milyarderler, küresel fon yöneticileri ve teknoloji öncüleri."
+    },
+    "investmentPros": [
+      "Mutlak coğrafi kıtlık: Genişletilmesi fiziki olarak imkansız olan sınırlı ada yüzölçümü.",
+      "BAE tarihinin metrekare başına en yüksek fiyat ve en pahalı çatı katı rekorlarına sahip olması.",
+      "Basra Körfezi'ne doğrudan açılan 46 süperyat kapasiteli birinci sınıf Bulgari marinası."
+    ],
+    "investmentRisks": [
+      "Son derece yüksek sermaye giriş eşiği (15 - 100+ milyon USD) alıcı kitlesini dünya çapındaki seçkinlerle sınırlar.",
+      "Tuzlu deniz havası cephe ve metalik aksamların düzenli sertifikalı koruyucu bakımını gerektirir."
+    ]
   }
 };

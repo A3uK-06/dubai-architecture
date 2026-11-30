@@ -690,7 +690,7 @@ District Cooling: Consumption-Billed (Empower)
 Description: Soaring over 300 meters (71 storeys) above Palm Jumeirah, Como Residences is Nakheel's architectural tour de force, conceived by visionary architect Shaun Killa (Killa Design, author of the Museum of the Future). Inspired by the fluid motion of ocean waves and the organic geometry of a water droplet, this monumental supertall redefines ultra-luxury island living. The tower accommodates an exclusive collection of only 76 limited-edition residences—ranging from expansive 2-to-6-bedroom apartments and 7-bedroom duplexes to a crowning 5-bedroom duplex Sky Penthouse that achieved a historic sale of 500,000,000 AED ($136,000,000 USD), making it Dubai's most expensive penthouse transaction of all time. Every residence is an expansive single-tier or multi-tier sanctuary featuring private elevator access, wrap-around 180-to-360-degree panoramic sky terraces, and cantilevered private swimming pools. At Level 71, a 360-degree open-air observation deck and rooftop infinity pool offer peerless vistas spanning the entirety of Palm Jumeirah, Ain Dubai, Burj Al Arab, and the Dubai Marina skyline.
 
 ================================================================================
-3. DUBAI DISTRICTS & MASTER COMMUNITIES (14 DISTRICTS)
+3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
 
 ---
@@ -818,6 +818,15 @@ Master Developer: Dubai South Master Developer / Government of Dubai
 Average Net ROI: 8.5% - 10.5%
 Key Landmarks: Al Maktoum International Airport (DWC - 260M Passenger Masterplan), Expo City Dubai & Al Wasl Plaza, South Bay 3-km Crystal Lagoon Community, The Oasis by Emaar ($20B Luxury Megaproject), Dubai South Aerospace & Logistics Hub
 Overview: Dubai's 145-sq.km strategic master-city of the future, anchored by the $35-billion expansion of Al Maktoum International Airport (DWC) to become the largest airport on Earth.
+
+---
+District: Jumeirah Bay Island
+Slug: jumeirah-bay-island
+URL: https://dubai-architecture.info/districts/jumeirah-bay-island/
+Master Developer: Meraas
+Average Net ROI: 5.2% - 6.8%
+Key Landmarks: Bulgari Lighthouse (110 m / 27-storey Coral Beacon by ACPV Architects), Bulgari Resort & Residences Dubai (Antonio Citterio Patricia Viel), Bulgari Marina & Yacht Club (46-berth superyacht harbor), Villa Amalfi (Boutique luxury parkside villas), Private Seafront Custom Mansions (Billionaires' Row)
+Overview: Dubai's ultra-exclusive 'Billionaires' Island' sculpted in the shape of a seahorse off the coast of Jumeirah 2. A 6-million-sq.ft private maritime sanctuary home to Bulgari Resort & Residences, bespoke waterfront mansions, and elite superyacht moorings.
 
 ================================================================================
 4. MASTER DEVELOPERS REGISTRY (12 DEVELOPERS)

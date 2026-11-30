@@ -742,5 +742,61 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
     "investmentRisks": [
       "Situato a 30 minuti a sud di Downtown; target primario legato al bacino logistico e aeroportuale meridionale."
     ]
+  },
+  "jumeirah-bay-island": {
+    "name": "Jumeirah Bay Island",
+    "developer": "Meraas",
+    "overview": "L'esclusivissima 'Isola dei Miliardari' a forma di cavalluccio marino al largo di Jumeirah 2. Un santuario marittimo privato di 6 milioni di piedi quadrati che accoglie il Bulgari Resort & Residences, ville sul mare e una marina per superyacht.",
+    "description": "Jumeirah Bay Island vanta i prezzi al metro quadro più elevati del Medio Oriente, con vendite record di attici superiori a 110 milioni di dollari (410 milioni di AED). Considerata il vertice della salvaguardia patrimoniale globale, l'isola garantisce riservatezza assoluta tramite un unico ponte privato presidiato h24.",
+    "urbanConcept": "Progettata da Meraas come un arcipelago a bassissima densità collegato alla terraferma da un ponte privato di 300 metri. La caratteristica sagoma a cavalluccio marino accoglie spiagge private di sabbia bianca e posti barca attorno al Bulgari Marina & Yacht Club, escludendo qualsiasi traffico di transito.",
+    "keyLandmarks": [
+      "Bulgari Lighthouse (faro residenziale di 110 m / 27 piani di ACPV Architects)",
+      "Bulgari Resort & Residences Dubai (firmato da Antonio Citterio Patricia Viel)",
+      "Bulgari Marina & Yacht Club (bacino privato per 46 superyacht)",
+      "Villa Amalfi (eleganti ville di lusso attorno al parco centrale)",
+      "Mansion private fronte mare (Billionaires' Row)"
+    ],
+    "subZones": [
+      {
+        "name": "Enclave Bulgari Resort, Marina & Residenze",
+        "character": "Oasi di lusso a marchio Bulgari, residenze Antonio Citterio, torre Lighthouse e yacht club esclusivo.",
+        "pricePerSqFtAed": "8.500 - 18.000+ AED / sq.ft",
+        "bestFor": "Grandi dinastie internazionali (UHNWI), famiglie reali e collezionisti di architettura iconica."
+      },
+      {
+        "name": "Lotti e Palazzi Fronte Mare",
+        "character": "Tenute sulla prima linea di spiaggia con ormeggio privato e viste a 360 gradi sul Golfo Persico.",
+        "pricePerSqFtAed": "10.000 - 22.000+ AED / sq.ft",
+        "bestFor": "Tenute di famiglia multigenerazionali, palazzi privati e residenze d'autore su misura."
+      },
+      {
+        "name": "Villa Amalfi & Central Park",
+        "character": "Ville contemporanee d'ispirazione mediterranea immerse in parchi verdi, campi da tennis e club house.",
+        "pricePerSqFtAed": "4.200 - 6.800 AED / sq.ft",
+        "bestFor": "Residenza familiare stabile nel massimo della privacy e del verde dell'isola."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Accesso diretto tramite ponte su Jumeirah Beach Road (D94); 10 minuti da Downtown Dubai (D71) e 15 minuti dall'Aeroporto Internazionale DXB.",
+      "rushHourBottleneck": "Controllo di sicurezza armato h24 all'ingresso del ponte; traffico litoraneo serale su Jumeirah Beach Road nei weekend.",
+      "publicTransit": "Nessun trasporto pubblico presente sull'isola; mobilità garantita da autisti privati, limousine e yacht.",
+      "walkabilityScore": "Moderata (Solo all'interno dei singoli complessi residenziali)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Impianti di refrigerazione marina con scambiatori in titanio resistenti alla salsedine e sistemi VRF decentralizzati.",
+      "stormwaterResilience": "Eccellente: Quota di terraferma elevata (+3,8 m s.l.m.), scogliere perimetrali frangiflutti e pompe di sollevamento idraulico.",
+      "serviceChargeRangeAed": "35 - 75 AED / sq.ft (Include standard d'accoglienza Bulgari, vigilanza armata e manutenzione marina).",
+      "occupancyRate": "88% - 93% (Prevalenza di ritiri invernali esclusivi e proprietà di altissima rappresentanza).",
+      "targetTenantProfile": "Centimilionari, famiglie sovrane internazionali, gestori di grandi fondi speculativi e fondatori hi-tech."
+    },
+    "investmentPros": [
+      "Rarità geografica totale: Masterplan insulare a capienza fissa senza alcuna possibilità di espansione.",
+      "Record storico degli Emirati per prezzo al metro quadro e valore dell'attico più costoso ($110M+).",
+      "Marina privata d'eccellenza per 46 superyacht con rotta diretta verso il mare aperto."
+    ],
+    "investmentRisks": [
+      "Elevatissima soglia d'investimento ($15M - $100M+) riservata unicamente all'élite patrimoniale mondiale.",
+      "Salinità dell'aria marina che richiede costante manutenzione preventiva certificata delle facciate."
+    ]
   }
 };
