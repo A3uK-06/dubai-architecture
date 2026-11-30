@@ -264,22 +264,34 @@ async function main() {
 
   for (let i = 0; i < urlsToPush.length; i++) {
     const url = urlsToPush[i];
-    try {
-      const result = await publishUrl(url, accessToken);
-      if (result.ok) {
-        successCount++;
-        console.log(`   [${i + 1}/${urlsToPush.length}] ✅ 200 OK: ${url}`);
-      } else {
+    let retries = 0;
+    let published = false;
+
+    while (!published && retries < 3) {
+      try {
+        const result = await publishUrl(url, accessToken);
+        if (result.ok) {
+          successCount++;
+          published = true;
+          console.log(`   [${i + 1}/${urlsToPush.length}] ✅ 200 OK: ${url}`);
+        } else if (result.status === 429) {
+          console.warn(`   ⏳ Rate limit 429 hit on ${url}. Waiting 60s for quota reset...`);
+          await new Promise((r) => setTimeout(r, 60000));
+          retries++;
+        } else {
+          failCount++;
+          published = true;
+          console.warn(`   [${i + 1}/${urlsToPush.length}] ⚠️ Status ${result.status}: ${url}`);
+        }
+      } catch (err) {
         failCount++;
-        console.warn(`   [${i + 1}/${urlsToPush.length}] ⚠️ Status ${result.status}: ${url}`);
+        published = true;
+        console.warn(`   [${i + 1}/${urlsToPush.length}] ❌ Error: ${err.message}`);
       }
-    } catch (err) {
-      failCount++;
-      console.warn(`   [${i + 1}/${urlsToPush.length}] ❌ Error: ${err.message}`);
     }
 
-    // 400ms throttle between requests
-    await new Promise((r) => setTimeout(r, 400));
+    // Safe throttle 1200ms between requests (stays under Google 60 req/min limit)
+    await new Promise((r) => setTimeout(r, 1200));
   }
 
   console.log(`\n🎉 Google Indexing API run completed: ${successCount} published, ${failCount} failed.`);

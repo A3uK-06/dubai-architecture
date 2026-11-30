@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/ghost", "/ghost/"],
+        disallow: ["/ghost", "/ghost/", "/cdn-cgi/"],
       },
       // Explicit allowance for Microsoft Bing & AI Search Engines
       {
@@ -25,7 +25,7 @@ export default function robots(): MetadataRoute.Robots {
           "Applebot",
         ],
         allow: "/",
-        disallow: ["/ghost", "/ghost/"],
+        disallow: ["/ghost", "/ghost/", "/cdn-cgi/"],
       },
     ],
     sitemap: [

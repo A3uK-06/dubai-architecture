@@ -67,6 +67,10 @@ const STATIC_ROUTE_SEO = {
       title: "Золотая виза ОАЭ (Golden Visa на 10 лет) при покупке недвижимости в Дубае",
       description: "Условия получения 10-летней резидентской визы инвестора в ОАЭ при покупке недвижимости от 2 000 000 AED.",
     },
+    quiz: {
+      title: "Подбор недвижимости и башен в Дубае | Инвестиционный квиз",
+      description: "Персональный алгоритм подбора башен и районов Дубая под ваш инвестиционный бюджет, доходность и цели резидентства.",
+    },
   },
   ar: {
     "": {
@@ -89,6 +93,14 @@ const STATIC_ROUTE_SEO = {
       title: "تأشيرة الإقامة الذهبية في الإمارات عبر الاستثمار العقاري",
       description: "دليل التأشيرة الذهبية لمدة 10 سنوات عند شراء عقار بقيمة تبدأ من 2,000,000 درهم.",
     },
+    "affiliate-disclosure": {
+      title: "الإفصاح عن الوساطة العقارية والامتثال لـ RERA | دبي",
+      description: "إشعار رسمي بالامتثال للوائح مؤسسة التنظيم العقاري RERA وحسابات الضمان لدى دائرة الأراضي والأملاك.",
+    },
+    quiz: {
+      title: "اختبار اختيار العقارات والاستثمار في دبي | مطابقة ذكية",
+      description: "حدد العقار المثالي والأبراج المناسبة لأهدافك الاستثمارية وميزانيتك في دبي خلال دقيقة واحدة.",
+    },
   },
   hi: {
     "": {
@@ -106,6 +118,14 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "दुबई में संपत्ति खरीदकर यूएई 10-वर्षीय गोल्डन वीजा प्राप्त करें",
       description: "2,000,000 एईडी से अचल संपत्ति में निवेश करके यूएई गोल्डन वीजा प्राप्त करने के नियम।",
+    },
+    "affiliate-disclosure": {
+      title: "RERA ब्रोकरेज प्रकटीकरण और नियामक अनुपालन | दुबई वास्तुकला",
+      description: "दुबई रियल एस्टेट नियामक प्राधिकरण (RERA) अनुपालन और DLD एस्क्रो सुरक्षा पर आधिकारिक प्रकटीकरण।",
+    },
+    quiz: {
+      title: "दुबई रियल एस्टेट इन्वेस्टमेंट क्विज़ | 1 मिनट में सही प्रॉपर्टी चुनें",
+      description: "अपने निवेश बजट और प्राथमिकताओं के अनुसार दुबई की सबसे बेहतरीन गगनचुंबी इमारतों का चयन करें।",
     },
   },
   zh: {
@@ -125,6 +145,14 @@ const STATIC_ROUTE_SEO = {
       title: "阿联酋10年黄金签证置业申请指南",
       description: "购买200万迪拉姆及以上迪拜永久产权房产，申请阿联酋长期居留签证详细条件。",
     },
+    "affiliate-disclosure": {
+      title: "RERA经纪资质与合规信息披露 | 迪拜建筑",
+      description: "符合阿联酋第85号法律及迪拜土地局 (DLD) 托管账户监管的官方经纪与合作披露说明。",
+    },
+    quiz: {
+      title: "迪拜置业与摩天大楼智能选盘测验 | 1分钟精准匹配",
+      description: "根据您的投资预算、预期租金回报与居住需求，定制推荐迪拜地标摩天大楼及优质社区。",
+    },
   },
   de: {
     "": {
@@ -142,6 +170,14 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "VAE Golden Visa durch Immobilienkauf (10 Jahre)",
       description: "Leitfaden für das 10-jährige Goldene Visum der VAE durch Immobilieninvestitionen ab 2.000.000 AED.",
+    },
+    "affiliate-disclosure": {
+      title: "RERA-Makleroffenlegung & Compliance | Dubai Architektur",
+      description: "Offizielle Offenlegung akkreditierter RERA-Maklernetzwerke, DLD-Treuhandkonten und gesetzlicher Bestimmungen.",
+    },
+    quiz: {
+      title: "Dubai Immobilien & Tower Matcher Quiz | 1-Minute-Auswahl",
+      description: "Finden Sie die ideale Immobilie und den passenden Wolkenkratzer in Dubai abgestimmt auf Budget und Rendite.",
     },
   },
   fr: {
@@ -161,6 +197,14 @@ const STATIC_ROUTE_SEO = {
       title: "Golden Visa Émirats par l'Immobilier (10 Ans)",
       description: "Guide complet du Golden Visa de 10 ans aux Émirats Arabes Unis dès 2 000 000 AED d'investissement.",
     },
+    "affiliate-disclosure": {
+      title: "Divulgation Partenariale & Accréditation RERA | Dubai Architecture",
+      description: "Informations officielles sur nos courtiers partenaires accrédités RERA et conformité aux comptes séquestres DLD.",
+    },
+    quiz: {
+      title: "Quiz Investissement Immobilier Dubaï | Sélection de Tours en 1 Min",
+      description: "Trouvez les tours et quartiers de Dubaï parfaitement adaptés à votre budget, rentabilité et critères de visa.",
+    },
   },
   ur: {
     "": {
@@ -178,6 +222,14 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "دبئی رئیل اسٹیٹ کے ذریعے یو اے ای 10 سالہ گولڈن ویزا گائیڈ",
       description: "20 لاکھ درہم کی جائیداد کی خریداری پر 10 سالہ گولڈن ویزا حاصل کرنے کے قوانین۔",
+    },
+    "affiliate-disclosure": {
+      title: "آفیشل بروکر ڈسکلوزر اور ریرا قوانین کی تعمیل",
+      description: "دبئی لینڈ ڈیپارٹمنٹ اور ریرا تصدیق شدہ بروکر شراکت داری اور ایسکرو گارنٹی سے متعلق قانونی معلومات۔",
+    },
+    quiz: {
+      title: "دبئی رئیل اسٹیٹ مشیر کوئز | بہترین پراپرٹی کا انتخاب",
+      description: "اپنے بجٹ اور سرمایہ کاری کے اہداف کے مطابق دبئی کی بہترین عمارتوں اور اپارٹمنٹس کا فوری انتخاب کریں۔",
     },
   },
   it: {
@@ -197,6 +249,14 @@ const STATIC_ROUTE_SEO = {
       title: "Golden Visa EAU 10 Anni tramite Investimento Immobiliare",
       description: "Guida ai requisiti per il Golden Visa negli Emirati Arabi Uniti a partire da 2.000.000 AED.",
     },
+    "affiliate-disclosure": {
+      title: "Informativa di Trasparenza RERA e Partner | Dubai Architecture",
+      description: "Informativa ufficiale sulle reti di intermediazione accreditate RERA e garanzie sui conti vincolati DLD.",
+    },
+    quiz: {
+      title: "Quiz Investimento Immobiliare a Dubai | Trova la Torre Ideale",
+      description: "Seleziona i grattacieli e i quartieri di Dubai più adatti al tuo budget di investimento e rendimento desiderato.",
+    },
   },
   tr: {
     "": {
@@ -214,6 +274,14 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "Gayrimenkul ile 10 Yıllık BAE Golden Visa Rehberi",
       description: "2.000.000 AED ve üzeri gayrimenkul yatırımıyla 10 yıllık BAE Golden Visa alma şartları.",
+    },
+    "affiliate-disclosure": {
+      title: "RERA Brokerlik ve Ortaklık Bildirimi | Dubai Mimarlık",
+      description: "RERA akreditasyonuna sahip lisanslı aracı kurumlar, DLD emanet hesapları ve yasal güvenceler hakkında bilgilendirme.",
+    },
+    quiz: {
+      title: "Dubai Gayrimenkul Yatırım Testi | 1 Dakikada Doğru Kuleyi Seçin",
+      description: "Yatırım bütçenize, getiri hedefinize ve oturum planınıza en uygun Dubai binalarını keşfedin.",
     },
   },
 };
@@ -244,6 +312,7 @@ async function main() {
     "contact",
     "editorial-policy",
     "affiliate-disclosure",
+    "quiz",
   ];
 
   let generatedPagesCount = 0;
@@ -268,9 +337,11 @@ async function main() {
       const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
       html = html.replace("<head>", `<head>${langScript}`);
 
-      // Update canonical
+      // Update canonical in head & RSC payload
       const targetCanonical = `https://dubai-architecture.info/${langCode}/${route ? route + "/" : ""}`;
-      html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${targetCanonical}">`);
+      const defaultCanonical = `https://dubai-architecture.info/${route ? route + "/" : ""}`;
+      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
+      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
 
       // Localized title & description if available
       const staticSeo = STATIC_ROUTE_SEO[langCode]?.[route];
@@ -308,7 +379,9 @@ async function main() {
 
       // Canonical
       const targetCanonical = `https://dubai-architecture.info/${langCode}/buildings/${b.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${targetCanonical}">`);
+      const defaultCanonical = `https://dubai-architecture.info/buildings/${b.slug}/`;
+      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
+      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
 
       // Localized title & description if available
       if (loc.name) {
@@ -341,7 +414,9 @@ async function main() {
       html = html.replace("<head>", `<head>${langScript}`);
 
       const targetCanonical = `https://dubai-architecture.info/${langCode}/districts/${d.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${targetCanonical}">`);
+      const defaultCanonical = `https://dubai-architecture.info/districts/${d.slug}/`;
+      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
+      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
 
       if (loc.name) {
         const localizedTitle = `${loc.name} — Dubai Districts Architecture & Yields`;
@@ -366,7 +441,9 @@ async function main() {
       html = html.replace("<head>", `<head>${langScript}`);
 
       const targetCanonical = `https://dubai-architecture.info/${langCode}/developers/${dev.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${targetCanonical}">`);
+      const defaultCanonical = `https://dubai-architecture.info/developers/${dev.slug}/`;
+      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
+      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
 
       const destDir = path.join(outDir, langCode, "developers", dev.slug);
       fs.mkdirSync(destDir, { recursive: true });

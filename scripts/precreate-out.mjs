@@ -15,7 +15,7 @@ const districtSlugs = [...districtsContent.matchAll(/slug:\s*["']([^"']+)["']/g)
 const buildingSlugs = [...buildingContent.matchAll(/slug:\s*["']([^"']+)["']/g)].map(m => m[1]);
 const devSlugs = [...devContent.matchAll(/slug:\s*["']([^"']+)["']/g)].map(m => m[1]);
 
-const staticPages = ['calculator', 'golden-visa', 'buildings', 'districts', 'methodology', 'developers', 'about', 'contact', 'editorial-policy', 'affiliate-disclosure'];
+const staticPages = ['calculator', 'golden-visa', 'buildings', 'districts', 'methodology', 'developers', 'about', 'contact', 'editorial-policy', 'affiliate-disclosure', 'quiz'];
 
 for (const p of staticPages) {
   const dir = path.join(outDir, p);
