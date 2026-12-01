@@ -125,6 +125,7 @@ function computeUrlPriorityScore(url) {
     "six-senses-residences-dubai-marina",
     "bulgari-lighthouse",
     "como-residences",
+    "armani-beach-residences",
     "baccarat-residences",
     "emirates-towers",
     "burj-al-arab",

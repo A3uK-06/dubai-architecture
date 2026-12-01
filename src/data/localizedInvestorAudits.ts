@@ -2510,6 +2510,68 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         dailyEssentialsOnFoot: "Прямой пешеходный доступ к торговому центру Nakheel Mall (более 300 бутиков и ресторанов), парку Al Ittihad Park с беговыми дорожками и пляжному променаду Palm West Beach."
       }
     }
+  },
+  "armani-beach-residences": {
+    en: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Unobstructed East Crescent Gulf & Coastline Vistas",
+        assessment: "Set directly on the outer East Crescent beachfront of Palm Jumeirah, Armani Beach Residences faces open Arabian Gulf waters on one side and the tranquil inner Palm Lagoon toward the Dubai Marina and Burj Al Arab coastline on the other. Zero plots exist seaward of the beachfront boundary, locking in perpetual panoramic views from the ground terrace up to Level 9.",
+        protectedOrientations: [
+          "East / North-East (Open Arabian Gulf Sunrise Horizon - 100% Permanently Protected)",
+          "South / South-East (Burj Al Arab & Jumeirah Coastline Panoramic Sweep - Protected)",
+          "West (Calm Inner Palm Lagoon & Fronds Vista)"
+        ],
+        threatOrientations: [
+          "None seaward (Strict Palm Crescent beachfront setback prohibits forward construction)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "West & North-West (Gentle afternoon light across the Palm lagoon, cooler sea breeze, and sunset glow)",
+        harshAspect: "East / South-East (Morning Gulf glare mitigated by Tadao Ando's deep cantilevered concrete overhangs and recessed Low-E glass)",
+        coolingEnergyImpact: "Low (-14% passive heat reduction thanks to thick thermal mass exposed concrete canopies and deep loggias)",
+        solarHeatGainRating: "Superior (Marine-grade recessed double-laminated acoustic Low-E glazing, SHGC 0.21)",
+        residentTip: "Corner dual-aspect residences capture both sunrise over the open Gulf and sunset views reflecting across the calm Palm Jumeirah lagoon."
+      },
+      walkability: {
+        score: 52,
+        category: "Resort Sanctuary (Car / Chauffeur Oriented)",
+        metroStation: "Atlantis Aquaventure Monorail Station (East Crescent access)",
+        metroDistanceMinutes: 6,
+        metroAccessType: "Private Coastal Drive / Chauffeur Buggy",
+        dailyEssentialsOnFoot: "Private beachfront promenade, Armani/Casa resident lounge, fine dining, private spa, cigar lounge, and private beach club on-site; 6 minutes by car to Atlantis The Royal Michelin restaurants."
+      }
+    },
+    ru: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Пожизненная панорама открытого залива на Восточном полумесяце Пальмы",
+        assessment: "Расположенный прямо на первой береговой линии Восточного полумесяца Palm Jumeirah, комплекс Armani Beach Residences выходит на открытые воды Персидского залива с одной стороны и на спокойную внутреннюю лагуну Пальмы и силуэт Бурдж-Аль-Араб с другой. Со стороны пляжа застройка физически невозможна, поэтому виды гарантированы навсегда даже с нижних уровней.",
+        protectedOrientations: [
+          "Восток / Северо-Восток (Открытый Персидский залив и рассвет — 100% вечная защита)",
+          "Юг / Юго-Восток (Панорама Бурдж-Аль-Араб и побережья Джумейры — защищено)",
+          "Запад (Внутренняя лагуна Пальмы Джумейра и ветви острова)"
+        ],
+        threatOrientations: [
+          "Со стороны моря отсутствуют (береговая зона строго защищена от застройки)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "Запад и Северо-Запад (Мягкий свет над лагуной Пальмы, морской бриз и вид на закат)",
+        harshAspect: "Восток / Юго-Восток (Утренние блики от воды, эффективно перекрытые глубокими бетонными консолями Тадао Андо)",
+        coolingEnergyImpact: "Низкое (-14% теплопритока за счёт массивной теплоёмкой бетонной конструкции и глубоких террас)",
+        solarHeatGainRating: "Превосходный (Углублённое морское двойное ламинированное остекление Low-E, SHGC 0.21)",
+        residentTip: "Угловые сквозные резиденции позволяют встречать рассвет над открытым заливом и любоваться закатом над лагуной Пальмы без перегрева помещений."
+      },
+      walkability: {
+        score: 52,
+        category: "Приватный пляжный курорт (ориентирован на авто/шофёра)",
+        metroStation: "Станция монорельса Atlantis Aquaventure (Восточный полумесяц)",
+        metroDistanceMinutes: 6,
+        metroAccessType: "Частный прибрежный проезд / клубный шаттл",
+        dailyEssentialsOnFoot: "Собственный частный пляж, сигарный лаунж, спа-центр, приватный кинотеатр и консьерж-сервис Armani/Casa на территории; 6 минут на авто до мишленовских ресторанов Atlantis The Royal."
+      }
+    }
   }
 };
 

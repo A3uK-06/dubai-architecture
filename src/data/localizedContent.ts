@@ -628,6 +628,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Флагманский ультрароскошный небоскреб от Nakheel на стволе Palm Jumeirah; в конце 2023 года установил абсолютный исторический рекорд Дубая по продаже пентхауса за 500 млн AED ($136 млн).",
       "structuralSystem": "Аэродинамическое высокопрочное монолитное ЖБ-ядро с наклонными композитными колоннами и консольными волнообразными плитами перекрытий"
+  },
+  "armani-beach-residences": {
+    "name": "Армани Бич Резиденсес (Armani Beach Residences)",
+    "architect": "Тадао Андо (Tadao Ando)",
+    "developer": "Arada",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Брендированные пляжные резиденции",
+    "description": "Скульптурный 10-уровневый комплекс ультра-люкс резиденций на первой береговой линии Восточного полумесяца Пальмы Джумейра. Первый жилой проект на Ближнем Востоке от лауреата Притцкеровской премии японского архитектора Тадао Андо с интерьерами Джорджио Армани (Armani/Casa). Всего 57 приватных резиденций, пентхаусов и президентских сьютов. Здание воплощает фирменную философию Тадао Андо: монолитный чистый архитектурный бетон (fair-face concrete), выразительные круглые световые проёмы, парящие бетонные консоли, спокойные водные зеркала у входа и консольный инфинити-бассейн над собственным белым пляжем.",
+    "architecturalHighlights": [
+      "Дебютный прибрежный проект лауреата Притцкеровской премии Тадао Андо на Ближнем Востоке",
+      "Брендированные интерьеры, мебель и отделка созданы студией Armani/Casa под руководством Джорджио Армани",
+      "Камерная коллекция из всего 57 резиденций на Восточном полумесяце Пальмы Джумейра с частным пляжем",
+      "Монолитный архитектурный бетон, знаковые круглые проёмы и парящий консольный инфинити-бассейн у залива"
+    ],
+    "historicalNote": "Создан девелопером Arada в партнерстве с Armani Group как дебютный шедевр Тадао Андо в жилой архитектуре Дубая (сдача — 4 квартал 2027 года).",
+    "structuralSystem": "Монолитная оболочка из чистового архитектурного бетона (fair-face concrete) с преднапряжёнными консольными плитами перекрытий и антикоррозийным армированием морского класса"
   }
 };
 
@@ -1038,6 +1054,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "المعلم السكني الأبرز لشركة نخيل على جذع نخلة جميرا؛ سجل أعلى صفقة بيع بنتهاوس في تاريخ دبي والشرق الأوسط بقيمة 500 مليون درهم في أواخر عام 2023.",
       "structuralSystem": "نواة خرسانية مسلحة ديناميكية هوائية مع أعمدة مائلة مركبة وألواح شرفات مموجة لاحقة الشد"
+  },
+  "armani-beach-residences": {
+    "name": "أرماني بيتش ريزيدنسز (Armani Beach Residences)",
+    "architect": "تاداو أندو (Tadao Ando)",
+    "developer": "أرادَ (Arada)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "مساكن شاطئية فاخرة بعلامة تجارية",
+    "description": "تحفة معمارية منخفضة الكثافة مكونة من 10 طوابق على الشاطئ المباشر للهلال الشرقي لنخلة جميرا. يمثل المشروع أول عمل سكني في الشرق الأوسط للمعماري الياباني الحائز على جائزة بريتزكر تاداو أندو، مع تصاميم داخلية حصرية من جورجيو أرماني وأرماني كاسا. يضم المشروع 57 وحدة فائقة الفخامة فقط، ويتميز بخرسانة أندو المعمارية المكشوفة، والأقواس الهندسية، وأحواض المياه العاكسة، ومسبح إنفينيتي معلق فوق الشاطئ الرملي الخاص.",
+    "architecturalHighlights": [
+      "أول مشروع سكني ساحلي في الشرق الأوسط من تصميم المعماري العالمي الحائز على بريتزكر تاداو أندو",
+      "تصاميم داخلية وأثاث مخصص من استوديو أرماني/كاسا بإشراف جورجيو أرماني",
+      "مجموعة حصرية تضم 57 مسكناً وبنتهاوس فقط على الهلال الشرقي لنخلة جميرا مع شاطئ خاص",
+      "خرسانة معمارية ناعمة مكشوفة، وفتحات دائرية مميزة، ومسبح إنفينيتي معلق يطل على الخليج العربي"
+    ],
+    "historicalNote": "تم تطويره بواسطة أرادَ (Arada) بالشراكة مع مجموعة أرماني ليكون البصمة المعمارية السكنية الأولى لتاداو أندو في دبي (التسليم المتوقع الربع الرابع 2027).",
+    "structuralSystem": "هيكل خرساني معماري مكشوف متجانس مع بلاطات كابولية سابقة الإجهاد وتسليح مقاوم للملوحة البحرية"
   }
 };
 
@@ -1532,6 +1564,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Nakheel在朱美拉棕榈岛主干轴线上的旗舰地标；2023年底其顶层复式豪宅以5亿迪拉姆（约1.36亿美元）售出，创下迪拜历史第一成交天价。",
       "structuralSystem": "流体空气动力学高强钢筋混凝土核心筒结构，搭配外围斜向钢骨复合巨柱与后张预应力悬挑波浪楼板"
+  },
+  "armani-beach-residences": {
+    "name": "阿玛尼海滨公馆 (Armani Beach Residences)",
+    "architect": "安藤忠雄 (Tadao Ando)",
+    "developer": "Arada",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "品牌海滨奢华住宅",
+    "description": "坐落于朱美拉棕榈岛东新月一线沙滩的10层雕塑级滨海奢华公馆，由普利兹克建筑奖得主安藤忠雄担纲建筑设计、乔治·阿玛尼旗下 Armani/Casa 倾力打造定制内饰。全盘仅限量57户超奢私邸、顶层复式与总统套房，将安藤忠雄标志性的清水混凝土极简几何美学、圆形光影孔洞、镜面水景庭院与悬挑海景无边泳池融为一体。",
+    "architecturalHighlights": [
+      "普利兹克奖建筑大师安藤忠雄在中东的首个滨海住宅建筑杰作",
+      "由乔治·阿玛尼及 Armani/Casa 室内设计工作室操刀的高定内饰与定制家具",
+      "朱美拉棕榈岛东新月私属沙滩一线布局，全盘仅限57户极低密私邸",
+      "标志性清水混凝土质感、大尺度悬挑结构与面向阿拉伯湾的无边海景泳池"
+    ],
+    "historicalNote": "由开发商 Arada 携手阿玛尼集团联合呈献，作为安藤忠雄在迪拜的首个住宅地标，计划于2027年第四季度竣工交付。",
+    "structuralSystem": "现浇清水建筑混凝土整体结构体系配后张预应力大悬挑楼板及海洋级耐腐蚀配筋"
   }
 };
 
@@ -2026,6 +2074,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Das Wohn-Flaggschiff von Nakheel auf dem Stamm von Palm Jumeirah; brach Ende 2023 mit dem 500-Millionen-AED-Verkauf seines Sky Penthouses alle bisherigen Immobilienrekorde Dubais.",
       "structuralSystem": "Aerodynamischer Stahlbetonkern mit geneigten Verbundsäulen und weit auskragenden wellenförmigen Spannbetondecken"
+  },
+  "armani-beach-residences": {
+    "name": "Armani Beach Residences",
+    "architect": "Tadao Ando",
+    "developer": "Arada",
+    "district": "Palm Jumeirah",
+    "type": "Marken-Strandresidenzen",
+    "description": "Skulpturales 10-geschossiges Küstenrefugium am ruhigen Ost-Halbmond von Palm Jumeirah, entworfen vom Pritzker-Preisträger Tadao Ando mit maßgeschneiderten Interieurs von Giorgio Armani (Armani/Casa). Nur 57 exklusive Residenzen, Penthouses und Präsidentensuiten vereinen Andos charakteristischen Sichtbeton, runde Lichtöffnungen, reflektierende Wasserhöfe und einen auskragenden Infinity-Pool über dem privaten Sandstrand.",
+    "architecturalHighlights": [
+      "Erstes Wohnbauwerk des Pritzker-Preisträgers Tadao Ando am Meer im Nahen Osten",
+      "Exklusive Innenarchitektur und maßgefertigte Ausstattung durch Giorgio Armani / Armani/Casa",
+      "Ultra-exklusive Sammlung von nur 57 Residenzen direkt am Privatstrand des Ost-Halbmonds",
+      "Monolithischer Sichtbeton, markante Kreisausschnitte und freischwebender Infinity-Pool zum Golf"
+    ],
+    "historicalNote": "Beauftragt von Arada in Kooperation mit der Armani Group als Tadao Andos architektonisches Wohndebüt in Dubai (Fertigstellung Q4 2027).",
+    "structuralSystem": "Monolithische Sichtbetonschale mit weit auskragenden Spannbetondecken und maritim geschützter Bewehrung"
   }
 };
 
@@ -2520,6 +2584,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Le joyau résidentiel de Nakheel sur le tronc de Palm Jumeirah; a battu fin 2023 le record historique de vente immobilière à Dubaï avec son penthouse à 500M AED.",
       "structuralSystem": "Noyau aérodynamique en béton armé haute résistance, colonnes mixtes inclinées et dalles de terrasse en porte-à-faux ondulé"
+  },
+  "armani-beach-residences": {
+    "name": "Armani Beach Residences",
+    "architect": "Tadao Ando",
+    "developer": "Arada",
+    "district": "Palm Jumeirah",
+    "type": "Résidences Balnéaires de Luxe",
+    "description": "Sanctuaire côtier sculptural de 10 niveaux sur le croissant Est de Palm Jumeirah, signé par le lauréat du prix Pritzker Tadao Ando avec des intérieurs conçus par Giorgio Armani (Armani/Casa). Limité à 57 résidences d'exception, penthouses et suites présidentielles, l'édifice marie le béton architectural brut emblématique d'Ando, ses ouvertures circulaires, des bassins miroirs et une piscine à débordement en porte-à-faux face à la plage privée.",
+    "architecturalHighlights": [
+      "Première résidence balnéaire au Moyen-Orient dessinée par le lauréat du prix Pritzker Tadao Ando",
+      "Architecture intérieure et mobilier sur mesure signés Giorgio Armani et Armani/Casa",
+      "Collection confidentielle de 57 résidences seulement sur la plage privée du croissant Est de Palm Jumeirah",
+      "Béton apparent sculpté, oculi circulaires et piscine à débordement suspendue face au golfe Persique"
+    ],
+    "historicalNote": "Développé par Arada en partenariat avec le groupe Armani comme première œuvre résidentielle de Tadao Ando à Dubaï (livraison prévue T4 2027).",
+    "structuralSystem": "Voile monolithique en béton architectural apparent avec dalles précontraintes en porte-à-faux et armatures de classe marine"
   }
 };
 
@@ -3014,6 +3094,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Progetto residenziale di punta di Nakheel sul tronco di Palm Jumeirah; a fine 2023 ha registrato la vendita più cara della storia di Dubai con il superattico da 500 milioni di AED.",
       "structuralSystem": "Nucleo monolitico in calcestruzzo armato aerodinamico con mega-colonne composite inclinate e solai ondulati post-tesi a sbalzo"
+  },
+  "armani-beach-residences": {
+    "name": "Armani Beach Residences",
+    "architect": "Tadao Ando",
+    "developer": "Arada",
+    "district": "Palm Jumeirah",
+    "type": "Residenze Balneari Firmate",
+    "description": "Scultoreo santuario costiero di 10 livelli sull'East Crescent di Palm Jumeirah, progettato dal premio Pritzker Tadao Ando con interni curati da Giorgio Armani e Armani/Casa. Con sole 57 esclusive residenze fronte mare, l'edificio fonde il celebre cemento a vista di Ando, tagli geometrici circolari, specchi d'acqua riflettenti e una piscina a sfioro a sbalzo affacciata sulla spiaggia privata.",
+    "architecturalHighlights": [
+      "Primo capolavoro residenziale costiero in Medio Oriente del premio Pritzker Tadao Ando",
+      "Interni su misura e arredi esclusivi firmati Giorgio Armani / Armani/Casa Interior Design Studio",
+      "Esclusiva collezione boutique di sole 57 residenze sulla spiaggia privata dell'East Crescent",
+      "Cemento architettonico a vista, oculi circolari iconici e piscina infinity a sbalzo sul Golfo"
+    ],
+    "historicalNote": "Commissionato da Arada in collaborazione con il Gruppo Armani come debutto residenziale di Tadao Ando a Dubai (consegna prevista Q4 2027).",
+    "structuralSystem": "Guscio monolitico in cemento architettonico a vista con solette post-tese a sbalzo e acciaio inossidabile marino"
   }
 };
 
@@ -3508,6 +3604,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "Nakheel'in Palm Jumeirah gövdesindeki en prestijli konut projesi; 2023 sonunda 500 milyon AED bedelli çatı katı satışıyla Dubai emlak tarihine geçmiştir.",
       "structuralSystem": "Yüksek mukavemetli aerodinamik betonarme çekirdek, eğimli kompozit kolonlar ve konsol dalga döşemeleri"
+  },
+  "armani-beach-residences": {
+    "name": "Armani Beach Residences",
+    "architect": "Tadao Ando",
+    "developer": "Arada",
+    "district": "Palm Jumeirah",
+    "type": "Markalı Sahil Rezidansları",
+    "description": "Palm Jumeirah'nın Doğu Hilali'nde, Pritzker ödüllü mimar Tadao Ando tarafından tasarlanan ve iç mekanları Giorgio Armani (Armani/Casa) imzası taşıyan 10 katlı heykelsi ultra lüks sahil projesi. Sadece 57 özel rezidanstan oluşan yapı; Ando'nun ikonik brüt mimari betonunu, dairesel ışık açıklıklarını, yansıtıcı su avlularını ve özel kumsal üzerindeki konsol sonsuzluk havuzunu bir araya getiriyor.",
+    "architecturalHighlights": [
+      "Pritzker Ödüllü Tadao Ando'nun Orta Doğu'daki ilk sahil konut başyapıtı",
+      "Giorgio Armani ve Armani/Casa tarafından tasarlanan özel iç mekanlar ve mobilyalar",
+      "Doğu Hilal'de özel kumsala sahip yalnızca 57 rezidanslık düşük yoğunluklu koleksiyon",
+      "İmza niteliğindeki brüt mimari beton, dairesel kesitler ve Körfez manzaralı konsol sonsuzluk havuzu"
+    ],
+    "historicalNote": "Arada ve Armani Group ortaklığıyla Tadao Ando'nun Dubai'deki ilk konut eseri olarak geliştirilmiştir (teslimat 2027 4. Çeyrek).",
+    "structuralSystem": "Deniz sınıfı korozyon korumalı donatı ve art germeli konsol döşemelere sahip monolitik brüt mimari beton yapı"
   }
 };
 
@@ -4002,6 +4114,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "पाम जुमेराह के ट्रंक पर नाखिल का शिखर लक्जरी प्रोजेक्ट; 2023 के अंत में 500 मिलियन एईडी ($136 मिलियन) में पेंटहाउस बेचकर दुबई का सर्वकालिक रिकॉर्ड बनाया।",
       "structuralSystem": "वायुगतिकीय उच्च शक्ति कंक्रीट कोर, झुके हुए समग्र कॉलम और पोस्ट-टेंशन कैंटिलीवर स्लैब"
+  },
+  "armani-beach-residences": {
+    "name": "अरमानी बीच रेजिडेंस (Armani Beach Residences)",
+    "architect": "तदाओ एंडो (Tadao Ando)",
+    "developer": "Arada",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "ब्रांडेड बीचफ्रंट रेजिडेंस",
+    "description": "पाम जुमेराह के ईस्ट क्रिसेंट के शांत समुद्र तट पर स्थित 10-स्तरीय भव्य तटीय आवासीय कृति, जिसे प्रित्ज़कर पुरस्कार विजेता जापानी वास्तुकार तदाओ एंडो द्वारा डिज़ाइन किया गया है और इसके अंदरूनी हिस्से जियोर्जियो अरमानी (Armani/Casa) द्वारा तैयार किए गए हैं। केवल 57 अति-विशिष्ट घरों और पेंटहाउस के साथ, यह परियोजना एंडो के प्रसिद्ध फेयर-फेस कंक्रीट, गोलाकार कटआउट और निजी समुद्र तट के ऊपर कैंटिलीवर इन्फिनिटी पूल के लिए प्रसिद्ध है।",
+    "architecturalHighlights": [
+      "प्रित्ज़कर पुरस्कार विजेता तदाओ एंडो की मध्य पूर्व में पहली तटीय आवासीय कृति",
+      "जियोर्जियो अरमानी और Armani/Casa द्वारा विशेष रूप से डिज़ाइन किए गए इंटीरियर",
+      "निजी सफेद रेतीले समुद्र तट के साथ पाम जुमेराह के ईस्ट क्रिसेंट पर केवल 57 आवास",
+      "मोनोलिथिक फेयर-फेस कंक्रीट, गोलाकार वास्तुशिल्प कटआउट और अरब की खाड़ी की ओर इन्फिनिटी पूल"
+    ],
+    "historicalNote": "Arada द्वारा अरमानी समूह के साथ साझेदारी में दुबई में तदाओ एंडो के पहले आवासीय प्रोजेक्ट के रूप में निर्मित (डिलीवरी Q4 2027)।",
+    "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर स्लैब और मरीन-ग्रेड सुदृढ़ीकरण के साथ मोनोलिथिक फेयर-फेस वास्तुशिल्प कंक्रीट संरचना"
   }
 };
 
@@ -4496,6 +4624,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       ],
       "historicalNote": "پام جمیرہ کے ٹرنک پر نخیل کا سب سے باوقار پراجیکٹ؛ 2023 کے اختتام پر 500 ملین درہم میں پینٹ ہاؤس فروخت کر کے تاریخی ریکارڈ بنایا۔",
       "structuralSystem": "ایروڈائنامک اعلیٰ طاقت کا کنکریٹ کور، مائل کمپوزٹ کالمز اور کینٹی لیورڈ محرابی سلیبس"
+  },
+  "armani-beach-residences": {
+    "name": "ارمانی بیچ ریزیڈنسز (Armani Beach Residences)",
+    "architect": "تاداؤ اینڈو (Tadao Ando)",
+    "developer": "Arada",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "برانڈڈ ساحلی رہائش گاہیں",
+    "description": "پام جمیرہ کے مشرقی ہلال (East Crescent) کے خوبصورت ساحل پر واقع 10 منزلہ شاہکار، جسے پرٹزکر انعام یافتہ جاپانی ماہر تعمیرات تاداؤ اینڈو نے ڈیزائن کیا ہے اور اس کی اندرونی آرائش جارجیو ارمانی (Armani/Casa) نے تیار کی ہے۔ صرف 57 انتہائی خصوصی رہائش گاہوں پر مشتمل یہ پراجیکٹ اینڈو کے مشہور فیئر فیس کنکریٹ، گول روشندانوں، عکاس آبی صحنوں اور نجی ساحل پر معلق انفینٹی پول کا حسین امتزاج ہے۔",
+    "architecturalHighlights": [
+      "پرٹزکر انعام یافتہ تاداؤ اینڈو کا مشرق وسطیٰ میں پہلا ساحلی رہائشی شاہکار",
+      "جارجیو ارمانی اور Armani/Casa کی جانب سے خصوصی اندرونی ڈیزائن اور فرنیچر",
+      "مشرقی ہلال پر نجی ریتلے ساحل کے ساتھ صرف 57 رہائش گاہوں کا کم گنجان پراجیکٹ",
+      "خالص فیئر فیس کنکریٹ، گول معماری کٹ آؤٹس اور خلیج عرب پر معلق انفینٹی پول"
+    ],
+    "historicalNote": "ارادہ (Arada) اور ارمانی گروپ کے اشتراک سے دبئی میں تاداؤ اینڈو کے پہلے رہائشی شاہکار کے طور پر تعمیر کیا جا رہا ہے (تکمیل Q4 2027)۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور میرین گریڈ اسٹیل کے ساتھ یکساں فیئر فیس آرکیٹیکچرل کنکریٹ ڈھانچہ"
   }
 };
 

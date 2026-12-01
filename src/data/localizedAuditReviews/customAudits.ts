@@ -2005,5 +2005,83 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       elevatorPeakWaitReality: "候梯时间少于20秒，尊享直达入户的私人高速专属电梯。",
       hiddenOperatingCosts: "Empower集中供冷账单；约32 AED/平方英尺的物业维护费用于支撑空中悬挑泳池群、71层天际泳池及私属沙滩。"
     }
+  },
+  "armani-beach-residences": {
+    en: {
+      honestVerdict: "Armani Beach Residences stands apart from Dubai's glass supertowers as a genuine collectible work of architectural art. Pairing Pritzker laureate Tadao Ando's serene, meditative fair-face concrete geometry with Giorgio Armani's restrained couture interiors gives the project true global pedigree. With only 57 residences on the quieter East Crescent of Palm Jumeirah, privacy and architectural permanence are exceptional. Investors should weigh the bespoke collector pricing (starting from ~21.5M AED), the Q4 2027 delivery timeline, and the higher coastal facade maintenance needed to keep exposed architectural concrete and beachfront terraces pristine in humid Gulf air.",
+      strengths: [
+        "Irreplaceable architectural pedigree: Tadao Ando's signature fair-face concrete minimalism combined with Armani/Casa bespoke interiors.",
+        "Boutique 57-residence low-density format directly on the East Crescent beachfront with private beach access.",
+        "Deep structural overhangs provide genuine passive solar shading alongside calm reflecting water courts and seafront infinity pool.",
+        "High collector scarcity among international architecture patrons, limiting supply-side competition."
+      ],
+      pitfallsAndWeaknesses: [
+        "High entry ticket (~21.5M AED+) and elevated ~35 AED/sq.ft service charges for boutique coastal hospitality.",
+        "Completion scheduled for Q4 2027; requires monitoring fair-face concrete formwork execution quality.",
+        "East Crescent location entails a 15–20 minute drive via the Palm tunnel and Trunk to reach mainland Sheikh Zayed Road."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly private residential enclave; short-term holiday lets are prohibited by community bylaws to maintain resort-grade calm and owner privacy.",
+      guestParkingReality: "Two dedicated subterranean basement levels with climate-controlled supercar bays, EV chargers, private valet drop-off, and discreet porte-cochère.",
+      soundproofingRating: "STC 57 dB (Thick monolithic cast concrete partitions inherently outperform standard drywall high-rises).",
+      elevatorPeakWaitReality: "< 18 seconds; private express elevators open straight into private residential entry foyers.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~35 AED/sq.ft luxury service fees covering beachfront upkeep, cigar lounge, private cinema, spa, and Armani hospitality concierge."
+    },
+    ru: {
+      honestVerdict: "Armani Beach Residences резко выделяется среди стеклянных небоскрёбов Дубая как настоящее коллекционное произведение архитектурного искусства. Сочетание медитативного архитектурного бетона лауреата Притцкеровской премии Тадао Андо и сдержанных интерьеров Джорджио Армани (Armani/Casa) даёт проекту редкий мировой статус. Всего 57 резиденций на спокойном Восточном полумесяце Пальмы Джумейра гарантируют высочайшую приватность и выход на собственный пляж. Инвесторам стоит учитывать коллекционный чек входа (от 21,5 млн AED), срок сдачи в 4 кв. 2027 года и повышенные требования к уходу за открытым фасадным бетоном в морском климате.",
+      strengths: [
+        "Неповторимый архитектурный статус: дебют Тадао Андо на побережье Дубая в союзе с интерьерами от Armani/Casa.",
+        "Бутиковый малоквартирный формат — всего 57 резиденций прямо на первой линии пляжа Восточного полумесяца.",
+        "Глубокие консольные свесы из монолитного бетона обеспечивают естественное затенение, отражающие водные дворики и панорамный инфинити-бассейн.",
+        "Высокая коллекционная редкость среди мировых ценителей современной архитектуры ограничивает ценовую конкуренцию."
+      ],
+      pitfallsAndWeaknesses: [
+        "Высокий порог входа (от 21,5 млн AED) и сервисный сбор около 35 AED/кв. фут за обслуживание частного пляжа и сервиса Armani.",
+        "Сдача запланирована на 4 квартал 2027 года, что требует контроля качества чистовой бетонной опалубки в процессе стройки.",
+        "Расположение на внешнем полумесяце означает 15–20 минут пути через подводный туннель и ствол Пальмы до Sheikh Zayed Road."
+      ],
+      airbnbHolidayHomesPolicy: "Закрытая частная резиденция: краткосрочная посуточная сдача запрещена уставом сообщества ради тишины и приватности владельцев.",
+      guestParkingReality: "Два подземных уровня с климат-контролируемыми паркингами для суперкаров, зарядками EV, круглосуточным VIP-валет-сервисом и приватным подъездом.",
+      soundproofingRating: "STC 57 дБ (Массивные монолитные бетонные перегородки превосходят стандартные гипсокартонные системы высоток).",
+      elevatorPeakWaitReality: "Менее 18 секунд: приватные лифты открываются напрямую в личные лифтовые холлы резиденций.",
+      hiddenOperatingCosts: "Счета Empower за центральное охлаждение и ~35 AED/кв. фут на поддержание частного пляжа, сигарного лаунжа, кинотеатра, спа и консьерж-сервиса Armani."
+    },
+    ar: {
+      honestVerdict: "يتميز Armani Beach Residences عن ناطحات السحاب الزجاجية في دبي بكونه تحفة معمارية فنية مقتناة. يجمع المشروع بين هندسة الخرسانة المكشوفة الهادئة للمعماري العالمي تاداو أندو والتصاميم الداخلية الراقية من أرماني كاسا. مع 57 مسكناً فقط على الهلال الشرقي الهادئ لنخلة جميرا، يوفر المشروع خصوصية مطلقة وشاطئاً خاصاً، مع مراعاة سعر الدخول (من 21.5 مليون درهم)، وموعد التسليم في الربع الرابع 2027، ومتطلبات الصيانة البحرية للخرسانة المعمارية.",
+      strengths: [
+        "قيمة معمارية استثنائية: أول عمل ساحلي لتاداو أندو في الشرق الأوسط بالتعاون مع أرماني كاسا.",
+        "مجمع بوتيكي منخفض الكثافة يضم 57 مسكناً فقط على الشاطئ المباشر للهلال الشرقي.",
+        "بروزات خرسانية عميقة توفر تظليلاً طبيعياً مع أحواض مائية عاكسة ومسبح إنفينيتي معلق.",
+        "ندرة عالية تجذب جامعي التحف المعمارية العالميين."
+      ],
+      pitfallsAndWeaknesses: [
+        "تكلفة دخول مرتفعة (تبدأ من ~21.5 مليون درهم) ورسوم خدمات نحو 35 درهماً/قدم مربع.",
+        "التسليم في الربع الرابع من عام 2027 يتطلب متابعة جودة تنفيذ الخرسانة المعمارية.",
+        "الموقع على الهلال الخارجي يستغرق 15–20 دقيقة للوصول إلى شارع الشيخ زايد."
+      ],
+      airbnbHolidayHomesPolicy: "مجمع سكني خاص بالكامل؛ يُحظر التأجير السياحي قصير الأجل للحفاظ على هدوء وخصوصية الملاك.",
+      guestParkingReality: "طابقان تحت الأرض بمواقف مكيفة للسيارات الخارقة، وشواحن كهربائية، وخدمة صف سيارات VIP.",
+      soundproofingRating: "STC 57 ديسيبل (جدران خرسانية متجانسة توفر عزلاً صوتياً فائقاً).",
+      elevatorPeakWaitReality: "أقل من 18 ثانية عبر مصاعد سريعة خاصة تفتح مباشرة داخل المساكن.",
+      hiddenOperatingCosts: "فواتير التبريد من إمباور بالإضافة إلى ~35 درهماً/قدم مربع لصيانة الشاطئ الخاص، والسبا، وخدمات الضيافة من أرماني."
+    },
+    zh: {
+      honestVerdict: "位于朱美拉棕榈岛东新月的阿玛尼海滨公馆 (Armani Beach Residences) 宛如一件可供收藏的当代建筑艺术品，与迪拜常规玻璃摩天楼截然不同。普利兹克奖得主安藤忠雄标志性的清水混凝土几何美学与乔治·阿玛尼 (Armani/Casa) 内饰相得益彰，全盘仅57套私邸。投资者需考量2150万迪拉姆起的收藏级门槛、2027年第四季度交付节点及滨海清水混凝土的防盐雾养护成本。",
+      strengths: [
+        "稀缺大师双璧：安藤忠雄中东海滨住宅首秀携手阿玛尼/卡萨 (Armani/Casa) 高定内饰。",
+        "仅57户低密奢华海滨组团，坐落于更静谧的棕榈岛东新月，私享洁白沙滩。",
+        "大尺度悬挑混凝土遮阳屋檐与镜面水庭院营造天然被动式降温与禅意光影。",
+        "极具全球建筑收藏价值，几乎不受同质化供应竞争影响。"
+      ],
+      pitfallsAndWeaknesses: [
+        "起步总价约2150万迪拉姆起，精品海滨酒店式物业费约35 AED/平方英尺。",
+        "预计2027年Q4交付，期房阶段需关注高难度清水混凝土支模施工精度。",
+        "位于东新月外环，经海底隧道和棕榈树干通往谢赫扎耶德路需15至20分钟。"
+      ],
+      airbnbHolidayHomesPolicy: "严格私密社区；业主规约明令禁止短租民宿运营，保障度假级静谧与私密性。",
+      guestParkingReality: "两层恒温地下车库配备超跑专属车位、电动车充电桩及24小时VIP代客泊车。",
+      soundproofingRating: "STC 57 dB（现浇厚重混凝土墙体天然具备优于常规高层轻质隔墙的隔音表现）。",
+      elevatorPeakWaitReality: "候梯时间少于18秒；私家高速电梯直接入户。",
+      hiddenOperatingCosts: "Empower集中供冷费用及约35 AED/平方英尺的奢华物业费（涵盖私属沙滩、雪茄吧、私人影院、水疗中心及阿玛尼礼宾服务）。"
+    }
   }
 };

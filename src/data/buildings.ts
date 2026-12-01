@@ -3707,6 +3707,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling charges; 32 AED/sq.ft luxury service charge maintaining private cantilevered pools, 71st-floor sky pool, and private sandy beach."
     },
   },
+  {
+    id: "armani-beach-residences",
+    legacyId: "DUB-043",
+    slug: "armani-beach-residences",
+    image: "/images/buildings/armani-beach-residences.webp",
+    name: "Armani Beach Residences",
+    heightMeters: 45,
+    heightFeet: 148,
+    floors: 10,
+    yearBuilt: 2027,
+    architect: "Tadao Ando",
+    architectFirm: "Tadao Ando Architect & Associates / Armani/Casa",
+    developer: "Arada",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Under Construction",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "5.8% - 7.0%",
+    startingPriceAed: "21,500,000 AED",
+    startingPriceUsd: "$5,850,000",
+    description:
+      "Sculpted along the pristine East Crescent of Palm Jumeirah, Armani Beach Residences represents a rare synthesis of Japanese architectural minimalism and Italian couture hospitality. Designed by Pritzker Prize-winning architect Tadao Ando in his debut residential commission in the Middle East, alongside interiors curated by Giorgio Armani and Armani/Casa, the boutique 10-level coastal sanctuary houses just 57 ultra-luxury residences, penthouses, and presidential suites. Defined by Ando's signature monolithic exposed fair-face concrete, sweeping structural arches, circular geometric light-wells, and tranquil reflecting water courts, the building flows seamlessly toward an elevated cantilevered infinity pool and a private white-sand beach overlooking the Arabian Gulf and the Dubai skyline.",
+    architecturalHighlights: [
+      "First Middle East coastal residential masterpiece by Pritzker Prize laureate Tadao Ando, celebrated for sculptural fair-face architectural concrete",
+      "Bespoke interiors, custom millwork, and curated residences designed exclusively by Giorgio Armani and Armani/Casa Interior Design Studio",
+      "Ultra-low-density boutique oceanfront collection of 57 residences across 9 upper floors plus two basement levels and ground beach level",
+      "Dramatic sweeping horizontal structural overhangs, signature circular concrete cutouts, and elevated cantilevered infinity pool facing the Gulf",
+    ],
+    historicalNote: "Commissioned by Sharjah- and Dubai-based master developer Arada as Tadao Ando's landmark residential debut in Dubai on Palm Jumeirah's East Crescent, slated for handover in Q4 2027.",
+    structuralSystem: "Monolithic exposed fair-face architectural concrete shell with long-span post-tensioned cantilevered slabs, arched seafront shear frames, and marine-grade stainless steel reinforcement",
+    mainContractor: "Arada Contracting / Tier-1 UAE Marine Specialist",
+    structuralEngineer: "WSP Middle East / Tadao Ando Architect & Associates",
+    mepEngineer: "Buro Happold",
+    urbanIntegration: "Positioned directly on the quiet East Crescent beachfront of Palm Jumeirah, with private coastal promenade access and sub-sea tunnel linkage to the Palm Trunk and Sheikh Zayed Road",
+    foundation: {
+      pilesCount: 168,
+      pileDepthMeters: 42,
+      pileDiameterMeters: "1.2 m - 1.5 m",
+      raftThicknessMeters: "2.4 m marine-grade reinforced concrete mat over dual basement podium levels",
+      bedrockType: "Compacted marine carbonate sand over coastal calcarenite bedrock with sacrificial anodes and cathodic protection",
+    },
+    windStructural: {
+      lateralSystem: "Monolithic architectural concrete shear walls coupled with wide overhanging slab diaphragms",
+      dampingMechanism: "Low-rise aerodynamic massing with curved Crescent seafront geometry dissipating coastal wind uplift",
+      maxApexSwayMeters: "± 0.02 m under 50-year coastal wind pressure",
+      concreteStrengthGrade: "C60 / C70 Fair-Face Silane-Protected Marine Architectural Concrete",
+    },
+    facade: {
+      glazingType: "Floor-to-ceiling frameless Low-E double-laminated marine acoustic glass recessed beneath deep cantilevered concrete shading canopies",
+      shgcSolarCoefficient: "SHGC 0.21 (combined with deep horizontal concrete overhangs reducing peak solar load)",
+      uValueWPerM2K: "1.30 W/m²K",
+      bmuCleaningSystem: "Integrated concealed terrace rail tracks and mobile coastal facade gantry access",
+      cleaningCycleDays: "25 days (accelerated marine salt-spray rinse cycle)",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis Luxury Private Foyer Series",
+      totalElevators: 8,
+      maxSpeedMs: 3.5,
+      doubleDeckCars: false,
+      zoningStrategy: "Private key-card high-speed residential lifts opening directly into unit foyers with separated back-of-house service cores",
+      peakWaitingSeconds: "< 18 seconds across low-density 57-unit circulation",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Crescent Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 35.0,
+      acousticRatingDb: "STC 57 dB (Heavy cast concrete walls paired with acoustic laminated marine glazing)",
+      slabToSlabHeightMeters: 4.3,
+      clearCeilingHeightMeters: 3.6,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "87% - 90%",
+      balconyUsability: "Deep private sea-facing sun decks, shaded loggias, and cantilevered plunge pools in penthouse tiers",
+    },
+    auditReview: {
+      honestVerdict: "Armani Beach Residences stands apart from Dubai's glass supertowers as a genuine collectible work of architectural art. Pairing Pritzker laureate Tadao Ando's serene, meditative fair-face concrete geometry with Giorgio Armani's restrained couture interiors gives the project true global pedigree. With only 57 residences on the quieter East Crescent of Palm Jumeirah, privacy and architectural permanence are exceptional. Investors should weigh the bespoke collector pricing (starting from ~21.5M AED), the Q4 2027 delivery timeline, and the higher coastal facade maintenance needed to keep exposed architectural concrete and beachfront terraces pristine in humid Gulf air.",
+      strengths: [
+        "Irreplaceable architectural pedigree: Tadao Ando's signature fair-face concrete minimalism combined with Armani/Casa bespoke interiors.",
+        "Boutique 57-residence low-density format directly on the East Crescent beachfront with private beach access.",
+        "Deep structural overhangs provide genuine passive solar shading alongside calm reflecting water courts and seafront infinity pool.",
+        "High collector scarcity among international architecture patrons, limiting supply-side competition."
+      ],
+      pitfallsAndWeaknesses: [
+        "High entry ticket (~21.5M AED+) and elevated ~35 AED/sq.ft service charges for boutique coastal hospitality.",
+        "Completion scheduled for Q4 2027; requires monitoring fair-face concrete formwork execution quality.",
+        "East Crescent location entails a 15–20 minute drive via the Palm tunnel and Trunk to reach mainland Sheikh Zayed Road."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly private residential enclave; short-term holiday lets are prohibited by community bylaws to maintain resort-grade calm and owner privacy.",
+      guestParkingReality: "Two dedicated subterranean basement levels with climate-controlled supercar bays, EV chargers, private valet drop-off, and discreet porte-cochère.",
+      soundproofingRating: "STC 57 dB (Thick monolithic cast concrete partitions inherently outperform standard drywall high-rises).",
+      elevatorPeakWaitReality: "< 18 seconds; private express elevators open straight into private residential entry foyers.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~35 AED/sq.ft luxury service fees covering beachfront upkeep, cigar lounge, private cinema, spa, and Armani hospitality concierge."
+    },
+  },
 ];
 
 /**

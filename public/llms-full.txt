@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (42 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (43 TOWERS)
 ================================================================================
 
 ---
@@ -689,6 +689,22 @@ Service Charge (Mollak): 32 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Soaring over 300 meters (71 storeys) above Palm Jumeirah, Como Residences is Nakheel's architectural tour de force, conceived by visionary architect Shaun Killa (Killa Design, author of the Museum of the Future). Inspired by the fluid motion of ocean waves and the organic geometry of a water droplet, this monumental supertall redefines ultra-luxury island living. The tower accommodates an exclusive collection of only 76 limited-edition residences—ranging from expansive 2-to-6-bedroom apartments and 7-bedroom duplexes to a crowning 5-bedroom duplex Sky Penthouse that achieved a historic sale of 500,000,000 AED ($136,000,000 USD), making it Dubai's most expensive penthouse transaction of all time. Every residence is an expansive single-tier or multi-tier sanctuary featuring private elevator access, wrap-around 180-to-360-degree panoramic sky terraces, and cantilevered private swimming pools. At Level 71, a 360-degree open-air observation deck and rooftop infinity pool offer peerless vistas spanning the entirety of Palm Jumeirah, Ain Dubai, Burj Al Arab, and the Dubai Marina skyline.
 
+---
+Tower: Armani Beach Residences
+Slug: armani-beach-residences
+URL: https://dubai-architecture.info/buildings/armani-beach-residences/
+Architectural Height: 45 m (148 ft)
+Floors: 10
+Completion Year: 2027
+District: Palm Jumeirah
+Architect: Tadao Ando
+Developer: Arada
+Structural System: Monolithic exposed fair-face architectural concrete shell with long-span post-tensioned cantilevered slabs, arched seafront shear frames, and marine-grade stainless steel reinforcement
+Estimated Gross Yield: 5.8% - 7.0%
+Service Charge (Mollak): 35 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Sculpted along the pristine East Crescent of Palm Jumeirah, Armani Beach Residences represents a rare synthesis of Japanese architectural minimalism and Italian couture hospitality. Designed by Pritzker Prize-winning architect Tadao Ando in his debut residential commission in the Middle East, alongside interiors curated by Giorgio Armani and Armani/Casa, the boutique 10-level coastal sanctuary houses just 57 ultra-luxury residences, penthouses, and presidential suites. Defined by Ando's signature monolithic exposed fair-face concrete, sweeping structural arches, circular geometric light-wells, and tranquil reflecting water courts, the building flows seamlessly toward an elevated cantilevered infinity pool and a private white-sand beach overlooking the Arabian Gulf and the Dubai skyline.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -726,7 +742,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---
