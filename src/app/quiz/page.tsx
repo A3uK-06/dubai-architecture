@@ -4,13 +4,13 @@ import PropertyQuizStandalone from "@/components/PropertyQuizStandalone";
 import { getSeoAlternates } from "@/lib/seoAlternates";
 
 export const metadata: Metadata = {
-  title: "Подбор недвижимости в Дубае | Инвестиции, ВНЖ, первичный и вторичный рынок",
+  title: "Dubai Real Estate Investment Quiz | Personalized Tower Matcher",
   description:
-    "Пройдите интерактивный квиз за 1 минуту: подберите небоскреб или резиденцию в Дубае по вашему бюджету, целям инвестиций и валюте. Официальные пулы застройщиков и RERA-брокеров.",
+    "Take a 1-minute interactive quiz to match Dubai skyscrapers and luxury residences to your investment budget, target rental yield, currency, and UAE Golden Visa goals.",
   alternates: getSeoAlternates("/quiz/"),
   openGraph: {
-    title: "Подбор недвижимости в Дубае | Квиз Dubai Architecture",
-    description: "Персональная спецификация объектов в Дубае по бюджету, валюте и целям инвестиций.",
+    title: "Dubai Real Estate Investment Quiz | Dubai Architecture",
+    description: "Personalized specification of Dubai towers and residential communities by budget, currency, and ROI targets.",
     url: "https://dubai-architecture.info/quiz/",
     siteName: "Dubai Architecture",
     type: "website",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         url: "https://dubai-architecture.info/images/hero-dubai-skyline.jpg",
         width: 1200,
         height: 630,
-        alt: "Dubai Property Quiz",
+        alt: "Dubai Property Investment Quiz",
       },
     ],
   },

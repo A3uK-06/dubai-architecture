@@ -6,6 +6,7 @@ import { useLang } from "@/context/LangContext";
 import { getAttributionData } from "@/lib/attribution";
 import { dispatchLead, LeadRoutingResult } from "@/lib/leadRouting";
 import { LEAD_MODAL_I18N } from "@/data/localizedLeadModal";
+import { trackEvent } from "@/lib/analytics";
 
 interface LeadModalProps {
   isOpen?: boolean;
@@ -76,6 +77,14 @@ export default function LeadModal({
     const result = await dispatchLead(leadPayload);
     setRoutingResult(result);
 
+    trackEvent("lead_modal_submit", {
+      tower: targetBuildingName,
+      budget,
+      language: lang,
+      agency: result.agency,
+      telegram_delivered: result.telegramDelivered,
+    });
+
     setIsSubmitting(false);
     setIsSuccess(true);
   };
@@ -139,6 +148,7 @@ export default function LeadModal({
                 <input
                   type="text"
                   required
+                  data-clarity-mask="true"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder={tLead.namePlaceholder}
@@ -153,6 +163,7 @@ export default function LeadModal({
                 <input
                   type="tel"
                   required
+                  data-clarity-mask="true"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder={tLead.phonePlaceholder}
@@ -166,6 +177,7 @@ export default function LeadModal({
                 </label>
                 <input
                   type="email"
+                  data-clarity-mask="true"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={tLead.emailPlaceholder}
@@ -241,6 +253,13 @@ export default function LeadModal({
                 href={`https://wa.me/971500000000?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent("lead_whatsapp_click", {
+                    tower: targetBuildingName,
+                    budget,
+                    language: lang,
+                  })
+                }
                 className="w-full py-3.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-sm shadow-sm transition-all flex items-center justify-center gap-2"
               >
                 <span>💬</span>

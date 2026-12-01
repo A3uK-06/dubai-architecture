@@ -35,9 +35,9 @@ if (fs.existsSync(outDir)) {
     console.error("Warning: Failed to generate sitemaps:", err.message);
   }
 
-  // Ensure official Google tag is placed immediately after <head> across all HTML pages
+  // Ensure official Google tag (Ghost-mode guarded) is placed immediately after <head> across all HTML pages
   try {
-    const googleTag = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P5QVMKMB"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>`;
+    const googleTag = `<script>(function(){try{var q=window.location.search||'';var f=/[?&](ignore_me|admin|ghost|ignore_stats)=true/i.test(q);var u=/[?&](ignore_me=false|track_me=true)/i.test(q);var l=!u&&(localStorage.getItem('da_ignore_analytics')==='true'||localStorage.getItem('ignore_analytics')==='true'||localStorage.getItem('twin_ignore_analytics')==='true');var c=!u&&/(?:^|;\\s*)(da_ignore_analytics|ignore_analytics)=true/i.test(document.cookie||'');if(f||l||c){window['ga-disable-G-S9Q49RFJE1']=true;window['ga-disable-GTM-P5QVMKMB']=true;return;}}catch(e){}window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments);};window.gtag('js',new Date());var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-P5QVMKMB';document.head.appendChild(s);})();</script>`;
     function injectTagInDir(dir) {
       const files = fs.readdirSync(dir, { withFileTypes: true });
       for (const f of files) {

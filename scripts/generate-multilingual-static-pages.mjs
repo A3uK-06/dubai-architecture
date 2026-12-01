@@ -286,6 +286,78 @@ const STATIC_ROUTE_SEO = {
   },
 };
 
+const OG_LOCALE_MAP = {
+  ru: "ru_RU",
+  ar: "ar_AE",
+  hi: "hi_IN",
+  zh: "zh_CN",
+  de: "de_DE",
+  fr: "fr_FR",
+  ur: "ur_PK",
+  it: "it_IT",
+  tr: "tr_TR",
+};
+
+function escapeAttr(str) {
+  return str.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+}
+
+function applyLocalizedSeo(html, { lang, routePath, localizedTitle, localizedDescription }) {
+  const langCode = lang.code;
+  const targetCanonical = `https://dubai-architecture.info/${langCode}${routePath}`;
+  const defaultCanonical = `https://dubai-architecture.info${routePath}`;
+  const ogLocale = OG_LOCALE_MAP[langCode] || langCode;
+
+  html = html.replace(/<html[^>]*>/, `<html lang="${langCode}" dir="${lang.dir}">`);
+
+  // Pre-inject localStorage so React hydrates instantly in this language
+  const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
+  html = html.replace("<head>", `<head>${langScript}`);
+
+  // Update canonical & OpenGraph URL/locale in head and RSC payload
+  html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
+  html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
+  html = html.replace(
+    /<meta property="og:url" content="[^"]*"\s*\/?>/g,
+    `<meta property="og:url" content="${targetCanonical}" />`
+  );
+  html = html.replace(
+    /<meta property="og:locale" content="[^"]*"\s*\/?>/g,
+    `<meta property="og:locale" content="${ogLocale}" />`
+  );
+
+  if (localizedTitle) {
+    const safeTitle = escapeAttr(localizedTitle);
+    html = html.replace(/<title>.*?<\/title>/, `<title>${localizedTitle}</title>`);
+    html = html.replace(
+      /<meta property="og:title" content="[^"]*"\s*\/?>/g,
+      `<meta property="og:title" content="${safeTitle}" />`
+    );
+    html = html.replace(
+      /<meta name="twitter:title" content="[^"]*"\s*\/?>/g,
+      `<meta name="twitter:title" content="${safeTitle}" />`
+    );
+  }
+
+  if (localizedDescription) {
+    const safeDesc = escapeAttr(localizedDescription);
+    html = html.replace(
+      /<meta name="description" content=".*?"\s*\/?>/,
+      `<meta name="description" content="${safeDesc}" />`
+    );
+    html = html.replace(
+      /<meta property="og:description" content="[^"]*"\s*\/?>/g,
+      `<meta property="og:description" content="${safeDesc}" />`
+    );
+    html = html.replace(
+      /<meta name="twitter:description" content="[^"]*"\s*\/?>/g,
+      `<meta name="twitter:description" content="${safeDesc}" />`
+    );
+  }
+
+  return html;
+}
+
 async function main() {
   if (!fs.existsSync(outDir)) {
     console.error("❌ 'out' directory not found. Please run 'next build' first.");
@@ -328,31 +400,14 @@ async function main() {
 
       if (!fs.existsSync(srcHtmlPath)) continue;
 
-      let html = fs.readFileSync(srcHtmlPath, "utf-8");
-
-      // Replace html lang & dir
-      html = html.replace(/<html[^>]*>/, `<html lang="${langCode}" dir="${lang.dir}">`);
-
-      // Pre-inject localStorage so React hydrates instantly in this language
-      const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
-      html = html.replace("<head>", `<head>${langScript}`);
-
-      // Update canonical in head & RSC payload
-      const targetCanonical = `https://dubai-architecture.info/${langCode}/${route ? route + "/" : ""}`;
-      const defaultCanonical = `https://dubai-architecture.info/${route ? route + "/" : ""}`;
-      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
-      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
-
-      // Localized title & description if available
       const staticSeo = STATIC_ROUTE_SEO[langCode]?.[route];
-      if (staticSeo?.title) {
-        html = html.replace(/<title>.*?<\/title>/, `<title>${staticSeo.title}</title>`);
-      }
-      if (staticSeo?.description) {
-        html = html.replace(/<meta name="description" content=".*?"\/>/, `<meta name="description" content="${staticSeo.description.replace(/"/g, '&quot;')}" />`);
-      }
+      const html = applyLocalizedSeo(fs.readFileSync(srcHtmlPath, "utf-8"), {
+        lang,
+        routePath: `/${route ? route + "/" : ""}`,
+        localizedTitle: staticSeo?.title,
+        localizedDescription: staticSeo?.description,
+      });
 
-      // Write destination
       const destDir = route === "" 
         ? path.join(outDir, langCode) 
         : path.join(outDir, langCode, route);
@@ -370,27 +425,15 @@ async function main() {
       const srcHtmlPath = path.join(outDir, "buildings", b.slug, "index.html");
       if (!fs.existsSync(srcHtmlPath)) continue;
 
-      let html = fs.readFileSync(srcHtmlPath, "utf-8");
       const loc = locBuildings[b.slug] || {};
-
-      html = html.replace(/<html[^>]*>/, `<html lang="${langCode}" dir="${lang.dir}">`);
-      const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
-      html = html.replace("<head>", `<head>${langScript}`);
-
-      // Canonical
-      const targetCanonical = `https://dubai-architecture.info/${langCode}/buildings/${b.slug}/`;
-      const defaultCanonical = `https://dubai-architecture.info/buildings/${b.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
-      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
-
-      // Localized title & description if available
-      if (loc.name) {
-        const localizedTitle = `${loc.name} (${b.heightMeters}m) — Dubai Architecture & Investment`;
-        html = html.replace(/<title>.*?<\/title>/, `<title>${localizedTitle}</title>`);
-      }
-      if (loc.description) {
-        html = html.replace(/<meta name="description" content=".*?"\/>/, `<meta name="description" content="${loc.description.replace(/"/g, '&quot;')}" />`);
-      }
+      const html = applyLocalizedSeo(fs.readFileSync(srcHtmlPath, "utf-8"), {
+        lang,
+        routePath: `/buildings/${b.slug}/`,
+        localizedTitle: loc.name
+          ? `${loc.name} (${b.heightMeters}m) — Dubai Architecture & Investment`
+          : undefined,
+        localizedDescription: loc.description,
+      });
 
       const destDir = path.join(outDir, langCode, "buildings", b.slug);
       fs.mkdirSync(destDir, { recursive: true });
@@ -406,22 +449,15 @@ async function main() {
       const srcHtmlPath = path.join(outDir, "districts", d.slug, "index.html");
       if (!fs.existsSync(srcHtmlPath)) continue;
 
-      let html = fs.readFileSync(srcHtmlPath, "utf-8");
       const loc = locDistricts[d.slug] || {};
-
-      html = html.replace(/<html[^>]*>/, `<html lang="${langCode}" dir="${lang.dir}">`);
-      const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
-      html = html.replace("<head>", `<head>${langScript}`);
-
-      const targetCanonical = `https://dubai-architecture.info/${langCode}/districts/${d.slug}/`;
-      const defaultCanonical = `https://dubai-architecture.info/districts/${d.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
-      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
-
-      if (loc.name) {
-        const localizedTitle = `${loc.name} — Dubai Districts Architecture & Yields`;
-        html = html.replace(/<title>.*?<\/title>/, `<title>${localizedTitle}</title>`);
-      }
+      const html = applyLocalizedSeo(fs.readFileSync(srcHtmlPath, "utf-8"), {
+        lang,
+        routePath: `/districts/${d.slug}/`,
+        localizedTitle: loc.name
+          ? `${loc.name} — Dubai Districts Architecture & Yields`
+          : undefined,
+        localizedDescription: loc.description,
+      });
 
       const destDir = path.join(outDir, langCode, "districts", d.slug);
       fs.mkdirSync(destDir, { recursive: true });
@@ -434,16 +470,10 @@ async function main() {
       const srcHtmlPath = path.join(outDir, "developers", dev.slug, "index.html");
       if (!fs.existsSync(srcHtmlPath)) continue;
 
-      let html = fs.readFileSync(srcHtmlPath, "utf-8");
-
-      html = html.replace(/<html[^>]*>/, `<html lang="${langCode}" dir="${lang.dir}">`);
-      const langScript = `<script>try{localStorage.setItem('dubai_arch_lang','${langCode}');document.documentElement.lang='${langCode}';document.documentElement.dir='${lang.dir}';}catch(e){}</script>`;
-      html = html.replace("<head>", `<head>${langScript}`);
-
-      const targetCanonical = `https://dubai-architecture.info/${langCode}/developers/${dev.slug}/`;
-      const defaultCanonical = `https://dubai-architecture.info/developers/${dev.slug}/`;
-      html = html.replace(/<link rel="canonical"[^>]*>/g, `<link rel="canonical" href="${targetCanonical}">`);
-      html = html.replaceAll(`"rel":"canonical","href":"${defaultCanonical}"`, `"rel":"canonical","href":"${targetCanonical}"`);
+      const html = applyLocalizedSeo(fs.readFileSync(srcHtmlPath, "utf-8"), {
+        lang,
+        routePath: `/developers/${dev.slug}/`,
+      });
 
       const destDir = path.join(outDir, langCode, "developers", dev.slug);
       fs.mkdirSync(destDir, { recursive: true });

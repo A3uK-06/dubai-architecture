@@ -4,6 +4,7 @@ import React, { useState, useMemo } from "react";
 import { useLang } from "@/context/LangContext";
 import MethodologyModal from "@/components/MethodologyModal";
 import { useCurrency, CURRENCIES, CurrencyCode, CurrencyInfo } from "@/context/CurrencyContext";
+import { trackEvent } from "@/lib/analytics";
 
 interface RoiCalculatorProps {
   initialPriceAed?: number;
@@ -522,6 +523,13 @@ export default function RoiCalculator({
               href={`https://wa.me/971500000000?text=${whatsappMessage}`}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent("calculator_whatsapp_click", {
+                  building: buildingName || "general",
+                  currency: selectedCurrency,
+                  net_roi: calculations.netRoiFormatted,
+                })
+              }
               className="w-full flex items-center justify-center gap-2 px-5 py-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-sm sm:text-base uppercase tracking-wider shadow-sm transition-all"
             >
               <span>💬</span>
@@ -531,11 +539,16 @@ export default function RoiCalculator({
             {onOpenInquire && (
               <button
                 type="button"
-                onClick={() =>
+                onClick={() => {
+                  trackEvent("calculator_inquire_click", {
+                    building: buildingName || "general",
+                    currency: selectedCurrency,
+                    net_roi: calculations.netRoiFormatted,
+                  });
                   onOpenInquire(
                     buildingName || `${t.goldenVisaWidget.step1}: ${calculations.priceConverted} ${curr.symbol}`
-                  )
-                }
+                  );
+                }}
                 className="w-full py-3 rounded-xl border border-[#E2E8F0] hover:bg-[#F8F9FA] text-xs sm:text-sm font-semibold text-[#475569] hover:text-[#0F172A] transition-colors"
               >
                 {t.calculator.inquireCalculationCta}

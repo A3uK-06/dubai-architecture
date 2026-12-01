@@ -246,8 +246,32 @@ async function main() {
     return;
   }
 
-  // Cap at DAILY_QUOTA_LIMIT
-  const urlsToPush = allUrls.slice(0, DAILY_QUOTA_LIMIT);
+  // Rotate daily through all URL batches so every URL in the sitemap gets indexed
+  // instead of re-submitting only the first 195 URLs every day.
+  const totalBatches = Math.max(1, Math.ceil(allUrls.length / DAILY_QUOTA_LIMIT));
+  const batchArgIdx = process.argv.indexOf("--batch");
+  const requestedBatch =
+    batchArgIdx !== -1 && process.argv[batchArgIdx + 1] !== undefined
+      ? Number(process.argv[batchArgIdx + 1])
+      : null;
+
+  const dayNumber = Math.floor(Date.now() / 86400000);
+  const batchIndex =
+    requestedBatch !== null && Number.isFinite(requestedBatch) && requestedBatch >= 0
+      ? requestedBatch % totalBatches
+      : dayNumber % totalBatches;
+
+  const startIdx = batchIndex * DAILY_QUOTA_LIMIT;
+  const endIdx = Math.min(allUrls.length, startIdx + DAILY_QUOTA_LIMIT);
+  const urlsToPush = allUrls.slice(startIdx, endIdx);
+
+  if (process.argv.includes("--dry-run")) {
+    console.log(
+      `🧪 Dry run: Batch ${batchIndex + 1}/${totalBatches} (URLs ${startIdx + 1}-${endIdx} of ${allUrls.length}).`
+    );
+    console.log("First 5 URLs in this batch:", urlsToPush.slice(0, 5));
+    return;
+  }
 
   console.log(`🔑 Authenticating as: ${credentials.client_email}...`);
   let accessToken;
@@ -259,7 +283,9 @@ async function main() {
     return;
   }
 
-  console.log(`🚀 Total sitemap URLs: ${allUrls.length}. Dispatching highest-priority ${urlsToPush.length} URLs (daily safe quota: ${DAILY_QUOTA_LIMIT})...`);
+  console.log(
+    `🚀 Total sitemap URLs: ${allUrls.length}. Dispatching Batch ${batchIndex + 1}/${totalBatches} (URLs ${startIdx + 1}-${endIdx}, count: ${urlsToPush.length})...`
+  );
   let successCount = 0;
   let failCount = 0;
 

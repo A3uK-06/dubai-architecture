@@ -77,6 +77,7 @@ export async function runGa4Report({
       metrics,
       limit,
       orderBys: safeOrderBys,
+      metricAggregations: ["TOTAL"],
     }),
   });
 

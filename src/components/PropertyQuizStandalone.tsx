@@ -608,6 +608,7 @@ export default function PropertyQuizStandalone() {
                 <input
                   type="text"
                   required
+                  data-clarity-mask="true"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder={tq.namePlaceholder}
@@ -620,6 +621,7 @@ export default function PropertyQuizStandalone() {
                 </label>
                 <input
                   type="text"
+                  data-clarity-mask="true"
                   value={lastName}
                   onChange={(e) => setLastName(e.target.value)}
                   placeholder={tq.lastNamePlaceholder}
@@ -637,6 +639,7 @@ export default function PropertyQuizStandalone() {
                 <input
                   type="tel"
                   required
+                  data-clarity-mask="true"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder={tq.phonePlaceholder}
@@ -649,6 +652,7 @@ export default function PropertyQuizStandalone() {
                 </label>
                 <input
                   type="email"
+                  data-clarity-mask="true"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="investor@example.com"

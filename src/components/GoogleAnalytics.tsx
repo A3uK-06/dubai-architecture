@@ -3,6 +3,8 @@
 import React, { useEffect, useState, useSyncExternalStore } from "react";
 import Script from "next/script";
 import { isOwnerExcluded, setOwnerExclusion } from "@/lib/ownerExclusion";
+import { useLang } from "@/context/LangContext";
+import { setClarityTag } from "@/lib/analytics";
 
 const RAW_GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
 const RAW_GTM_ID = process.env.NEXT_PUBLIC_GTM_ID?.trim();
@@ -24,6 +26,7 @@ function subscribeAnalytics(callback: () => void) {
 }
 
 export default function GoogleAnalytics() {
+  const { lang } = useLang();
   const excluded = useSyncExternalStore(
     subscribeAnalytics,
     () => isOwnerExcluded(),
@@ -59,7 +62,7 @@ export default function GoogleAnalytics() {
     }
   }, []);
 
-  // When owner is excluded, apply Google's official engine-level killswitch
+  // When owner is excluded, apply Google & Clarity killswitches
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (excluded) {
@@ -69,9 +72,15 @@ export default function GoogleAnalytics() {
       if (GTM_ID) {
         (window as unknown as Record<string, boolean>)[`ga-disable-${GTM_ID}`] = true;
       }
+      const win = window as unknown as { clarity?: (...args: unknown[]) => void };
+      if (typeof win.clarity === "function") {
+        win.clarity("consent", false);
+      }
       console.info("🛡️ [Dubai Architecture] Ghost mode active: Analytics disabled.");
+    } else {
+      setClarityTag("lang", lang);
     }
-  }, [excluded]);
+  }, [excluded, lang]);
 
   // If excluded, render nothing — complete blackout
   if (excluded) {
@@ -104,6 +113,7 @@ export default function GoogleAnalytics() {
               c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
               t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
               y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+              c[a]("set", "lang", document.documentElement.lang || "${lang}");
             })(window, document, "clarity", "script", "${CLARITY_ID}");`,
           }}
         />

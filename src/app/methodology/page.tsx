@@ -2,14 +2,13 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SchemaOrg from "@/components/SchemaOrg";
+import { getSeoAlternates } from "@/lib/seoAlternates";
 
 export const metadata: Metadata = {
   title: "Investment & Engineering Methodology | Dubai Architecture Index",
   description:
     "Official calculation methodology, Dubai Land Department (DLD) open data validation, HOA service charge auditing, and RERA licensed brokerage partnership compliance.",
-  alternates: {
-    canonical: "https://dubai-architecture.info/methodology/",
-  },
+  alternates: getSeoAlternates("/methodology/"),
 };
 
 export const dynamic = "force-static";
