@@ -289,27 +289,45 @@ async function main() {
   );
   let successCount = 0;
   let failCount = 0;
+  let consecutiveRateLimits = 0;
+  let quotaExhausted = false;
 
-  for (let i = 0; i < urlsToPush.length; i++) {
+  for (let i = 0; i < urlsToPush.length && !quotaExhausted; i++) {
     const url = urlsToPush[i];
     let retries = 0;
     let published = false;
 
-    while (!published && retries < 3) {
+    while (!published && retries < 2) {
       try {
         const result = await publishUrl(url, accessToken);
         if (result.ok) {
           successCount++;
+          consecutiveRateLimits = 0;
           published = true;
           console.log(`   [${i + 1}/${urlsToPush.length}] ✅ 200 OK: ${url}`);
         } else if (result.status === 429) {
-          console.warn(`   ⏳ Rate limit 429 hit on ${url}. Waiting 60s for quota reset...`);
-          await new Promise((r) => setTimeout(r, 60000));
+          const isDailyQuota = /per day|daily|day/i.test(result.text || "");
+          if (isDailyQuota || consecutiveRateLimits >= 1) {
+            console.warn(
+              `   🛑 Daily Google Indexing API quota exhausted on ${url}. Stopping gracefully (${successCount} published this run).`
+            );
+            quotaExhausted = true;
+            failCount++;
+            break;
+          }
+
+          consecutiveRateLimits++;
           retries++;
+          console.warn(
+            `   ⏳ Rate limit 429 hit on ${url}. Waiting 65s once to verify per-minute vs daily quota...`
+          );
+          await new Promise((r) => setTimeout(r, 65000));
         } else {
           failCount++;
           published = true;
-          console.warn(`   [${i + 1}/${urlsToPush.length}] ⚠️ Status ${result.status}: ${url}`);
+          console.warn(
+            `   [${i + 1}/${urlsToPush.length}] ⚠️ Status ${result.status}: ${url} (${result.text.slice(0, 160)})`
+          );
         }
       } catch (err) {
         failCount++;
@@ -318,8 +336,14 @@ async function main() {
       }
     }
 
+    if (!published && !quotaExhausted) {
+      failCount++;
+    }
+
     // Safe throttle 1200ms between requests (stays under Google 60 req/min limit)
-    await new Promise((r) => setTimeout(r, 1200));
+    if (!quotaExhausted) {
+      await new Promise((r) => setTimeout(r, 1200));
+    }
   }
 
   console.log(`\n🎉 Google Indexing API run completed: ${successCount} published, ${failCount} failed.`);

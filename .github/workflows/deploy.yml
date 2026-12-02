@@ -48,14 +48,6 @@ jobs:
           npm run build
           touch ./out/.nojekyll
 
-      - name: Notify Google Indexing API
-        env:
-          GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
-        run: npm run index:google
-
-      - name: Notify Microsoft Bing & Copilot (IndexNow)
-        run: npm run index:bing
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -71,3 +63,23 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  index:
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Notify Google Indexing API
+        env:
+          GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
+        run: npm run index:google
+
+      - name: Notify Microsoft Bing & Copilot (IndexNow)
+        run: npm run index:bing
