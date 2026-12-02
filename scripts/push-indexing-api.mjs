@@ -247,8 +247,8 @@ async function main() {
     return;
   }
 
-  // Rotate daily through all URL batches so every URL in the sitemap gets indexed
-  // instead of re-submitting only the first 195 URLs every day.
+  // Continuous daily ring-buffer rotation so every day dispatches a full 195 URLs
+  // without wasting quota on a short tail batch, cycling through 100% of all URLs every ~4.3 days.
   const totalBatches = Math.max(1, Math.ceil(allUrls.length / DAILY_QUOTA_LIMIT));
   const batchArgIdx = process.argv.indexOf("--batch");
   const requestedBatch =
@@ -257,19 +257,28 @@ async function main() {
       : null;
 
   const dayNumber = Math.floor(Date.now() / 86400000);
-  const batchIndex =
-    requestedBatch !== null && Number.isFinite(requestedBatch) && requestedBatch >= 0
-      ? requestedBatch % totalBatches
-      : dayNumber % totalBatches;
+  const count = Math.min(DAILY_QUOTA_LIMIT, allUrls.length);
+  let startIdx;
+  let urlsToPush;
+  let batchLabel;
 
-  const startIdx = batchIndex * DAILY_QUOTA_LIMIT;
-  const endIdx = Math.min(allUrls.length, startIdx + DAILY_QUOTA_LIMIT);
-  const urlsToPush = allUrls.slice(startIdx, endIdx);
+  if (requestedBatch !== null && Number.isFinite(requestedBatch) && requestedBatch >= 0) {
+    const batchIndex = requestedBatch % totalBatches;
+    startIdx = batchIndex * DAILY_QUOTA_LIMIT;
+    urlsToPush = allUrls.slice(startIdx, startIdx + count);
+    batchLabel = `Batch ${batchIndex + 1}/${totalBatches} (URLs ${startIdx + 1}-${startIdx + urlsToPush.length} of ${allUrls.length})`;
+  } else {
+    startIdx = (dayNumber * DAILY_QUOTA_LIMIT) % allUrls.length;
+    urlsToPush = [];
+    for (let i = 0; i < count; i++) {
+      urlsToPush.push(allUrls[(startIdx + i) % allUrls.length]);
+    }
+    const endPos = ((startIdx + count - 1) % allUrls.length) + 1;
+    batchLabel = `Daily Ring Window (URLs ${startIdx + 1}→${endPos} of ${allUrls.length}, count: ${urlsToPush.length})`;
+  }
 
   if (process.argv.includes("--dry-run")) {
-    console.log(
-      `🧪 Dry run: Batch ${batchIndex + 1}/${totalBatches} (URLs ${startIdx + 1}-${endIdx} of ${allUrls.length}).`
-    );
+    console.log(`🧪 Dry run: ${batchLabel}.`);
     console.log("First 5 URLs in this batch:", urlsToPush.slice(0, 5));
     return;
   }
@@ -284,9 +293,7 @@ async function main() {
     return;
   }
 
-  console.log(
-    `🚀 Total sitemap URLs: ${allUrls.length}. Dispatching Batch ${batchIndex + 1}/${totalBatches} (URLs ${startIdx + 1}-${endIdx}, count: ${urlsToPush.length})...`
-  );
+  console.log(`🚀 Total sitemap URLs: ${allUrls.length}. Dispatching ${batchLabel}...`);
   let successCount = 0;
   let failCount = 0;
   let consecutiveRateLimits = 0;
