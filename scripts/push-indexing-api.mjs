@@ -126,6 +126,7 @@ function computeUrlPriorityScore(url) {
     "bulgari-lighthouse",
     "como-residences",
     "armani-beach-residences",
+    "the-alba-by-omniyat",
     "baccarat-residences",
     "emirates-towers",
     "burj-al-arab",

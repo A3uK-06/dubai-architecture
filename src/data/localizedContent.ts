@@ -644,6 +644,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Создан девелопером Arada в партнерстве с Armani Group как дебютный шедевр Тадао Андо в жилой архитектуре Дубая (сдача — 4 квартал 2027 года).",
     "structuralSystem": "Монолитная оболочка из чистового архитектурного бетона (fair-face concrete) с преднапряжёнными консольными плитами перекрытий и антикоррозийным армированием морского класса"
+  },
+  "the-alba-by-omniyat": {
+    "name": "Альба Омниьят (The Alba by Omniyat)",
+    "architect": "Zaha Hadid Architects",
+    "developer": "Omniyat",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Многофункциональный (Отельный комплекс и резиденции)",
+    "description": "Скульптурный 12-уровневый отельно-жилой комплекс ультра-люкс класса от Omniyat и легендарного бюро Zaha Hadid Architects на Восточном полумесяце Пальмы Джумейра под управлением Dorchester Collection. Проект объединяет пятизвездочный бутик-отель и коллекцию из около 137 приватных и меблированных курортных резиденций — от просторных 2–4-спальных симплексов и дуплексов до суперпентхаусов. Органические текучие формы фасада, вдохновленные морской раковиной и рассветом над заливом, сочетаются с каскадными садами Владимира Джуровича, личными бассейнами на террасах и парижскими интерьерами Gilles & Boissier.",
+    "architecturalHighlights": [
+      "Знаковая параметрическая «текучая» архитектура бюро Zaha Hadid Architects (ZHA)",
+      "Курортный отель и брендированные резиденции под управлением сети Dorchester Collection",
+      "Каскадные биофильные террасы с приватными мини-бассейнами и ландшафтным дизайном Владимира Джуровича",
+      "Утонченные интерьеры от парижской студии Gilles & Boissier и собственный белый пляж на Восточном полумесяце"
+    ],
+    "historicalNote": "Впервые представленный под рабочим названием Ela Residences и официально презентованный Omniyat в Музее Будущего в конце 2024 года, проект стал флагманским прибрежным курортом Dorchester Collection на Пальме (сдача — конец 2028 года).",
+    "structuralSystem": "Криволинейный монолитный железобетонный каркас свободной формы с преднапряжёнными консольными плитами террас и оболочками из архитектурного стеклофибробетона (GFRC)"
   }
 };
 
@@ -1070,6 +1086,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "تم تطويره بواسطة أرادَ (Arada) بالشراكة مع مجموعة أرماني ليكون البصمة المعمارية السكنية الأولى لتاداو أندو في دبي (التسليم المتوقع الربع الرابع 2027).",
     "structuralSystem": "هيكل خرساني معماري مكشوف متجانس مع بلاطات كابولية سابقة الإجهاد وتسليح مقاوم للملوحة البحرية"
+  },
+  "the-alba-by-omniyat": {
+    "name": "ذا ألبا من أمنيات (The Alba by Omniyat)",
+    "architect": "زها حديد للهندسة المعمارية (Zaha Hadid Architects)",
+    "developer": "أمنيات (Omniyat)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "متعدد الاستخدامات (فندق ومساكن فاخرة)",
+    "description": "منتجع ومساكن فائقة الفخامة بتصميم مكتب زها حديد للهندسة المعمارية وتطوير أمنيات على الهلال الشرقي لنخلة جميرا، وبإدارة دورتشستر كوليكشن. يدمج المشروع فندقاً فاخراً ومجموعة منتقاة من نحو 137 مسكناً خاصاً ومنتجعياً مفروشاً، مستوحى من الأصداف البحرية وإشراقة الفجر فوق الخليج، مع تراسات خضراء ومسابح خاصة وتصاميم داخلية من جيل وبواسييه وحدائق فلاديمير دجوروفيتش.",
+    "architecturalHighlights": [
+      "عمارة عضوية انسيابية بتوقيع زها حديد للهندسة المعمارية (ZHA)",
+      "إدارة فندقية وسكنية متكاملة من مجموعة دورتشستر كوليكشن العالمية",
+      "تراسات خضراء متدرجة مع مسابح خاصة وحدائق استوائية من تصميم فلاديمير دجوروفيتش",
+      "تصاميم داخلية فرنسية راقية من استوديو جيل وبواسييه على شاطئ خاص بالهلال الشرقي"
+    ],
+    "historicalNote": "أُطلق في البداية تحت اسم Ela Residences قبل أن تكشف عنه أمنيات رسمياً في متحف المستقبل أواخر 2024 كأبرز منتجع ساحلي لدورتشستر كوليكشن (التسليم أواخر 2028).",
+    "structuralSystem": "هيكل خرساني متجانس مزدوج الانحناء مع بلاطات كابولية سابقة الإجهاد وألواح خرسانية مقواة بالألياف الزجاجية (GFRC)"
   }
 };
 
@@ -1580,6 +1612,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "由开发商 Arada 携手阿玛尼集团联合呈献，作为安藤忠雄在迪拜的首个住宅地标，计划于2027年第四季度竣工交付。",
     "structuralSystem": "现浇清水建筑混凝土整体结构体系配后张预应力大悬挑楼板及海洋级耐腐蚀配筋"
+  },
+  "the-alba-by-omniyat": {
+    "name": "奥尔巴公馆与度假酒店 (The Alba by Omniyat)",
+    "architect": "扎哈·哈迪德建筑事务所 (Zaha Hadid Architects)",
+    "developer": "Omniyat",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "综合体（酒店及奢华海滨住宅）",
+    "description": "由 Omniyat 开发、扎哈·哈迪德建筑事务所 (ZHA) 设计并由多切斯特精选酒店 (Dorchester Collection) 托管运营的超奢华滨海度假综合体，雄踞朱美拉棕榈岛东新月一线海滩。项目汇集奢华精品酒店及约137套私属住宅与全装度假套房，建筑灵感源于海贝轮廓与海湾日出，配以 Vladimir Djurovic 瀑布园林、私家露台泳池及 Gilles & Boissier 巴黎风格内饰。",
+    "architecturalHighlights": [
+      "扎哈·哈迪德建筑事务所 (ZHA) 标志性流体参数化海贝造型立面",
+      "多切斯特精选酒店 (Dorchester Collection) 全方位五星级度假托管与服务",
+      "Vladimir Djurovic 打造的阶梯式空中绿洲花园与悬挑私属戏水池",
+      "巴黎设计大师 Gilles & Boissier 高定内饰，私享东新月洁白沙滩"
+    ],
+    "historicalNote": "项目最初以 Ela Residences 为代号，由 Omniyat 于2024年末在迪拜未来博物馆隆重发布，预计2028年末竣工交付。",
+    "structuralSystem": "现浇双曲面自由形态钢筋混凝土框架配后张预应力大悬挑露台板及玻璃纤维增强混凝土 (GFRC) 雕塑外立面"
   }
 };
 
@@ -2090,6 +2138,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Beauftragt von Arada in Kooperation mit der Armani Group als Tadao Andos architektonisches Wohndebüt in Dubai (Fertigstellung Q4 2027).",
     "structuralSystem": "Monolithische Sichtbetonschale mit weit auskragenden Spannbetondecken und maritim geschützter Bewehrung"
+  },
+  "the-alba-by-omniyat": {
+    "name": "The Alba by Omniyat",
+    "architect": "Zaha Hadid Architects",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Mischnutzung (Luxushotel & Residenzen)",
+    "description": "Skulpturales Luxusresort- und Wohnprojekt von Omniyat und Zaha Hadid Architects am Ost-Halbmond von Palm Jumeirah, geführt von der Dorchester Collection. Die rund 137 kuratierten privaten Residenzen und Resort-Suiten verbinden fließende, von Muscheln inspirierte Architektur mit privaten Terrassenpools, üppigen Gärten von Vladimir Djurovic und Pariser Interieurs von Gilles & Boissier.",
+    "architecturalHighlights": [
+      "Ikonische parametrische Architektur von Zaha Hadid Architects (ZHA)",
+      "Hotel- und Residenzbetrieb unter Leitung der Dorchester Collection",
+      "Begrünte Terrassen mit privaten Tauchbecken und Landschaftsgestaltung von Vladimir Djurovic",
+      "Exklusive Innenausstattung von Gilles & Boissier direkt am Privatstrand"
+    ],
+    "historicalNote": "Zunächst als Ela Residences entwickelt und Ende 2024 von Omniyat offiziell im Museum of the Future vorgestellt (Übergabe Ende 2028).",
+    "structuralSystem": "Frei geformtes Ortbeton-Tragwerk mit vorgespannten Kragdecken und organischen GFRC-Fassadenelementen"
   }
 };
 
@@ -2600,6 +2664,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Développé par Arada en partenariat avec le groupe Armani comme première œuvre résidentielle de Tadao Ando à Dubaï (livraison prévue T4 2027).",
     "structuralSystem": "Voile monolithique en béton architectural apparent avec dalles précontraintes en porte-à-faux et armatures de classe marine"
+  },
+  "the-alba-by-omniyat": {
+    "name": "The Alba by Omniyat",
+    "architect": "Zaha Hadid Architects",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Usage Mixte (Complexe Hôtelier & Résidences)",
+    "description": "Sanctuaire hôtelier et résidentiel sculptural conçu par Zaha Hadid Architects pour Omniyat sur le croissant Est de Palm Jumeirah, sous la gestion prestigieuse de Dorchester Collection. Réunissant près de 137 résidences privées et suites hôtelières aménagées, le projet associe courbes organiques inspirées des coquillages, jardins suspendus de Vladimir Djurovic, piscines privées sur terrasses et intérieurs parisiens signés Gilles & Boissier.",
+    "architecturalHighlights": [
+      "Architecture fluide et paramétrique emblématique signée Zaha Hadid Architects (ZHA)",
+      "Exploitation hôtelière et services résidentiels par Dorchester Collection",
+      "Terrasses végétalisées avec bassins privatifs et paysagisme signé Vladimir Djurovic",
+      "Intérieurs raffinés du studio parisien Gilles & Boissier face à une plage privée"
+    ],
+    "historicalNote": "Initialement dévoilé sous le nom d'Ela Residences puis officiellement lancé par Omniyat au Musée du Futur fin 2024 (livraison prévue fin 2028).",
+    "structuralSystem": "Structure monolithique en béton à double courbure avec dalles précontraintes en porte-à-faux et coques sculpturales en BFUP/GFRC"
   }
 };
 
@@ -3110,6 +3190,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Commissionato da Arada in collaborazione con il Gruppo Armani come debutto residenziale di Tadao Ando a Dubai (consegna prevista Q4 2027).",
     "structuralSystem": "Guscio monolitico in cemento architettonico a vista con solette post-tese a sbalzo e acciaio inossidabile marino"
+  },
+  "the-alba-by-omniyat": {
+    "name": "The Alba by Omniyat",
+    "architect": "Zaha Hadid Architects",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Uso Misto (Resort & Residenze di Lusso)",
+    "description": "Complesso alberghiero e residenziale ultra-lusso progettato da Zaha Hadid Architects per Omniyat sull'East Crescent di Palm Jumeirah, gestito da Dorchester Collection. Circa 137 residenze esclusive e suite resort uniscono geometrie fluide ispirate alle conchiglie marine, terrazze verdi con piscine private progettate da Vladimir Djurovic e raffinati interni firmati Gilles & Boissier.",
+    "architecturalHighlights": [
+      "Architettura fluida parametrica firmata da Zaha Hadid Architects (ZHA)",
+      "Ospitalità alberghiera e servizi residenziali esclusivi curati da Dorchester Collection",
+      "Terrazze biofiliche con piscine private a sfioro e giardini di Vladimir Djurovic",
+      "Interni parigini su misura di Gilles & Boissier con spiaggia privata sul Golfo"
+    ],
+    "historicalNote": "Lanciato inizialmente come Ela Residences e svelato ufficialmente da Omniyat al Museum of the Future a fine 2024 (consegna prevista fine 2028).",
+    "structuralSystem": "Telaio monolitico in calcestruzzo a doppia curvatura con solette post-tese a sbalzo e gusci organici in GFRC"
   }
 };
 
@@ -3620,6 +3716,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Arada ve Armani Group ortaklığıyla Tadao Ando'nun Dubai'deki ilk konut eseri olarak geliştirilmiştir (teslimat 2027 4. Çeyrek).",
     "structuralSystem": "Deniz sınıfı korozyon korumalı donatı ve art germeli konsol döşemelere sahip monolitik brüt mimari beton yapı"
+  },
+  "the-alba-by-omniyat": {
+    "name": "The Alba by Omniyat",
+    "architect": "Zaha Hadid Architects",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Karma Kullanım (Otel & Lüks Rezidanslar)",
+    "description": "Palm Jumeirah'nın Doğu Hilali'nde Omniyat tarafından geliştirilen, Zaha Hadid Architects imzalı ve Dorchester Collection tarafından işletilen ultra lüks otel ve rezidans kompleksi. Yaklaşık 137 özel rezidans ve resort süitten oluşan proje; deniz kabuklarından ilham alan akışkan cephe hatlarını Vladimir Djurovic'in şelaleli bahçeleri, özel teras havuzları ve Gilles & Boissier iç mekanlarıyla buluşturuyor.",
+    "architecturalHighlights": [
+      "Zaha Hadid Architects (ZHA) imzalı ikonik akışkan parametrik mimari tasarım",
+      "Dorchester Collection ayrıcalığıyla otel ve özel rezidans işletmeciliği",
+      "Vladimir Djurovic imzalı dikey bahçeler ve teraslarda özel yüzme havuzları",
+      "Gilles & Boissier iç mimarisi ve Doğu Hilal'de özel beyaz kumsal erişimi"
+    ],
+    "historicalNote": "Başlangıçta Ela Residences adıyla tanıtılmış, 2024 sonunda Omniyat tarafından Gelecek Müzesi'nde resmi olarak lanse edilmiştir (teslim 2028 sonu).",
+    "structuralSystem": "Art germeli serbest formlu konsol döşemelere ve organik GFRC cephe panellerine sahip çift eğrilikli betonarme yapı"
   }
 };
 
@@ -4130,6 +4242,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Arada द्वारा अरमानी समूह के साथ साझेदारी में दुबई में तदाओ एंडो के पहले आवासीय प्रोजेक्ट के रूप में निर्मित (डिलीवरी Q4 2027)।",
     "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर स्लैब और मरीन-ग्रेड सुदृढ़ीकरण के साथ मोनोलिथिक फेयर-फेस वास्तुशिल्प कंक्रीट संरचना"
+  },
+  "the-alba-by-omniyat": {
+    "name": "द अल्बा बाय ओमनियात (The Alba by Omniyat)",
+    "architect": "ज़हा हदीद आर्किटेक्ट्स (Zaha Hadid Architects)",
+    "developer": "Omniyat",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "मिक्स्ड-यूज़ (रिसॉर्ट होटल और लक्ज़री रेजिडेंस)",
+    "description": "पाम जुमेराह के ईस्ट क्रिसेंट पर ओमनियात (Omniyat) द्वारा विकसित, ज़हा हदीद आर्किटेक्ट्स द्वारा डिज़ाइन किया गया और डोर्चेस्टर कलेक्शन (Dorchester Collection) द्वारा प्रबंधित एक भव्य अल्ट्रा-लक्ज़री रिसॉर्ट और आवासीय परिसर। लगभग 137 निजी और रिसॉर्ट आवासों वाले इस प्रोजेक्ट में समुद्री सीपियों से प्रेरित घुमावदार वास्तुकला, निजी टेरेस पूल, व्लादिमीर जुरोविक के हरे-भरे उद्यान और गिल्स एंड बोइसियर के पेरिसियन इंटीरियर शामिल हैं।",
+    "architecturalHighlights": [
+      "ज़हा हदीद आर्किटेक्ट्स (ZHA) की विशिष्ट तरल पैरामीट्रिक तटीय वास्तुकला",
+      "प्रसिद्ध डोर्चेस्टर कलेक्शन द्वारा पांच-सितारा रिसॉर्ट और आवासीय प्रबंधन",
+      "निजी प्लंज पूल और व्लादिमीर जुरोविक के बॉटैनिकल गार्डन के साथ विशाल छत वाले टेरेस",
+      "ईस्ट क्रिसेंट निजी समुद्र तट पर गिल्स एंड बोइसियर द्वारा तैयार प्रीमियम इंटीरियर"
+    ],
+    "historicalNote": "मूल रूप से Ela Residences के रूप में लॉन्च और 2024 के अंत में म्यूज़ियम ऑफ द फ्यूचर में आधिकारिक रूप से अनावरित (डिलीवरी 2028 के अंत तक)।",
+    "structuralSystem": "पोस्ट-टेंशन फ्री-फॉर्म कैंटिलीवर स्लैब और ऑर्गेनिक GFRC क्लैडिंग के साथ डबल-कर्व्ड मोनोलिथिक कंक्रीट फ्रेम"
   }
 };
 
@@ -4640,6 +4768,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "ارادہ (Arada) اور ارمانی گروپ کے اشتراک سے دبئی میں تاداؤ اینڈو کے پہلے رہائشی شاہکار کے طور پر تعمیر کیا جا رہا ہے (تکمیل Q4 2027)۔",
     "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور میرین گریڈ اسٹیل کے ساتھ یکساں فیئر فیس آرکیٹیکچرل کنکریٹ ڈھانچہ"
+  },
+  "the-alba-by-omniyat": {
+    "name": "دی البا از امنیات (The Alba by Omniyat)",
+    "architect": "زہا حدید آرکیٹیکٹس (Zaha Hadid Architects)",
+    "developer": "Omniyat",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "مکسڈ یوز (ہوٹل ریزورٹ اور لگژری رہائش گاہیں)",
+    "description": "پام جمیرہ کے مشرقی ہلال پر امنیات (Omniyat) کا تعمیر کردہ اور زہا حدید آرکیٹیکٹس کا ڈیزائن کردہ شاہکار ریزورٹ اور رہائشی کمپلیکس، جس کا انتظام ڈورچیسٹر کلیکشن (Dorchester Collection) سنبھالے گا۔ تقریباً 137 نجی اور ریزورٹ رہائش گاہوں پر مشتمل اس پراجیکٹ میں سیپیوں جیسی لہردار معماری، نجی ٹیرس پولز، ولادیمیر جوروویچ کے خوبصورت باغات اور گلز اینڈ بوائسیئر کا اندرونی ڈیزائن شامل ہے۔",
+    "architecturalHighlights": [
+      "زہا حدید آرکیٹیکٹس (ZHA) کا منفرد پیرامیٹرک اور لہردار ساحلی فن تعمیر",
+      "ڈورچیسٹر کلیکشن کے تحت فائیو اسٹار ریزورٹ اور نجی رہائشی خدمات",
+      "ولادیمیر جوروویچ کے باغات اور کشادہ بالکونیوں میں نجی سوئمنگ پولز",
+      "مشرقی ہلال کے نجی ساحل پر گلز اینڈ بوائسیئر کے پرتعیش اندرونی ڈیزائن"
+    ],
+    "historicalNote": "ابتدائی طور پر Ela Residences کے نام سے متعارف کرایا گیا اور 2024 کے آخر میں میوزیم آف دی فیوچر میں باضابطہ طور پر پیش کیا گیا (تکمیل 2028 کے آخر میں متوقع)۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور آرگینک GFRC شیلز کے ساتھ دوہرے خم والا یکساں کنکریٹ فریم"
   }
 };
 

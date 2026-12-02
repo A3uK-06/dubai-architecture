@@ -247,6 +247,7 @@ export const DISTRICTS: District[] = [
     keyLandmarks: [
       "Como Residences (300 m water droplet supertall by Shaun Killa)",
       "Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando)",
+      "The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection)",
       "Atlantis The Royal (KPF / WET Design)",
       "Burj Al Arab (adjacent Jumeirah coastline)",
       "The Palm Tower & AURA Skypool (240 m)",

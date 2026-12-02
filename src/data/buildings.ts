@@ -3804,6 +3804,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling consumption charges plus ~35 AED/sq.ft luxury service fees covering beachfront upkeep, cigar lounge, private cinema, spa, and Armani hospitality concierge."
     },
   },
+  {
+    id: "the-alba-by-omniyat",
+    legacyId: "DUB-044",
+    slug: "the-alba-by-omniyat",
+    image: "/images/buildings/the-alba-by-omniyat.webp",
+    name: "The Alba by Omniyat",
+    heightMeters: 52,
+    heightFeet: 171,
+    floors: 12,
+    yearBuilt: 2028,
+    architect: "Zaha Hadid Architects",
+    architectFirm: "Zaha Hadid Architects (ZHA)",
+    developer: "Omniyat",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Mixed-Use",
+    status: "Under Construction",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "6.2% - 7.6%",
+    startingPriceAed: "18,500,000 AED",
+    startingPriceUsd: "$5,040,000",
+    description:
+      "Conceived by Zaha Hadid Architects and developed by Omniyat on the sun-drenched East Crescent of Palm Jumeirah, The Alba by Omniyat is a sculptural mixed-use ultra-luxury resort and residential sanctuary managed by the legendary Dorchester Collection. Uniting a world-class boutique resort hotel with a curated collection of around 137 private furnished and unfurnished residences—ranging from sweeping 2-to-4-bedroom simplexes and duplexes to crowning super-penthouses—the project takes inspiration from seashells and sunrise over the Arabian Gulf. Its flowing biophilic contours wrap expansive outdoor sky terraces with private plunge pools and lush botanical landscaping designed by Vladimir Djurovic, pairing ZHA's futuristic fluid shell geometry with warm coastal interiors by Parisian duo Gilles & Boissier.",
+    architecturalHighlights: [
+      "Signature parametric fluid shell architecture by Zaha Hadid Architects (ZHA), echoing seashells and sunrise curvature",
+      "Dual resort-and-residential sanctuary managed under the five-star hospitality banner of Dorchester Collection",
+      "Lush elevated biophilic sky terraces featuring private plunge pools and botanical gardens by Vladimir Djurovic",
+      "Refined Parisian interiors curated by Gilles & Boissier across ~137 bespoke residences and resort suites"
+    ],
+    historicalNote: "Originally previewed under the project codename Ela Residences and officially unveiled by Omniyat at the Museum of the Future in late 2024 as Dorchester Collection's premier waterfront resort residence on Palm Jumeirah.",
+    structuralSystem: "Fluid double-curved cast-in-situ architectural concrete frame with post-tensioned free-form cantilevered terrace slabs and GFRC organic cladding shells",
+    mainContractor: "Tier-1 UAE Marine & Luxury Specialist Contractor",
+    structuralEngineer: "WSP Middle East",
+    mepEngineer: "Buro Happold",
+    urbanIntegration: "Positioned on a prime beachfront plot along Palm Jumeirah's East Crescent, integrating continuous coastal boardwalks, private yacht jetty drop-offs, and direct sub-sea tunnel access to the Palm Trunk",
+    foundation: {
+      pilesCount: 210,
+      pileDepthMeters: 44,
+      pileDiameterMeters: "1.2 m - 1.5 m",
+      raftThicknessMeters: "2.6 m waterproofed marine reinforced concrete mat foundation",
+      bedrockType: "Deep dense calcarenite marine limestone stabilized with vibro-compacted sand and cathodic corrosion protection",
+    },
+    windStructural: {
+      lateralSystem: "Sculptural reinforced concrete shear cores combined with fluid perimeter ring beams and curved slab diaphragms",
+      dampingMechanism: "Aerodynamic stepped and rounded floorplate edges reducing coastal vortex shedding and lateral wind uplift",
+      maxApexSwayMeters: "± 0.03 m under 50-year Gulf coastal gust loads",
+      concreteStrengthGrade: "C60 / C75 Marine Durability Self-Compacting Structural Concrete",
+    },
+    facade: {
+      glazingType: "Curved full-height low-iron double-glazed acoustic curtain wall recessed behind organic white pearl GFRC shading ribs",
+      shgcSolarCoefficient: "SHGC 0.20 (deep cantilevered curvilinear balcony overhangs block direct zenith solar radiation)",
+      uValueWPerM2K: "1.25 W/m²K",
+      bmuCleaningSystem: "Articulated track-mounted perimeter BMU cradles following multi-axis organic curves",
+      cleaningCycleDays: "28 days full coastal facade & GFRC shell rinse",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Kone Destination Luxury Series",
+      totalElevators: 12,
+      maxSpeedMs: 3.5,
+      doubleDeckCars: false,
+      zoningStrategy: "Strictly segregated residential private-foyer lifts and back-of-house hotel/resort service cores preserving owner anonymity",
+      peakWaitingSeconds: "< 20 seconds across separated resort and private wings",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Crescent Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 36.0,
+      acousticRatingDb: "STC 56 dB (Curved laminated marine glazing with double acoustic interlayers)",
+      slabToSlabHeightMeters: 4.2,
+      clearCeilingHeightMeters: 3.4,
+    },
+    layoutEfficiency: {
+      columnImpact: "Complex (Curved/Inclined Facade)",
+      netToGrossRatio: "82% - 86% (indoor), augmented by expansive 30%+ outdoor living terrace decks",
+      balconyUsability: "Deep curved multi-tiered biophilic sun decks incorporating cantilevered private plunge pools and outdoor lounges",
+    },
+    auditReview: {
+      honestVerdict: "The Alba by Omniyat is one of the most architecturally ambitious resort-residential destinations launched on Palm Jumeirah. Combining Zaha Hadid Architects' unmistakable parametric fluidity with Dorchester Collection hospitality and Omniyat's relentless build quality creates an unmistakable trophy asset. Having both furnished resort residences and private residences gives investors flexibility depending on whether they seek managed luxury rental income or ultra-private residency. Key trade-offs include a longer delivery horizon (late 2028), premium ~36 AED/sq.ft Dorchester Collection service charges, and higher gross-to-terrace proportions driven by sweeping outdoor decks.",
+      strengths: [
+        "Iconic architectural pairing of Zaha Hadid Architects, Omniyat, and Dorchester Collection management on the East Crescent.",
+        "Dual-appeal mixed-use format offering both furnished hotel suites and private luxury residences with bespoke Gilles & Boissier interiors.",
+        "Expansive biophilic outdoor living with Vladimir Djurovic waterfall gardens and private plunge pools on wide cantilevered terraces.",
+        "Direct private white-sand beachfront and unobstructed vistas across the Arabian Gulf toward Burj Al Arab and Dubai Marina."
+      ],
+      pitfallsAndWeaknesses: [
+        "Handover scheduled for late 2028 (Q3–Q4 2028), requiring a 3+ year capital lock-up horizon.",
+        "Curvilinear ZHA floorplates and deep terraces mean total saleable area relies heavily on outdoor deck valuations.",
+        "High ~36 AED/sq.ft operating fees covering five-star Dorchester Collection resort amenities and extensive botanical greenery."
+      ],
+      airbnbHolidayHomesPolicy: "Third-party Airbnb/holiday homes are prohibited; short-term hospitality stays are permitted solely within designated furnished resort residences via official Dorchester Collection management.",
+      guestParkingReality: "Subterranean climate-controlled luxury garage with VIP valet concierge, dedicated owner bays, EV superchargers, and separated hotel/resident porte-cochère drop-offs.",
+      soundproofingRating: "STC 56 dB (Acoustic curved Low-E glazing shielding suites from resort pool decks and coastal surf).",
+      elevatorPeakWaitReality: "< 20 seconds via dedicated private residential lifts completely isolated from hotel guest circulation.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~36 AED/sq.ft Dorchester Collection service charge maintaining private beach cabanas, vitality pools, longevity clinic/spa, and lush Vladimir Djurovic gardens."
+    },
+  },
 ];
 
 /**

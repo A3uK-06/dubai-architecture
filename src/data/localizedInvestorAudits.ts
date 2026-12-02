@@ -2572,6 +2572,68 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         dailyEssentialsOnFoot: "Собственный частный пляж, сигарный лаунж, спа-центр, приватный кинотеатр и консьерж-сервис Armani/Casa на территории; 6 минут на авто до мишленовских ресторанов Atlantis The Royal."
       }
     }
+  },
+  "the-alba-by-omniyat": {
+    en: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Dual-Horizon Gulf & Palm Lagoon Beachfront Panoramas",
+        assessment: "Positioned directly along the Palm Jumeirah East Crescent waterfront, The Alba by Omniyat captures dual vistas: unobstructed sunrise panoramas across the open Arabian Gulf to the East, and sweeping views across the inner Palm Lagoon toward Burj Al Arab, Atlantis The Royal, and Dubai Marina to the South-West. Strict coastal setback bylaws permanently block any construction seaward of the private beach.",
+        protectedOrientations: [
+          "East / North-East (Open Arabian Gulf Sunrise Horizon - 100% Permanently Protected)",
+          "South / South-West (Burj Al Arab, Dubai Marina & Palm Lagoon Views - Protected)",
+          "West (Inner Palm Jumeirah Fronds & Waterfront Panorama)"
+        ],
+        threatOrientations: [
+          "Adjacent East Crescent resort plots (low-to-mid-rise lateral neighbors only; zero seaward view blockers)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "West & North-West (Gentle sunset illumination across Palm Lagoon, buffered from intense midday desert glare)",
+        harshAspect: "East / South-East (Early morning Gulf sun elevation; mitigated by deep Zaha Hadid sweeping cantilevered overhangs and biophilic terrace greenery)",
+        coolingEnergyImpact: "Moderate (-11% due to curved self-shading shell overhangs and dense botanical terrace micro-cooling)",
+        solarHeatGainRating: "Superior (Curved low-iron double-glazed acoustic Low-E curtain wall, SHGC 0.20)",
+        residentTip: "Suites facing South-West enjoy dramatic evening reflections of the Dubai Marina skyline and Burj Al Arab illuminated across the lagoon while avoiding peak morning sun glare."
+      },
+      walkability: {
+        score: 54,
+        category: "Luxury Resort Sanctuary (Chauffeur & Boardwalk Oriented)",
+        metroStation: "Atlantis Aquaventure Monorail Station (East Crescent)",
+        metroDistanceMinutes: 5,
+        metroAccessType: "Private Chauffeur / Crescent Boardwalk",
+        dailyEssentialsOnFoot: "On-site Dorchester Collection fine dining, longevity spa clinic, beach cabanas, pools, and landscaped coastal trails; 5 minutes by car to Atlantis Aquaventure & Atlantis The Royal culinary promenade."
+      }
+    },
+    ru: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Двойная панорама Персидского залива и лагуны Пальмы Джумейра",
+        assessment: "Расположенный на первой береговой линии Восточного полумесяца Palm Jumeirah, комплекс The Alba by Omniyat раскрывает панорамы сразу в двух направлениях: открытый горизонт Персидского залива на востоке и водная гладь внутренней лагуны в сторону Бурдж-Аль-Араб и Dubai Marina на юго-западе. Застройка со стороны пляжа исключена регламентом береговой линии.",
+        protectedOrientations: [
+          "Восток / Северо-Восток (Открытый Персидский залив и рассвет — 100% вечная защита)",
+          "Юг / Юго-Запад (Бурдж-Аль-Араб, скайлайн Dubai Marina и лагуна Пальмы — защищено)",
+          "Запад (Вид на ветви Palm Jumeirah и внутреннюю акваторию)"
+        ],
+        threatOrientations: [
+          "Соседние малоэтажные курортные участки вдоль полумесяца (боковое соседство; со стороны моря преград нет)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "Запад и Северо-Запад (Мягкий закатный свет над лагуной Пальмы и комфортный морской бриз)",
+        harshAspect: "Восток / Юго-Восток (Яркое утреннее солнце над заливом, эффективно рассеиваемое глубокими изогнутыми консолями Zaha Hadid Architects и зеленью террас)",
+        coolingEnergyImpact: "Умеренное (-11% за счёт самозатенения волнообразных балконов и микроклимата каскадных садов)",
+        solarHeatGainRating: "Превосходный (Моллированный осветлённый стеклопакет Low-E с солнцезащитой, SHGC 0.20)",
+        residentTip: "Юго-западные апартаменты дарят лучшие вечерние виды на подсвеченный Бурдж-Аль-Араб и башни Дубай Марины без прямого утреннего перегрева."
+      },
+      walkability: {
+        score: 54,
+        category: "Приватный курортный оазис (ориентирован на шофёра и променад)",
+        metroStation: "Станция монорельса Atlantis Aquaventure (Восточный полумесяц)",
+        metroDistanceMinutes: 5,
+        metroAccessType: "Частный шаттл / прибрежный променад",
+        dailyEssentialsOnFoot: "На территории: рестораны Dorchester Collection, клиника долголетия и спа, приватные пляжные кабаны и прогулочные сады; в 5 минутах езды — рестораны Atlantis The Royal и аквапарк Aquaventure."
+      }
+    }
   }
 };
 

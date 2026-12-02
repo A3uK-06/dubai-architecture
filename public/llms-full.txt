@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (43 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (44 TOWERS)
 ================================================================================
 
 ---
@@ -705,6 +705,22 @@ Service Charge (Mollak): 35 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Sculpted along the pristine East Crescent of Palm Jumeirah, Armani Beach Residences represents a rare synthesis of Japanese architectural minimalism and Italian couture hospitality. Designed by Pritzker Prize-winning architect Tadao Ando in his debut residential commission in the Middle East, alongside interiors curated by Giorgio Armani and Armani/Casa, the boutique 10-level coastal sanctuary houses just 57 ultra-luxury residences, penthouses, and presidential suites. Defined by Ando's signature monolithic exposed fair-face concrete, sweeping structural arches, circular geometric light-wells, and tranquil reflecting water courts, the building flows seamlessly toward an elevated cantilevered infinity pool and a private white-sand beach overlooking the Arabian Gulf and the Dubai skyline.
 
+---
+Tower: The Alba by Omniyat
+Slug: the-alba-by-omniyat
+URL: https://dubai-architecture.info/buildings/the-alba-by-omniyat/
+Architectural Height: 52 m (171 ft)
+Floors: 12
+Completion Year: 2028
+District: Palm Jumeirah
+Architect: Zaha Hadid Architects
+Developer: Omniyat
+Structural System: Fluid double-curved cast-in-situ architectural concrete frame with post-tensioned free-form cantilevered terrace slabs and GFRC organic cladding shells
+Estimated Gross Yield: 6.2% - 7.6%
+Service Charge (Mollak): 36 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Conceived by Zaha Hadid Architects and developed by Omniyat on the sun-drenched East Crescent of Palm Jumeirah, The Alba by Omniyat is a sculptural mixed-use ultra-luxury resort and residential sanctuary managed by the legendary Dorchester Collection. Uniting a world-class boutique resort hotel with a curated collection of around 137 private furnished and unfurnished residences—ranging from sweeping 2-to-4-bedroom simplexes and duplexes to crowning super-penthouses—the project takes inspiration from seashells and sunrise over the Arabian Gulf. Its flowing biophilic contours wrap expansive outdoor sky terraces with private plunge pools and lush botanical landscaping designed by Vladimir Djurovic, pairing ZHA's futuristic fluid shell geometry with warm coastal interiors by Parisian duo Gilles & Boissier.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -742,7 +758,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---

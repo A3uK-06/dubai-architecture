@@ -2083,5 +2083,83 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       elevatorPeakWaitReality: "候梯时间少于18秒；私家高速电梯直接入户。",
       hiddenOperatingCosts: "Empower集中供冷费用及约35 AED/平方英尺的奢华物业费（涵盖私属沙滩、雪茄吧、私人影院、水疗中心及阿玛尼礼宾服务）。"
     }
+  },
+  "the-alba-by-omniyat": {
+    en: {
+      honestVerdict: "The Alba by Omniyat is one of the most architecturally ambitious resort-residential destinations launched on Palm Jumeirah. Combining Zaha Hadid Architects' unmistakable parametric fluidity with Dorchester Collection hospitality and Omniyat's relentless build quality creates an unmistakable trophy asset. Having both furnished resort residences and private residences gives investors flexibility depending on whether they seek managed luxury rental income or ultra-private residency. Key trade-offs include a longer delivery horizon (late 2028), premium ~36 AED/sq.ft Dorchester Collection service charges, and higher gross-to-terrace proportions driven by sweeping outdoor decks.",
+      strengths: [
+        "Iconic architectural pairing of Zaha Hadid Architects, Omniyat, and Dorchester Collection management on the East Crescent.",
+        "Dual-appeal mixed-use format offering both furnished hotel suites and private luxury residences with bespoke Gilles & Boissier interiors.",
+        "Expansive biophilic outdoor living with Vladimir Djurovic waterfall gardens and private plunge pools on wide cantilevered terraces.",
+        "Direct private white-sand beachfront and unobstructed vistas across the Arabian Gulf toward Burj Al Arab and Dubai Marina."
+      ],
+      pitfallsAndWeaknesses: [
+        "Handover scheduled for late 2028 (Q3–Q4 2028), requiring a 3+ year capital lock-up horizon.",
+        "Curvilinear ZHA floorplates and deep terraces mean total saleable area relies heavily on outdoor deck valuations.",
+        "High ~36 AED/sq.ft operating fees covering five-star Dorchester Collection resort amenities and extensive botanical greenery."
+      ],
+      airbnbHolidayHomesPolicy: "Third-party Airbnb/holiday homes are prohibited; short-term hospitality stays are permitted solely within designated furnished resort residences via official Dorchester Collection management.",
+      guestParkingReality: "Subterranean climate-controlled luxury garage with VIP valet concierge, dedicated owner bays, EV superchargers, and separated hotel/resident porte-cochère drop-offs.",
+      soundproofingRating: "STC 56 dB (Acoustic curved Low-E glazing shielding suites from resort pool decks and coastal surf).",
+      elevatorPeakWaitReality: "< 20 seconds via dedicated private residential lifts completely isolated from hotel guest circulation.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~36 AED/sq.ft Dorchester Collection service charge maintaining private beach cabanas, vitality pools, longevity clinic/spa, and lush Vladimir Djurovic gardens."
+    },
+    ru: {
+      honestVerdict: "The Alba by Omniyat — один из самых амбициозных курортно-жилых комплексов на острове Palm Jumeirah. Тандем параметрической архитектуры Zaha Hadid Architects, девелопера Omniyat и гостиничного оператора Dorchester Collection формирует трофейный актив мирового уровня. Наличие как меблированных курортных резиденций, так и приватных апартаментов даёт инвесторам выбор между управляемой доходностью и закрытым проживанием. Инвестору следует учитывать горизонт сдачи (конец 2028 года), высокий сервисный сбор (~36 AED/кв. фут) и значительную долю открытых террас в общей площади лотов.",
+      strengths: [
+        "Звёздный союз Zaha Hadid Architects, Omniyat и Dorchester Collection на первой линии Восточного полумесяца.",
+        "Гибкий курортно-жилой формат: меблированные сьюты и приватные резиденции с интерьерами от парижской студии Gilles & Boissier.",
+        "Богатая биофильная среда: каскадные сады Владимира Джуровича и приватные мини-бассейны на широких консольных террасах.",
+        "Собственный белый пляж и открытые панорамы залива в сторону Бурдж-Аль-Араб и Дубай Марины."
+      ],
+      pitfallsAndWeaknesses: [
+        "Срок сдачи — конец 2028 года (Q3–Q4 2028), что предполагает длительный цикл заморозки капитала.",
+        "Криволинейная геометрия ZHA и огромные террасы увеличивают долю внешней площади в общей цене квадратного фута.",
+        "Высокие эксплуатационные сборы (~36 AED/кв. фут) на содержание спа-клиники, каскадных садов и сервиса Dorchester Collection."
+      ],
+      airbnbHolidayHomesPolicy: "Сторонняя посуточная аренда (Airbnb) запрещена; краткосрочная сдача возможна исключительно для курортных апартаментов через официальную программу управления Dorchester Collection.",
+      guestParkingReality: "Подземный климат-контролируемый паркинг с VIP-валет-сервисом, зарядками EV и разделёнными подъездными зонами для гостей отеля и резидентов.",
+      soundproofingRating: "STC 56 дБ (Моллированные двойные акустические стеклопакеты Low-E изолируют шум морского прибоя и бассейнов).",
+      elevatorPeakWaitReality: "Менее 20 секунд: приватные лифтовые шахты резидентов полностью отделены от отельного трафика.",
+      hiddenOperatingCosts: "Счета Empower за охлаждение + ~36 AED/кв. фут на обслуживание пляжных кабан, велнес-спа, бассейнов и ландшафта Владимира Джуровича."
+    },
+    ar: {
+      honestVerdict: "يعد مشروع The Alba by Omniyat من أكثر المنتجعات السكنية طموحاً على الهلال الشرقي لنخلة جميرا. يجمع المشروع بين العمارة الانسيابية لمكتب زها حديد، وجودة أمنيات، وإدارة مجموعة دورتشستر كوليكشن الفندقية. يتيح التنوع بين المساكن الفندقية المفروشة والشقق الخاصة مرونة استثمارية عالية، مع مراعاة موعد التسليم في أواخر 2028 ورسوم الخدمة التي تقارب 36 درهماً للقدم المربع.",
+      strengths: [
+        "شراكة معمارية وتشغيلية فريدة تجمع زها حديد وأمنيات ودورتشستر كوليكشن على شاطئ الهلال الشرقي.",
+        "تصاميم داخلية فاخرة من جيل وبواسييه تضم نحو 137 وحدة سكنية وفندقية.",
+        "حدائق معلقة من تصميم فلاديمير دجوروفيتش مع مسابح خاصة على التراسات الواسعة.",
+        "شاطئ رملي خاص وإطلالات مباشرة على برج العرب وأفق دبي مارينا."
+      ],
+      pitfallsAndWeaknesses: [
+        "موعد التسليم المتوقع في أواخر عام 2028 يتطلب أفقاً استثمارياً طويل الأجل.",
+        "الأشكال المنحنية والتراسات الكبيرة ترفع نسبة المساحات الخارجية في التكلفة الإجمالية.",
+        "رسوم خدمات مرتفعة (~36 درهماً/قدم مربع) لتشغيل المرافق الصحية والفندقية الخمس نجوم."
+      ],
+      airbnbHolidayHomesPolicy: "يُمنع التأجير السياحي الفردي عبر Airbnb؛ وتُدار الإقامات القصيرة حصرياً عبر برنامج دورتشستر كوليكشن للشقق الفندقية.",
+      guestParkingReality: "مواقف سفلية مكيفة مع خدمة صف السيارات VIP ومداخل منفصلة تماماً لنزلاء الفندق والملاك.",
+      soundproofingRating: "STC 56 ديسيبل (زجاج منحنٍ مزدوج عازل للصوت والحرارة).",
+      elevatorPeakWaitReality: "أقل من 20 ثانية عبر مصاعد مخصصة للملاك معزولة كلياً عن حركة الفندق.",
+      hiddenOperatingCosts: "فواتير التبريد من إمباور إضافة إلى ~36 درهماً/قدم مربع لصيانة الشاطئ الخاص والحدائق ومرافق العافية."
+    },
+    zh: {
+      honestVerdict: "由 Omniyat 开发、扎哈·哈迪德建筑事务所 (ZHA) 操刀设计的 The Alba，是朱美拉棕榈岛东新月上最具野心的度假型超奢华综合体之一。ZHA 标志性的流体参数化造型、多切斯特精选酒店 (Dorchester Collection) 奢华托管以及 Gilles & Boissier 内饰强强联合，提供了精装度假公寓与私属住宅两种置业选择。投资者需重点评估2028年末的交付周期、约36 AED/平方英尺的高端酒店物业费，以及流线型大露台在总建筑面积中的占比。",
+      strengths: [
+        "扎哈·哈迪德建筑事务所 + Omniyat + 多切斯特精选酒店三大顶级品牌于东新月海岸联袂巨献。",
+        "复合型度假住宅定位，同时囊括托管度假套房与私属住宅，室内由巴黎名师 Gilles & Boissier 定制。",
+        "景观大师 Vladimir Djurovic 打造的阶梯式瀑布花园与悬挑露台私家戏水池，生态沉浸感极佳。",
+        "私享洁白沙滩，直面阿拉伯湾、帆船酒店与迪拜码头海岸天际线。"
+      ],
+      pitfallsAndWeaknesses: [
+        "预计2028年Q3至Q4交付，资金占用周期需在3年以上。",
+        "扎哈流线型平面与超大户外露台使户外面积在总估值中占据较高比例。",
+        "物业管理费约36 AED/平方英尺，用于维持五星级酒店水疗、私人沙滩及热带景观系统。"
+      ],
+      airbnbHolidayHomesPolicy: "严禁第三方民宿/Airbnb短租；仅限指定度假公寓通过多切斯特精选酒店官方托管计划进行合规短租运营。",
+      guestParkingReality: "恒温地下车库提供VIP代客泊车及新能源超充桩，酒店宾客与业主落客区完全物理分流。",
+      soundproofingRating: "STC 56 dB（曲面双层夹胶Low-E隔音玻璃有效隔绝海浪及度假区泳池噪音）。",
+      elevatorPeakWaitReality: "候梯时间少于20秒；私属住宅电梯核与酒店客流电梯完全独立隔离。",
+      hiddenOperatingCosts: "Empower集中供冷账单及约36 AED/平方英尺物业费（涵盖私属沙滩凉亭、活力理疗泳池、长寿水疗中心及垂直园林维护）。"
+    }
   }
 };
