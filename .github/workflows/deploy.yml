@@ -70,6 +70,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -79,7 +81,13 @@ jobs:
       - name: Notify Google Indexing API
         env:
           GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
-        run: npm run index:google
+          GSC_SITE_URL: sc-domain:dubai-architecture.info
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node scripts/push-indexing-api.mjs --mode diff
+          else
+            node scripts/push-indexing-api.mjs --mode unindexed
+          fi
 
       - name: Notify Microsoft Bing & Copilot (IndexNow)
         run: npm run index:bing
