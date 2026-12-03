@@ -3,11 +3,12 @@
 import React from "react";
 import Link from "next/link";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 
 export default function AffiliateDisclosureClient() {
   const { lang } = useLang();
   const isRu = lang === "ru";
-  const homeUrl = "/";
+  const homeUrl = localeHref("/", lang);
 
   if (isRu) {
     return (
@@ -144,7 +145,7 @@ export default function AffiliateDisclosureClient() {
       <div className="border-b border-[#E2E8F0] bg-[#F1F5F9]/60 pt-12 pb-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <nav className="flex items-center gap-2 text-xs text-[#78716C] font-semibold">
-            <Link href="/" className="hover:text-[#8C6A48] transition-colors">
+            <Link href={homeUrl} className="hover:text-[#8C6A48] transition-colors">
               Home
             </Link>
             <span className="text-[#DDD7CA]">/</span>

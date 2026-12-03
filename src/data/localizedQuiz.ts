@@ -778,28 +778,87 @@ export function getQuizTranslation(lang: string): QuizTranslations {
  * Sorted according to official Dubai Land Department (DLD) transaction rankings,
  * market volume, and international buyer demographics.
  */
-export const POPULAR_COUNTRIES: string[] = [
-  "ОАЭ (UAE)",
-  "Индия (India)",
-  "Великобритания (UK)",
-  "Саудовская Аравия (KSA)",
-  "Китай (China)",
-  "США (USA)",
-  "Пакистан (Pakistan)",
-  "Россия (Russia)",
-  "Германия (Germany)",
-  "Франция (France)",
-  "Турция (Turkey)",
-  "Италия (Italy)",
-  "Канада (Canada)",
-  "Швейцария (Switzerland)",
-  "Кувейт (Kuwait)",
-  "Катар (Qatar)",
-  "Оман (Oman)",
-  "Казахстан (Kazakhstan)",
-  "Узбекистан (Uzbekistan)",
-  "Азербайджан (Azerbaijan)",
-  "Беларусь (Belarus)",
-  "Другая страна (Other)",
-];
+export const POPULAR_COUNTRIES_I18N: Record<string, string[]> = {
+  en: [
+    "UAE", "India", "United Kingdom", "Saudi Arabia", "China", "USA",
+    "Pakistan", "Russia", "Germany", "France", "Turkey", "Italy",
+    "Canada", "Switzerland", "Kuwait", "Qatar", "Oman", "Kazakhstan",
+    "Uzbekistan", "Azerbaijan", "Belarus", "Other",
+  ],
+  ru: [
+    "ОАЭ (UAE)", "Индия (India)", "Великобритания (UK)", "Саудовская Аравия (KSA)",
+    "Китай (China)", "США (USA)", "Пакистан (Pakistan)", "Россия (Russia)",
+    "Германия (Germany)", "Франция (France)", "Турция (Turkey)", "Италия (Italy)",
+    "Канада (Canada)", "Швейцария (Switzerland)", "Кувейт (Kuwait)", "Катар (Qatar)",
+    "Оман (Oman)", "Казахстан (Kazakhstan)", "Узбекистан (Uzbekistan)",
+    "Азербайджан (Azerbaijan)", "Беларусь (Belarus)", "Другая страна (Other)",
+  ],
+  ar: [
+    "الإمارات العربية المتحدة", "الهند", "المملكة المتحدة", "المملكة العربية السعودية",
+    "الصين", "الولايات المتحدة", "باكستان", "روسيا", "ألمانيا", "فرنسا",
+    "تركيا", "إيطاليا", "كندا", "سويسرا", "الكويت", "قطر", "عُمان",
+    "كازاخستان", "أوزبكستان", "أذربيجان", "بيلاروسيا", "أخرى (Other)",
+  ],
+  zh: [
+    "阿联酋 (UAE)", "印度 (India)", "英国 (UK)", "沙特阿拉伯 (KSA)",
+    "中国 (China)", "美国 (USA)", "巴基斯坦 (Pakistan)", "俄罗斯 (Russia)",
+    "德国 (Germany)", "法国 (France)", "土耳其 (Turkey)", "意大利 (Italy)",
+    "加拿大 (Canada)", "瑞士 (Switzerland)", "科威特 (Kuwait)", "卡塔尔 (Qatar)",
+    "阿曼 (Oman)", "哈萨克斯坦 (Kazakhstan)", "乌兹别克斯坦 (Uzbekistan)",
+    "阿塞拜疆 (Azerbaijan)", "白俄罗斯 (Belarus)", "其他国家 (Other)",
+  ],
+};
+
+export function getPopularCountries(lang: string): string[] {
+  return POPULAR_COUNTRIES_I18N[lang] || POPULAR_COUNTRIES_I18N.en;
+}
+
+export const POPULAR_COUNTRIES: string[] = POPULAR_COUNTRIES_I18N.en;
+
+export interface QuizValidationErrors {
+  selectType: string;
+  selectArea: string;
+  enterBudget: string;
+  enterCountry: string;
+  enterName: string;
+  enterPhone: string;
+}
+
+export function getQuizErrors(lang: string): QuizValidationErrors {
+  const map: Record<string, QuizValidationErrors> = {
+    en: {
+      selectType: "Please select a property type",
+      selectArea: "Please select your preferred area",
+      enterBudget: "Please specify or select a budget",
+      enterCountry: "Please specify client country",
+      enterName: "Please enter your name",
+      enterPhone: "Please enter a valid phone number with country code",
+    },
+    ru: {
+      selectType: "Пожалуйста, выберите тип недвижимости",
+      selectArea: "Пожалуйста, выберите интересующую площадь",
+      enterBudget: "Пожалуйста, укажите или выберите бюджет",
+      enterCountry: "Пожалуйста, укажите страну клиента",
+      enterName: "Пожалуйста, введите ваше имя",
+      enterPhone: "Пожалуйста, введите корректный номер телефона с кодом страны",
+    },
+    ar: {
+      selectType: "يرجى اختيار نوع العقار",
+      selectArea: "يرجى اختيار المساحة المطلوبة",
+      enterBudget: "يرجى تحديد أو اختيار الميزانية",
+      enterCountry: "يرجى تحديد بلد العميل",
+      enterName: "يرجى إدخال الاسم",
+      enterPhone: "يرجى إدخال رقم هاتف صحيح مع رمز الدولة",
+    },
+    zh: {
+      selectType: "请选择房产类型",
+      selectArea: "请选择期望面积",
+      enterBudget: "请填写或选择预算",
+      enterCountry: "请填写客户所在国家",
+      enterName: "请输入您的姓名",
+      enterPhone: "请输入包含国家区号的有效电话号码",
+    },
+  };
+  return map[lang] || map.en;
+}
 

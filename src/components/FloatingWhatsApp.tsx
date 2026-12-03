@@ -20,7 +20,7 @@ export default function FloatingWhatsApp() {
     tr: "Mülk Bulucu (Test)",
     hi: "संपत्ति खोज (क्виज़)",
     ur: "جائیداد کا انتخاب (کوئز)",
-  }[lang] || "Подбор недвижимости (Квиз)");
+  }[lang] || "Find Property (Quiz)");
 
   return (
     <>

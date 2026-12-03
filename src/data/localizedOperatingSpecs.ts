@@ -132,6 +132,54 @@ export const COOLING_I18N: Record<string, Record<string, string>> = {
     tr: "Empower / South Cooling Bölgesel Soğutma",
     hi: "एम्पॉवर / दक्षिण शीतलन",
     ur: "ایم پاور اور ساؤتھ کولنگ کا مشترکہ نظام"
+  },
+  "Empower District Cooling / High-Efficiency Sea-Exchange Chiller Plant": {
+    en: "Empower District Cooling / High-Efficiency Sea-Exchange Chiller Plant",
+    ru: "Районное охлаждение Empower / высокоэффективный чиллер с морским теплообменом",
+    ar: "تبريد المناطق من إمباور / محطة تبريد عالية الكفاءة بالتبادل الحراري البحري",
+    zh: "Empower区域供冷 / 高效海水热交换制冷站",
+    de: "Empower Fernkälte / Hocheffiziente Meerwasser-Wärmetauscher-Kälteanlage",
+    fr: "Refroidissement urbain Empower / Centrale frigorifique à échange marin haute efficacité",
+    it: "Teleraffrescamento Empower / Impianto chiller ad alta efficienza con scambio marino",
+    tr: "Empower Bölgesel Soğutma / Yüksek Verimli Deniz Suyu Eşanjörlü Soğutma Tesisi",
+    hi: "एम्पॉवर जिला शीतलन / उच्च दक्षता सी-एक्सचेंज चिलर प्लांट",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ / ہائی ایفیشنسی سی ایکسچینج چلر پلانٹ"
+  },
+  "Empower District Cooling (Palm Jumeirah Network)": {
+    en: "Empower District Cooling (Palm Jumeirah Network)",
+    ru: "Районное охлаждение Empower (сеть Пальм Джумейра)",
+    ar: "تبريد المناطق من إمباور (شبكة نخلة جميرا)",
+    zh: "Empower区域供冷（朱美拉棕榈岛专属管网）",
+    de: "Empower Fernkälte (Palm Jumeirah Netz)",
+    fr: "Refroidissement urbain Empower (Réseau Palm Jumeirah)",
+    it: "Teleraffrescamento Empower (Rete Palm Jumeirah)",
+    tr: "Empower Bölgesel Soğutma (Palm Jumeirah Ağı)",
+    hi: "एम्पॉवर जिला शीतलन (पाम जुमेराह नेटवर्क)",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ (پام جمیرا نیٹ ورک)"
+  },
+  "Empower District Cooling (Palm Crescent Network)": {
+    en: "Empower District Cooling (Palm Crescent Network)",
+    ru: "Районное охлаждение Empower (сеть полумесяца Пальмы)",
+    ar: "تبريد المناطق من إمباور (شبكة هلال نخلة جميرا)",
+    zh: "Empower区域供冷（棕榈岛新月湾管网）",
+    de: "Empower Fernkälte (Palm Crescent Netz)",
+    fr: "Refroidissement urbain Empower (Réseau Crescent de Palm Jumeirah)",
+    it: "Teleraffrescamento Empower (Rete Palm Crescent)",
+    tr: "Empower Bölgesel Soğutma (Palm Hilal Ağı)",
+    hi: "एम्पॉवर जिला शीतलन (पाम क्रिसेंट नेटवर्क)",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ (پام کریسنٹ نیٹ ورک)"
+  },
+  "Empower District Cooling (Palm Jumeirah Trunk Network)": {
+    en: "Empower District Cooling (Palm Jumeirah Trunk Network)",
+    ru: "Районное охлаждение Empower (сеть ствола Пальм Джумейра)",
+    ar: "تبريد المناطق من إمباور (شبكة جذع نخلة جميرا)",
+    zh: "Empower区域供冷（朱美拉棕榈岛主干管网）",
+    de: "Empower Fernkälte (Palm Jumeirah Trunk Netz)",
+    fr: "Refroidissement urbain Empower (Réseau Tronc de Palm Jumeirah)",
+    it: "Teleraffrescamento Empower (Rete Palm Jumeirah Trunk)",
+    tr: "Empower Bölgesel Soğutma (Palm Jumeirah Gövde Ağı)",
+    hi: "एम्पॉवर जिला शीतलन (पाम जुमेराह ट्रंक नेटवर्क)",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ (پام جمیرا ٹرنک نیٹ ورک)"
   }
 };
 
@@ -1107,6 +1155,102 @@ export const URBAN_I18N: Record<string, Record<string, string>> = {
     tr: "Muhammed Bin Rashid Bulvarı üzerinde, Dubai Mall'a sadece 4 dakikalık yürüme mesafesinde",
     hi: "दुबई मॉल से 4 मिनट की पैदल दूरी के भीतर मोहम्मद बिन राशिद बुलेवार्ड पर स्थित है",
     ur: "محمد بن راشد بولیوارڈ پر واقع، دبئی مال سے صرف 4 منٹ کی پیدل مسافت پر"
+  },
+  "Direct frontage on Dubai Canal Promenade in Business Bay with rapid access to Al Khail and Financial Centre Roads": {
+    en: "Direct frontage on Dubai Canal Promenade in Business Bay with rapid access to Al Khail and Financial Centre Roads",
+    ru: "Первая линия набережной Дубайского канала в Бизнес Бэй с быстрым выездом на Al Khail Road и Financial Centre Road",
+    ar: "واجهة مباشرة على ممشى قناة دبي المائية في الخليج التجاري مع وصول سريع لشارعي الخيل والمركز المالي",
+    zh: "商务港迪拜运河滨水步道头排位置，快速衔接阿尔哈伊尔路与金融中心路",
+    de: "Direkte Lage an der Dubai Canal Promenade in Business Bay mit schnellem Anschluss an Al Khail & Financial Centre Road",
+    fr: "Façade directe sur la promenade du canal de Dubaï à Business Bay avec accès rapide à Al Khail et Financial Centre Road",
+    it: "Affaccio diretto sulla Dubai Canal Promenade a Business Bay con rapido accesso a Al Khail e Financial Centre Road",
+    tr: "Business Bay'de Dubai Kanalı yürüyüş yoluna doğrudan cephe, Al Khail ve Financial Centre yollarına hızlı erişim",
+    hi: "बिजनेस बे में दुबई कैनाल प्रोमेनेड पर सीधा फ्रंटेज, अल खैल और फाइनेंशियल सेंटर रोड तक त्वरित पहुंच",
+    ur: "بزنس بے میں دبئی کینال پرومینیڈ پر براہ راست فرنٹ، الخیل اور فنانشل سینٹر روڈ تک تیز رسائی"
+  },
+  "Direct pedestrian connectivity to Mohammed Bin Rashid Boulevard, Dubai Mall, and Dubai Opera": {
+    en: "Direct pedestrian connectivity to Mohammed Bin Rashid Boulevard, Dubai Mall, and Dubai Opera",
+    ru: "Прямая пешеходная связь с бульваром Мохаммеда Бин Рашида, Dubai Mall и Дубайской оперой",
+    ar: "ربط مشاة مباشر مع بوليفارد محمد بن راشد ودبي مول وأوبرا دبي",
+    zh: "步行直连穆罕默德·本·拉希德林荫大道、迪拜购物中心及迪拜歌剧院",
+    de: "Direkte Fußgängeranbindung an Mohammed Bin Rashid Boulevard, Dubai Mall und Dubai Opera",
+    fr: "Liaison piétonne directe vers le boulevard Mohammed Bin Rashid, le Dubai Mall et l'Opéra de Dubaï",
+    it: "Collegamento pedonale diretto con Mohammed Bin Rashid Boulevard, Dubai Mall e Dubai Opera",
+    tr: "Muhammed Bin Rashid Bulvarı, Dubai Mall ve Dubai Opera'ya doğrudan yaya bağlantısı",
+    hi: "मोहम्मद बिन राशिद बुलेवार्ड, दुबई मॉल और दुबई ओपेरा से सीधी पैदल कनेक्टिविटी",
+    ur: "محمد بن راشد بولیوارڈ، دبئی مال اور دبئی اوپیرا سے براہ راست پیدل رابطہ"
+  },
+  "Prime Dubai Marina location with direct pedestrian connectivity to Marina Walk, Dubai Tram, and the JBR beachfront promenade": {
+    en: "Prime Dubai Marina location with direct pedestrian connectivity to Marina Walk, Dubai Tram, and the JBR beachfront promenade",
+    ru: "Престижная локация в Дубай Марина с прямым выходом к Marina Walk, трамваю Dubai Tram и пляжному променаду JBR",
+    ar: "موقع متميز في دبي مارينا مع اتصال مشاة مباشر بممشى المارينا وترام دبي وممشى شاطئ JBR",
+    zh: "迪拜码头黄金地段，步行直达Marina Walk滨水步道、迪拜有轨电车及JBR海滨长廊",
+    de: "Erstklassige Lage in Dubai Marina mit direktem Fußweg zu Marina Walk, Dubai Tram und JBR-Strandpromenade",
+    fr: "Emplacement de choix à Dubai Marina avec accès piéton direct à Marina Walk, au tramway et à la promenade JBR",
+    it: "Posizione privilegiata a Dubai Marina con accesso pedonale diretto a Marina Walk, Dubai Tram e lungomare JBR",
+    tr: "Marina Walk, Dubai Tram ve JBR sahil şeridine doğrudan yaya bağlantılı seçkin Dubai Marina konumu",
+    hi: "मरीना वॉक, दुबई ट्राम और जेबीआर बीचफ्रंट प्रोमेनेड से सीधी पैदल कनेक्टिविटी के साथ प्रमुख दुबई मरीना स्थान",
+    ur: "مرینا واک، دبئی ٹرام اور جے بی آر ساحلی پرومینیڈ سے براہ راست پیدل رابطے کے ساتھ دبئی مرینا کا بہترین مقام"
+  },
+  "Ultra-private position on the seahorse-shaped Jumeira Bay Island, connected via a private 300m vehicular bridge with direct access to Bulgari Marina & Yacht Club": {
+    en: "Ultra-private position on the seahorse-shaped Jumeira Bay Island, connected via a private 300m vehicular bridge with direct access to Bulgari Marina & Yacht Club",
+    ru: "Ультра-приватная локация на острове Джумейра Бэй с 300-метровым частным мостом и выходом в Bulgari Marina & Yacht Club",
+    ar: "موقع فائق الخصوصية في جزيرة جميرا باي المتصلة بجسر خاص بطول 300 متر مع وصول مباشر لنادي بولغري لليخوت",
+    zh: "尊踞海马形朱美拉湾岛极私密席位，经300米私人跨海大桥直通宝格丽游艇码头俱乐部",
+    de: "Ultraprivate Lage auf Jumeira Bay Island, verbunden über eine 300 m lange Privatbrücke zum Bulgari Yacht Club",
+    fr: "Position ultra-privée sur Jumeira Bay Island, reliée par un pont privé de 300 m au Bulgari Marina & Yacht Club",
+    it: "Posizione ultra-privata su Jumeira Bay Island, collegata da un ponte privato di 300 m al Bulgari Marina & Yacht Club",
+    tr: "300 m özel köprü ile bağlanan Jumeira Bay Adası'nda Bulgari Marina & Yat Kulübü'ne doğrudan erişimli ultra özel konum",
+    hi: "300 मीटर के निजी पुल से जुड़े जुमेरा बे आइलैंड पर बुल्गारी मरीना और यॉट क्लब तक सीधी पहुंच के साथ अत्यंत निजी स्थिति",
+    ur: "300 میٹر نجی پل کے ذریعے جڑے جمیرہ بے آئی لینڈ پر بلغاری مرینا اینڈ یاٹ کلب تک براہ راست رسائی والا انتہائی نجی مقام"
+  },
+  "Prime location on the Palm Jumeirah trunk with direct private beach access, private marina berths, and instant connection to Sheikh Zayed Road via the Palm Gateway flyover": {
+    en: "Prime location on the Palm Jumeirah trunk with direct private beach access, private marina berths, and instant connection to Sheikh Zayed Road via the Palm Gateway flyover",
+    ru: "Премиальная локация на стволе Пальм Джумейра с частным пляжем, причалами и быстрым выездом на Sheikh Zayed Road",
+    ar: "موقع رئيسي على جذع نخلة جميرا مع شاطئ خاص ومراسي يخوت واتصال فوري بشارع الشيخ زايد",
+    zh: "坐落朱美拉棕榈岛主干黄金地段，尊享私家海滩、私人游艇泊位及快速直通谢赫扎耶德路",
+    de: "Erstklassige Lage am Stamm der Palm Jumeirah mit Privatstrand, Yachtliegeplätzen und direkter Anbindung an die Sheikh Zayed Road",
+    fr: "Emplacement de premier choix sur le tronc de Palm Jumeirah avec plage privée, postes d'amarrage et accès immédiat à Sheikh Zayed Road",
+    it: "Posizione esclusiva sul tronco di Palm Jumeirah con spiaggia privata, posti barca e collegamento immediato a Sheikh Zayed Road",
+    tr: "Özel plaj, yat bağlama yerleri ve Sheikh Zayed Road'a anında bağlantıyla Palm Jumeirah gövdesinde seçkin konum",
+    hi: "निजी समुद्र तट, निजी मरीना बर्थ और पाम गेटवे फ्लाईओवर के माध्यम से शेख जायद रोड से त्वरित जुड़ाव के साथ पाम जुमेराह ट्रंक पर प्रमुख स्थान",
+    ur: "نجی ساحل، یاٹ برتھ اور شیخ زاید روڈ سے فوری رابطے کے ساتھ پام جمیرا کے مرکزی حصے پر بہترین مقام"
+  },
+  "Positioned directly on the quiet East Crescent beachfront of Palm Jumeirah, with private coastal promenade access and sub-sea tunnel linkage to the Palm Trunk and Sheikh Zayed Road": {
+    en: "Positioned directly on the quiet East Crescent beachfront of Palm Jumeirah, with private coastal promenade access and sub-sea tunnel linkage to the Palm Trunk and Sheikh Zayed Road",
+    ru: "Первая береговая линия тихого Восточного полумесяца Пальмы Джумейра с приватным променадом и выездом через подводный тоннель",
+    ar: "موقع مباشر على الشاطئ الهادئ للهلال الشرقي لنخلة جميرا مع ممشى ساحلي خاص ونفق بحري متصل بجذع النخلة",
+    zh: "稳踞朱美拉棕榈岛宁静东新月湾一线海滩，享私家滨海步道及海底隧道直连主干与谢赫扎耶德路",
+    de: "Direkt am ruhigen East Crescent Strand von Palm Jumeirah mit privater Promenade und Unterwassertunnel zur Sheikh Zayed Road",
+    fr: "Situé sur la plage calme du croissant est de Palm Jumeirah avec promenade privée et tunnel sous-marin vers Sheikh Zayed Road",
+    it: "Posizionato sulla tranquilla spiaggia dell'East Crescent di Palm Jumeirah con lungomare privato e tunnel sottomarino",
+    tr: "Palm Jumeirah'nın sakin Doğu Hilali sahilinde özel yürüyüş yolu ve deniz altı tünel bağlantılı konum",
+    hi: "पाम जुमेराह के शांत ईस्ट क्रिसेंट समुद्र तट पर सीधे स्थित, निजी तटीय सैरगाह और पाम ट्रंक तक समुद्री सुरंग लिंक के साथ",
+    ur: "پام جمیرا کے پرسکون ایسٹ کریسنٹ ساحل پر واقع، نجی پرومینیڈ اور زیرِ سمندر سرنگ کے ذریعے شیخ زاید روڈ سے منسلک"
+  },
+  "Positioned on a prime beachfront plot along Palm Jumeirah's East Crescent, integrating continuous coastal boardwalks, private yacht jetty drop-offs, and direct sub-sea tunnel access to the Palm Trunk": {
+    en: "Positioned on a prime beachfront plot along Palm Jumeirah's East Crescent, integrating continuous coastal boardwalks, private yacht jetty drop-offs, and direct sub-sea tunnel access to the Palm Trunk",
+    ru: "Премиальный пляжный участок на Восточном полумесяце Пальм Джумейра с причалом для яхт и выездом через подводный тоннель",
+    ar: "موقع شاطئي متميز على الهلال الشرقي لنخلة جميرا يضم أرصفة يخوت خاصة وممشى ساحلياً ونفقاً بحرياً متصلاً بجذع النخلة",
+    zh: "雄踞朱美拉棕榈岛东新月湾一线海岸地块，融合滨海木栈道、私人游艇码头接驳及海底隧道直连",
+    de: "Erstklassiges Strandgrundstück am East Crescent von Palm Jumeirah mit privaten Yachtanlegern und direktem Tunnelzugang",
+    fr: "Terrain en front de mer sur le croissant est de Palm Jumeirah avec jetée privée pour yachts et accès direct par tunnel sous-marin",
+    it: "Lotto fronte mare sull'East Crescent di Palm Jumeirah con pontile privato per yacht e accesso diretto tramite tunnel sottomarino",
+    tr: "Palm Jumeirah Doğu Hilal'de sahil yürüyüş yolları, özel yat iskelesi ve doğrudan deniz altı tünel erişimli seçkin arsa",
+    hi: "पाम जुमेराह के ईस्ट क्रिसेंट के साथ एक प्रमुख समुद्र तटीय भूखंड पर स्थित, निजी यॉट जेटी और पाम ट्रंक तक सीधी सुरंग पहुंच के साथ",
+    ur: "پام جمیرا کے ایسٹ کریسنٹ پر ساحلی پلاٹ، نجی یاٹ جیٹی اور زیرِ سمندر سرنگ کے ذریعے براہ راست رسائی کے ساتھ"
+  },
+  "Prime beachfront plot along Palm West Beach on the Palm Jumeirah trunk, offering instant access to West Beach promenades, Nakheel Mall, and Sheikh Zayed Road": {
+    en: "Prime beachfront plot along Palm West Beach on the Palm Jumeirah trunk, offering instant access to West Beach promenades, Nakheel Mall, and Sheikh Zayed Road",
+    ru: "Первая линия Palm West Beach на стволе Пальм Джумейра с мгновенным доступом к променаду, Nakheel Mall и Sheikh Zayed Road",
+    ar: "موقع شاطئي رئيسي على ممشى بالم ويست بيتش في جذع نخلة جميرا مع وصول فوري إلى نخيل مول وشارع الشيخ زايد",
+    zh: "朱美拉棕榈岛主干Palm West Beach一线海滩黄金地块，瞬达西海滩步道、Nakheel Mall及谢赫扎耶德路",
+    de: "Erstklassiges Strandgrundstück am Palm West Beach auf Palm Jumeirah mit direktem Zugang zu Promenaden, Nakheel Mall und SZR",
+    fr: "Parcelle en front de mer à Palm West Beach sur le tronc de Palm Jumeirah avec accès immédiat au Nakheel Mall et à Sheikh Zayed Road",
+    it: "Lotto fronte mare lungo Palm West Beach sul tronco di Palm Jumeirah con accesso immediato a Nakheel Mall e Sheikh Zayed Road",
+    tr: "Palm Jumeirah gövdesindeki Palm West Beach boyunca Nakheel Mall ve Sheikh Zayed Road'a anında erişimli seçkin sahil arsası",
+    hi: "पाम जुमेराह ट्रंक पर पाम वेस्ट बीच के किनारे प्रमुख समुद्र तटीय स्थान, नखील मॉल और शेख जायद रोड तक त्वरित पहुंच के साथ",
+    ur: "پام جمیرا ٹرنک پر پام ویست بیچ کے ساتھ شاندار ساحلی پلاٹ، نخیل مال اور شیخ زاید روڈ تک فوری رسائی کے ساتھ"
   }
 };
 

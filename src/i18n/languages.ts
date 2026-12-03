@@ -109,6 +109,20 @@ export function isRtlLanguage(code: LanguageCode): boolean {
 }
 
 /**
+ * Returns a localized path preserving the language URL prefix for non-English locales.
+ */
+export function localeHref(path: string, lang: LanguageCode): string {
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  if (!lang || lang === DEFAULT_LANGUAGE || !(lang in LANGUAGES)) {
+    return normalized;
+  }
+  if (normalized === "/") {
+    return `/${lang}/`;
+  }
+  return `/${lang}${normalized}`;
+}
+
+/**
  * Detects system browser language and matches with supported languages.
  */
 export function getSystemLanguage(): LanguageCode {

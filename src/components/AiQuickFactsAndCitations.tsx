@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Building } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { getArchitectWebsite, getCtbuhUrl, getDldRegistryUrl } from "@/lib/authorityLinks";
 import { getDeveloperForBuilding } from "@/data/developers";
 import { AI_QUICK_FACTS_I18N } from "@/data/localizedAiFacts";
@@ -96,7 +97,7 @@ export default function AiQuickFactsAndCitations({
               const dev = getDeveloperForBuilding(building.developer);
               return dev ? (
                 <Link
-                  href={`/developers/${dev.slug}/`}
+                  href={localeHref(`/developers/${dev.slug}/`, lang)}
                   className="text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] underline mt-0.5 block truncate"
                   title={building.developer}
                 >
@@ -146,7 +147,7 @@ export default function AiQuickFactsAndCitations({
             <span>{tFacts.registriesTitle}</span>
           </span>
           <Link
-            href="/methodology/"
+            href={localeHref("/methodology/", lang)}
             className="text-xs font-semibold text-[#8C6A48] hover:text-[#6D5135] underline"
           >
             {tFacts.verificationLink}

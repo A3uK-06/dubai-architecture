@@ -6,6 +6,7 @@ import Image from "next/image";
 import { BUILDINGS } from "@/data/buildings";
 import { DISTRICTS } from "@/data/districts";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { getLocalizedBuilding, getLocalizedDistrict } from "@/data/localizedContent";
 import {
   isProtectedView,
@@ -354,7 +355,7 @@ export default function CatalogSection() {
               {/* Currency Selector Pills */}
               <div className="inline-flex items-center gap-1 bg-[#F1F5F9] p-1 rounded-xl border border-[#CBD5E1]">
                 <span className="text-[11px] font-bold text-[#64748B] px-1.5 hidden sm:inline">
-                  {t.calculator?.currency || "Валюта"}:
+                  {t.calculator?.currency || "Currency"}:
                 </span>
                 {CURRENCY_CODES.map((cCode) => (
                   <button
@@ -505,7 +506,7 @@ export default function CatalogSection() {
                   {/* Floating District Badge */}
                   <div className="absolute bottom-4 left-3.5 z-10">
                     <Link
-                      href={`/districts/${building.districtSlug}/`}
+                      href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                       className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-black/80 hover:bg-[#8C6A48] text-white border border-white/25 backdrop-blur-md text-xs sm:text-sm font-semibold tracking-wide transition-colors truncate drop-shadow-md"
                     >
                       <span>📍</span>
@@ -527,7 +528,7 @@ export default function CatalogSection() {
                 <div className="p-6 pt-5 sm:p-7 sm:pt-6 flex-1 flex flex-col">
                   {/* Tower Title */}
                   <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A] font-heading group-hover:text-[#8C6A48] transition-colors tracking-tight leading-snug">
-                    <Link href={`/buildings/${building.slug}/`}>
+                    <Link href={localeHref(`/buildings/${building.slug}/`, lang)}>
                       {building.name}
                     </Link>
                   </h3>
@@ -616,14 +617,14 @@ export default function CatalogSection() {
                   {/* 4. Выравнивание CTA по нижнему краю (margin-top: auto) */}
                   <div className="mt-auto pt-5 grid grid-cols-2 gap-2.5">
                     <Link
-                      href={`/buildings/${building.slug}/`}
+                      href={localeHref(`/buildings/${building.slug}/`, lang)}
                       className="flex items-center justify-center gap-1.5 py-3 px-3.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs sm:text-sm font-bold transition-all shadow-sm group/btn text-center"
                     >
                       <span className="truncate">{t.buildingCard.viewDetails}</span>
                       <span className="group-hover/btn:translate-x-1 transition-transform">&rarr;</span>
                     </Link>
                     <Link
-                      href={`/districts/${building.districtSlug}/`}
+                      href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                       className="flex items-center justify-center gap-1 py-3 px-3.5 rounded-xl bg-[#F8F9FA] hover:bg-[#F1F5F9] text-[#475569] hover:text-[#0F172A] border border-[#E2E8F0] text-xs sm:text-sm font-semibold transition-all group/btn text-center"
                     >
                       <span className="truncate">{t.buildingCard.exploreDistrict}</span>

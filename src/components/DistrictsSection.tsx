@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { DISTRICTS } from "@/data/districts";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { getLocalizedDistrict } from "@/data/localizedContent";
 
 export default function DistrictsSection() {
@@ -38,7 +39,7 @@ export default function DistrictsSection() {
           {localizedDistricts.map((district) => (
             <Link
               key={district.id}
-              href={`/districts/${district.slug}/`}
+              href={localeHref(`/districts/${district.slug}/`, lang)}
               className="group rounded-2xl border border-[#E2E8F0] bg-white overflow-hidden flex flex-col h-full hover:border-[#0F172A]/40 transition-all duration-300 shadow-float-card hover:shadow-float-card-hover"
             >
               {/* Photography Header with Floating Badges */}

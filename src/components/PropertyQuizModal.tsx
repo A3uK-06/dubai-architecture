@@ -6,7 +6,7 @@ import { useLang } from "@/context/LangContext";
 import { getAttributionData } from "@/lib/attribution";
 import { dispatchLead } from "@/lib/leadRouting";
 import { trackEvent } from "@/lib/analytics";
-import { getQuizTranslation, POPULAR_COUNTRIES } from "@/data/localizedQuiz";
+import { getQuizTranslation, getPopularCountries, getQuizErrors } from "@/data/localizedQuiz";
 
 interface PropertyQuizModalProps {
   isOpen: boolean;
@@ -58,7 +58,9 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
   const [currency, setCurrency] = useState("USD");
   const [budget, setBudget] = useState("");
   const [selectedLanguage, setSelectedLanguage] = useState<string>(siteLang || "ru");
-  const [clientCountry, setClientCountry] = useState("ОАЭ (UAE)");
+  const countries = getPopularCountries(siteLang);
+  const quizErrors = getQuizErrors(siteLang);
+  const [clientCountry, setClientCountry] = useState(countries[0]);
   const [customCountry, setCustomCountry] = useState("");
 
   const [name, setName] = useState("");
@@ -142,30 +144,30 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
     setErrorMsg("");
     if (step === 1) {
       if (!propertyType) {
-        setErrorMsg("Пожалуйста, выберите тип недвижимости");
+        setErrorMsg(quizErrors.selectType);
         return;
       }
       trackEvent("quiz_step_1_complete", { propertyType });
       setStep(2);
     } else if (step === 2) {
       if (!area) {
-        setErrorMsg("Пожалуйста, выберите интересующую площадь");
+        setErrorMsg(quizErrors.selectArea);
         return;
       }
       trackEvent("quiz_step_2_complete", { area, handoverTimeline });
       setStep(3);
     } else if (step === 3) {
       if (!budget.trim()) {
-        setErrorMsg("Пожалуйста, укажите или выберите бюджет");
+        setErrorMsg(quizErrors.enterBudget);
         return;
       }
       trackEvent("quiz_step_3_complete", { budget, currency });
       setStep(4);
     } else if (step === 4) {
-      const isOther = clientCountry.startsWith("Другая страна") || clientCountry === "Other";
+      const isOther = clientCountry.includes("Other") || clientCountry.startsWith("Другая страна");
       const finalCountry = isOther ? customCountry.trim() : clientCountry;
       if (!finalCountry) {
-        setErrorMsg("Пожалуйста, укажите страну клиента");
+        setErrorMsg(quizErrors.enterCountry);
         return;
       }
       trackEvent("quiz_step_4_complete", { country: finalCountry, language: selectedLanguage });
@@ -180,18 +182,18 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
     const targetMessenger = messengerOverride || selectedMessenger;
 
     if (!name.trim()) {
-      setErrorMsg("Пожалуйста, введите ваше имя");
+      setErrorMsg(quizErrors.enterName);
       return;
     }
     if (!phone.trim() || phone.replace(/\D/g, "").length < 7) {
-      setErrorMsg("Пожалуйста, введите корректный номер телефона с кодом страны");
+      setErrorMsg(quizErrors.enterPhone);
       return;
     }
 
     setIsSubmitting(true);
     setSubmittedMessenger(targetMessenger);
 
-    const isOther = clientCountry.startsWith("Другая страна") || clientCountry === "Other";
+    const isOther = clientCountry.includes("Other") || clientCountry.startsWith("Другая страна");
     const finalCountry = isOther ? customCountry.trim() : clientCountry;
     const finalPropertyTypeObj = propertyTypeItems.find((p) => p.id === propertyType);
     const finalAreaObj = areaItems.find((a) => a.id === area);
@@ -633,14 +635,14 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                   onChange={(e) => setClientCountry(e.target.value)}
                   className="w-full px-4 py-3 rounded-xl border border-[#CBD5E1] bg-white text-[#0F172A] font-medium text-sm focus:border-[#8C6A48] focus:ring-1 focus:ring-[#8C6A48] outline-none transition-all cursor-pointer"
                 >
-                  {POPULAR_COUNTRIES.map((c) => (
+                  {countries.map((c) => (
                     <option key={c} value={c}>
                       {c}
                     </option>
                   ))}
                 </select>
 
-                {(clientCountry.startsWith("Другая страна") || clientCountry === "Other") && (
+                {(clientCountry.includes("Other") || clientCountry.startsWith("Другая страна")) && (
                   <input
                     type="text"
                     value={customCountry}

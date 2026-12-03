@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import MethodologyModal from "@/components/MethodologyModal";
 import { FOOTER_I18N } from "@/data/localizedFooter";
 
@@ -158,7 +159,7 @@ export default function Footer() {
                   </button>
                   <span className="text-slate-600">•</span>
                   <Link
-                    href="/methodology/"
+                    href={localeHref("/methodology/", lang)}
                     className="text-xs text-amber-400 hover:text-amber-300 underline font-sans font-medium"
                   >
                     {tF.fullMethodologyPageLink}

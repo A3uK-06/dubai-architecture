@@ -6,6 +6,7 @@ import Image from "next/image";
 import { District } from "@/data/districts";
 import { BUILDINGS } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { getLocalizedDistrict, getLocalizedBuilding } from "@/data/localizedContent";
 import SchemaOrg from "@/components/SchemaOrg";
 import InvestmentLivabilityMatrix from "@/components/InvestmentLivabilityMatrix";
@@ -370,7 +371,7 @@ export default function DistrictDetailClient({
               {districtBuildings.map((building) => (
                 <Link
                   key={building.id}
-                  href={`/buildings/${building.slug}/`}
+                  href={localeHref(`/buildings/${building.slug}/`, lang)}
                   className="rounded-2xl border border-[#E5DFD3] bg-white overflow-hidden flex flex-col justify-between hover:border-[#8C6A48] shadow-soft-tint hover:shadow-medium-tint transition-all group"
                 >
                   <div className="relative h-44 w-full overflow-hidden bg-[#EFECE4] photo-gold-sheen">

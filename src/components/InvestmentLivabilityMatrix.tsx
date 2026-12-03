@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Building } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import LeadModal from "@/components/LeadModal";
 import { MATRIX_I18N } from "@/data/localizedMatrix";
 
@@ -94,7 +95,7 @@ export default function InvestmentLivabilityMatrix({
                     {/* Tower Name & Year */}
                     <td className="p-4">
                       <Link
-                        href={`/buildings/${b.slug}/`}
+                        href={localeHref(`/buildings/${b.slug}/`, lang)}
                         className="font-bold text-sm text-[#1C1917] group-hover:text-[#8C6A48] transition-colors block"
                       >
                         {b.name}

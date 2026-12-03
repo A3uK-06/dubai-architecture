@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Developer, getLocalizedDeveloper } from "@/data/developers";
 import { Building } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { useCurrency } from "@/context/CurrencyContext";
 import { getLocalizedBuilding } from "@/data/localizedContent";
 import { DEVELOPERS_PAGE_I18N } from "@/data/localizedDevelopersPage";
@@ -150,7 +151,7 @@ export default function DeveloperDetailClient({
                   {relatedBuildings.map((building) => (
                     <Link
                       key={building.id}
-                      href={`/buildings/${building.slug}/`}
+                      href={localeHref(`/buildings/${building.slug}/`, lang)}
                       className="rounded-2xl bg-white border border-[#E5DFD3] hover:border-[#8C6A48] transition-all overflow-hidden group shadow-soft-tint flex flex-col justify-between"
                     >
                       <div className="relative h-48 w-full overflow-hidden bg-[#0F172A]">

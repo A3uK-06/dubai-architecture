@@ -5,6 +5,7 @@ import Link from "next/link";
 import { DEVELOPERS, getLocalizedDeveloper } from "@/data/developers";
 import { BUILDINGS } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
+import { localeHref } from "@/i18n/languages";
 import { useCurrency } from "@/context/CurrencyContext";
 import { DEVELOPERS_PAGE_I18N } from "@/data/localizedDevelopersPage";
 
@@ -111,7 +112,7 @@ export default function DevelopersClient() {
                         {devBuildings.slice(0, 3).map((b) => (
                           <Link
                             key={b.id}
-                            href={`/buildings/${b.slug}/`}
+                            href={localeHref(`/buildings/${b.slug}/`, lang)}
                             className="text-[11px] font-medium px-2 py-0.5 rounded-md bg-white border border-[#DDD7CA] hover:border-[#8C6A48] text-[#1C1917] hover:text-[#8C6A48] transition-colors"
                           >
                             {b.name}

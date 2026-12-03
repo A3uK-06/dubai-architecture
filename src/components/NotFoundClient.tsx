@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { BUILDINGS } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
-import { LanguageCode } from "@/i18n/languages";
+import { LanguageCode, localeHref } from "@/i18n/languages";
 
 const NOT_FOUND_TEXT: Record<LanguageCode, {
   archiveNotice: string;
@@ -252,7 +252,7 @@ export default function NotFoundClient() {
                 {BUILDINGS.slice(0, 4).map((b) => (
                   <Link
                     key={b.id}
-                    href={`/buildings/${b.slug}/`}
+                    href={localeHref(`/buildings/${b.slug}/`, lang)}
                     className="p-2 rounded bg-zinc-900 hover:bg-zinc-800 text-zinc-200 hover:text-amber-400 transition-colors flex items-center justify-between"
                   >
                     <span className="truncate">{b.name}</span>
@@ -264,7 +264,7 @@ export default function NotFoundClient() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <Link
-                href="/"
+                href={localeHref("/", lang)}
                 className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-sm transition-all shadow-lg shadow-amber-500/20"
               >
                 {txt.returnHome}

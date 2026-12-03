@@ -444,5 +444,101 @@ export const ZONING_I18N: Record<string, Record<string, string>> = {
     tr: "Otel (1-32), Süitler (34-80) ve Penthouse'lara (81-101) hizmet veren üç bölgeli asansör grubu",
     hi: "होटल (1-32), सुइट्स (34-80), और पेंटहाउस (81-101) की सेवा करने वाली ट्रिपल-ज़ोन यात्री बैंकिंग",
     ur: "تین زونز والا لفٹ سسٹم برائے ہوٹل (1 تا 32)، سوئٹس (34 تا 80) اور پینٹ ہاؤسز (81 تا 101)"
+  },
+  "Dual sky lobbies at Levels 42 and 84 with dedicated express shuttles and local residential lifts": {
+    en: "Dual sky lobbies at Levels 42 and 84 with dedicated express shuttles and local residential lifts",
+    ru: "Два скай-лобби на 42-м и 84-м этажах с выделенными экспресс-шаттлами и локальными жилыми лифтами",
+    ar: "ردهتان سماويتان في الطابقين 42 و 84 مع مصاعد مكوكية سريعة مخصصة ومصاعد سكنية محلية",
+    zh: "位于42层和84层的双空中大堂，配备专用高速穿梭电梯与分区住宅客梯",
+    de: "Zwei Sky-Lobbies auf Ebene 42 und 84 mit eigenen Express-Shuttles und lokalen Wohnaufzügen",
+    fr: "Doubles sky lobbies aux niveaux 42 et 84 avec navettes express et ascenseurs résidentiels locaux",
+    it: "Doppie sky lobby ai piani 42 e 84 con navette express dedicate e ascensori residenziali locali",
+    tr: "42 ve 84. katlarda özel ekspres mekikler ve yerel konut asansörlü çift gökyüzü lobisi",
+    hi: "समर्पित एक्सप्रेस शटल और स्थानीय आवासीय लिफ्ट के साथ स्तर 42 और 84 पर दोहरी स्काई लॉबी",
+    ur: "42 اور 84 ویں منزل پر دوہری اسکائی لابیاں جن میں مخصوص ایکسپریس اور مقامی رہائشی لفٹس شامل ہیں"
+  },
+  "Segregated private residential express banks with biometric access and dedicated Baccarat hotel elevators": {
+    en: "Segregated private residential express banks with biometric access and dedicated Baccarat hotel elevators",
+    ru: "Раздельные приватные жилые экспресс-группы с биометрическим доступом и отдельные лифты отеля Baccarat",
+    ar: "مجموعات مصاعد سكنية سريعة منفصلة بالدخول البيومتري ومصاعد مخصصة لفندق باكارا",
+    zh: "配备生物识别门禁的独立私密住宅高速梯组，与巴卡拉酒店专用电梯完全分流",
+    de: "Getrennte private Wohn-Expressgruppen mit Biometriezugang und eigene Baccarat-Hotelaufzüge",
+    fr: "Batteries express résidentielles privées à accès biométrique et ascenseurs dédiés à l'hôtel Baccarat",
+    it: "Batterie express residenziali private con accesso biometrico e ascensori dedicati all'hotel Baccarat",
+    tr: "Biyometrik erişimli ayrılmış özel konut ekspres grupları ve özel Baccarat otel asansörleri",
+    hi: "बायोमेट्रिक एक्सेस के साथ अलग निजी आवासीय एक्सप्रेस बैंक और समर्पित बैकारेट होटल लिफ्ट",
+    ur: "بائیومیٹرک رسائی والی علیحدہ نجی رہائشی ایکسپریس لفٹس اور بیکریٹ ہوٹل کے لیے مخصوص لفٹس"
+  },
+  "Tri-zone destination dispatch with express sky shuttles to mid-tower wellness decks and private penthouse banks": {
+    en: "Tri-zone destination dispatch with express sky shuttles to mid-tower wellness decks and private penthouse banks",
+    ru: "Трёхзонная система распределения с экспресс-шаттлами к велнес-уровням и приватным лифтам пентхаусов",
+    ar: "نظام توزيع وجهات ثلاثي المناطق مع مصاعد سريعة لطوابق العافية الوسطى ومصاعد خاصة للبنتهاوس",
+    zh: "三区智能目的选层派梯，配直达中区康养平台的高速穿梭梯及顶层豪宅专用梯组",
+    de: "Dreizonige Zielwahlsteuerung mit Express-Shuttles zu Wellness-Ebenen und privaten Penthouse-Aufzügen",
+    fr: "Répartition tri-zone avec navettes express vers les niveaux bien-être et batteries privées des penthouses",
+    it: "Smistamento tri-zona con navette express per i ponti benessere e batterie private per gli attici",
+    tr: "Orta kule wellness katlarına ekspres mekikli ve özel penthouse gruplu üç bölgeli hedef yönlendirme",
+    hi: "मिड-टॉवर वेलनेस डेक और निजी पेंटहाउस बैंकों के लिए एक्सप्रेस शटल के साथ त्रि-ज़ोन गंतव्य प्रेषण",
+    ur: "درمیانی منزلوں کے ویلنس ڈیک اور نجی پینٹ ہاؤس لفٹس کے لیے ایکسپریس شٹلز کے ساتھ سہ زونی لفٹ نظام"
+  },
+  "Dual private elevator access direct into each individual penthouse residence with dedicated service and staff lifts": {
+    en: "Dual private elevator access direct into each individual penthouse residence with dedicated service and staff lifts",
+    ru: "Два приватных лифта с прямым доступом в каждый пентхаус и отдельные служебные лифты для персонала",
+    ar: "مصعدان خاصان يفتحان مباشرة داخل كل بنتهاوس مع مصاعد خدمة وموظفين منفصلة تماماً",
+    zh: "双部私家电梯直接刷卡入户至每套顶层豪宅，另配独立服务与佣人专用梯",
+    de: "Zweifacher privater Aufzugzugang direkt in jedes Penthouse sowie separate Service- und Personalaufzüge",
+    fr: "Double accès par ascenseur privé directement dans chaque penthouse avec monte-charges et ascenseurs de service",
+    it: "Doppio accesso privato con ascensore diretto in ogni attico e ascensori dedicati al personale di servizio",
+    tr: "Her penthouse rezidansa doğrudan çift özel asansör erişimi ile ayrı servis ve personel asansörleri",
+    hi: "प्रत्येक पेंटहाउस में सीधे दोहरे निजी लिफ्ट की पहुंच और समर्पित सेवा व स्टाफ लिफ्ट",
+    ur: "ہر پینٹ ہاؤس میں براہ راست دو نجی لفٹس کی رسائی اور عملے کے لیے علیحدہ سروس لفٹس"
+  },
+  "Direct private express lifts opening into private residential sky lobbies with separate service and freight shafts": {
+    en: "Direct private express lifts opening into private residential sky lobbies with separate service and freight shafts",
+    ru: "Прямые приватные экспресс-лифты в закрытые жилые скай-лобби с отдельными сервисными и грузовыми шахтами",
+    ar: "مصاعد سريعة خاصة تفتح مباشرة في ردهات سكنية علوية خاصة مع آبار خدمة وشحن منفصلة",
+    zh: "直达私密住宅空中大堂的专属高速电梯，配备完全隔离的服务与货运井道",
+    de: "Direkte private Expressaufzüge zu privaten Wohn-Sky-Lobbies mit separaten Service- und Lastenschächten",
+    fr: "Ascenseurs express privés ouvrant sur des sky lobbies résidentiels avec gaines de service séparées",
+    it: "Ascensori express privati diretti alle sky lobby residenziali con vani di servizio e montacarichi separati",
+    tr: "Ayrı servis ve yük şaftlarına sahip özel konut gökyüzü lobilerine açılan doğrudan özel ekspres asansörler",
+    hi: "अलग सेवा और माल ढुलाई शाफ्ट के साथ निजी आवासीय स्काई लॉबी में खुलने वाले सीधे निजी एक्सप्रेस लिफ्ट",
+    ur: "علیحدہ سروس اور کارگو شافٹ کے ساتھ نجی رہائشی اسکائی لابیوں میں کھلنے والی براہ راست ایکسپریس لفٹس"
+  },
+  "Private key-card high-speed residential lifts opening directly into unit foyers with separated back-of-house service cores": {
+    en: "Private key-card high-speed residential lifts opening directly into unit foyers with separated back-of-house service cores",
+    ru: "Приватные скоростные лифты по ключ-картам с выходом прямо в фойе резиденций и изолированным сервисным ядром",
+    ar: "مصاعد سكنية سريعة ببطاقات دخول تفتح مباشرة في بهو الوحدات مع نوى خدمة خلفية مفصولة",
+    zh: "刷卡直达入户玄关的私家高速住宅电梯，配合完全隔离的后勤服务核心筒",
+    de: "Private Hochgeschwindigkeitsaufzüge mit Schlüsselkarte direkt ins Wohnungsfoyer und getrenntem Servicekern",
+    fr: "Ascenseurs résidentiels rapides à carte ouvrant directement dans les foyers avec noyaux de service isolés",
+    it: "Ascensori residenziali ad alta velocità con key-card diretti agli ingressi e nuclei di servizio separati",
+    tr: "Ayrılmış arka servis çekirdekleriyle doğrudan daire fuayelerine açılan kartlı yüksek hızlı özel konut asansörleri",
+    hi: "अलग बैक-ऑफ-हाउस सर्विस कोर के साथ सीधे यूनिट फ़ोयर में खुलने वाले निजी की-कार्ड हाई-स्पीड आवासीय लिफ्ट",
+    ur: "علیحدہ بیک آف ہاؤس سروس کور کے ساتھ براہ راست یونٹ فویئر میں کھلنے والی کی کارڈ ہائی اسپیڈ لفٹس"
+  },
+  "Strictly segregated residential private-foyer lifts and back-of-house hotel/resort service cores preserving owner anonymity": {
+    en: "Strictly segregated residential private-foyer lifts and back-of-house hotel/resort service cores preserving owner anonymity",
+    ru: "Строго разделённые лифты в приватные фойе резидентов и отельные сервисные ядра для полной приватности владельцев",
+    ar: "فصل صارم بين مصاعد البهو السكني الخاصة ونوى خدمات الفندق والمنتجع للحفاظ على خصوصية الملاك",
+    zh: "严格隔离住宅私家入户电梯与酒店度假村后勤服务核心筒，充分保障业主隐私",
+    de: "Strikt getrennte private Wohnungs-Foyeraufzüge und Hotel-Servicekerne zur Wahrung der Privatsphäre",
+    fr: "Séparation stricte entre ascenseurs résidentiels privés et noyaux de service hôteliers préservant l'anonymat",
+    it: "Ascensori privati residenziali rigorosamente separati dai nuclei di servizio alberghieri per la massima privacy",
+    tr: "Mülk sahiplerinin gizliliğini koruyan, otel servis çekirdeklerinden kesin olarak ayrılmış özel fuaye asansörleri",
+    hi: "मालिक की गोपनीयता बनाए रखने के लिए सख्ती से अलग किए गए आवासीय निजी-फ़ोयर लिफ्ट और होटल सेवा कोर",
+    ur: "مالکان کی رازداری کے تحفظ کے لیے ہوٹل سروس کور سے مکمل طور پر الگ نجی رہائشی فویئر لفٹس"
+  },
+  "Dedicated biometric private residential lifts opening directly into each mega-penthouse foyer plus isolated service lift core": {
+    en: "Dedicated biometric private residential lifts opening directly into each mega-penthouse foyer plus isolated service lift core",
+    ru: "Персональные биометрические лифты с прямым выходом в фойе каждого мега-пентхауса и изолированное сервисное ядро",
+    ar: "مصاعد سكنية خاصة بالبصمة تفتح مباشرة في بهو كل ميجا بنتهاوس مع نواة مصاعد خدمة معزولة",
+    zh: "专属生物识别私家电梯直达每套超级顶层豪宅前厅，并配完全隔离的服务电梯核心筒",
+    de: "Biometrische Privataufzüge direkt in jedes Mega-Penthouse-Foyer plus isolierter Serviceaufzugskern",
+    fr: "Ascenseurs résidentiels biométriques ouvrant directement dans chaque méga-penthouse avec noyau de service isolé",
+    it: "Ascensori residenziali biometrici diretti nell'ingresso di ogni mega-attico più vano ascensori di servizio isolato",
+    tr: "Her mega-penthouse fuayesine doğrudan açılan biyometrik özel konut asansörleri ve izole servis çekirdeği",
+    hi: "प्रत्येक मेगा-पेंटहाउस फ़ोयर में सीधे खुलने वाले समर्पित बायोमेट्रिक निजी लिफ्ट और अलग सर्विस लिफ्ट कोर",
+    ur: "ہر میگا پینٹ ہاؤس کے فویئر میں براہ راست کھلنے والی بائیومیٹرک نجی لفٹس اور علیحدہ سروس لفٹ کور"
   }
 };

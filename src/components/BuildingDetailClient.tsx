@@ -7,7 +7,7 @@ import { Building, BUILDINGS } from "@/data/buildings";
 import { getDeveloperForBuilding } from "@/data/developers";
 import { getLocalizedBuildingAuditReview, AUDIT_UI_LABELS } from "@/data/localizedAuditReview";
 import { useLang } from "@/context/LangContext";
-import { LanguageCode } from "@/i18n/languages";
+import { LanguageCode, localeHref } from "@/i18n/languages";
 import { getLocalizedBuilding } from "@/data/localizedContent";
 import SchemaOrg from "@/components/SchemaOrg";
 import RoiCalculator from "@/components/RoiCalculator";
@@ -90,11 +90,27 @@ export default function BuildingDetailClient({
     if (!building.operatingSpecs?.annualServiceChargeAedSqFt) return null;
     const rateAed = building.operatingSpecs.annualServiceChargeAedSqFt;
     if (currency === "AED") {
-      return `${rateAed} ${tAudit.serviceChargeUnit || "AED / кв. фут"}`;
+      return `${rateAed} ${tAudit.serviceChargeUnit || "AED / sq.ft"}`;
     }
     const convertedRate = (rateAed * currencyInfo.rateFromAed).toFixed(1);
     return `~${convertedRate} ${currencyInfo.code} / sq.ft`;
   }, [building.operatingSpecs, currency, currencyInfo, tAudit.serviceChargeUnit]);
+
+  const uiExtras = useMemo(() => {
+    const map: Record<LanguageCode, { yr: string; yrNet: string; expandPhoto: string; heightLabel: string; floorsLabel: string; yearLabel: string }> = {
+      en: { yr: "yr", yrNet: "yr (Net)", expandPhoto: "Expand Photo", heightLabel: "Height", floorsLabel: "Floors", yearLabel: "Year" },
+      ru: { yr: "год", yrNet: "год (Net)", expandPhoto: "Увеличить", heightLabel: "Высота", floorsLabel: "Этажей", yearLabel: "Год" },
+      ar: { yr: "سنة", yrNet: "سنة (صافي)", expandPhoto: "تكبير الصورة", heightLabel: "الارتفاع", floorsLabel: "طوابق", yearLabel: "السنة" },
+      zh: { yr: "年", yrNet: "年 (净)", expandPhoto: "放大查看", heightLabel: "高度", floorsLabel: "层数", yearLabel: "年份" },
+      de: { yr: "Jahr", yrNet: "Jahr (Netto)", expandPhoto: "Foto vergrößern", heightLabel: "Höhe", floorsLabel: "Etagen", yearLabel: "Jahr" },
+      fr: { yr: "an", yrNet: "an (Net)", expandPhoto: "Agrandir", heightLabel: "Hauteur", floorsLabel: "Étages", yearLabel: "Année" },
+      it: { yr: "anno", yrNet: "anno (Netto)", expandPhoto: "Ingrandisci", heightLabel: "Altezza", floorsLabel: "Piani", yearLabel: "Anno" },
+      tr: { yr: "yıl", yrNet: "yıl (Net)", expandPhoto: "Fotoğrafı Büyüt", heightLabel: "Yükseklik", floorsLabel: "Kat", yearLabel: "Yıl" },
+      hi: { yr: "वर्ष", yrNet: "वर्ष (शुद्ध)", expandPhoto: "फ़ोटो बड़ा करें", heightLabel: "ऊंचाई", floorsLabel: "मंजिलें", yearLabel: "वर्ष" },
+      ur: { yr: "سال", yrNet: "سال (خالص)", expandPhoto: "تصویر بڑی کریں", heightLabel: "اونچائی", floorsLabel: "منزلیں", yearLabel: "سال" },
+    };
+    return map[lang] || map.en;
+  }, [lang]);
 
   const whatsappMessage = useMemo(() => {
     const messages: Record<LanguageCode, string> = {
@@ -177,7 +193,7 @@ export default function BuildingDetailClient({
                     const dev = getDeveloperForBuilding(building.developer);
                     return dev ? (
                       <Link
-                        href={`/developers/${dev.slug}/`}
+                        href={localeHref(`/developers/${dev.slug}/`, lang)}
                         className="text-[#8C6A48] hover:text-[#6D5135] underline font-bold"
                       >
                         {building.developer} ↗
@@ -190,7 +206,7 @@ export default function BuildingDetailClient({
                 <div className="text-[#DDD7CA]">•</div>
                 <div>
                   <span className="text-[#78716C]">{bd.districtLabel}: </span>
-                  <Link href={`/districts/${building.districtSlug}/`} className="text-[#8C6A48] hover:underline font-bold">
+                  <Link href={localeHref(`/districts/${building.districtSlug}/`, lang)} className="text-[#8C6A48] hover:underline font-bold">
                     {building.district}
                   </Link>
                 </div>
@@ -208,7 +224,7 @@ export default function BuildingDetailClient({
                 </div>
                 {estAnnualNetReturn && (
                   <div className="text-[11px] font-mono text-[#2D6A4F]/85 font-semibold mt-0.5">
-                    ~{estAnnualNetReturn.formatted} / {lang === "ru" ? "год" : "yr"}
+                    ~{estAnnualNetReturn.formatted} / {uiExtras.yr}
                   </div>
                 )}
               </div>
@@ -298,7 +314,7 @@ export default function BuildingDetailClient({
               />
             </svg>
             <span className="tracking-wider uppercase text-[10px] sm:text-xs">
-              {lang === "ru" ? "Увеличить" : "Expand Photo"}
+              {uiExtras.expandPhoto}
             </span>
           </div>
 
@@ -346,14 +362,14 @@ export default function BuildingDetailClient({
                   <span className="text-lg">📍</span>
                   <span className="text-xs text-[#78716C] font-semibold">{bd.districtLocationLabel}</span>
                   <Link
-                    href={`/districts/${building.districtSlug}/`}
+                    href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                     className="text-sm font-extrabold text-[#8C6A48] hover:text-[#6D5135] underline underline-offset-4 transition-colors"
                   >
                     {building.district} ↗
                   </Link>
                 </div>
                 <Link
-                  href={`/districts/${building.districtSlug}/`}
+                  href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                   className="px-3.5 py-1.5 rounded-xl bg-white border border-[#DDD7CA] hover:border-[#8C6A48] text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] transition-all shadow-2xs"
                 >
                   {bd.exploreDistrictCta}
@@ -525,7 +541,7 @@ export default function BuildingDetailClient({
                 </p>
               </div>
               <Link
-                href={`/districts/${building.districtSlug}/`}
+                href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#8C6A48] hover:bg-[#6D5135] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md shrink-0 group"
               >
                 <span>{bd.districtBannerButton}</span>
@@ -783,7 +799,7 @@ export default function BuildingDetailClient({
                 <div className="flex items-center justify-between text-[11px] font-bold text-[#78716C] uppercase tracking-wider px-0.5">
                   <span className="flex items-center gap-1.5">
                     <span>💱</span>
-                    <span>{t.calculator?.selectCurrency || "Валюта расчета:"}</span>
+                    <span>{t.calculator?.selectCurrency || "Currency:"}</span>
                   </span>
                   <span className="text-[10px] font-mono text-[#8C6A48]">
                     1 AED = {currencyInfo.rateFromAed} {currencyInfo.code}
@@ -846,7 +862,7 @@ export default function BuildingDetailClient({
                     </div>
                     {estAnnualNetReturn && (
                       <div className="text-[10px] font-mono text-[#2D6A4F]/85 font-semibold">
-                        ~{estAnnualNetReturn.formatted} / {lang === "ru" ? "год (Net)" : "yr (Net)"}
+                        ~{estAnnualNetReturn.formatted} / {uiExtras.yrNet}
                       </div>
                     )}
                   </div>
@@ -945,7 +961,7 @@ export default function BuildingDetailClient({
               {relatedBuildings.map((rel) => (
                 <Link
                   key={rel.id}
-                  href={`/buildings/${rel.slug}/`}
+                  href={localeHref(`/buildings/${rel.slug}/`, lang)}
                   className="rounded-2xl bg-white border border-[#E5DFD3] hover:border-[#8C6A48] transition-all overflow-hidden group flex flex-col justify-between shadow-soft-tint hover:shadow-medium-tint"
                 >
                   <div className="relative h-44 w-full overflow-hidden bg-[#EFECE4] photo-gold-sheen">
@@ -1004,9 +1020,9 @@ export default function BuildingDetailClient({
         subtitle={`${building.district} • ${building.heightMeters}m (${building.floors} fl) • ${building.developer}`}
         badges={[
           building.type,
-          `${building.heightMeters}m Height`,
-          `${building.floors} Floors`,
-          `Year: ${building.yearBuilt}`,
+          `${uiExtras.heightLabel}: ${building.heightMeters}m`,
+          `${building.floors} ${uiExtras.floorsLabel}`,
+          `${uiExtras.yearLabel}: ${building.yearBuilt}`,
           `ROI: ${building.investmentYield}`,
         ]}
       />
