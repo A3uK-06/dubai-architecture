@@ -2604,6 +2604,165 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Beauftragt von Alpago Properties als exklusiver Boutique-Penthouse-Turm am Palm West Beach.",
     "structuralSystem": "Zentraler Stahlbetonkern mit radialen vorgespannten Kragdecken und Verbund-Zugringen"
+  },
+  "bugatti-residences": {
+    "name": "Bugatti Residences by Binghatti",
+    "architect": "Muhammad Binghatti & Bugatti Design Team",
+    "developer": "Binghatti Developers",
+    "district": "Business Bay",
+    "type": "Wohngebäude",
+    "description": "Die weltweit ersten Bugatti Residences am Dubai Water Canal in Business Bay. Inspiriert von der französischen Riviera und Bugatti-Supersportwagen, mit privaten Autoaufzügen direkt bis in die Sky-Mansions.",
+    "architecturalHighlights": [
+      "Zwei Hochgeschwindigkeits-Autoaufzüge direkt in die privaten Sky-Garagen",
+      "Privatstrand-Pooldeck im Riviera-Stil auf der Podium-Ebene",
+      "Organisch geschwungene Kragbalkone ohne eine einzige gerade Linie",
+      "Privater Infinity-Pool auf der Terrasse jeder Sky-Mansion"
+    ],
+    "historicalNote": "Im Mai 2023 als erstes Immobilienprojekt von Bugatti mit Binghatti vorgestellt.",
+    "structuralSystem": "Stahlbetonkern mit aerodynamischen vorgespannten Kragdecken"
+  },
+  "habtoor-tower": {
+    "name": "Al Habtoor Tower",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "Business Bay / Sheikh Zayed Road",
+    "type": "Wohngebäude",
+    "description": "Monumentaler 81-stöckiger Wohnturm am Dubai Water Canal in Al Habtoor City. Mit innovativer Top-Down-Tiefgründung errichtet, die 30.000 Tonnen CO2 einsparte, sowie 18 Hochgeschwindigkeitsaufzügen.",
+    "architecturalHighlights": [
+      "Innovative Top-Down-Gründung mit 16 Monaten Bauzeitersparnis",
+      "Drei komplette Etagen mit Infinity-Pools, Padel-Plätzen und Luxus-Spas",
+      "360°-Panoramablick auf Dubai Canal, Arabischen Golf und Burj Khalifa",
+      "Direkte Anbindung an die Hotels und das Dubai Ferry Terminal in Al Habtoor City"
+    ],
+    "historicalNote": "2023 als einer der größten einzelnen Wohntürme des Nahen Ostens angekündigt.",
+    "structuralSystem": "Stahlbetonkern mit hochleistungsfähigen Auslegerfachwerken"
+  },
+  "address-beach-resort": {
+    "name": "Address Beach Resort (Jumeirah Gate)",
+    "architect": "Shaun Killa",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "Dubai Marina / JBR",
+    "type": "Gemischt genutzt",
+    "description": "77-stöckige Zwillingstürme, gekrönt vom weltweit höchsten Dach-Infinity-Pool (Guinness-Weltrekord auf 294 m). Direkt am JBR-Strand mit Blick auf Ain Dubai und Palm Jumeirah.",
+    "architecturalHighlights": [
+      "Guinness-Weltrekord für den höchsten Außen-Infinity-Pool in einem Gebäude (294 m)",
+      "Elliptische Aussparung im Zentrum zur Reduzierung der Windlasten",
+      "Direkter Zugang zum privaten JBR-Sandstrand und der Promenade",
+      "Geführt unter Emaars 5-Sterne-Flaggschiffmarke Address Hotels"
+    ],
+    "historicalNote": "Im Dezember 2020 fertiggestellt als Maßstab für Supertall-Resort-Architektur.",
+    "structuralSystem": "Stahlbeton-Zwillingstürme verbunden durch eine mehrgeschossige Stahlfachwerk-Skybridge"
+  },
+  "one-palm-omniyat": {
+    "name": "One Palm by Omniyat",
+    "architect": "SOMA Architects (New York)",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Wohngebäude",
+    "description": "Limitierte Kollektion von 94 Ultra-Luxus-Residenzen am Eingang von Palm Jumeirah, verwaltet von der Dorchester Collection, mit eigenem Yachtanleger und 100 m Privatstrand.",
+    "architecturalHighlights": [
+      "Extrem geringe Dichte: nur 94 großzügige Residenzen auf 25 Etagen",
+      "Exklusiver Fünf-Sterne-Service der Dorchester Collection",
+      "Privater Yachtsteg mit direkter Verbindung zu Dubai Marina",
+      "Interieurs von Super Potato (Japan) und Elicyon (Großbritannien)"
+    ],
+    "historicalNote": "Hielt 2017 (102 Mio. AED) und 2019 den Rekord für das teuerste Penthouse Dubais.",
+    "structuralSystem": "Stahlbeton-Kragrahmen mit weitgespannten vorgespannten Flachdecken"
+  },
+  "sobha-hartland-waves": {
+    "name": "Sobha Waves Opulence",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "Sobha Hartland & MBR City",
+    "type": "Wohngebäude",
+    "description": "Eleganter Wohnturm an der 1,8 km langen Kristalllagune in Sobha Hartland, errichtet nach Sobhas rückwärtsintegrierter Bauqualität mit unverbaubarem Blick auf Ras Al Khor und Downtown.",
+    "architecturalHighlights": [
+      "100% vertikal integrierte Eigenfertigung nach deutschen Ingenieurstandards",
+      "Direkter Zugang zur Kristalllagunen-Promenade und Parkanlagen",
+      "Unverbaubarer Blick auf das Naturschutzgebiet Ras Al Khor",
+      "Fußläufige Nähe zu renommierten internationalen Schulen"
+    ],
+    "historicalNote": "Maßstab für verarbeitungsreine Wohnqualität in Mohammed Bin Rashid City.",
+    "structuralSystem": "Zentraler Stahlbetonkern mit vorgespannten Flachdecken"
+  },
+  "creek-waters": {
+    "name": "Creek Waters",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "Dubai Creek Harbour",
+    "type": "Wohngebäude",
+    "description": "Hochmoderner Wohnturm auf Creek Island, der ruhiges Waterfront-Flair mit dauerhaften Panoramablicken auf die Skyline von Downtown Dubai und den Burj Khalifa verbindet.",
+    "architecturalHighlights": [
+      "Auskragendes Infinity-Pool-Deck direkt über dem Wasserkanal",
+      "Raumhohe Glasfassaden mit freiem Blick auf Burj Khalifa",
+      "Nahtlose Anbindung an den Creek Island Central Park"
+    ],
+    "historicalNote": "2023 als Emaars Flaggschiff-Wohnprojekt auf Creek Island lanciert.",
+    "structuralSystem": "Hochfester Stahlbetonkern mit vorgespannten Flachdecken"
+  },
+  "park-field-dubai-hills": {
+    "name": "Park Field Dubai Hills",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "Dubai Hills Estate",
+    "type": "Wohngebäude",
+    "description": "Moderne Zwillingstürme direkt am 180.000 m² großen Dubai Hills Park mit Low-E-Glasfassaden, Golfplatzblick und direktem Fußweg zur Dubai Hills Mall.",
+    "architecturalHighlights": [
+      "Direkte Parklage ohne kreuzenden Autoverkehr",
+      "Tiefe, verschattete Balkone gegen die Nachmittagssonne",
+      "Erhöhtes Infinity-Pool-Deck mit Blick auf Downtown und Golfplatz",
+      "Anschluss an 54 km Rad- und Laufwege im Quartier"
+    ],
+    "historicalNote": "2024 fertiggestellt als Teil des grünen Masterplans in Dubai Hills Estate.",
+    "structuralSystem": "Stahlbetonrahmen mit vorgespannten Flachdecken und Schubkern"
+  },
+  "central-park-city-walk": {
+    "name": "Central Park at City Walk",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "City Walk & Jumeirah",
+    "type": "Wohngebäude",
+    "description": "Biophiles Wohnensemble inmitten von 230.000 m² privater Parklandschaft im City Walk mit begrünten Terrassen und Blick auf den Burj Khalifa.",
+    "architecturalHighlights": [
+      "Biophiles Konzept mit vertikalen Gärten an allen Fassaden",
+      "Niedrige Bebauungsdichte an Dubais europäischstem Boulevard",
+      "Direkte Sichtachsen zum Burj Khalifa und Zabeel-Palast",
+      "Private Sportpavillons, Padel-Plätze und Laufstrecken"
+    ],
+    "historicalNote": "2021 von Meraas konzipiert für grünes Wohnen mitten im City Walk.",
+    "structuralSystem": "Ortbeton-Stahlbeton mit vorgespannten Decken und Kragterrassen"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "Palm Jebel Ali Water Residences",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "Palm Jebel Ali",
+    "type": "Wohngebäude",
+    "description": "Flaggschiff-Küstenresidenzen auf Palm Jebel Ali mit aerodynamischen Formen von Killa Design, privaten Yachtliegeplätzen und 110 km Küstenlinie.",
+    "architecturalHighlights": [
+      "Herausragende Strandlage am Stamm von Palm Jebel Ali mit 360°-Meerblick",
+      "Parametrische aerodynamische Fassade von Shaun Killa",
+      "CO2-neutraler Masterplan mit Smart-Grids und Solar-Fassadenelementen",
+      "Eigene Yachtliegeplätze und direkter Privatstrandzugang"
+    ],
+    "historicalNote": "2023 neu aufgelegt als Dubais größte Küstenerweiterung der nächsten Generation.",
+    "structuralSystem": "Hochbeständiger Marine-Stahlbeton mit kathodischem Schutz und tiefen Schlitzwänden"
+  },
+  "south-bay-towers": {
+    "name": "South Bay Executive Towers",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "Dubai South & Expo City",
+    "type": "Wohngebäude",
+    "description": "Repräsentative Wohntürme an einer 3 km langen Kristalllagune in Dubai South, in direkter Nähe zum 35-Mrd.-Dollar-Ausbau des Al Maktoum International Airport (DWC).",
+    "architecturalHighlights": [
+      "Direkte Lage an der 3 km langen Süßwasserlagune mit Privatstränden",
+      "Moderne Linienführung mit verschattenden Auskragungen",
+      "Strategische Nähe zum Flughafen DWC und Expo City Dubai",
+      "Clubhouse, Wellness-Spa und private Kajak-Anleger"
+    ],
+    "historicalNote": "Gestartet als zentrales Wohnquartier rund um den Ausbau des Flughafens DWC.",
+    "structuralSystem": "Stahlbeton-Rahmenkonstruktion mit vorgespannten Decken und Pfahlgründung"
   }
 };
 
@@ -3146,6 +3305,165 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Développé par Alpago Properties comme résidence de collection ultime sur le front de mer de Palm West Beach.",
     "structuralSystem": "Noyau central en béton armé avec dalles radiales précontraintes en porte-à-faux et anneaux de tension mixtes"
+  },
+  "bugatti-residences": {
+    "name": "Bugatti Residences by Binghatti",
+    "architect": "Muhammad Binghatti & Bugatti Design Team",
+    "developer": "Binghatti Developers",
+    "district": "Business Bay",
+    "type": "Résidentiel",
+    "description": "Les premières résidences Bugatti au monde, situées le long du canal de Dubaï à Business Bay. Inspirées de la Côte d'Azur et des hypercars Bugatti, avec ascenseurs à voitures privés menant directement aux sky mansions.",
+    "architecturalHighlights": [
+      "Deux ascenseurs à voitures haute vitesse montant directement dans les garages aériens",
+      "Plage de sable privée inspirée de la Riviera sur le podium",
+      "Balcons fluides en porte-à-faux sans aucune ligne droite",
+      "Piscine privée intégrée sur la terrasse de chaque sky mansion"
+    ],
+    "historicalNote": "Dévoilé en mai 2023 comme la première incursion immobilière de Bugatti avec Binghatti.",
+    "structuralSystem": "Noyau en béton armé avec dalles aérodynamiques précontraintes en porte-à-faux"
+  },
+  "habtoor-tower": {
+    "name": "Al Habtoor Tower",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "Business Bay / Sheikh Zayed Road",
+    "type": "Résidentiel",
+    "description": "Gratte-ciel résidentiel monumental de 81 étages surplombant le canal de Dubaï à Al Habtoor City, construit en méthode top-down ayant économisé 30 000 tonnes de CO2.",
+    "architecturalHighlights": [
+      "Ingénierie de fondation top-down réduisant le chantier de 16 mois",
+      "Trois niveaux complets d'équipements : piscines à débordement, padel et spas",
+      "Vues à 360° sur le canal de Dubaï, le Golfe et le Burj Khalifa",
+      "Accès direct aux hôtels d'Al Habtoor City et au terminal Dubai Ferry"
+    ],
+    "historicalNote": "Annoncé en 2023 comme l'une des plus grandes tours résidentielles du Moyen-Orient.",
+    "structuralSystem": "Noyau en béton armé avec fermes stabilisatrices haute performance"
+  },
+  "address-beach-resort": {
+    "name": "Address Beach Resort (Jumeirah Gate)",
+    "architect": "Shaun Killa",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "Dubai Marina / JBR",
+    "type": "Usage mixte",
+    "description": "Tours jumelles de 77 étages reliées au sommet par la plus haute piscine à débordement extérieure au monde (record Guinness à 294 m), avec plage privée à JBR.",
+    "architecturalHighlights": [
+      "Record Guinness de la plus haute piscine à débordement extérieure (294 m)",
+      "Ouverture elliptique centrale réduisant la pression des vents du Golfe",
+      "Accès direct à la plage privée de JBR et à la promenade",
+      "Géré sous l'enseigne 5 étoiles Address Hotels + Resorts d'Emaar"
+    ],
+    "historicalNote": "Achevé en décembre 2020 comme référence mondiale d'ingénierie hôtelière.",
+    "structuralSystem": "Tours jumelles en béton armé reliées par une passerelle en treillis d'acier"
+  },
+  "one-palm-omniyat": {
+    "name": "One Palm by Omniyat",
+    "architect": "SOMA Architects (New York)",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Résidentiel",
+    "description": "Collection limitée de 94 résidences ultra-luxueuses à l'entrée de Palm Jumeirah, gérée par Dorchester Collection, avec jetée privée et 100 m de plage.",
+    "architecturalHighlights": [
+      "Densité ultra-exclusive de seulement 94 résidences sur 25 étages",
+      "Services hôteliers complets assurés par Dorchester Collection",
+      "Jetée privée pour yachts vers Dubai Marina et le golfe Persique",
+      "Intérieurs signés Super Potato (Japon) et Elicyon (Royaume-Uni)"
+    ],
+    "historicalNote": "Record du penthouse le plus cher de Dubaï en 2017 (102 M AED) et 2019.",
+    "structuralSystem": "Ossature en porte-à-faux en béton armé avec dalles précontraintes"
+  },
+  "sobha-hartland-waves": {
+    "name": "Sobha Waves Opulence",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "Sobha Hartland & MBR City",
+    "type": "Résidentiel",
+    "description": "Tour résidentielle riveraine au bord du lagon cristallin de 1,8 km à Sobha Hartland, construite selon l'intégration verticale de Sobha avec vues sur Ras Al Khor.",
+    "architecturalHighlights": [
+      "Ingénierie allemande et fabrication interne intégrée à 100%",
+      "Accès direct à la promenade du lagon cristallin et aux parcs",
+      "Vues dégagées sur le sanctuaire de Ras Al Khor et Downtown",
+      "À distance de marche d'écoles internationales réputées"
+    ],
+    "historicalNote": "Référence de qualité de finition à Mohammed Bin Rashid City.",
+    "structuralSystem": "Noyau central en béton armé avec dalles plates précontraintes"
+  },
+  "creek-waters": {
+    "name": "Creek Waters",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "Dubai Creek Harbour",
+    "type": "Résidentiel",
+    "description": "Tour résidentielle contemporaine sur Creek Island offrant une vie paisible au bord de l'eau et des vues permanentes sur Downtown Dubai et le Burj Khalifa.",
+    "architecturalHighlights": [
+      "Pont de piscine à débordement en porte-à-faux au-dessus du canal",
+      "Façades vitrées du sol au plafond cadrant le Burj Khalifa",
+      "Intégration avec Creek Island Central Park et la promenade gastronomique"
+    ],
+    "historicalNote": "Lancé en 2023 comme fleuron résidentiel d'Emaar sur Creek Island.",
+    "structuralSystem": "Noyau central en béton haute résistance avec dalles plates précontraintes"
+  },
+  "park-field-dubai-hills": {
+    "name": "Park Field Dubai Hills",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "Dubai Hills Estate",
+    "type": "Résidentiel",
+    "description": "Tours jumelles contemporaines en bordure du parc central de 180 000 m² à Dubai Hills Estate, avec façades vitrées Low-E et accès piéton au Dubai Hills Mall.",
+    "architecturalHighlights": [
+      "Façade directe sur Dubai Hills Central Park sans traversée routière",
+      "Balcons profonds en retrait protégeant du soleil de l'après-midi",
+      "Piscine à débordement surélevée face à Downtown et au golf",
+      "Connexion aux 54 km de pistes cyclables et de jogging"
+    ],
+    "historicalNote": "Achevé en 2024 au cœur du corridor vert d'Emaar à Dubai Hills Estate.",
+    "structuralSystem": "Ossature en béton armé avec dalles plates précontraintes et noyau de contreventement"
+  },
+  "central-park-city-walk": {
+    "name": "Central Park at City Walk",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "City Walk & Jumeirah",
+    "type": "Résidentiel",
+    "description": "Ensemble résidentiel biophilique au sein de 230 000 m² de parc privé à City Walk, avec terrasses végétalisées et vues sur le Burj Khalifa.",
+    "architecturalHighlights": [
+      "Concept biophilique avec jardins verticaux en gradins sur les façades",
+      "Faible densité au cœur du boulevard piétonnier de City Walk",
+      "Vues directes sur le Burj Khalifa et les jardins du palais de Zabeel",
+      "Pavillons sportifs privés, terrains de padel et piscines paysagères"
+    ],
+    "historicalNote": "Conçu par Meraas en 2021 pour intégrer la nature au cœur de City Walk.",
+    "structuralSystem": "Béton armé coulé sur place avec dalles précontraintes et terrasses en porte-à-faux"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "Palm Jebel Ali Water Residences",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "Palm Jebel Ali",
+    "type": "Résidentiel",
+    "description": "Fleuron maritime de Dubaï sur Palm Jebel Ali, doté de formes aérodynamiques inspirées des vagues du Golfe, de postes d'amarrage privés et de 110 km de côtes.",
+    "architecturalHighlights": [
+      "Emplacement en front de mer sur le tronc de Palm Jebel Ali avec vue à 360°",
+      "Façade aérodynamique paramétrique signée Shaun Killa",
+      "Plan directeur zéro carbone avec micro-réseaux et panneaux solaires",
+      "Amarrage privé pour yachts et accès direct à la plage privée"
+    ],
+    "historicalNote": "Relancé en 2023 comme la plus vaste extension côtière de luxe de Dubaï.",
+    "structuralSystem": "Béton armé marin haute durabilité avec protection cathodique et parois moulées profondes"
+  },
+  "south-bay-towers": {
+    "name": "South Bay Executive Towers",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "Dubai South & Expo City",
+    "type": "Résidentiel",
+    "description": "Bordant un lagon d'eau douce cristalline de 3 km à Dubai South, à proximité immédiate de l'extension à 35 milliards de dollars de l'aéroport international Al Maktoum (DWC).",
+    "architecturalHighlights": [
+      "Façade directe sur le lagon de 3 km avec plages de sable privées",
+      "Lignes contemporaines et porte-à-faux ombragés optimisant le confort thermique",
+      "Proximité stratégique de l'aéroport DWC et d'Expo City Dubai",
+      "Clubhouse communautaire, spa et pontons de kayak privés"
+    ],
+    "historicalNote": "Lancé pour accompagner l'expansion résidentielle autour du hub aéroportuaire DWC.",
+    "structuralSystem": "Portiques en béton armé avec dalles précontraintes et fondations sur pieux"
   }
 };
 
@@ -3688,6 +4006,165 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Commissionato da Alpago Properties come torre residenziale d'autore sul lungomare di Palm West Beach.",
     "structuralSystem": "Nucleo centrale in cemento armato con solette radiali post-tese a sbalzo e anelli perimetrali compositi"
+  },
+  "bugatti-residences": {
+    "name": "Bugatti Residences by Binghatti",
+    "architect": "Muhammad Binghatti & Bugatti Design Team",
+    "developer": "Binghatti Developers",
+    "district": "Business Bay",
+    "type": "Residenziale",
+    "description": "Le prime residenze Bugatti al mondo lungo il Dubai Water Canal a Business Bay, con linee aerodinamiche ispirate alla Costa Azzurra e ascensori per auto fino alle sky mansion.",
+    "architecturalHighlights": [
+      "Due ascensori ad alta velocità per auto direttamente nei garage privati",
+      "Spiaggia sabbiosa privata in stile Riviera sul podio",
+      "Balconi fluidi a sbalzo senza alcuna linea retta",
+      "Piscina privata integrata nella terrazza di ogni sky mansion"
+    ],
+    "historicalNote": "Presentato nel maggio 2023 come primo progetto immobiliare di Bugatti con Binghatti.",
+    "structuralSystem": "Nucleo in cemento armato con solette aerodinamiche post-tese a sbalzo"
+  },
+  "habtoor-tower": {
+    "name": "Al Habtoor Tower",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "Business Bay / Sheikh Zayed Road",
+    "type": "Residenziale",
+    "description": "Monumentale grattacielo residenziale di 81 piani sul Dubai Water Canal ad Al Habtoor City, costruito con fondazioni top-down che hanno ridotto di 30.000 tonnellate le emissioni di CO2.",
+    "architecturalHighlights": [
+      "Ingegneria delle fondazioni top-down con 16 mesi di risparmio sui tempi",
+      "Tre interi piani di servizi con piscine a sfioro, campi da padel e spa",
+      "Viste a 360° su Dubai Canal, Golfo Persico e Burj Khalifa",
+      "Integrazione diretta con gli hotel di Al Habtoor City e il Dubai Ferry"
+    ],
+    "historicalNote": "Annunciato nel 2023 come una delle più grandi torri residenziali del Medio Oriente.",
+    "structuralSystem": "Nucleo in cemento armato con travi reticolari outrigger ad alte prestazioni"
+  },
+  "address-beach-resort": {
+    "name": "Address Beach Resort (Jumeirah Gate)",
+    "architect": "Shaun Killa",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "Dubai Marina / JBR",
+    "type": "Uso misto",
+    "description": "Torri gemelle di 77 piani unite in sommità dalla piscina a sfioro panoramica più alta del mondo (Guinness World Record a 294 m), con accesso diretto alla spiaggia di JBR.",
+    "architecturalHighlights": [
+      "Guinness World Record per la piscina a sfioro esterna più alta (294 m)",
+      "Vuoto ellittico centrale per alleviare la pressione dei venti del Golfo",
+      "Accesso diretto alla spiaggia privata di JBR e al lungomare",
+      "Gestito sotto il marchio alberghiero 5 stelle Address di Emaar"
+    ],
+    "historicalNote": "Completato nel dicembre 2020 come punto di riferimento nell'ingegneria dell'ospitalità.",
+    "structuralSystem": "Torri gemelle in cemento armato collegate da uno skybridge reticolare in acciaio"
+  },
+  "one-palm-omniyat": {
+    "name": "One Palm by Omniyat",
+    "architect": "SOMA Architects (New York)",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Residenziale",
+    "description": "Collezione limitata di 94 residenze ultra-lusso all'ingresso di Palm Jumeirah, gestita da Dorchester Collection, con molo privato e 100 metri di spiaggia privata.",
+    "architecturalHighlights": [
+      "Densità ultra-esclusiva di sole 94 ampie residenze su 25 piani",
+      "Servizi alberghieri completi gestiti da Dorchester Collection",
+      "Molo privato per yacht con accesso diretto a Dubai Marina",
+      "Interni firmati da Super Potato (Giappone) ed Elicyon (Regno Unito)"
+    ],
+    "historicalNote": "Record per l'attico più costoso venduto a Dubai nel 2017 (102M AED) e 2019.",
+    "structuralSystem": "Telaio a sbalzo in cemento armato con solette post-tese ad ampia luce"
+  },
+  "sobha-hartland-waves": {
+    "name": "Sobha Waves Opulence",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "Sobha Hartland & MBR City",
+    "type": "Residenziale",
+    "description": "Elegante torre residenziale affacciata sulla laguna cristallina di 1,8 km a Sobha Hartland, realizzata con la qualità costruttiva integrata Sobha e vista su Ras Al Khor.",
+    "architecturalHighlights": [
+      "Ingegneria tedesca e produzione interna integrata al 100%",
+      "Accesso diretto alla passeggiata sulla laguna cristallina e ai parchi",
+      "Viste panoramiche libere sulla riserva naturale di Ras Al Khor",
+      "A pochi passi da prestigiose scuole internazionali"
+    ],
+    "historicalNote": "Punto di riferimento per la qualità costruttiva a Mohammed Bin Rashid City.",
+    "structuralSystem": "Nucleo centrale in cemento armato con solette piane post-tese"
+  },
+  "creek-waters": {
+    "name": "Creek Waters",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "Dubai Creek Harbour",
+    "type": "Residenziale",
+    "description": "Torre residenziale contemporanea su Creek Island che unisce vita fronte mare e viste panoramiche permanenti su Downtown Dubai e Burj Khalifa.",
+    "architecturalHighlights": [
+      "Terrazza a sbalzo con piscina a sfioro direttamente sul canale",
+      "Vetrate a tutta altezza con vista permanente sul Burj Khalifa",
+      "Collegamento con Creek Island Central Park e il lungomare"
+    ],
+    "historicalNote": "Lanciato nel 2023 come progetto residenziale di punta di Emaar su Creek Island.",
+    "structuralSystem": "Nucleo centrale in calcestruzzo ad alta resistenza con solette piane post-tese"
+  },
+  "park-field-dubai-hills": {
+    "name": "Park Field Dubai Hills",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "Dubai Hills Estate",
+    "type": "Residenziale",
+    "description": "Torri gemelle contemporanee sul perimetro del Dubai Hills Park da 180.000 mq, con facciate vetrate Low-E, vista sul golf e collegamento pedonale al Dubai Hills Mall.",
+    "architecturalHighlights": [
+      "Affaccio diretto sul Dubai Hills Central Park senza traffico veicolare",
+      "Balconi profondi e arretrati contro la radiazione solare pomeridiana",
+      "Piscina a sfioro rialzata con vista su Downtown e sul campo da golf",
+      "Integrazione con 54 km di piste ciclabili e percorsi jogging"
+    ],
+    "historicalNote": "Completato nel 2024 lungo il corridoio verde Emaar a Dubai Hills Estate.",
+    "structuralSystem": "Telaio in cemento armato con solette piane post-tese e nucleo di taglio"
+  },
+  "central-park-city-walk": {
+    "name": "Central Park at City Walk",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "City Walk & Jumeirah",
+    "type": "Residenziale",
+    "description": "Complesso residenziale biofilico immerso in 230.000 mq di parco privato a City Walk, con terrazze verdi a cascata e vista sul Burj Khalifa.",
+    "architecturalHighlights": [
+      "Concetto biofilico con giardini verticali a gradoni sulle facciate",
+      "Bassa densità abitativa nel viale pedonale più esclusivo di Dubai",
+      "Linee visive dirette sul Burj Khalifa e sui giardini di Zabeel",
+      "Padiglioni sportivi privati, campi da padel e piscine immerse nel verde"
+    ],
+    "historicalNote": "Ideato da Meraas nel 2021 per portare il verde nel cuore di City Walk.",
+    "structuralSystem": "Cemento armato gettato in opera con solette post-tese e terrazze a sbalzo"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "Palm Jebel Ali Water Residences",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "Palm Jebel Ali",
+    "type": "Residenziale",
+    "description": "Fiore all'occhiello della nuova frontiera marittima di Dubai su Palm Jebel Ali, con forme aerodinamiche firmate Killa Design, posti barca privati e 110 km di costa.",
+    "architecturalHighlights": [
+      "Posizione fronte mare sul tronco di Palm Jebel Ali con orizzonti a 360°",
+      "Facciata aerodinamica parametrica progettata da Shaun Killa",
+      "Masterplan a zero emissioni con micro-reti e pannelli solari integrati",
+      "Ormeggi privati per yacht e accesso diretto alla spiaggia privata"
+    ],
+    "historicalNote": "Rilanciato nel 2023 come la più ambiziosa espansione costiera di lusso a Dubai.",
+    "structuralSystem": "Cemento armato marino ad alta durabilità con protezione catodica e paratie profonde"
+  },
+  "south-bay-towers": {
+    "name": "South Bay Executive Towers",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "Dubai South & Expo City",
+    "type": "Residenziale",
+    "description": "Affacciate su una laguna cristallina d'acqua dolce di 3 km a Dubai South, a ridosso dell'espansione da 35 miliardi di dollari dell'Al Maktoum International Airport (DWC).",
+    "architecturalHighlights": [
+      "Affaccio diretto sulla laguna di 3 km con spiagge private",
+      "Linee contemporanee con sbalzi ombreggianti per l'efficienza solare",
+      "Vicinanza strategica all'aeroporto DWC e a Expo City Dubai",
+      "Clubhouse, centro benessere e moli privati per kayak sulla laguna"
+    ],
+    "historicalNote": "Lanciato come polo residenziale attorno al grande ampliamento dell'aeroporto DWC.",
+    "structuralSystem": "Telai in cemento armato con solette post-tese e fondazioni su pali"
   }
 };
 
@@ -4230,6 +4707,165 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Alpago Properties tarafından Palm West Beach'in en özel penthouse koleksiyonu olarak geliştirilmiştir.",
     "structuralSystem": "Radyal art germeli konsol döşemelere ve kompozit çekme halkalarına sahip merkezi betonarme çekirdek"
+  },
+  "bugatti-residences": {
+    "name": "Bugatti Residences by Binghatti",
+    "architect": "Muhammad Binghatti & Bugatti Tasarım Ekibi",
+    "developer": "Binghatti Developers",
+    "district": "Business Bay",
+    "type": "Konut",
+    "description": "Business Bay'de Dubai Su Kanalı boyunca konumlanan dünyanın ilk Bugatti markalı rezidansları. Fransız Rivierası'ndan ilham alan akışkan hatları ve süper otomobilleri doğrudan gökyüzü malikanelerine çıkaran özel araç asansörleriyle öne çıkıyor.",
+    "architecturalHighlights": [
+      "Süper otomobilleri doğrudan özel gökyüzü garajlarına çıkaran iki yüksek hızlı araç asansörü",
+      "Podyum katında Riviera esintili özel kumlu plaj havuz güvertesi",
+      "Hiçbir düz çizgi içermeyen akışkan organik konsol balkonlar",
+      "Her gökyüzü malikanesinin terasında özel yüzme havuzu"
+    ],
+    "historicalNote": "Mayıs 2023'te Bugatti'nin Binghatti ile ilk gayrimenkul projesi olarak tanıtıldı.",
+    "structuralSystem": "Aerodinamik art germeli konsol döşemelere sahip betonarme çekirdek"
+  },
+  "habtoor-tower": {
+    "name": "Al Habtoor Tower",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "Business Bay / Şeyh Zayed Yolu",
+    "type": "Konut",
+    "description": "Al Habtoor City'de Dubai Su Kanalı'na bakan 81 katlı görkemli konut gökdeleni. 30.000 ton karbon emisyonu tasarrufu sağlayan yenilikçi yukarıdan aşağıya derin temel mühendisliğiyle inşa edilmiştir.",
+    "architecturalHighlights": [
+      "Standart süper yüksek inşaat süresinden 16 ay kazandıran temel mühendisliği",
+      "Sonsuzluk havuzları, padel kortları ve lüks spalar içeren üç tam donatı katı",
+      "Dubai Kanalı, Basra Körfezi ve Burj Khalifa'nın 360° panoramik manzarası",
+      "Al Habtoor City otelleri ve Dubai Ferry iskelesiyle doğrudan entegrasyon"
+    ],
+    "historicalNote": "2023'te Orta Doğu'nun en büyük tekil konut kulelerinden biri olarak duyuruldu.",
+    "structuralSystem": "Yüksek performanslı payandalı kirişlere sahip betonarme çekirdek"
+  },
+  "address-beach-resort": {
+    "name": "Address Beach Resort (Jumeirah Gate)",
+    "architect": "Shaun Killa",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "Dubai Marina / JBR",
+    "type": "Karma Kullanım",
+    "description": "Zirvesinde dünyanın en yüksek açık sonsuzluk havuzunu (294 m Guinness Dünya Rekoru) barındıran 77 katlı ikiz kuleler; JBR plajına ve Ain Dubai manzarasına doğrudan erişim sunar.",
+    "architecturalHighlights": [
+      "Bir binadaki en yüksek açık sonsuzluk havuzu Guinness Dünya Rekoru (294 m)",
+      "Körfez rüzgar basınçlarını azaltan ikonik eliptik orta boşluk",
+      "Özel JBR kumlu plajına ve sahil yürüyüş yoluna doğrudan erişim",
+      "Emaar'ın 5 yıldızlı amiral gemisi Address markası altında işletim"
+    ],
+    "historicalNote": "Aralık 2020'de süper yüksek otel mühendisliği için küresel bir ölçüt olarak tamamlandı.",
+    "structuralSystem": "Çok katlı çelik kafes gökyüzü köprüsü ile bağlanan betonarme ikiz kuleler"
+  },
+  "one-palm-omniyat": {
+    "name": "One Palm by Omniyat",
+    "architect": "SOMA Architects (New York)",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Konut",
+    "description": "Palm Jumeirah girişinde yer alan, Dorchester Collection tarafından yönetilen, özel yat iskelesine ve 100 metrelik özel plaja sahip 94 ultra lüks rezidans koleksiyonu.",
+    "architecturalHighlights": [
+      "25 katta yalnızca 94 geniş rezidans ile ultra düşük yoğunluk",
+      "Dorchester Collection tarafından sunulan eksiksiz otelcilik hizmetleri",
+      "Dubai Marina'ya doğrudan erişim sağlayan özel yat iskelesi",
+      "Super Potato (Japonya) ve Elicyon (İngiltere) imzalı iç mekanlar"
+    ],
+    "historicalNote": "2017 (102M AED) ve 2019'da Dubai'nin en pahalı penthouse satış rekorunu kırdı.",
+    "structuralSystem": "Geniş açıklıklı art germeli döşemelere sahip betonarme konsol çerçeve"
+  },
+  "sobha-hartland-waves": {
+    "name": "Sobha Waves Opulence",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "Sobha Hartland & MBR City",
+    "type": "Konut",
+    "description": "Sobha Hartland'daki 1,8 km'lik kristal lagün kıyısında yükselen, Sobha'nın geriye dönük entegre inşaat kalitesiyle inşa edilmiş ve Ras Al Khor manzaralı konut kulesi.",
+    "architecturalHighlights": [
+      "%100 kurum içi üretim ve Alman mühendislik standartları",
+      "Kristal lagün yürüyüş yoluna ve parklara doğrudan erişim",
+      "Ras Al Khor Yaban Hayatı Koruma Alanı ve Downtown manzarası",
+      "Seçkin uluslararası okullara yürüme mesafesi"
+    ],
+    "historicalNote": "Mohammed Bin Rashid City'de kusursuz işçilik kalitesinin simgesi.",
+    "structuralSystem": "Art germeli düz döşemelere sahip merkezi betonarme çekirdek"
+  },
+  "creek-waters": {
+    "name": "Creek Waters",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "Dubai Creek Harbour",
+    "type": "Konut",
+    "description": "Creek Island'da sahil yaşamını kalıcı Downtown Dubai ve Burj Khalifa silüeti manzaralarıyla birleştiren çağdaş konut kulesi.",
+    "architecturalHighlights": [
+      "Su kanalı üzerine doğrudan uzanan konsol sonsuzluk havuzu güvertesi",
+      "Burj Khalifa manzarasını çerçeveleyen yerden tavana cam cephe",
+      "Creek Island Central Park ve sahil restoranlarıyla bütünleşik yaşam"
+    ],
+    "historicalNote": "2023'te Emaar'ın Creek Island'daki amiral gemisi konut projesi olarak başlatıldı.",
+    "structuralSystem": "Art germeli düz döşemelere sahip yüksek dayanımlı beton merkezi çekirdek"
+  },
+  "park-field-dubai-hills": {
+    "name": "Park Field Dubai Hills",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "Dubai Hills Estate",
+    "type": "Konut",
+    "description": "180.000 m²'lik Dubai Hills Park çevresinde yer alan, Low-E cam cepheli, golf sahası manzaralı ve Dubai Hills Mall'a yaya bağlantılı modern ikiz kuleler.",
+    "architecturalHighlights": [
+      "Araç trafiğinden arındırılmış doğrudan Dubai Hills Central Park cephesi",
+      "Öğleden sonra güneş radyasyonunu kesen derin gölgeli balkonlar",
+      "Downtown ve golf sahası manzaralı yükseltilmiş sonsuzluk havuzu",
+      "Topluluk içindeki 54 km bisiklet ve koşu parkurlarına entegrasyon"
+    ],
+    "historicalNote": "2024'te Dubai Hills Estate yeşil koridorunun parçası olarak tamamlandı.",
+    "structuralSystem": "Art germeli düz döşemeli ve perde çekirdekli betonarme çerçeve"
+  },
+  "central-park-city-walk": {
+    "name": "Central Park at City Walk",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "City Walk & Jumeirah",
+    "type": "Konut",
+    "description": "City Walk'taki 230.000 m²'lik özel park alanı içinde yer alan, basamaklı yeşil teraslı ve Burj Khalifa manzaralı biyofilik konut projesi.",
+    "architecturalHighlights": [
+      "Tüm cephelerde dikey bahçeler içeren biyofilik mimari konsept",
+      "Dubai'nin seçkin yaya bulvarında düşük yoğunluklu orta katlı tasarım",
+      "Burj Khalifa ve Zabeel Sarayı bahçelerine doğrudan görüş hatları",
+      "Padel kortları, koşu parkurları ve özel spor pavyonları"
+    ],
+    "historicalNote": "2021'de Meraas tarafından City Walk merkezine yeşil yaşam getirmek için tasarlandı.",
+    "structuralSystem": "Art germeli döşemeli ve konsol teraslı yerinde dökme betonarme"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "Palm Jebel Ali Water Residences",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "Palm Jebel Ali",
+    "type": "Konut",
+    "description": "Palm Jebel Ali üzerinde Killa Design imzalı aerodinamik formlara, özel yat bağlama yerlerine ve 110 km sahil şeridine sahip yeni nesil kıyı rezidansları.",
+    "architecturalHighlights": [
+      "Palm Jebel Ali gövdesinde 360° deniz manzaralı görkemli sahil konumu",
+      "Shaun Killa tarafından geliştirilen parametrik aerodinamik cephe",
+      "Akıllı şebekeli ve güneş enerjili sıfır karbon masterplan",
+      "Tüm konutlar için özel yat bağlama yerleri ve doğrudan plaj erişimi"
+    ],
+    "historicalNote": "2023'te Dubai'nin yeni nesil en büyük lüks sahil genişlemesi olarak yeniden başlatıldı.",
+    "structuralSystem": "Katodik korumalı ve derin diyafram duvarlı deniz sınıfı yüksek dayanımlı betonarme"
+  },
+  "south-bay-towers": {
+    "name": "South Bay Executive Towers",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "Dubai South & Expo City",
+    "type": "Konut",
+    "description": "Dubai South'ta 3 km'lik kristal tatlı su lagünü kıyısında yer alan, 35 milyar dolarlık Al Maktoum Uluslararası Havalimanı (DWC) genişlemesinin merkezindeki konut kuleleri.",
+    "architecturalHighlights": [
+      "Özel kumlu plajlara sahip 3 km'lik kristal lagüne doğrudan cephe",
+      "Pasif güneş enerjisi verimliliği sağlayan gölgeli konsollar",
+      "DWC Havalimanı ve Expo City Dubai'ye stratejik yakınlık",
+      "Kulüp binası, wellness spa ve lagünde özel kano iskeleleri"
+    ],
+    "historicalNote": "DWC Havalimanı'nın dev genişlemesi çevresindeki konut gelişiminin öncüsü.",
+    "structuralSystem": "Art germeli döşemelere ve kazıklı temele sahip betonarme çerçeve"
   }
 };
 
@@ -4772,6 +5408,165 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "पाम वेस्ट बीच पर अल्पागो प्रॉपर्टीज द्वारा विकसित अल्ट्रा-एक्सक्लूसिव पेंटहाउस टॉवर।",
     "structuralSystem": "रेडियल पोस्ट-टेंशन कैंटिलीवर स्लैब और पेरिमीटर स्टील-कंक्रीट कंपोजिट रिंग्स के साथ प्रबलित कंक्रीट कोर"
+  },
+  "bugatti-residences": {
+    "name": "बुगाटी रेजिडेंस बाय बिंगहाटी",
+    "architect": "मुहम्मद बिंगहाटी और बुगाटी डिज़ाइन टीम",
+    "developer": "Binghatti Developers",
+    "district": "बिजनेस बे (Business Bay)",
+    "type": "आवासीय",
+    "description": "बिजनेस बे में दुबई वाटर कैनाल के किनारे स्थित दुनिया का पहला बुगाटी रेजिडेंस। इसमें निजी कार लिफ्ट की सुविधा है जो सुपरकारों को सीधे स्काई मेंशन में ले जाती है।",
+    "architecturalHighlights": [
+      "निजी स्काई गैराज में सीधे जाने वाली दो हाई-स्पीड कार लिफ्ट",
+      "पोडियम स्तर पर रिवेरा-प्रेरित निजी रेतीला समुद्र तट पूल डेक",
+      "बिना किसी सीधी रेखा के प्रवाही जैविक कैंटिलीवर बालकनी",
+      "प्रत्येक स्काई मेंशन की छत पर निजी स्विमिंग पूल"
+    ],
+    "historicalNote": "मई 2023 में बिंगहाटी के साथ बुगाटी के पहले रियल एस्टेट प्रोजेक्ट के रूप में अनावरण।",
+    "structuralSystem": "एरोडायनामिक पोस्ट-टेंशन कैंटिलीवर स्लैब के साथ प्रबलित कंक्रीट कोर"
+  },
+  "habtoor-tower": {
+    "name": "अल हब्तूर टॉवर (Al Habtoor Tower)",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "बिजनेस बे / शेख जायद रोड",
+    "type": "आवासीय",
+    "description": "अल हब्तूर सिटी में दुबई वाटर कैनाल के ऊपर 81-मंजिला भव्य आवासीय गगनचुंबी इमारत, जिसे 30,000 टन कार्बन उत्सर्जन बचाने वाली टॉप-डाउन तकनीक से बनाया गया है।",
+    "architecturalHighlights": [
+      "टॉप-डाउन नींव इंजीनियरिंग जिससे निर्माण समय में 16 महीने की बचत हुई",
+      "इन्फिनिटी पूल, पैडल कोर्ट और लक्जरी स्पा के साथ तीन पूर्ण सुविधा स्तर",
+      "दुबई कैनाल, अरब की खाड़ी और बुर्ज खलीफा का 360-डिग्री दृश्य",
+      "अल हब्तूर सिटी होटलों और दुबई फेरी टर्मिनल से सीधा जुड़ाव"
+    ],
+    "historicalNote": "2023 में मध्य पूर्व के सबसे बड़े एकल आवासीय टॉवरों में से एक के रूप में घोषित।",
+    "structuralSystem": "उच्च-प्रदर्शन आउटरिगर ट्रस के साथ प्रबलित कंक्रीट कोर"
+  },
+  "address-beach-resort": {
+    "name": "एड्रेस बीच रिज़ॉर्ट (Address Beach Resort)",
+    "architect": "शॉन किला (Shaun Killa)",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "दुबई मरीना / JBR",
+    "type": "मिश्रित उपयोग",
+    "description": "77-मंजिला जुड़वां टॉवर जो शीर्ष पर दुनिया के सबसे ऊंचे आउटडोर इन्फिनिटी पूल (294 मीटर पर गिनीज वर्ल्ड रिकॉर्ड) से जुड़े हैं, जिसमें निजी JBR बीच एक्सेस है।",
+    "architecturalHighlights": [
+      "इमारत में सबसे ऊंचे आउटडोर इन्फिनिटी पूल का गिनीज वर्ल्ड रिकॉर्ड (294 मीटर)",
+      "हवा के दबाव को कम करने के लिए केंद्र में प्रतिष्ठित अंडाकार खाली स्थान",
+      "निजी JBR रेतीले समुद्र तट और वाटरफ्रंट प्रोमेनेड तक सीधी पहुंच",
+      "एम्मार के 5-स्टार एड्रेस होटल्स ब्रांड के तहत संचालित"
+    ],
+    "historicalNote": "दिसंबर 2020 में सुुपरटॉल हॉस्पिटैलिटी इंजीनियरिंग के मानक के रूप में पूर्ण।",
+    "structuralSystem": "बहु-मंजिला स्टील ट्रस स्काईब्रिज से जुड़े प्रबलित कंक्रीट जुड़वां टॉवर"
+  },
+  "one-palm-omniyat": {
+    "name": "वन पाम बाय ओम्नियत (One Palm by Omniyat)",
+    "architect": "SOMA Architects (न्यूयॉर्क)",
+    "developer": "Omniyat",
+    "district": "पाम जुमेराह",
+    "type": "आवासीय",
+    "description": "पाम जुमेराह के प्रवेश द्वार पर डोरचेस्टर कलेक्शन द्वारा प्रबंधित 94 अल्ट्रा-लक्जरी आवासों का सीमित संग्रह, जिसमें निजी जेटी और 100 मीटर निजी समुद्र तट है।",
+    "architecturalHighlights": [
+      "25 मंजिलों में केवल 94 विशाल आवासों का अति-विशिष्ट घनत्व",
+      "डोरचेस्टर कलेक्शन द्वारा प्रबंधित पूर्ण आतिथ्य सेवाएं",
+      "दुबई मरीना तक सीधी नाव पहुंच प्रदान करने वाली निजी यॉट जेटी",
+      "सुपर पोटैटो (जापान) और एलिसियन (यूके) द्वारा डिज़ाइन किए गए इंटीरियर"
+    ],
+    "historicalNote": "2017 (102M AED) और 2019 में दुबई के सबसे महंगे पेंटहाउस बिक्री का रिकॉर्ड बनाया।",
+    "structuralSystem": "विशाल पोस्ट-टेंशन फ्लोरप्लेट्स के साथ प्रबलित कंक्रीट कैंटिलीवर फ्रेम"
+  },
+  "sobha-hartland-waves": {
+    "name": "शोभा वेव्स ओपुलेंस (Sobha Waves Opulence)",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "शोभा हार्टलैंड और MBR सिटी",
+    "type": "आवासीय",
+    "description": "शोभा हार्टलैंड में 1.8 किमी क्रिस्टल लैगून पर स्थित वाटरफ्रंट आवासीय टॉवर, जिसमें रास अल खोर अभयारण्य और डाउनटाउन दुबई के स्थायी दृश्य हैं।",
+    "architecturalHighlights": [
+      "100% इन-हाउस निर्माण और जर्मन इंजीनियरिंग गुणवत्ता मानक",
+      "क्रिस्टल लैगून बोर्डवॉक और सामुदायिक पार्कों तक सीधी पहुंच",
+      "रास अल खोर वन्यजीव अभयारण्य के निर्बाध पैनोरमिक दृश्य",
+      "प्रमुख अंतरराष्ट्रीय स्कूलों से पैदल दूरी"
+    ],
+    "historicalNote": "मोहम्मद बिन राशिद सिटी में शून्य-दोष निर्माण गुणवत्ता का मानक।",
+    "structuralSystem": "पोस्ट-टेंशन फ्लैट स्लैब के साथ केंद्रीय प्रबलित कंक्रीट कोर"
+  },
+  "creek-waters": {
+    "name": "क्रीक वाटर्स (Creek Waters)",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "दुबई क्रीक हार्बर",
+    "type": "आवासीय",
+    "description": "क्रीक आइलैंड पर समकालीन आवासीय टॉवर जो शांत वाटरफ्रंट जीवन को डाउनटाउन दुबई और बुर्ज खलीफा के स्थायी दृश्यों के साथ जोड़ता है।",
+    "architecturalHighlights": [
+      "पानी की नहर के ऊपर फैला कैंटिलीवर रिज़ॉर्ट-स्टाइल इन्फिनिटी पूल डेक",
+      "बुर्ज खलीफा के स्थायी दृश्यों को फ्रेम करती फ़र्श से छत तक कांच की वास्तुकला",
+      "क्रीक आइलैंड सेंट्रल पार्क और वाटरफ्रंट डाइनिंग के साथ एकीकृत"
+    ],
+    "historicalNote": "2023 में क्रीक आइलैंड पर एम्मार के प्रमुख आवासीय प्रोजेक्ट के रूप में लॉन्च।",
+    "structuralSystem": "पोस्ट-टेंशन फ्लैट स्लैब के साथ उच्च-शक्ति कंक्रीट केंद्रीय कोर"
+  },
+  "park-field-dubai-hills": {
+    "name": "पार्क फील्ड दुबई हिल्स",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "दुबई हिल्स एस्टेट",
+    "type": "आवासीय",
+    "description": "180,000 वर्ग मीटर दुबई हिल्स पार्क की परिधि पर स्थित आधुनिक जुड़वां आवासीय टॉवर, जिसमें Low-E ग्लास फसाड और गोल्फ कोर्स के दृश्य हैं।",
+    "architecturalHighlights": [
+      "दुबई हिल्स सेंट्रल पार्क पर सीधा फ्रंटेज और पैदल मार्ग",
+      "दोपहर की धूप से बचाने के लिए गहरी छायादार बालकनियाँ",
+      "डाउनटाउन और गोल्फ कोर्स के दृश्यों वाला एलिवेटेड इन्फिनिटी पूल डेक",
+      "54 किमी साइकिल और जॉगिंग ट्रैक से जुड़ाव"
+    ],
+    "historicalNote": "दुबई हिल्स एस्टेट में एम्मार के ग्रीन मास्टरप्लान के हिस्से के रूप में 2024 में पूर्ण।",
+    "structuralSystem": "फ्लैट-स्लैब पोस्ट-टेंशन फ़र्श और शियर कोर के साथ प्रबलित कंक्रीट फ्रेम"
+  },
+  "central-park-city-walk": {
+    "name": "सेंट्रल पार्क एट सिटी वॉक",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "सिटी वॉक और जुमेराह",
+    "type": "आवासीय",
+    "description": "सिटी वॉक में 230,000 वर्ग मीटर के निजी पार्क के भीतर स्थित बायोफिलिक आवासीय परियोजना, जिसमें हरे-भरे छत उद्यान और बुर्ज खलीफा के दृश्य हैं।",
+    "architecturalHighlights": [
+      "सभी पहलुओं पर सीढ़ीदार वर्टिकल गार्डन के साथ बायोफिलिक वास्तुकला",
+      "दुबई के प्रमुख पैदल बुलेवार्ड जिले में कम घनत्व वाला डिज़ाइन",
+      "बुर्ज खलीफा और ज़ाबिल पैलेस के मैदानों के सीधे दृश्य",
+      "पैडल टेनिस कोर्ट, रनिंग ट्रैक और लॉन स्विमिंग पूल"
+    ],
+    "historicalNote": "सिटी वॉक में हरित जीवन लाने के लिए 2021 में मीरास द्वारा परिकल्पित।",
+    "structuralSystem": "पोस्ट-टेंशन स्लैब और कैंटिलीवर छतों के साथ कास्ट-इन-प्लेस प्रबलित कंक्रीट"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "पाम जेबेल अली वाटर रेजिडेंस",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "पाम जेबेल अली",
+    "type": "आवासीय",
+    "description": "पाम जेबेल अली पर दुबई की अगली समुद्री सीमा का मुकुट रत्न, जिसमें किला डिज़ाइन के एरोडायनामिक रूप, निजी मरीना स्लिप और 110 किमी समुद्र तट हैं।",
+    "architecturalHighlights": [
+      "360-डिग्री समुद्री क्षितिज के साथ पाम जेबेल अली ट्रंक पर भव्य समुद्र तट स्थिति",
+      "शॉन किला द्वारा विकसित पैरामेट्रिक एरोडायनामिक फसाड",
+      "स्मार्ट माइक्रोग्रिड और सोलर फसाड पैनल के साथ शून्य-कार्बन योजना",
+      "सभी आवासों के लिए निजी यॉट बर्थ और सीधा समुद्र तट"
+    ],
+    "historicalNote": "2023 में दुबई के सबसे प्रतीक्षित लक्जरी तटीय विस्तार के रूप में पुनः लॉन्च।",
+    "structuralSystem": "कैथोडिक सुरक्षा और गहरी समुद्री दीवारों के साथ मरीन-ग्रेड उच्च-स्थायित्व कंक्रीट"
+  },
+  "south-bay-towers": {
+    "name": "साउथ बे एग्जीक्यूटिव टॉवर्स",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "दुबई साउथ और एक्सपो सिटी",
+    "type": "आवासीय",
+    "description": "दुबई साउथ में 3 किमी क्रिस्टल लैगून के किनारे स्थित प्रमुख आवासीय टॉवर, जो $35 बिलियन के अल मकतूम अंतरराष्ट्रीय हवाई अड्डे (DWC) के विस्तार से लाभान्वित हैं।",
+    "architecturalHighlights": [
+      "निजी रेतीले समुद्र तटों के साथ 3 किमी क्रिस्टल लैगून पर सीधा फ्रंटेज",
+      "सौर ऊर्जा दक्षता के लिए छायादार कैंटिलीवर के साथ आधुनिक रेखाएं",
+      "DWC हवाई अड्डे और एक्सपो सिटी दुबई से रणनीतिक निकटता",
+      "क्लबहाउस, वेलनेस स्पा और लैगून पर निजी कयाक डॉक"
+    ],
+    "historicalNote": "DWC हवाई अड्डे के मेगा-विस्तार के आसपास आवासीय विकास के लिए लॉन्च।",
+    "structuralSystem": "पोस्ट-टेंशन स्लैब और पाइल नींव के साथ प्रबलित कंक्रीट मोमेंट फ्रेम"
   }
 };
 
@@ -5314,6 +6109,165 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "الپاگو پراپرٹیز کی جانب سے پام ویسٹ بیچ پر تعمیر کردہ انتہائی خصوصی پینٹ ہاؤس ٹاور۔",
     "structuralSystem": "ریڈیل پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور کمپوزٹ ٹینشن رِنگز کے ساتھ مضبوط کنکریٹ کور"
+  },
+  "bugatti-residences": {
+    "name": "بوگاٹی ریزیڈنسز بائی بن غاطی",
+    "architect": "محمد بن غاطی اور بوگاٹی ڈیزائن ٹیم",
+    "developer": "Binghatti Developers",
+    "district": "بزنس بے (Business Bay)",
+    "type": "رہائشی",
+    "description": "بزنس بے میں دبئی واٹر کینال کے کنارے دنیا کی پہلی بوگاٹی برانڈڈ رہائش گاہیں، جن میں تیز رفتار کار لفٹس شامل ہیں جو سپر کاروں کو براہ راست پینٹ ہاؤس تک پہنچاتی ہیں۔",
+    "architecturalHighlights": [
+      "پرائیویٹ اسکائی گیراج میں براہ راست جانے والی دو تیز رفتار کار لفٹس",
+      "پوڈیم سطح پر فرانسیسی رویرا طرز کا نجی ریتلا ساحلی پول ڈیک",
+      "بغیر کسی سیدھی لکیر کے خم دار کینٹی لیور بالکونیاں",
+      "ہر اسکائی مینشن کی چھت پر نجی سوئمنگ پول"
+    ],
+    "historicalNote": "مئی 2023 میں بن غاطی کے ساتھ بوگاٹی کے پہلے رئیل اسٹیٹ منصوبے کے طور پر متعارف کرایا گیا۔",
+    "structuralSystem": "ایروڈائنامک پوسٹ ٹینشنڈ کینٹی لیور سلیبز کے ساتھ مضبوط کنکریٹ کور"
+  },
+  "habtoor-tower": {
+    "name": "الحبتور ٹاور (Al Habtoor Tower)",
+    "architect": "Makki & Associates",
+    "developer": "Al Habtoor Group",
+    "district": "بزنس بے / شیخ زاید روڈ",
+    "type": "رہائشی",
+    "description": "الحبتور سٹی میں دبئی واٹر کینال پر 81 منزلہ عظیم رہائشی عمارت، جس کی جدید ٹاپ ڈاؤن فاؤنڈیشن انجینئرنگ نے 30,000 ٹن کاربن اخراج کی بچت کی۔",
+    "architecturalHighlights": [
+      "ٹاپ ڈاؤن فاؤنڈیشن انجینئرنگ جس سے تعمیراتی وقت میں 16 ماہ کی بچت ہوئی",
+      "انفینٹی پولز، پیڈل کورٹس اور لگژری سپا پر مشتمل تین مکمل سہولتی منزلیں",
+      "دبئی کینال، خلیج عرب اور برج خلیفہ کا 360 ڈگری نظارہ",
+      "الحبتور سٹی ہوٹلوں اور دبئی فیری ٹرمینل سے براہ راست رابطہ"
+    ],
+    "historicalNote": "2023 میں مشرق وسطیٰ کے سب سے بڑے واحد رہائشی ٹاورز میں سے ایک کے طور پر اعلان کیا گیا۔",
+    "structuralSystem": "ہائی پرفارمنس آؤٹ ریگر ٹرسز کے ساتھ مضبوط کنکریٹ کور"
+  },
+  "address-beach-resort": {
+    "name": "ایڈریس بیچ ریسورٹ (Address Beach Resort)",
+    "architect": "شان کیلا (Shaun Killa)",
+    "developer": "Al Ain Holding / Emaar Hospitality",
+    "district": "دبئی مرینا / JBR",
+    "type": "مخلوط استعمال",
+    "description": "77 منزلہ جڑواں ٹاورز جن کے اوپری حصے کو دنیا کے بلند ترین آؤٹ ڈور انفینٹی پول (294 میٹر پر گنیز ورلڈ ریکارڈ) سے جوڑا گیا ہے، JBR کے نجی ساحل تک براہ راست رسائی کے ساتھ۔",
+    "architecturalHighlights": [
+      "عمارت میں بلند ترین آؤٹ ڈور انفینٹی پول کا گنیز ورلڈ ریکارڈ (294 میٹر)",
+      "ہوا کے دباؤ کو کم کرنے کے لیے مرکز میں بیضوی خلا",
+      "JBR کے نجی ریتلے ساحل اور واٹر فرنٹ پرومینیڈ تک براہ راست رسائی",
+      "اعمار کے 5 اسٹار فلیگ شپ برانڈ Address Hotels کے زیر انتظام"
+    ],
+    "historicalNote": "دسمبر 2020 میں بلند ترین ہاسپٹلٹی انجینئرنگ کے عالمی معیار کے طور پر مکمل ہوا۔",
+    "structuralSystem": "ملٹی اسٹوری اسٹیل ٹرس اسکائی برج سے جڑے مضبوط کنکریٹ جڑواں ٹاورز"
+  },
+  "one-palm-omniyat": {
+    "name": "ون پام بائی اومنیات (One Palm by Omniyat)",
+    "architect": "SOMA Architects (نیویارک)",
+    "developer": "Omniyat",
+    "district": "پام جمیرہ",
+    "type": "رہائشی",
+    "description": "پام جمیرہ کے داخلی دروازے پر ڈورچیسٹر کلیکشن کے زیر انتظام 94 انتہائی پرتعیش رہائش گاہوں کا محدود مجموعہ، جس میں نجی جیٹی اور 100 میٹر نجی ساحل شامل ہے۔",
+    "architecturalHighlights": [
+      "25 منزلوں میں صرف 94 کشادہ رہائش گاہوں کی انتہائی کم کثافت",
+      "ڈورچیسٹر کلیکشن کے زیر انتظام مکمل فائیو اسٹار ہاسپٹلٹی خدمات",
+      "دبئی مرینا تک براہ راست رسائی فراہم کرنے والی نجی یاٹ جیٹی",
+      "Super Potato (جاپان) اور Elicyon (برطانیہ) کا ڈیزائن کردہ انٹیریئر"
+    ],
+    "historicalNote": "2017 (102 ملین درہم) اور 2019 میں دبئی کے مہنگے ترین پینٹ ہاؤس کی فروخت کا ریکارڈ قائم کیا۔",
+    "structuralSystem": "کشادہ پوسٹ ٹینشنڈ فلور پلیٹس کے ساتھ مضبوط کنکریٹ کینٹی لیور فریم"
+  },
+  "sobha-hartland-waves": {
+    "name": "شوبھا ویوز اوپولینس (Sobha Waves Opulence)",
+    "architect": "PNC Architects",
+    "developer": "Sobha Realty",
+    "district": "شوبھا ہارٹ لینڈ اور MBR سٹی",
+    "type": "رہائشی",
+    "description": "شوبھا ہارٹ لینڈ میں 1.8 کلومیٹر کرسٹل لیگون کے کنارے واقع جدید واٹر فرنٹ ٹاور، جس سے راس الخور سینکچوری اور ڈاؤن ٹاؤن دبئی کے مستقل نظارے نظر آتے ہیں۔",
+    "architecturalHighlights": [
+      "100% اندرونِ خانہ جرمن انجینئرنگ اور تعمیراتی معیار",
+      "کرسٹل لیگون بورڈ واک اور کمیونٹی پارکس تک براہ راست رسائی",
+      "راس الخور وائلڈ لائف سینکچوری کے بلا روک ٹوک نظارے",
+      "معروف بین الاقوامی اسکولوں سے پیدل مسافت پر"
+    ],
+    "historicalNote": "محمد بن راشد سٹی میں بے عیب تعمیراتی معیار کا مظہر۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ فلیٹ سلیبز کے ساتھ مرکزی مضبوط کنکریٹ کور"
+  },
+  "creek-waters": {
+    "name": "کریک واٹرز (Creek Waters)",
+    "architect": "Emaar Development / RMJM",
+    "developer": "Emaar Properties",
+    "district": "دبئی کریک ہاربر",
+    "type": "رہائشی",
+    "description": "کریک آئی لینڈ پر جدید رہائشی ٹاور جو پرسکون واٹر فرنٹ طرز زندگی کو ڈاؤن ٹاؤن دبئی اور برج خلیفہ کے مستقل نظاروں کے ساتھ یکجا کرتا ہے۔",
+    "architecturalHighlights": [
+      "پانی کی نہر کے اوپر پھیلا ہوا کینٹی لیور انفینٹی پول ڈیک",
+      "برج خلیفہ کے نظاروں کو فریم کرتی فرش تا چھت شیشے کی عمارت",
+      "کریک آئی لینڈ سینٹرل پارک اور واٹر فرنٹ ڈائننگ کے ساتھ ہم آہنگ"
+    ],
+    "historicalNote": "2023 میں کریک آئی لینڈ پر اعمار کے نمایاں رہائشی منصوبے کے طور پر لانچ کیا گیا۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ فلیٹ سلیبز کے ساتھ ہائی اسٹرینتھ کنکریٹ سنٹرل کور"
+  },
+  "park-field-dubai-hills": {
+    "name": "پارک فیلڈ دبئی ہلز",
+    "architect": "U+A Architects / Emaar",
+    "developer": "Emaar Properties",
+    "district": "دبئی ہلز اسٹیٹ",
+    "type": "رہائشی",
+    "description": "180,000 مربع میٹر دبئی ہلز پارک کے کنارے واقع جدید جڑواں رہائشی ٹاورز، جن میں Low-E شیشے کے فساڈ، گالف کورس کے نظارے اور دبئی ہلز مال تک پیدل رسائی شامل ہے۔",
+    "architecturalHighlights": [
+      "بغیر ٹریفک مداخلت کے دبئی ہلز سینٹرل پارک پر براہ راست فرنٹیج",
+      "دوپہر کی دھوپ سے بچاؤ کے لیے گہری سایہ دار بالکونیاں",
+      "ڈاؤن ٹاؤن اور گالف کورس کے نظاروں والا بلند انفینٹی پول ڈیک",
+      "54 کلومیٹر سائیکلنگ اور جاگنگ ٹریکس سے براہ راست جڑاؤ"
+    ],
+    "historicalNote": "دبئی ہلز اسٹیٹ میں اعمار کے گرین ماسٹر پلان کے حصے کے طور پر 2024 میں مکمل۔",
+    "structuralSystem": "فلیٹ سلیب پوسٹ ٹینشنڈ فرش اور شیئر کور کے ساتھ مضبوط کنکریٹ فریم"
+  },
+  "central-park-city-walk": {
+    "name": "سنٹرل پارک ایٹ سٹی واک",
+    "architect": "Foster + Partners / Meraas Design Lab",
+    "developer": "Meraas",
+    "district": "سٹی واک اور جمیرہ",
+    "type": "رہائشی",
+    "description": "سٹی واک میں 230,000 مربع میٹر نجی پارک لینڈ کے اندر واقع بایوفیلک رہائشی منصوبہ، جس میں سرسبز ٹیرسز اور برج خلیفہ کے براہ راست نظارے شامل ہیں۔",
+    "architecturalHighlights": [
+      "تمام اطراف پر عمودی باغات کے ساتھ بایوفیلک تعمیراتی تصور",
+      "دبئی کے نمایاں پیدل بولیوارڈ میں کم کثافت والا ڈیزائن",
+      "برج خلیفہ اور زبیل پیلس کے باغات کے براہ راست نظارے",
+      "پیڈل ٹینس کورٹس، رننگ ٹریکس اور سوئمنگ پولز"
+    ],
+    "historicalNote": "سٹی واک کے مرکز میں سرسبز زندگی لانے کے لیے 2021 میں میراس کا منصوبہ۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ سلیبز اور کینٹی لیور ٹیرسز کے ساتھ کاسٹ ان پلیس مضبوط کنکریٹ"
+  },
+  "palm-jebel-ali-towers": {
+    "name": "پام جبل علی واٹر ریزیڈنسز",
+    "architect": "Killa Design / Nakheel Masterplan",
+    "developer": "Nakheel",
+    "district": "پام جبل علی",
+    "type": "رہائشی",
+    "description": "پام جبل علی پر دبئی کے اگلے ساحلی سنگ میل کا تاج، جس میں کیلا ڈیزائن کی ایروڈائنامک شکلیں، نجی مرینا برتھ اور 110 کلومیٹر ساحلی پٹی شامل ہے۔",
+    "architecturalHighlights": [
+      "360 ڈگری سمندری افق کے ساتھ پام جبل علی ٹرنک پر شاندار ساحلی مقام",
+      "شان کیلا کا تیار کردہ پیرامیٹرک ایروڈائنامک فساڈ",
+      "اسمارٹ مائیکرو گرڈز اور سولر فساڈ پینلز کے ساتھ زیرو کاربن منصوبہ",
+      "تمام رہائش گاہوں کے لیے نجی یاٹ برتھ اور براہ راست نجی ساحل"
+    ],
+    "historicalNote": "2023 میں دبئی کی سب سے بڑی ساحلی توسیع کے طور پر دوبارہ لانچ کیا گیا۔",
+    "structuralSystem": "کیتھوڈک تحفظ اور گہری سمندری دیواروں کے ساتھ میرین گریڈ ہائی ڈیوریبلٹی کنکریٹ"
+  },
+  "south-bay-towers": {
+    "name": "ساؤتھ بے ایگزیکٹو ٹاورز",
+    "architect": "LACASA Architects & Engineering",
+    "developer": "Dubai South Properties",
+    "district": "دبئی ساؤتھ اور ایکسپو سٹی",
+    "type": "رہائشی",
+    "description": "دبئی ساؤتھ میں 3 کلومیٹر کرسٹل لیگون کے کنارے واقع نمایاں رہائشی ٹاورز، جو 35 بلین ڈالر کے المکتوم انٹرنیشنل ایئرپورٹ (DWC) کی توسیع سے براہ راست مستفید ہیں۔",
+    "architecturalHighlights": [
+      "نجی ریتلے ساحلوں کے ساتھ 3 کلومیٹر کرسٹل لیگون پر براہ راست فرنٹیج",
+      "شمسی توانائی کی بچت کے لیے سایہ دار کینٹی لیورز کے ساتھ جدید ڈیزائن",
+      "DWC ایئرپورٹ اور ایکسپو سٹی دبئی سے اسٹریٹجک قربت",
+      "کلب ہاؤس، ویلنس سپا اور لیگون پر نجی کیک ڈاکس"
+    ],
+    "historicalNote": "DWC ایئرپورٹ کی میگا توسیع کے گرد رہائشی ترقی کے لیے لانچ کیا گیا۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ سلیبز اور پائل فاؤنڈیشن کے ساتھ مضبوط کنکریٹ مومنٹ فریمز"
   }
 };
 

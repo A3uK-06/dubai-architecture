@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "prebuild": "node scripts/optimize-images.mjs && node scripts/precreate-out.mjs && node scripts/build-tailwind.mjs && node scripts/generate-legacy-traps.mjs && npx tsx scripts/generate-llms-txt.mjs",
+    "prebuild": "node scripts/verify-i18n.mjs && node scripts/optimize-images.mjs && node scripts/precreate-out.mjs && node scripts/build-tailwind.mjs && node scripts/generate-legacy-traps.mjs && npx tsx scripts/generate-llms-txt.mjs",
     "build": "next build",
     "postbuild": "node scripts/postbuild.mjs",
     "index:google": "node scripts/push-indexing-api.mjs",

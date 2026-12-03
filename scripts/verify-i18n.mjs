@@ -1,0 +1,90 @@
+import fs from "fs";
+import path from "path";
+
+let failures = 0;
+
+function fail(msg) {
+  console.error("❌ i18n check failed:", msg);
+  failures++;
+}
+
+// 1. Verify all buildings exist in all 9 non-English LOCALIZED_BUILDINGS_*
+const bSrc = fs.readFileSync("src/data/buildings.ts", "utf8");
+const buildingSlugs = [...bSrc.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
+const lcSrc = fs.readFileSync("src/data/localizedContent.ts", "utf8");
+
+for (const lang of ["RU", "AR", "ZH", "DE", "FR", "IT", "TR", "HI", "UR"]) {
+  const idx = lcSrc.indexOf(`LOCALIZED_BUILDINGS_${lang}`);
+  const nextIdx = lcSrc.indexOf("export const LOCALIZED_BUILDINGS_", idx + 10);
+  const slice = nextIdx > -1 ? lcSrc.slice(idx, nextIdx) : lcSrc.slice(idx);
+  const missing = buildingSlugs.filter((s) => !slice.includes(`"${s}"`));
+  if (missing.length > 0) {
+    fail(`localizedContent.ts LOCALIZED_BUILDINGS_${lang} is missing ${missing.length} buildings: ${missing.join(", ")}`);
+  }
+}
+
+// 2. Verify all districts exist in all 9 non-English localizedDistricts/*.ts
+const dSrc = fs.readFileSync("src/data/districts.ts", "utf8");
+const districtSlugs = [...dSrc.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
+
+for (const lang of ["ru", "ar", "zh", "de", "fr", "it", "tr", "hi", "ur"]) {
+  const df = fs.readFileSync(`src/data/localizedDistricts/${lang}.ts`, "utf8");
+  const missing = districtSlugs.filter((s) => !df.includes(`"${s}"`));
+  if (missing.length > 0) {
+    fail(`localizedDistricts/${lang}.ts is missing ${missing.length} districts: ${missing.join(", ")}`);
+  }
+}
+
+// 3. Verify technical spec strings in buildings.ts are in localized*Specs.ts
+const specFields = [
+  "bedrockType",
+  "raftThicknessMeters",
+  "dampingSystem",
+  "concreteGrade",
+  "glazingSpec",
+  "bmuSystem",
+  "zoningStrategy",
+  "coolingProvider",
+  "chillerBilling",
+  "acousticRating",
+  "columnImpact",
+  "balconyDepth",
+  "urbanIntegration",
+];
+
+const specDicts = [
+  "src/data/localizedFoundationSpecs.ts",
+  "src/data/localizedWindStructuralSpecs.ts",
+  "src/data/localizedFacadeSpecs.ts",
+  "src/data/localizedVerticalTransportSpecs.ts",
+  "src/data/localizedOperatingSpecs.ts",
+  "src/data/localizedLateralSystems.ts",
+  "src/data/technicalTranslations.ts",
+].map((f) => fs.readFileSync(f, "utf8")).join("\n");
+
+for (const field of specFields) {
+  const re = new RegExp(`${field}:\\s*"([^"]+)"`, "g");
+  const vals = new Set([...bSrc.matchAll(re)].map((m) => m[1]));
+  const missing = [...vals].filter((v) => !specDicts.includes(`"${v}"`));
+  if (missing.length > 0) {
+    fail(`${field} has ${missing.length} untranslated value(s): ${missing.join(" | ")}`);
+  }
+}
+
+// 4. Verify no hardcoded <Link href="/..."> in src/components/*.tsx
+for (const file of fs.readdirSync("src/components")) {
+  if (!file.endsWith(".tsx")) continue;
+  const lines = fs.readFileSync(path.join("src/components", file), "utf8").split("\n");
+  lines.forEach((l, i) => {
+    if (/<Link[^>]*href=["'`]\//.test(l) || /href=\{["'`]\//.test(l)) {
+      fail(`src/components/${file}:${i + 1} has hardcoded root href without localeHref(): ${l.trim()}`);
+    }
+  });
+}
+
+if (failures > 0) {
+  console.error(`\n💥 i18n verification failed with ${failures} error(s).`);
+  process.exit(1);
+}
+
+console.log(`✅ i18n verification passed: ${buildingSlugs.length} buildings x 10 langs, ${districtSlugs.length} districts x 10 langs, 0 missing specs, 0 hardcoded component links.`);
