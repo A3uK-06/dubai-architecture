@@ -242,11 +242,22 @@ export default function PropertyQuizStandalone() {
 
       {/* Progress Bar (if not completed) */}
       {!isCompleted && (
-        <div className="w-full bg-[#F1F5F9] h-2">
-          <div
-            className="bg-[#8C6A48] h-2 transition-all duration-300"
-            style={{ width: `${(step / 5) * 100}%` }}
-          />
+        <div
+          className="w-full bg-white flex items-center gap-1.5"
+          role="progressbar"
+          aria-valuenow={step}
+          aria-valuemin={1}
+          aria-valuemax={5}
+          aria-label={tq.stepIndicator(step, 5)}
+        >
+          {[1, 2, 3, 4, 5].map((s) => (
+            <div
+              key={s}
+              className={`h-2 flex-1 transition-all duration-300 ${
+                s <= step ? "bg-[#8C6A48]" : "bg-[#E2E8F0]"
+              }`}
+            />
+          ))}
         </div>
       )}
 
