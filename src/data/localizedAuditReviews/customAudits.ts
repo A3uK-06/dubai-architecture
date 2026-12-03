@@ -2161,5 +2161,83 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       elevatorPeakWaitReality: "候梯时间少于20秒；私属住宅电梯核与酒店客流电梯完全独立隔离。",
       hiddenOperatingCosts: "Empower集中供冷账单及约36 AED/平方英尺物业费（涵盖私属沙滩凉亭、活力理疗泳池、长寿水疗中心及垂直园林维护）。"
     }
+  },
+  "palm-flower": {
+    en: {
+      honestVerdict: "Palm Flower is one of the rarest residential trophies ever conceived in Dubai: just 11 full-floor mega-penthouses designed by Norman Foster's Foster + Partners right on Palm West Beach. Unlike dense 500-unit waterfront towers, every resident owns an entire floorplate with private elevator access, private infinity pool, and uninterrupted 360-degree vistas over the Arabian Gulf and Dubai Marina. Prospective buyers must weigh the monumental capital entry (60M to 250M+ AED), elevated maintenance for cantilevered pools and curved structural glass, and lively evening pedestrian/beach club energy along West Beach.",
+      strengths: [
+        "Blue-chip architectural pedigree: designed by Norman Foster (Foster + Partners), guaranteeing timeless collector appeal.",
+        "Extreme 11-unit scarcity: full-floor privacy with zero shared corridor neighbors and private biometric lift foyers.",
+        "Direct Palm West Beach frontage combining walkable fine dining with private beachfront and infinity sky pools.",
+        "Unobstructed panoramic sightlines toward Ain Dubai, Bluewaters, Dubai Marina, and the Arabian Gulf."
+      ],
+      pitfallsAndWeaknesses: [
+        "Ultra-high capital threshold (60M – 250M AED) restricts buyer liquidity to global centi-millionaires.",
+        "Lively West Beach promenade atmosphere below can bring evening ambient sound on lower levels despite STC 58 glazing.",
+        "Trunk gateway traffic bottlenecks on weekend evenings entering and exiting Palm Jumeirah."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly private ultra-prime residential enclave; short-term holiday lets are prohibited by building bylaws.",
+      guestParkingReality: "Subterranean climate-controlled private gallery garages accommodating multiple supercars per penthouse with private lift access and 24/7 VIP valet.",
+      soundproofingRating: "STC 58 dB (Triple-laminated acoustic marine curtain wall engineered to mute beach club and coastal wind noise).",
+      elevatorPeakWaitReality: "< 15 seconds via private biometric express elevators opening directly into each full-floor residence.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~34 AED/sq.ft luxury service fees maintaining private cantilevered terrace pools, curved facade glass, and 24/7 private security."
+    },
+    ru: {
+      honestVerdict: "Palm Flower — один из самых редких коллекционных активов Дубая: всего 11 полноэтажных мега-пентхаусов от бюро Нормана Фостера (Foster + Partners) прямо на первой линии Palm West Beach. В отличие от плотных высоток на 500 квартир, каждый владелец здесь получает целый этаж с личным биометрическим лифтом, приватным инфинити-бассейном на консольной террасе и 360-градусным обзором на залив и Дубай Марину. Инвестору важно учитывать высокий порог входа (60–250+ млн AED), затраты на обслуживание консольных бассейнов и оживлённую вечернюю атмосферу променада West Beach.",
+      strengths: [
+        "Архитектурный бренд высшей пробы: проект лорда Нормана Фостера (Foster + Partners) с высокой коллекционной ценностью.",
+        "Экстремальная редкость: всего 11 мега-пентхаусов на всю башню — по одной резиденции на этаж без соседей по коридору.",
+        "Первая линия Palm West Beach: сочетание приватного пляжа, террасных бассейнов и шаговой доступности лучших ресторанов.",
+        "Открытая 360-градусная панорама на Ain Dubai, остров Bluewaters, скайлайн Дубай Марины и Персидский залив."
+      ],
+      pitfallsAndWeaknesses: [
+        "Колоссальный чек входа (от 60 млн до 250+ млн AED) сужает круг покупателей при перепродаже до центимиллионеров.",
+        "Вечерний трафик и пляжные клубы на променаде West Beach создают фоновый шум на нижних уровнях, несмотря на остекление STC 58 дБ.",
+        "Пробки на въезде и выезде со ствола Пальмы Джумейра в выходные вечера."
+      ],
+      airbnbHolidayHomesPolicy: "Строго закрытая частная резиденция; краткосрочная посуточная сдача полностью запрещена уставом дома.",
+      guestParkingReality: "Подземные климат-контролируемые частные гаражи-галереи для нескольких суперкаров на каждый пентхаус с прямым выходом к личному лифту и 24/7 валет-сервисом.",
+      soundproofingRating: "STC 58 дБ (Трёхслойный ламинированный акустический стеклопакет морского класса).",
+      elevatorPeakWaitReality: "Менее 15 секунд: приватные скоростные лифты с биометрией открываются прямо в личный холл пентхауса.",
+      hiddenOperatingCosts: "Счета Empower за охлаждение + ~34 AED/кв. фут на обслуживание консольных террасных бассейнов, моллированного фасада и круглосуточной охраны."
+    },
+    ar: {
+      honestVerdict: "يعد برج Palm Flower من أندر الأصول العقارية في دبي، حيث يضم 11 ميجا بنتهاوس فقط من تصميم مكتب نورمان فوستر (Foster + Partners) على واجهة ويست بيتش في نخلة جميرا. يمتلك كل مالك طابقاً كاملاً مع مصعد خاص ومسبح إنفينيتي معلق وإطلالات 360 درجة، مع مراعاة سعر الدخول المرتفع (60 إلى 250+ مليون درهم) وحيوية ممشى ويست بيتش مساءً.",
+      strengths: [
+        "توقيع معماري عالمي من نورمان فوستر (Foster + Partners) يضمن قيمة مقتناة طويلة الأمد.",
+        "ندرة قصوى بوجود 11 ميجا بنتهاوس فقط على كامل البرج بخصوصية طابق كامل.",
+        "موقع مباشر على شاطئ ويست بيتش يجمع بين الشاطئ الخاص والمطاعم الراقية.",
+        "إطلالات بانورامية مفتوحة على عين دبي وأفق دبي مارينا والخليج العربي."
+      ],
+      pitfallsAndWeaknesses: [
+        "حاجز سعري مرتفع للغاية (60 – 250 مليون درهم) يحصر السيولة في شريحة المليارديرات.",
+        "الأجواء الحيوية لممشى ويست بيتش مساءً قد تؤثر على الطوابق المنخفضة رغم العزل الصوتي.",
+        "ازدحام مدخل جذع نخلة جميرا في عطلات نهاية الأسبوع."
+      ],
+      airbnbHolidayHomesPolicy: "مبنى سكني خاص بالكامل؛ يُمنع التأجير السياحي قصير الأجل بموجب لوائح المجمع.",
+      guestParkingReality: "مواقف سفلية خاصة مكيفة تتسع لعدة سيارات فاخرة لكل بنتهاوس مع وصول مباشر للمصعد الخاص.",
+      soundproofingRating: "STC 58 ديسيبل (زجاج بحري ثلاثي الطبقات عازل للصوت).",
+      elevatorPeakWaitReality: "أقل من 15 ثانية عبر مصاعد سريعة بيومترية تفتح مباشرة داخل كل بنتهاوس.",
+      hiddenOperatingCosts: "فواتير التبريد من إمباور ورسوم خدمة ~34 درهماً/قدم مربع لصيانة المسابح المعلقة والواجهة الزجاجية."
+    },
+    zh: {
+      honestVerdict: "由诺曼·福斯特 (Foster + Partners) 设计的 Palm Flower 是迪拜极其稀缺的收藏级住宅地标，整栋仅设11套全层超级顶层复式/平层豪宅，雄踞棕榈岛 West Beach 一线海滨。每户独享整层空间、私人电梯厅与悬挑无边泳池，可360度饱览迪拜眼与码头天际线，适合全球顶级收藏级买家（起步约6000万至2.5亿+迪拉姆）。",
+      strengths: [
+        "诺曼·福斯特爵士 (Foster + Partners) 亲自操刀，具备全球顶级的建筑艺术收藏价值。",
+        "极致11户稀缺配比，真正实现整层独户与零邻里干扰的绝对私密。",
+        "直面棕榈岛 West Beach 黄金海岸，兼得私属沙滩与高端滨海餐饮步行动线。",
+        "毫无遮挡的迪拜眼 (Ain Dubai)、蓝水岛及迪拜码头天际线全景视野。"
+      ],
+      pitfallsAndWeaknesses: [
+        "6000万至2.5亿迪拉姆的超高门槛将买家圈层严格限定在全球亿万富豪级别。",
+        "楼下 West Beach 滨海步道夜间较为热闹，低区可能受轻微氛围声影响。",
+        "周末晚间进出棕榈岛主干道 (Trunk) 易出现车流缓行。"
+      ],
+      airbnbHolidayHomesPolicy: "严格私密住宅；业主公约明确禁止一切短租与民宿经营。",
+      guestParkingReality: "配备恒温地下私人豪车展厅式车库，直通私家电梯及24小时VIP代客泊车。",
+      soundproofingRating: "STC 58 dB（海洋级三层夹胶隔音幕墙，强效隔绝海滨步道与海风声）。",
+      elevatorPeakWaitReality: "候梯时间少于15秒；生物识别私家高速电梯直接入户。",
+      hiddenOperatingCosts: "Empower集中供冷账单及约34 AED/平方英尺物业费（维护悬挑露台泳池、曲面玻璃幕墙及24小时特勤安保）。"
+    }
   }
 };

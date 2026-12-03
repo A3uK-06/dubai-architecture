@@ -3901,6 +3901,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling consumption charges plus ~36 AED/sq.ft Dorchester Collection service charge maintaining private beach cabanas, vitality pools, longevity clinic/spa, and lush Vladimir Djurovic gardens."
     },
   },
+  {
+    id: "palm-flower",
+    legacyId: "DUB-045",
+    slug: "palm-flower",
+    image: "/images/buildings/palm-flower.webp",
+    name: "Palm Flower",
+    heightMeters: 54,
+    heightFeet: 177,
+    floors: 12,
+    yearBuilt: 2026,
+    architect: "Norman Foster (Foster + Partners)",
+    architectFirm: "Foster + Partners",
+    developer: "Alpago Properties",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Under Construction",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "5.5% - 6.8%",
+    startingPriceAed: "60,000,000 AED",
+    startingPriceUsd: "$16,340,000",
+    description:
+      "Conceived by Lord Norman Foster and Foster + Partners for Alpago Properties on the coveted West Beach frontage of Palm Jumeirah, Palm Flower is an architectural collector's trophy comprising just 11 bespoke mega-penthouses across 12 sculptural levels. Inspired by the delicate symmetry of a blossoming desert flower, the low-rise boutique tower features sweeping cantilevered petal-like floorplates encased in floor-to-ceiling ultra-clear structural glazing. Each full-floor sanctuary—crowned by a two-storey sky mega-penthouse—features private direct-to-foyer elevator access, expansive 360-degree wrap-around waterfront terraces, private cantilevered infinity pools overlooking the Arabian Gulf and Dubai Marina skyline, and private subterranean gallery garages.",
+    architecturalHighlights: [
+      "Designed by Lord Norman Foster (Foster + Partners), inspired by the organic geometry of a blooming palm flower",
+      "Extreme scarcity: strictly 11 full-floor and duplex mega-penthouses spanning the entire 12-storey boutique tower",
+      "Sculptural cantilevered wrap-around petal terraces with private infinity swimming pools and shaded outdoor lounges",
+      "Direct Palm Jumeirah West Beach waterfront positioning with private beach access and panoramic Ain Dubai vistas"
+    ],
+    historicalNote: "Commissioned by Alpago Properties—creators of Palm Jumeirah's Billionaires' Row signature villas—as Foster + Partners' ultra-exclusive boutique residential tower on Palm West Beach.",
+    structuralSystem: "Reinforced concrete central service core with long-span post-tensioned radial cantilevered petal slabs and perimeter steel-concrete composite tension rings",
+    mainContractor: "Alpago Contracting / UAE Luxury Marine Specialist",
+    structuralEngineer: "Foster + Partners Engineering / WSP Middle East",
+    mepEngineer: "Foster + Partners / Buro Happold",
+    urbanIntegration: "Prime beachfront plot along Palm West Beach on the Palm Jumeirah trunk, offering instant access to West Beach promenades, Nakheel Mall, and Sheikh Zayed Road",
+    foundation: {
+      pilesCount: 144,
+      pileDepthMeters: 42,
+      pileDiameterMeters: "1.2 m - 1.5 m",
+      raftThicknessMeters: "2.3 m waterproofed marine reinforced concrete mat with cathodic protection",
+      bedrockType: "Vibro-compacted marine carbonate sand over coastal calcarenite bedrock",
+    },
+    windStructural: {
+      lateralSystem: "Central concrete shear core anchored to radial post-tensioned cantilevered deck diaphragms",
+      dampingMechanism: "Curved petal balcony profiles disrupting coastal wind vortices and minimizing slab-edge uplift",
+      maxApexSwayMeters: "± 0.03 m under 50-year coastal wind conditions",
+      concreteStrengthGrade: "C60 / C70 Marine Durability High-Strength Concrete",
+    },
+    facade: {
+      glazingType: "Curved full-height ultra-clear triple-laminated Low-E structural glass curtain wall with anodized champagne bronze mullions",
+      shgcSolarCoefficient: "SHGC 0.20 (assisted by deep 4-meter overhanging petal terrace canopies)",
+      uValueWPerM2K: "1.20 W/m²K",
+      bmuCleaningSystem: "Concealed roof-mounted articulated track BMU jib navigating cantilevered petal overhangs",
+      cleaningCycleDays: "25 days full marine salt-rinse cycle",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis Luxury Private Foyer Express",
+      totalElevators: 6,
+      maxSpeedMs: 4.0,
+      doubleDeckCars: false,
+      zoningStrategy: "Dedicated biometric private residential lifts opening directly into each mega-penthouse foyer plus isolated service lift core",
+      peakWaitingSeconds: "< 15 seconds across 11-residence ultra-low-density occupancy",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Jumeirah Trunk Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 34.0,
+      acousticRatingDb: "STC 58 dB (Triple-laminated marine acoustic glass isolating West Beach promenade energy)",
+      slabToSlabHeightMeters: 4.4,
+      clearCeilingHeightMeters: 3.7,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "86% - 90%",
+      balconyUsability: "360-degree wrap-around cantilevered petal terraces with private infinity pools and landscaped sky gardens",
+    },
+    auditReview: {
+      honestVerdict: "Palm Flower is one of the rarest residential trophies ever conceived in Dubai: just 11 full-floor mega-penthouses designed by Norman Foster's Foster + Partners right on Palm West Beach. Unlike dense 500-unit waterfront towers, every resident owns an entire floorplate with private elevator access, private infinity pool, and uninterrupted 360-degree vistas over the Arabian Gulf and Dubai Marina. Prospective buyers must weigh the monumental capital entry (60M to 250M+ AED), elevated maintenance for cantilevered pools and curved structural glass, and lively evening pedestrian/beach club energy along West Beach.",
+      strengths: [
+        "Blue-chip architectural pedigree: designed by Norman Foster (Foster + Partners), guaranteeing timeless collector appeal.",
+        "Extreme 11-unit scarcity: full-floor privacy with zero shared corridor neighbors and private biometric lift foyers.",
+        "Direct Palm West Beach frontage combining walkable fine dining with private beachfront and infinity sky pools.",
+        "Unobstructed panoramic sightlines toward Ain Dubai, Bluewaters, Dubai Marina, and the Arabian Gulf."
+      ],
+      pitfallsAndWeaknesses: [
+        "Ultra-high capital threshold (60M – 250M AED) restricts buyer liquidity to global centi-millionaires.",
+        "Lively West Beach promenade atmosphere below can bring evening ambient sound on lower levels despite STC 58 glazing.",
+        "Trunk gateway traffic bottlenecks on weekend evenings entering and exiting Palm Jumeirah."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly private ultra-prime residential enclave; short-term holiday lets are prohibited by building bylaws.",
+      guestParkingReality: "Subterranean climate-controlled private gallery garages accommodating multiple supercars per penthouse with private lift access and 24/7 VIP valet.",
+      soundproofingRating: "STC 58 dB (Triple-laminated acoustic marine curtain wall engineered to mute beach club and coastal wind noise).",
+      elevatorPeakWaitReality: "< 15 seconds via private biometric express elevators opening directly into each full-floor residence.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~34 AED/sq.ft luxury service fees maintaining private cantilevered terrace pools, curved facade glass, and 24/7 private security."
+    },
+  },
 ];
 
 /**

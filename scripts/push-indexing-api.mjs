@@ -146,6 +146,7 @@ function computeUrlPriorityScore(url) {
     "como-residences",
     "armani-beach-residences",
     "the-alba-by-omniyat",
+    "palm-flower",
     "baccarat-residences",
     "emirates-towers",
     "burj-al-arab",

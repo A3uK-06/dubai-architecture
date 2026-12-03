@@ -2634,6 +2634,68 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         dailyEssentialsOnFoot: "На территории: рестораны Dorchester Collection, клиника долголетия и спа, приватные пляжные кабаны и прогулочные сады; в 5 минутах езды — рестораны Atlantis The Royal и аквапарк Aquaventure."
       }
     }
+  },
+  "palm-flower": {
+    en: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Unobstructed 360° West Beach, Ain Dubai & Marina Skyline Vistas",
+        assessment: "Positioned directly on the western beachfront edge of the Palm Jumeirah trunk (West Beach), Palm Flower enjoys zero seaward obstruction toward Dubai Marina, Bluewaters Island, and Ain Dubai. With only 11 full-floor mega-penthouses spanning 12 storeys, each residence commands dual-to-quadruple directional vistas across both the open Gulf and the Palm Jumeirah fronds.",
+        protectedOrientations: [
+          "West / South-West (Ain Dubai, Bluewaters Island & Dubai Marina Skyline - 100% Permanently Protected)",
+          "South (Open Arabian Gulf Beachfront Horizon - Permanently Protected)",
+          "North (Palm Jumeirah Fronds & Atlantis Crescent Panorama)"
+        ],
+        threatOrientations: [
+          "East (Adjacent mid-rise Palm West Beach plots behind the tower's rear core)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "North & North-West (Cooler natural light over the Palm fronds and sunset glow toward the open Gulf)",
+        harshAspect: "West / South-West (Direct afternoon coastal sun over Bluewaters; tempered by 4-meter deep petal terrace overhangs and triple-laminated Low-E glazing)",
+        coolingEnergyImpact: "Low (-15% solar heat rejection via overhanging cantilevered floorplate canopies and SHGC 0.20 glazing)",
+        solarHeatGainRating: "Superior (Triple-laminated ultra-clear marine Low-E curtain wall, SHGC 0.20)",
+        residentTip: "Because each penthouse spans an entire floorplate, residents can retreat to shaded North-facing salons during late afternoon peak sun while enjoying sunset cocktails on the West infinity pool terrace."
+      },
+      walkability: {
+        score: 82,
+        category: "Very Walkable",
+        metroStation: "Al Ittihad Park / Nakheel Mall Monorail Station",
+        metroDistanceMinutes: 6,
+        metroAccessType: "Shaded Boulevard Walk",
+        dailyEssentialsOnFoot: "Immediate step-out access to Palm West Beach's 1.6 km beachfront boardwalk, Michelin-grade beach clubs, specialty dining, Al Ittihad Park running track, and Nakheel Mall within a 6-minute walk."
+      }
+    },
+    ru: {
+      viewRadar: {
+        riskLevel: "protected",
+        status: "Панорама 360° на West Beach, Ain Dubai и Дубай Марину",
+        assessment: "Расположенный на западной береговой кромке ствола Palm Jumeirah (West Beach), комплекс Palm Flower имеет абсолютно открытый морской горизонт в сторону Дубай Марины, острова Bluewaters и колеса Ain Dubai. Благодаря формату «один пентхаус на этаж», все 11 резиденций обладают круговым обзором на залив и ветви Пальмы.",
+        protectedOrientations: [
+          "Запад / Юго-Запад (Ain Dubai, остров Bluewaters и скайлайн Dubai Marina — 100% вечная защита)",
+          "Юг (Открытый Персидский залив и пляжная линия — вечная защита)",
+          "Север (Ветви Пальмы Джумейра и отели полумесяца)"
+        ],
+        threatOrientations: [
+          "Восток (Соседние среднеэтажные комплексы за тыльным ядром башни со стороны ствола Пальмы)"
+        ]
+      },
+      solarExposure: {
+        optimalAspect: "Север и Северо-Запад (Мягкий дневной свет над ветвями Пальмы и закаты над заливом)",
+        harshAspect: "Запад / Юго-Запад (Прямое послеобеденное солнце со стороны Bluewaters, эффективно отсекаемое 4-метровыми «лепестковыми» козырьками террас)",
+        coolingEnergyImpact: "Низкое (-15% теплопритока благодаря глубоким консольным козырькам и стеклу SHGC 0.20)",
+        solarHeatGainRating: "Превосходный (Трёхслойный осветлённый морской стеклопакет Low-E, SHGC 0.20)",
+        residentTip: "Поскольку каждый пентхаус занимает весь этаж целиком, днём комфортно находиться в северных гостиных в тени, а вечером встречать закат у собственного западного инфинити-бассейна."
+      },
+      walkability: {
+        score: 82,
+        category: "Высокая пешеходная доступность",
+        metroStation: "Станция монорельса Al Ittihad Park / Nakheel Mall",
+        metroDistanceMinutes: 6,
+        metroAccessType: "Тротуар вдоль зелёного бульвара",
+        dailyEssentialsOnFoot: "Прямой выход на 1,6-километровый променад Palm West Beach с элитными пляжными клубами и ресторанами, 6 минут пешком до бегового парка Al Ittihad Park и торгового центра Nakheel Mall."
+      }
+    }
   }
 };
 

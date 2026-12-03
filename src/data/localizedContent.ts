@@ -660,6 +660,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Впервые представленный под рабочим названием Ela Residences и официально презентованный Omniyat в Музее Будущего в конце 2024 года, проект стал флагманским прибрежным курортом Dorchester Collection на Пальме (сдача — конец 2028 года).",
     "structuralSystem": "Криволинейный монолитный железобетонный каркас свободной формы с преднапряжёнными консольными плитами террас и оболочками из архитектурного стеклофибробетона (GFRC)"
+  },
+  "palm-flower": {
+    "name": "Палм Флауэр (Palm Flower)",
+    "architect": "Норман Фостер (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Жилая башня с мега-пентхаусами",
+    "description": "Коллекционная 12-этажная бутик-башня от лорда Нормана Фостера (Foster + Partners) и девелопера Alpago Properties на первой линии променада Palm West Beach на острове Пальма Джумейра. На всё здание приходится всего 11 уникальных мега-пентхаусов (полноэтажные резиденции и двухуровневый скай-пентхаус на вершине). Архитектура вдохновлена раскрывающимся цветком пальмы: плавные консольные «лепестковые» террасы с собственными инфинити-бассейнами, панорамное безрамное остекление, приватные лифты и закрытые подземные гаражи-галереи для суперкаров.",
+    "architecturalHighlights": [
+      "Архитектурный шедевр лорда Нормана Фостера и бюро Foster + Partners в форме распускающегося цветка",
+      "Абсолютный клубный эксклюзив: всего 11 мега-пентхаусов на всю 12-этажную башню",
+      "Полноэтажные планировки с личными биометрическими лифтами и консольными инфинити-бассейнами",
+      "Первая линия Palm West Beach с собственным пляжем и панорамой на Ain Dubai и Дубай Марину"
+    ],
+    "historicalNote": "Создан девелопером Alpago Properties (автором вилл Billionaires' Row на Пальме) как один из самых дорогих и редких бутик-домов на Palm West Beach.",
+    "structuralSystem": "Железобетонное центральное ядро с радиальными преднапряжёнными консольными «лепестковыми» перекрытиями и сталежелезобетонным контурным кольцом"
   }
 };
 
@@ -1102,6 +1118,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "أُطلق في البداية تحت اسم Ela Residences قبل أن تكشف عنه أمنيات رسمياً في متحف المستقبل أواخر 2024 كأبرز منتجع ساحلي لدورتشستر كوليكشن (التسليم أواخر 2028).",
     "structuralSystem": "هيكل خرساني متجانس مزدوج الانحناء مع بلاطات كابولية سابقة الإجهاد وألواح خرسانية مقواة بالألياف الزجاجية (GFRC)"
+  },
+  "palm-flower": {
+    "name": "بالم فلاور (Palm Flower)",
+    "architect": "نورمان فوستر (Foster + Partners)",
+    "developer": "ألباغو العقارية (Alpago Properties)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "برج سكني (ميجا بنتهاوس)",
+    "description": "تحفة معمارية بوتيكية من 12 طابقاً بتصميم السير نورمان فوستر (Foster + Partners) وتطوير ألباغو العقارية على واجهة ويست بيتش في نخلة جميرا. يضم البرج بأكمله 11 وحدة ميجا بنتهاوس فائقة الحصرية فقط (طابق كامل لكل وحدة وبنتهاوس علوي من طابقين)، بتراسات دائرية على شكل بتلات تضم مسابح إنفينيتي خاصة ومصاعد بيومترية ومواقف سفلية خاصة.",
+    "architecturalHighlights": [
+      "تصميم معماري أيقوني من نورمان فوستر (Foster + Partners) مستوحى من زهرة النخيل المتفتحة",
+      "ندرة استثنائية: 11 ميجا بنتهاوس فقط في كامل البرج المكون من 12 طابقاً",
+      "مساحات طابقية كاملة مع مصاعد خاصة ومسابح إنفينيتي معلقة وإطلالات 360 درجة",
+      "موقع مباشر على شاطئ ويست بيتش بإطلالة مفتوحة على عين دبي وأفق دبي مارينا"
+    ],
+    "historicalNote": "طوّرته ألباغو العقارية (مبتكرة قصور صف المليارديرات) ليكون أبرز برج بوتيكي للميجا بنتهاوس على ويست بيتش في نخلة جميرا.",
+    "structuralSystem": "نواة خرسانية مركزية مع بلاطات كابولية شعاعية لاحقة الشد وحلقات شد مركبة من الفولاذ والخرسانة"
   }
 };
 
@@ -1628,6 +1660,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "项目最初以 Ela Residences 为代号，由 Omniyat 于2024年末在迪拜未来博物馆隆重发布，预计2028年末竣工交付。",
     "structuralSystem": "现浇双曲面自由形态钢筋混凝土框架配后张预应力大悬挑露台板及玻璃纤维增强混凝土 (GFRC) 雕塑外立面"
+  },
+  "palm-flower": {
+    "name": "棕榈之花 (Palm Flower)",
+    "architect": "诺曼·福斯特 (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "超级顶层豪宅独栋塔楼",
+    "description": "由建筑大师诺曼·福斯特爵士 (Foster + Partners) 操刀设计、Alpago Properties 开发于朱美拉棕榈岛 West Beach 一线海岸的12层雕塑级精品豪宅。整栋塔楼仅限量打造11套全层及复式超级顶层豪宅 (Mega-Penthouses)，建筑宛如盛开的沙漠之花，层层悬挑的花瓣式露台配备私人无边泳池、生物识别直达电梯及地下豪车展厅。",
+    "architecturalHighlights": [
+      "诺曼·福斯特 (Foster + Partners) 设计的宛如绽放棕榈花朵般的雕塑级建筑形态",
+      "极致稀缺：整栋12层塔楼仅设11套全层及双层超级顶层豪宅",
+      "360度环绕式悬挑花瓣露台、私家无边泳池与直达入户的生物识别电梯",
+      "直面 Palm West Beach 海岸线，坐拥迪拜眼 (Ain Dubai) 与码头天际线海景"
+    ],
+    "historicalNote": "由曾打造棕榈岛“亿万富豪行”豪宅的 Alpago Properties 倾力呈献，定位为 West Beach 最具收藏价值的超级顶层公寓塔楼。",
+    "structuralSystem": "钢筋混凝土核心筒配放射状后张预应力悬挑“花瓣”楼板及外围钢-混凝土组合拉环结构"
   }
 };
 
@@ -2154,6 +2202,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Zunächst als Ela Residences entwickelt und Ende 2024 von Omniyat offiziell im Museum of the Future vorgestellt (Übergabe Ende 2028).",
     "structuralSystem": "Frei geformtes Ortbeton-Tragwerk mit vorgespannten Kragdecken und organischen GFRC-Fassadenelementen"
+  },
+  "palm-flower": {
+    "name": "Palm Flower",
+    "architect": "Norman Foster (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "Palm Jumeirah",
+    "type": "Mega-Penthouse-Wohnturm",
+    "description": "Skulpturaler 12-geschossiger Boutique-Turm von Lord Norman Foster (Foster + Partners) für Alpago Properties direkt am Palm West Beach auf Palm Jumeirah. Das gesamte Gebäude umfasst lediglich 11 exklusive Vollgeschoss- und Duplex-Mega-Penthouses. Inspiriert von einer blühenden Palme, bieten geschwungene Kragterrassen private Infinity-Pools, biometrische Privataufzüge und unterirdische Supercar-Galerien.",
+    "architecturalHighlights": [
+      "Entworfen von Lord Norman Foster (Foster + Partners) in Form einer blühenden Wüstenblume",
+      "Extreme Rarität: nur 11 Mega-Penthouses im gesamten 12-stöckigen Turm",
+      "Vollgeschoss-Grundrisse mit privaten Infinity-Pools und 360°-Panoramaterrassen",
+      "Direkte Strandlage am Palm West Beach mit Blick auf Ain Dubai und Dubai Marina"
+    ],
+    "historicalNote": "Beauftragt von Alpago Properties als exklusiver Boutique-Penthouse-Turm am Palm West Beach.",
+    "structuralSystem": "Zentraler Stahlbetonkern mit radialen vorgespannten Kragdecken und Verbund-Zugringen"
   }
 };
 
@@ -2680,6 +2744,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Initialement dévoilé sous le nom d'Ela Residences puis officiellement lancé par Omniyat au Musée du Futur fin 2024 (livraison prévue fin 2028).",
     "structuralSystem": "Structure monolithique en béton à double courbure avec dalles précontraintes en porte-à-faux et coques sculpturales en BFUP/GFRC"
+  },
+  "palm-flower": {
+    "name": "Palm Flower",
+    "architect": "Norman Foster (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "Palm Jumeirah",
+    "type": "Tour de Méga-Penthouses",
+    "description": "Tour-boutique sculpturale de 12 étages signée Lord Norman Foster (Foster + Partners) pour Alpago Properties sur Palm West Beach à Palm Jumeirah. L'édifice n'abrite que 11 méga-penthouses exclusifs occupant chacun un plateau complet. Inspirées d'une fleur épanouie, ses terrasses en porte-à-faux accueillent des piscines à débordement privées face à Ain Dubai et au golfe Persique.",
+    "architecturalHighlights": [
+      "Architecture florale sculpturale conçue par Lord Norman Foster (Foster + Partners)",
+      "Rareté extrême : seulement 11 méga-penthouses sur l'ensemble des 12 niveaux",
+      "Plateaux complets avec ascenseurs biométriques privés et piscines suspendues",
+      "Front de mer direct sur Palm West Beach face à Ain Dubai et Dubai Marina"
+    ],
+    "historicalNote": "Développé par Alpago Properties comme résidence de collection ultime sur le front de mer de Palm West Beach.",
+    "structuralSystem": "Noyau central en béton armé avec dalles radiales précontraintes en porte-à-faux et anneaux de tension mixtes"
   }
 };
 
@@ -3206,6 +3286,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Lanciato inizialmente come Ela Residences e svelato ufficialmente da Omniyat al Museum of the Future a fine 2024 (consegna prevista fine 2028).",
     "structuralSystem": "Telaio monolitico in calcestruzzo a doppia curvatura con solette post-tese a sbalzo e gusci organici in GFRC"
+  },
+  "palm-flower": {
+    "name": "Palm Flower",
+    "architect": "Norman Foster (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "Palm Jumeirah",
+    "type": "Torre di Mega-Attici",
+    "description": "Esclusiva torre boutique di 12 piani firmata da Lord Norman Foster (Foster + Partners) per Alpago Properties su Palm West Beach a Palm Jumeirah. L'intero edificio ospita solo 11 mega-attici a piano intero. Ispirato a un fiore che sboccia, offre terrazze panoramiche a sbalzo con piscine a sfioro private, ascensori biometrici diretti e garage sotterranei per supercar.",
+    "architecturalHighlights": [
+      "Progetto iconico di Lord Norman Foster (Foster + Partners) ispirato a un fiore di palma",
+      "Rarità assoluta: soltanto 11 mega-attici su tutti i 12 livelli della torre",
+      "Residenze a piano intero con piscine a sfioro private e viste a 360 gradi",
+      "Affaccio diretto su Palm West Beach con vista su Ain Dubai e Dubai Marina"
+    ],
+    "historicalNote": "Commissionato da Alpago Properties come torre residenziale d'autore sul lungomare di Palm West Beach.",
+    "structuralSystem": "Nucleo centrale in cemento armato con solette radiali post-tese a sbalzo e anelli perimetrali compositi"
   }
 };
 
@@ -3732,6 +3828,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Başlangıçta Ela Residences adıyla tanıtılmış, 2024 sonunda Omniyat tarafından Gelecek Müzesi'nde resmi olarak lanse edilmiştir (teslim 2028 sonu).",
     "structuralSystem": "Art germeli serbest formlu konsol döşemelere ve organik GFRC cephe panellerine sahip çift eğrilikli betonarme yapı"
+  },
+  "palm-flower": {
+    "name": "Palm Flower",
+    "architect": "Norman Foster (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "Palm Jumeirah",
+    "type": "Mega-Penthouse Konut Kulesi",
+    "description": "Lord Norman Foster (Foster + Partners) imzalı ve Alpago Properties tarafından Palm Jumeirah West Beach'te geliştirilen 12 katlı koleksiyonluk butik kule. Tüm kule yalnızca 11 adet tam katlı ve dubleks mega penthouse'tan oluşuyor. Açılan bir çiçeği andıran konsol terasları, özel sonsuzluk havuzları ve doğrudan eve açılan biyometrik asansörleriyle benzersiz bir mahremiyet sunuyor.",
+    "architecturalHighlights": [
+      "Norman Foster (Foster + Partners) tarafından çiçek formunda tasarlanan ikonik mimari",
+      "Olağanüstü nadirlik: 12 katlı kulede toplam yalnızca 11 mega penthouse",
+      "Özel sonsuzluk havuzlarına sahip tam katlı 360 derece panoramik teraslar",
+      "Palm West Beach sahil şeridinde Ain Dubai ve Marina manzaralı konum"
+    ],
+    "historicalNote": "Alpago Properties tarafından Palm West Beach'in en özel penthouse koleksiyonu olarak geliştirilmiştir.",
+    "structuralSystem": "Radyal art germeli konsol döşemelere ve kompozit çekme halkalarına sahip merkezi betonarme çekirdek"
   }
 };
 
@@ -4258,6 +4370,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "मूल रूप से Ela Residences के रूप में लॉन्च और 2024 के अंत में म्यूज़ियम ऑफ द फ्यूचर में आधिकारिक रूप से अनावरित (डिलीवरी 2028 के अंत तक)।",
     "structuralSystem": "पोस्ट-टेंशन फ्री-फॉर्म कैंटिलीवर स्लैब और ऑर्गेनिक GFRC क्लैडिंग के साथ डबल-कर्व्ड मोनोलिथिक कंक्रीट फ्रेम"
+  },
+  "palm-flower": {
+    "name": "पाम फ्लावर (Palm Flower)",
+    "architect": "नॉर्मन फोस्टर (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "मेगा-पेंटहाउस आवासीय टॉवर",
+    "description": "पाम जुमेराह के वेस्ट बीच फ्रंटेज पर अल्पागो प्रॉपर्टीज (Alpago Properties) के लिए लॉर्ड नॉर्मन फोस्टर (Foster + Partners) द्वारा डिज़ाइन किया गया 12-मंजिला बुटीक टॉवर। पूरे टॉवर में केवल 11 बेहद खास मेगा-पेंटहाउस हैं। खिलते हुए फूल से प्रेरित इसकी वास्तुकला में निजी इन्फिनिटी पूल, बायोमेट्रिक लिफ्ट और 360-डिग्री समुद्री दृश्य वाली कैंटिलीवर छतें शामिल हैं।",
+    "architecturalHighlights": [
+      "लॉर्ड नॉर्मन फोस्टर (Foster + Partners) द्वारा खिलते फूल के आकार की विशिष्ट वास्तुकला",
+      "अत्यंत दुर्लभ संग्रह: पूरे 12-मंजिला टॉवर में केवल 11 मेगा-पेंटहाउस",
+      "प्रत्येक मंजिल पर निजी इन्फिनिटी पूल और सीधी लिफ्ट एक्सेस के साथ फुल-फ्लोर लेआउट",
+      "पाम वेस्ट बीच पर ऐन दुबई और दुबई मरीना के नज़ारों के साथ सीधा समुद्र तट"
+    ],
+    "historicalNote": "पाम वेस्ट बीच पर अल्पागो प्रॉपर्टीज द्वारा विकसित अल्ट्रा-एक्सक्लूसिव पेंटहाउस टॉवर।",
+    "structuralSystem": "रेडियल पोस्ट-टेंशन कैंटिलीवर स्लैब और पेरिमीटर स्टील-कंक्रीट कंपोजिट रिंग्स के साथ प्रबलित कंक्रीट कोर"
   }
 };
 
@@ -4784,6 +4912,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "ابتدائی طور پر Ela Residences کے نام سے متعارف کرایا گیا اور 2024 کے آخر میں میوزیم آف دی فیوچر میں باضابطہ طور پر پیش کیا گیا (تکمیل 2028 کے آخر میں متوقع)۔",
     "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور آرگینک GFRC شیلز کے ساتھ دوہرے خم والا یکساں کنکریٹ فریم"
+  },
+  "palm-flower": {
+    "name": "پام فلاور (Palm Flower)",
+    "architect": "نارمن فوسٹر (Foster + Partners)",
+    "developer": "Alpago Properties",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "میگا پینٹ ہاؤس رہائشی ٹاور",
+    "description": "پام جمیرہ کے ویسٹ بیچ پر الپاگو پراپرٹیز (Alpago Properties) کے لیے لارڈ نارمن فوسٹر (Foster + Partners) کا ڈیزائن کردہ 12 منزلہ بوتیک ٹاور۔ پورے ٹاور میں صرف 11 میگا پینٹ ہاؤسز واقع ہیں۔ کھلتے ہوئے پھول سے متاثر اس عمارت میں ہر منزل پر نجی انفینٹی پولز، بائیومیٹرک لفٹس اور 360 ڈگری سمندری نظارے شامل ہیں۔",
+    "architecturalHighlights": [
+      "لارڈ نارمن فوسٹر (Foster + Partners) کا کھلتے پھول جیسا منفرد فن تعمیر",
+      "انتہائی نایاب پراجیکٹ: 12 منزلہ پورے ٹاور میں صرف 11 میگا پینٹ ہاؤسز",
+      "نجی انفینٹی پولز اور براہ راست بائیومیٹرک لفٹ کے ساتھ مکمل منزل پر مشتمل رہائش گاہیں",
+      "پام ویسٹ بیچ پر عین دبئی اور دبئی مرینا کے شاندار نظاروں کے ساتھ براہ راست ساحل"
+    ],
+    "historicalNote": "الپاگو پراپرٹیز کی جانب سے پام ویسٹ بیچ پر تعمیر کردہ انتہائی خصوصی پینٹ ہاؤس ٹاور۔",
+    "structuralSystem": "ریڈیل پوسٹ ٹینشنڈ کینٹی لیور سلیبز اور کمپوزٹ ٹینشن رِنگز کے ساتھ مضبوط کنکریٹ کور"
   }
 };
 

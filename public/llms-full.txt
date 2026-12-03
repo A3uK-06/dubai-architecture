@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (44 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (45 TOWERS)
 ================================================================================
 
 ---
@@ -721,6 +721,22 @@ Service Charge (Mollak): 36 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Conceived by Zaha Hadid Architects and developed by Omniyat on the sun-drenched East Crescent of Palm Jumeirah, The Alba by Omniyat is a sculptural mixed-use ultra-luxury resort and residential sanctuary managed by the legendary Dorchester Collection. Uniting a world-class boutique resort hotel with a curated collection of around 137 private furnished and unfurnished residences—ranging from sweeping 2-to-4-bedroom simplexes and duplexes to crowning super-penthouses—the project takes inspiration from seashells and sunrise over the Arabian Gulf. Its flowing biophilic contours wrap expansive outdoor sky terraces with private plunge pools and lush botanical landscaping designed by Vladimir Djurovic, pairing ZHA's futuristic fluid shell geometry with warm coastal interiors by Parisian duo Gilles & Boissier.
 
+---
+Tower: Palm Flower
+Slug: palm-flower
+URL: https://dubai-architecture.info/buildings/palm-flower/
+Architectural Height: 54 m (177 ft)
+Floors: 12
+Completion Year: 2026
+District: Palm Jumeirah
+Architect: Norman Foster (Foster + Partners)
+Developer: Alpago Properties
+Structural System: Reinforced concrete central service core with long-span post-tensioned radial cantilevered petal slabs and perimeter steel-concrete composite tension rings
+Estimated Gross Yield: 5.5% - 6.8%
+Service Charge (Mollak): 34 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Conceived by Lord Norman Foster and Foster + Partners for Alpago Properties on the coveted West Beach frontage of Palm Jumeirah, Palm Flower is an architectural collector's trophy comprising just 11 bespoke mega-penthouses across 12 sculptural levels. Inspired by the delicate symmetry of a blossoming desert flower, the low-rise boutique tower features sweeping cantilevered petal-like floorplates encased in floor-to-ceiling ultra-clear structural glazing. Each full-floor sanctuary—crowned by a two-storey sky mega-penthouse—features private direct-to-foyer elevator access, expansive 360-degree wrap-around waterfront terraces, private cantilevered infinity pools overlooking the Arabian Gulf and Dubai Marina skyline, and private subterranean gallery garages.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -758,7 +774,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---
