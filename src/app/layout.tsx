@@ -122,8 +122,8 @@ export default function RootLayout({
                   }
                 } catch(e) {}
                 window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
                 window.gtag = function(){window.dataLayer.push(arguments);};
-                window.gtag('js', new Date());
                 var s = document.createElement('script');
                 s.async = true;
                 s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P5QVMKMB';
