@@ -39,6 +39,14 @@ const STATIC_ROUTE_SEO = {
       title: "Архитектура Дубая | Энциклопедия небоскребов и инвестиций с 2006 года",
       description: "Исторический архитектурный архив небоскребов Дубая с 2006 года. Инженерные шедевры, ТТХ башен и инвестиции в недвижимость ОАЭ.",
     },
+    buildings: {
+      title: "Каталог небоскребов Дубая | Все башни, ТТХ и аудит — Dubai Architecture",
+      description: "Полный реестр знаковых небоскребов и жилых комплексов Дубая: высота, конструктивные системы, инженерный аудит и доходность.",
+    },
+    districts: {
+      title: "Районы Дубая для инвестиций | Аналитика локаций, доходность и инфраструктура",
+      description: "Сравнительный анализ ключевых районов Дубая (Downtown, Dubai Marina, Palm Jumeirah, DIFC): цены DLD, арендная доходность и риски.",
+    },
     about: {
       title: "Об архитектурном архиве Дубая | Осн. в 2006 году — Dubai Architecture",
       description: "История создания, редакционная миссия и методология независимого инженерного аудита небоскребов Дубая с 2006 года.",
@@ -67,6 +75,10 @@ const STATIC_ROUTE_SEO = {
       title: "Золотая виза ОАЭ (Golden Visa на 10 лет) при покупке недвижимости в Дубае",
       description: "Условия получения 10-летней резидентской визы инвестора в ОАЭ при покупке недвижимости от 2 000 000 AED.",
     },
+    methodology: {
+      title: "Методология инженерного и инвестиционного аудита DLD | Dubai Architecture",
+      description: "Методика расчёта чистой доходности, верификация открытых данных Земельного департамента Дубая (DLD), аудит сборов Mollak и стандарты RERA.",
+    },
     quiz: {
       title: "Подбор недвижимости и башен в Дубае | Инвестиционный квиз",
       description: "Персональный алгоритм подбора башен и районов Дубая под ваш инвестиционный бюджет, доходность и цели резидентства.",
@@ -77,6 +89,14 @@ const STATIC_ROUTE_SEO = {
       title: "معمارية دبي | موسوعة ناطحات السحاب والاستثمار منذ 2006",
       description: "الأرشيف المعماري التاريخي لناطحات السحاب في دبي منذ عام 2006. روائع الهندسة المعمارية وفرص الاستثمار العقاري الفاخر.",
     },
+    buildings: {
+      title: "دليل ناطحات السحاب في دبي | جميع الأبراج والمواصفات الهندسية",
+      description: "سجل شامل لأبرز ناطحات السحاب والمشاريع الفاخرة في دبي: الارتفاعات، الأنظمة الإنشائية، التدقيق الهندسي وعوائد الإيجار.",
+    },
+    districts: {
+      title: "مناطق دبي للاستثمار العقاري | تحليل الأحياء والعوائد والبنية التحتية",
+      description: "تحليل مقارن لأهم مناطق دبي (داون تاون، دبي مارينا، نخلة جميرا، مركز دبي المالي): بيانات DLD وعوائد الإيجار.",
+    },
     about: {
       title: "عن أرشيف معمارية دبي | تأسس عام 2006",
       description: "تاريخ الأرشيف، الرؤية التحريرية ومنهجية التدقيق الهندسي لناطحات السحاب في دبي.",
@@ -85,6 +105,14 @@ const STATIC_ROUTE_SEO = {
       title: "المطورون العقاريون في دبي | تصنيفات الضمان DLD والمشاريع",
       description: "دليل كبار المطورين العقاريين في دبي (إعمار، شوبا، نخيل، أمنيات). سجلات التسليم في الوقت المحدد وحسابات الضمان.",
     },
+    contact: {
+      title: "تواصل مع هيئة التحرير ومكتب الأبحاث | معمارية دبي",
+      description: "بيانات التواصل مع فريق أرشيف معمارية دبي، وتقديم الوثائق الهندسية وخدمات مطابقة العقارات المعتمدة.",
+    },
+    "editorial-policy": {
+      title: "السياسة التحريرية ومعايير التدقيق المستقل | معمارية دبي",
+      description: "معايير التحقق من البيانات، الاستقلالية عن المطورين العقاريين، ومنهجية التقييم الفني المستقل للأبراج.",
+    },
     calculator: {
       title: "حاسبة العائد الاستثماري للعقارات في دبي (ROI & Yield)",
       description: "احسب صافي العائد الإيجاري ورسوم الخدمات ونمو رأس المال لأبراج دبي.",
@@ -92,6 +120,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "تأشيرة الإقامة الذهبية في الإمارات عبر الاستثمار العقاري",
       description: "دليل التأشيرة الذهبية لمدة 10 سنوات عند شراء عقار بقيمة تبدأ من 2,000,000 درهم.",
+    },
+    methodology: {
+      title: "منهجية التدقيق الهندسي وحساب العوائد (DLD و RERA) | معمارية دبي",
+      description: "منهجية حساب العائد الصافي، والتحقق من بيانات دائرة الأراضي والأملاك في دبي (DLD)، وتدقيق رسوم الخدمات والامتثال لـ RERA.",
     },
     "affiliate-disclosure": {
       title: "الإفصاح عن الوساطة العقارية والامتثال لـ RERA | دبي",
@@ -107,9 +139,29 @@ const STATIC_ROUTE_SEO = {
       title: "दुबई वास्तुकला | 2006 से गगनचुंबी इमारतों और रियल एस्टेट का विश्वकोश",
       description: "दुबई के प्रतिष्ठित स्काईलाइन और इंजीनियरिंग चमत्कारों का आधिकारिक संग्रह। निवेश रिटर्न और लक्जरी संपत्तियों का विश्लेषण।",
     },
+    buildings: {
+      title: "दुबई की गगनचुंबी इमारतों की निर्देशिका | सभी टावर्स और इंजीनियरिंग प्रोफाइल",
+      description: "दुबई के प्रमुख टावरों और लक्जरी आवासीय इमारतों का पूरा डेटाबेस: ऊंचाई, संरचनात्मक प्रणाली, तकनीकी ऑडिट और निवेश प्रतिफल।",
+    },
+    districts: {
+      title: "दुबई के प्रमुख रियल एस्टेट क्षेत्र | लोकेशन एनालिटिक्स और रेंटल यील्ड",
+      description: "डाउनटाउन दुबई, दुबई मरीना, पाम जुमेराह और DIFC का तुलनात्मक विश्लेषण: DLD लेनदेन डेटा, यील्ड और बुनियादी ढांचा।",
+    },
+    about: {
+      title: "दुबई आर्किटेक्चर आर्काइव के बारे में | 2006 से स्थापित",
+      description: "2006 से दुबई की गगनचुंबी इमारतों के स्वतंत्र इंजीनियरिंग ऑडिट, संपादकीय मिशन और डेटा सत्यापन का इतिहास।",
+    },
     developers: {
       title: "दुबई के शीर्ष डेवलपर्स | DLD एस्क्रो रेटिंग और प्रोजेक्ट्स",
       description: "दुबई के प्रमुख डेवलपर्स (Emaar, Sobha, Nakheel) की विश्वसनीयता, समय पर डिलीवरी और निवेश रिटर्न।",
+    },
+    contact: {
+      title: "संपादकीय और अनुसंधान ब्यूरो संपर्क | दुबई वास्तुकला",
+      description: "दुबई आर्किटेक्चर आर्काइव टीम से संपर्क, CAD दस्तावेज़ सबमिशन और मान्यता प्राप्त रियल एस्टेट परामर्श सेवा।",
+    },
+    "editorial-policy": {
+      title: "संपादकीय नीति और स्वतंत्र ऑडिट मानक | दुबई वास्तुकला",
+      description: "तथ्य-जांच मानक, डेवलपर प्रभाव से स्वतंत्रता और गगनचुंबी इमारतों के तकनीकी मूल्यांकन की कार्यप्रणाली।",
     },
     calculator: {
       title: "दुबई रियल एस्टेट ROI और रेंटल यील्ड कैलकुलेटर",
@@ -118,6 +170,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "दुबई में संपत्ति खरीदकर यूएई 10-वर्षीय गोल्डन वीजा प्राप्त करें",
       description: "2,000,000 एईडी से अचल संपत्ति में निवेश करके यूएई गोल्डन वीजा प्राप्त करने के नियम।",
+    },
+    methodology: {
+      title: "निवेश और इंजीनियरिंग ऑडिट कार्यप्रणाली (DLD & RERA) | दुबई वास्तुकला",
+      description: "शुद्ध रिटर्न गणना, दुबई लैंड डिपार्टमेंट (DLD) ओपन डेटा सत्यापन, सर्विस चार्ज ऑडिट और RERA अनुपालन मानक।",
     },
     "affiliate-disclosure": {
       title: "RERA ब्रोकरेज प्रकटीकरण और नियामक अनुपालन | दुबई वास्तुकला",
@@ -133,9 +189,29 @@ const STATIC_ROUTE_SEO = {
       title: "迪拜建筑与摩天大楼百科 (始于2006) | 豪华房地产投资",
       description: "记录迪拜天际线与工程奇迹的历史档案。全面解析摩天大楼结构与迪拜黄金签证房地产投资机遇。",
     },
+    buildings: {
+      title: "迪拜摩天大楼名录 | 全收录地标建筑、工程参数与审计",
+      description: "迪拜地标摩天大楼与高端住宅项目完整档案：建筑高度、结构体系、工程尽职调查及租金回报率数据。",
+    },
+    districts: {
+      title: "迪拜核心投资区域分析 | 地段回报率与基础设施评估",
+      description: "迪拜市中心、迪拜码头、朱美拉棕榈岛及 DIFC 等核心板块对比：DLD 成交价格、净租金收益与风险评估。",
+    },
+    about: {
+      title: "关于迪拜建筑档案馆 | 始于 2006 年",
+      description: "迪拜摩天大楼独立工程审计档案库的发展历程、编辑使命与建筑数据核查体系。",
+    },
     developers: {
       title: "迪拜顶级开发商指南 | DLD托管评级与交付记录",
       description: "埃玛尔 (Emaar)、首霸 (Sobha) 等迪拜主要开发商独立尽职调查报告与项目名录。",
+    },
+    contact: {
+      title: "联系编辑部与研究机构 | 迪拜建筑档案",
+      description: "联系迪拜建筑档案研究团队、提交工程图纸资料及预约 RERA 持牌房产投资顾问。",
+    },
+    "editorial-policy": {
+      title: "编辑政策与独立技术审计标准 | 迪拜建筑档案",
+      description: "严格的事实核查流程、杜绝开发商商业干预的独立性原则及摩天大楼工程审计方法论。",
     },
     calculator: {
       title: "迪拜房地产投资回报率 (ROI) 计算器",
@@ -144,6 +220,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "阿联酋10年黄金签证置业申请指南",
       description: "购买200万迪拉姆及以上迪拜永久产权房产，申请阿联酋长期居留签证详细条件。",
+    },
+    methodology: {
+      title: "投资回报与工程审计方法论 (DLD & RERA) | 迪拜建筑",
+      description: "净租金回报计算公式、迪拜土地局 (DLD) 公开交易数据核验、Mollak 物业费审计与 RERA 合规标准。",
     },
     "affiliate-disclosure": {
       title: "RERA经纪资质与合规信息披露 | 迪拜建筑",
@@ -159,9 +239,29 @@ const STATIC_ROUTE_SEO = {
       title: "Dubai Architektur | Wolkenkratzer & Immobilien Enzyklopädie seit 2006",
       description: "Das historische Architekturarchiv der Wolkenkratzer Dubais seit 2006. Ingenieur-Meisterwerke und Luxusimmobilien-Investitionen.",
     },
+    buildings: {
+      title: "Dubai Wolkenkratzer-Katalog | Alle Türme, Technik & Audits",
+      description: "Vollständiges Verzeichnis der Wahrzeichen und Luxus-Türme in Dubai: Höhen, Tragwerke, Ingenieur-Audits und Mietrenditen.",
+    },
+    districts: {
+      title: "Dubai Stadtteile für Investoren | Standortanalyse & Renditen",
+      description: "Vergleich der Top-Lagen in Dubai (Downtown, Dubai Marina, Palm Jumeirah, DIFC): DLD-Preise, Mietrenditen und Infrastruktur.",
+    },
+    about: {
+      title: "Über das Dubai Architekturarchiv | Gegründet 2006",
+      description: "Geschichte des Archivs, redaktionelle Unabhängigkeit und Methodik der technischen Prüfung von Wolkenkratzern in Dubai.",
+    },
     developers: {
       title: "Top Bauträger in Dubai | DLD-Treuhand-Ratings & Portfolio",
       description: "Umfassender Leitfaden zu Dubais führenden Master-Entwicklern (Emaar, Sobha, Nakheel). Liefertreue und Renditen.",
+    },
+    contact: {
+      title: "Kontakt zur Redaktion & Forschungsbüro | Dubai Architektur",
+      description: "Kontakt zum Redaktionsteam von Dubai Architecture, Einreichung von CAD-Unterlagen und Vermittlung lizenzierter Berater.",
+    },
+    "editorial-policy": {
+      title: "Redaktionsrichtlinien & Unabhängige Prüfstandards | Dubai Architektur",
+      description: "Faktencheck-Standards, Unabhängigkeit von Bauträgern und Methodik unserer technischen Gebäude-Audits.",
     },
     calculator: {
       title: "Dubai Immobilien Renditerechner (ROI & Mietrendite)",
@@ -170,6 +270,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "VAE Golden Visa durch Immobilienkauf (10 Jahre)",
       description: "Leitfaden für das 10-jährige Goldene Visum der VAE durch Immobilieninvestitionen ab 2.000.000 AED.",
+    },
+    methodology: {
+      title: "Methodik für Rendite- & Ingenieur-Audits (DLD & RERA) | Dubai Architektur",
+      description: "Offizielle Berechnungsmethodik, Validierung über DLD-Daten, Prüfung von Servicegebühren (Mollak) und RERA-Compliance.",
     },
     "affiliate-disclosure": {
       title: "RERA-Makleroffenlegung & Compliance | Dubai Architektur",
@@ -185,9 +289,29 @@ const STATIC_ROUTE_SEO = {
       title: "Architecture de Dubaï | Encyclopédie des Gratte-ciel depuis 2006",
       description: "L'archive architecturale historique des gratte-ciel de Dubaï depuis 2006. Chefs-d'œuvre d'ingénierie et investissements de luxe.",
     },
+    buildings: {
+      title: "Catalogue des Gratte-ciel de Dubaï | Tours, Ingénierie & Audits",
+      description: "Répertoire complet des tours emblématiques et résidences de luxe à Dubaï : hauteurs, structures, audits techniques et rendements.",
+    },
+    districts: {
+      title: "Quartiers de Dubaï pour Investir | Analyse, Prix DLD & Rendements",
+      description: "Analyse comparative des quartiers clés de Dubaï (Downtown, Dubai Marina, Palm Jumeirah, DIFC) : prix au m² et rentabilité.",
+    },
+    about: {
+      title: "À Propos de l'Archive Architecture de Dubaï | Fondée en 2006",
+      description: "Histoire de l'archive, ligne éditoriale indépendante et méthodologie d'audit d'ingénierie des gratte-ciel de Dubaï.",
+    },
     developers: {
       title: "Promoteurs Immobiliers à Dubaï | Notations DLD & Projets",
       description: "Guide complet des promoteurs majeurs à Dubaï (Emaar, Sobha, Nakheel). Historique de livraison et comptes séquestres DLD.",
+    },
+    contact: {
+      title: "Contact Rédaction & Bureau de Recherche | Architecture de Dubaï",
+      description: "Contacter l'équipe éditoriale de Dubai Architecture, soumettre des plans CAD et accéder aux courtiers agréés RERA.",
+    },
+    "editorial-policy": {
+      title: "Politique Éditoriale & Normes d'Audit Indépendant | Architecture de Dubaï",
+      description: "Normes de vérification des faits, indépendance vis-à-vis des promoteurs et protocole d'audit technique des tours.",
     },
     calculator: {
       title: "Calculateur de Rendement Locatif Dubaï (ROI & Yield)",
@@ -196,6 +320,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "Golden Visa Émirats par l'Immobilier (10 Ans)",
       description: "Guide complet du Golden Visa de 10 ans aux Émirats Arabes Unis dès 2 000 000 AED d'investissement.",
+    },
+    methodology: {
+      title: "Méthodologie d'Audit Technique & Rentabilité (DLD & RERA) | Dubaï",
+      description: "Méthode de calcul du rendement net, vérification des données ouvertes DLD, audit des charges Mollak et conformité RERA.",
     },
     "affiliate-disclosure": {
       title: "Divulgation Partenariale & Accréditation RERA | Dubai Architecture",
@@ -211,9 +339,29 @@ const STATIC_ROUTE_SEO = {
       title: "دبئی فن تعمیر | 2006 سے فلک بوس عمارات اور رئیل اسٹیٹ انسائیکلوپیڈیا",
       description: "دبئی کی فلک بوس عمارتوں اور تاریخی فن تعمیر کا مکمل دستاویزی آرکائیو اور رئیل اسٹیٹ سرمایہ کاری گائیڈ۔",
     },
+    buildings: {
+      title: "دبئی کی فلک بوس عمارتوں کی فہرست | تمام ٹاورز اور انجینئرنگ آڈٹ",
+      description: "دبئی کے مشہور ٹاورز اور رہائشی عمارات کا مکمل ڈیٹا: بلندی، تعمیراتی نظام، تکنیکی آڈٹ اور کرایہ کا منافع۔",
+    },
+    districts: {
+      title: "دبئی میں سرمایہ کاری کے علاقے | لوکیشن تجزیہ اور منافع",
+      description: "ڈاؤن ٹاؤن دبئی، دبئی مرینا، پام جمیرہ اور DIFC کا تقابلی جائزہ: DLD قیمتیں، کرایہ کی آمدنی اور سہولیات۔",
+    },
+    about: {
+      title: "دبئی آرکیٹیکچر آرکائیو کے بارے میں | 2006 سے قائم",
+      description: "2006 سے دبئی کی فلک بوس عمارتوں کے آزاد انجینئرنگ آڈٹ، ادارتی مشن اور ڈیٹا کی تصدیق کی تاریخ۔",
+    },
     developers: {
       title: "دبئی کے بہترین ڈویلپرز | DLD ایسکرو ریٹنگ اور منصوبے",
       description: "اعمار، شوبھا اور دیگر نمایاں ڈویلپرز کے منصوبے، وقت پر ترسیل اور رئیل اسٹیٹ سرمایہ کاری۔",
+    },
+    contact: {
+      title: "ادارتی ٹیم اور ریسرچ بیورو سے رابطہ | دبئی فن تعمیر",
+      description: "دبئی آرکیٹیکچر آرکائیو سے رابطہ، انجینئرنگ دستاویزات کی فراہمی اور تصدیق شدہ رئیل اسٹیٹ مشاورت۔",
+    },
+    "editorial-policy": {
+      title: "ادارتی پالیسی اور آزاد آڈٹ کے معیار | دبئی فن تعمیر",
+      description: "حقائق کی جانچ کے معیار، ڈویلپرز کے اثر سے آزادی اور عمارتوں کے تکنیکی آڈٹ کا طریقہ کار۔",
     },
     calculator: {
       title: "دبئی رئیل اسٹیٹ منافع اور کرایہ کیلکولیٹر (ROI)",
@@ -222,6 +370,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "دبئی رئیل اسٹیٹ کے ذریعے یو اے ای 10 سالہ گولڈن ویزا گائیڈ",
       description: "20 لاکھ درہم کی جائیداد کی خریداری پر 10 سالہ گولڈن ویزا حاصل کرنے کے قوانین۔",
+    },
+    methodology: {
+      title: "سرمایہ کاری اور انجینئرنگ آڈٹ کا طریقہ کار (DLD و RERA) | دبئی",
+      description: "خالص منافع کے حساب کتاب، دبئی لینڈ ڈیپارٹمنٹ (DLD) ڈیٹا کی تصدیق، سروس چارجز آڈٹ اور RERA ضوابط۔",
     },
     "affiliate-disclosure": {
       title: "آفیشل بروکر ڈسکلوزر اور ریرا قوانین کی تعمیل",
@@ -237,9 +389,29 @@ const STATIC_ROUTE_SEO = {
       title: "Architettura di Dubai | Enciclopedia Grattacieli e Immobili dal 2006",
       description: "L'archivio architettonico storico dei grattacieli di Dubai dal 2006. Capolavori ingegneristici e investimenti di lusso.",
     },
+    buildings: {
+      title: "Catalogo Grattacieli di Dubai | Tutte le Torri, Dati e Audit",
+      description: "Registro completo dei grattacieli e delle torri di lusso a Dubai: altezze, sistemi strutturali, audit tecnici e rendimenti.",
+    },
+    districts: {
+      title: "Quartieri di Dubai per Investimenti | Analisi, Prezzi DLD e Rese",
+      description: "Confronto tra i principali distretti di Dubai (Downtown, Dubai Marina, Palm Jumeirah, DIFC): prezzi DLD e rendimenti netti.",
+    },
+    about: {
+      title: "Chi Siamo — Archivio Architettura di Dubai | Dal 2006",
+      description: "Storia dell'archivio, missione editoriale indipendente e metodologia di audit ingegneristico sui grattacieli di Dubai.",
+    },
     developers: {
       title: "Sviluppatori Immobiliari a Dubai | Rating DLD e Progetti",
       description: "Guida ai principali master developer di Dubai (Emaar, Sobha, Nakheel). Affidabilità e rendimenti netti.",
+    },
+    contact: {
+      title: "Contatti Redazione e Ufficio Ricerca | Architettura di Dubai",
+      description: "Contatta il team editoriale di Dubai Architecture, invia documentazione tecnica CAD o richiedi consulenza RERA.",
+    },
+    "editorial-policy": {
+      title: "Politica Editoriale e Standard di Audit Indipendente | Dubai",
+      description: "Standard di verifica dei dati, indipendenza dai costruttori e protocollo di analisi tecnica indipendente delle torri.",
     },
     calculator: {
       title: "Calcolatore Rendimento Immobiliare Dubai (ROI & Yield)",
@@ -248,6 +420,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "Golden Visa EAU 10 Anni tramite Investimento Immobiliare",
       description: "Guida ai requisiti per il Golden Visa negli Emirati Arabi Uniti a partire da 2.000.000 AED.",
+    },
+    methodology: {
+      title: "Metodologia di Audit Tecnico e Rendimento (DLD & RERA) | Dubai",
+      description: "Metodologia di calcolo del ROI netto, validazione dei dati aperti DLD, verifica spese condominiali Mollak e conformità RERA.",
     },
     "affiliate-disclosure": {
       title: "Informativa di Trasparenza RERA e Partner | Dubai Architecture",
@@ -263,9 +439,29 @@ const STATIC_ROUTE_SEO = {
       title: "Dubai Mimarisi | 2006'dan Beri Gökdelenler ve Gayrimenkul Ansiklopedisi",
       description: "2006'dan bu yana Dubai gökdelenlerinin tarihi mimari arşivi. Mühendislik şaheserleri ve lüks gayrimenkul yatırımları.",
     },
+    buildings: {
+      title: "Dubai Gökdelen Kataloğu | Tüm Kuleler, Teknik Veriler ve Denetim",
+      description: "Dubai'nin simge gökdelenleri ve lüks rezidansları rehberi: yükseklikler, yapısal sistemler, mühendislik denetimi ve kira getirisi.",
+    },
+    districts: {
+      title: "Dubai Yatırım Bölgeleri | Semt Analizi, DLD Fiyatları ve Getiriler",
+      description: "Dubai'nin önde gelen bölgelerinin karşılaştırmalı analizi (Downtown, Dubai Marina, Palm Jumeirah, DIFC): DLD verileri ve net getiri.",
+    },
+    about: {
+      title: "Dubai Mimarlık Arşivi Hakkında | 2006'dan Beri",
+      description: "2006'dan bu yana Dubai gökdelenlerinin bağımsız mühendislik denetimi, yayın politikası ve arşiv tarihçesi.",
+    },
     developers: {
       title: "Dubai'nin En İyi Gayrimenkul Geliştiricileri | DLD Derecelendirmeleri",
       description: "Emaar, Sobha, Nakheel ve Dubai'nin önde gelen geliştiricilerinin teslimat oranları ve projeleri.",
+    },
+    contact: {
+      title: "Editörlük ve Araştırma Bürosu İletişim | Dubai Mimarisi",
+      description: "Dubai Architecture arşiv ekibiyle iletişim, CAD dokümanı paylaşımı ve lisanslı RERA gayrimenkul danışmanlığı.",
+    },
+    "editorial-policy": {
+      title: "Yayın Politikası ve Bağımsız Denetim Standartları | Dubai Mimarisi",
+      description: "Veri doğrulama standartları, geliştirici etkisinden bağımsızlık ve kulelerin bağımsız teknik denetim metodolojisi.",
     },
     calculator: {
       title: "Dubai Gayrimenkul Getiri Hesaplayıcı (ROI & Kira Getirisi)",
@@ -274,6 +470,10 @@ const STATIC_ROUTE_SEO = {
     "golden-visa": {
       title: "Gayrimenkul ile 10 Yıllık BAE Golden Visa Rehberi",
       description: "2.000.000 AED ve üzeri gayrimenkul yatırımıyla 10 yıllık BAE Golden Visa alma şartları.",
+    },
+    methodology: {
+      title: "Yatırım ve Mühendislik Denetim Metodolojisi (DLD & RERA) | Dubai",
+      description: "Net getiri hesaplama yöntemi, Dubai Arazi Dairesi (DLD) açık veri doğrulaması, Mollak aidat denetimi ve RERA uyumluluğu.",
     },
     "affiliate-disclosure": {
       title: "RERA Brokerlik ve Ortaklık Bildirimi | Dubai Mimarlık",
