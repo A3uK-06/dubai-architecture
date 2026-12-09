@@ -110,6 +110,15 @@ export interface ExplosiveAuditLabels {
   idealForLabel: string;
   notRecommendedForLabel: string;
   legalNotice: string;
+
+  // Extra card field labels
+  floodAutoVerdictLabel: string;
+  floodDrainageLabel: string;
+  windDampingLabel: string;
+  windMmUnit: string;
+  socialSubleaseLabel: string;
+  socialSecurityLabel: string;
+  contractorMainLabel: string;
 }
 
 export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> = {
@@ -148,7 +157,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Hidden Weaknesses & Trade-Offs",
     idealForLabel: "🎯 Ideal For (Who Should Buy):",
     notRecommendedForLabel: "⚠️ Not Recommended For (Who Should Avoid):",
-    legalNotice: "Independent analysis based on verified structural drawings, DLD registrations, and official RERA building data. Provided for due diligence purposes without developer bias."
+    legalNotice: "Independent analysis based on verified structural drawings, DLD registrations, and official RERA building data. Provided for due diligence purposes without developer bias.",
+    floodAutoVerdictLabel: "Verdict for car & supercar owners",
+    floodDrainageLabel: "Drainage & pumps",
+    windDampingLabel: "Damping system",
+    windMmUnit: "mm",
+    socialSubleaseLabel: "Short-term rental policy",
+    socialSecurityLabel: "Access & security control",
+    contractorMainLabel: "Main contractor"
   },
   ru: {
     mainBadge: "Независимый аудит • 5 скрытых архитектурных реальностей",
@@ -185,7 +201,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Подводные камни и слабые стороны",
     idealForLabel: "🎯 Идеально подходит (Кому покупать):",
     notRecommendedForLabel: "⚠️ Не рекомендуется (Кому лучше отказаться):",
-    legalNotice: "Анализ составлен на базе инженерных паспортов, топографических отметок, данных DLD и нормативов RERA. Защищен фактами и не содержит оценочных суждений о застройщике."
+    legalNotice: "Анализ составлен на базе инженерных паспортов, топографических отметок, данных DLD и нормативов RERA. Защищен фактами и не содержит оценочных суждений о застройщике.",
+    floodAutoVerdictLabel: "Вердикт для владельца авто и спорткаров",
+    floodDrainageLabel: "Дренаж и насосы",
+    windDampingLabel: "Гаситель колебаний",
+    windMmUnit: "мм",
+    socialSubleaseLabel: "Политика субаренды",
+    socialSecurityLabel: "Пропускной режим охраны",
+    contractorMainLabel: "Генподрядчик"
   },
   ar: {
     mainBadge: "تدقيق هندسي مستقل • 5 حقائق معمارية جوهرية",
@@ -222,7 +245,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "العيوب والتحديات الخفية",
     idealForLabel: "🎯 مناسب تماماً لـ (من يجب أن يشتري):",
     notRecommendedForLabel: "⚠️ لا يُنصح به لـ (من يجب أن يتجنبه):",
-    legalNotice: "تحليل حيادي يستند إلى المخططات الإنشائية وبيانات دائرة الأراضي والأملاك ولوائح ريرا."
+    legalNotice: "تحليل حيادي يستند إلى المخططات الإنشائية وبيانات دائرة الأراضي والأملاك ولوائح ريرا.",
+    floodAutoVerdictLabel: "الحكم لمالكي السيارات والسيارات الفاخرة",
+    floodDrainageLabel: "التصريف والمضخات",
+    windDampingLabel: "نظام تخميد الاهتزازات",
+    windMmUnit: "مم",
+    socialSubleaseLabel: "سياسة التأجير قصير الأمد",
+    socialSecurityLabel: "نظام الدخول والأمن",
+    contractorMainLabel: "المقاول الرئيسي"
   },
   zh: {
     mainBadge: "独立深度尽调 • 5大核心建筑现实维度",
@@ -259,7 +289,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "潜在短板与妥协之处",
     idealForLabel: "🎯 最适合购买的人群（精准推荐）：",
     notRecommendedForLabel: "⚠️ 建议谨慎入手的人群（劝退预警）：",
-    legalNotice: "所有结论均依托官方建筑图纸、土地局（DLD）历史成交与RERA规范，具备完全法律事实依据。"
+    legalNotice: "所有结论均依托官方建筑图纸、土地局（DLD）历史成交与RERA规范，具备完全法律事实依据。",
+    floodAutoVerdictLabel: "车主与超跑停放结论",
+    floodDrainageLabel: "排水与泵站系统",
+    windDampingLabel: "抗风阻尼减振系统",
+    windMmUnit: "毫米",
+    socialSubleaseLabel: "短租与转租政策",
+    socialSecurityLabel: "门禁与安保级别",
+    contractorMainLabel: "总承包施工方"
   },
   de: {
     mainBadge: "Unabhängige Due Diligence • 5 entscheidende Architektur-Faktoren",
@@ -296,7 +333,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Versteckte Schwächen und Kompromisse",
     idealForLabel: "🎯 Ideal geeignet für (Empfehlung):",
     notRecommendedForLabel: "⚠️ Nicht empfohlen für (Abraten):",
-    legalNotice: "Rechtssicher und unabhängig auf Basis von Bauplänen, Grundbuch-Transaktionen (DLD) und RERA-Vorgaben."
+    legalNotice: "Rechtssicher und unabhängig auf Basis von Bauplänen, Grundbuch-Transaktionen (DLD) und RERA-Vorgaben.",
+    floodAutoVerdictLabel: "Urteil für Pkw- & Sportwagenbesitzer",
+    floodDrainageLabel: "Entwässerung & Pumpen",
+    windDampingLabel: "Schwingungsdämpfer",
+    windMmUnit: "mm",
+    socialSubleaseLabel: "Kurzzeitvermietung-Politik",
+    socialSecurityLabel: "Zutrittskontrolle & Sicherheit",
+    contractorMainLabel: "Generalunternehmer"
   },
   fr: {
     mainBadge: "Due Diligence Indépendante • 5 Vérités Architecturales Majeures",
@@ -333,7 +377,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Points Faibles et Compromis Cachés",
     idealForLabel: "🎯 Idéal pour (Profil Recommandé) :",
     notRecommendedForLabel: "⚠️ Déconseillé pour (Profil à Éviter) :",
-    legalNotice: "Analyse impartiale fondée sur les plans d'exécution, le cadastre DLD et la réglementation RERA."
+    legalNotice: "Analyse impartiale fondée sur les plans d'exécution, le cadastre DLD et la réglementation RERA.",
+    floodAutoVerdictLabel: "Verdict pour propriétaires de voitures de sport",
+    floodDrainageLabel: "Drainage & pompes",
+    windDampingLabel: "Système d'amortissement",
+    windMmUnit: "mm",
+    socialSubleaseLabel: "Politique de sous-location",
+    socialSecurityLabel: "Contrôle d'accès & sécurité",
+    contractorMainLabel: "Entreprise générale"
   },
   it: {
     mainBadge: "Due Diligence Indipendente • 5 Realtà Architettoniche Fondamentali",
@@ -370,7 +421,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Compromessi e Criticità da Considerare",
     idealForLabel: "🎯 Ideale per (Consigliato a):",
     notRecommendedForLabel: "⚠️ Sconsigliato per (Da evitare per):",
-    legalNotice: "Analisi tecnica indipendente basata su documenti costruttivi ufficiali, registro DLD e norme RERA."
+    legalNotice: "Analisi tecnica indipendente basata su documenti costruttivi ufficiali, registro DLD e norme RERA.",
+    floodAutoVerdictLabel: "Verdetto per possessori di auto e supercar",
+    floodDrainageLabel: "Drenaggio e pompe",
+    windDampingLabel: "Sistema di smorzamento",
+    windMmUnit: "mm",
+    socialSubleaseLabel: "Politica affitti brevi",
+    socialSecurityLabel: "Controllo accessi e sicurezza",
+    contractorMainLabel: "Appaltatore principale"
   },
   tr: {
     mainBadge: "Bağımsız Ön İnceleme • 5 Hayati Mimari Gerçeklik",
@@ -407,7 +465,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Gizli Kusurlar ve Tavizler",
     idealForLabel: "🎯 Kimler İçin İdeal (Önerilen Profil):",
     notRecommendedForLabel: "⚠️ Kimler İçin Uygun Değil (Uzak Durması Gerekenler):",
-    legalNotice: "Resmi mimari projelere, DLD tapu kayıtlarına ve RERA yönetmeliklerine dayanan hukuken korumalı tarafsız analiz."
+    legalNotice: "Resmi mimari projelere, DLD tapu kayıtlarına ve RERA yönetmeliklerine dayanan hukuken korumalı tarafsız analiz.",
+    floodAutoVerdictLabel: "Araç ve süper otomobil sahipleri için karar",
+    floodDrainageLabel: "Drenaj ve pompalar",
+    windDampingLabel: "Titreşim sönümleyici",
+    windMmUnit: "mm",
+    socialSubleaseLabel: "Kısa dönem kiralama politikası",
+    socialSecurityLabel: "Giriş kontrolü ve güvenlik",
+    contractorMainLabel: "Ana yüklenici"
   },
   hi: {
     mainBadge: "स्वतंत्र निष्पक्ष ऑडिट • 5 महत्वपूर्ण वास्तुशिल्प वास्तविकताएं",
@@ -444,7 +509,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "छिपी हुई कमजोरियां और समझौते",
     idealForLabel: "🎯 किसके लिए आदर्श है (किसे खरीदना चाहिए):",
     notRecommendedForLabel: "⚠️ किसके लिए अनुशंसित नहीं है (किसे बचना चाहिए):",
-    legalNotice: "इंजीनियरिंग योजनाओं, DLD डेटा और RERA नियमों पर आधारित कानूनी रूप से सुरक्षित निष्पक्ष विश्लेषण।"
+    legalNotice: "इंजीनियरिंग योजनाओं, DLD डेटा और RERA नियमों पर आधारित कानूनी रूप से सुरक्षित निष्पक्ष विश्लेषण।",
+    floodAutoVerdictLabel: "कार और सुपरकार मालिकों के लिए निष्कर्ष",
+    floodDrainageLabel: "ड्रेनेज और पंप",
+    windDampingLabel: "कंपन डंपिंग सिस्टम",
+    windMmUnit: "मिमी",
+    socialSubleaseLabel: "अल्पकालिक किराया नीति",
+    socialSecurityLabel: "एक्सेस और सुरक्षा नियंत्रण",
+    contractorMainLabel: "मुख्य ठेकेदार"
   },
   ur: {
     mainBadge: "غیر جانبدارانہ آڈٹ • 5 بنیادی آرکیٹیکچرل حقائق",
@@ -481,7 +553,14 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "پوشیدہ خامیاں اور سمجھوتے",
     idealForLabel: "🎯 کس کے لیے بہترین ہے (کس کو خریدنا چاہیے):",
     notRecommendedForLabel: "⚠️ کس کے لیے موزوں نہیں ہے (کس کو گریز کرنا چاہیے):",
-    legalNotice: "آرکیٹیکچرل ڈرائنگز، لینڈ ڈیپارٹمنٹ ڈیٹا اور ریرا کے ضوابط پر مبنی غیر جانبدارانہ جائزہ۔"
+    legalNotice: "آرکیٹیکچرل ڈرائنگز، لینڈ ڈیپارٹمنٹ ڈیٹا اور ریرا کے ضوابط پر مبنی غیر جانبدارانہ جائزہ۔",
+    floodAutoVerdictLabel: "کار اور سپر کار مالکان کے لیے فیصلہ",
+    floodDrainageLabel: "نکاسی آب اور پمپس",
+    windDampingLabel: "ڈیمپنگ سسٹم",
+    windMmUnit: "ملی میٹر",
+    socialSubleaseLabel: "مختصر مدتی کرایہ کی پالیسی",
+    socialSecurityLabel: "سیکیورٹی اور رسائی کنٹرول",
+    contractorMainLabel: "مرکزی ٹھیکیدار"
   }
 };
 
