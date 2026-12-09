@@ -2239,5 +2239,197 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       elevatorPeakWaitReality: "候梯时间少于15秒；生物识别私家高速电梯直接入户。",
       hiddenOperatingCosts: "Empower集中供冷账单及约34 AED/平方英尺物业费（维护悬挑露台泳池、曲面玻璃幕墙及24小时特勤安保）。"
     }
+  },
+  "orla-by-omniyat": {
+    "en": {
+      "honestVerdict": "Orla by Omniyat combines three of the strongest value drivers in Dubai ultra-prime real estate: Foster + Partners architecture, Dorchester Collection management, and an unmatched peninsula plot at the very tip of Palm Jumeirah's West Crescent. Unlike crowded mid-trunk towers, Orla offers ~86–89 residences on 29,000 sq.m of private beachfront—making its private beach arguably one of the finest on the entire island. Prospective buyers should factor in the high entry price (from ~26M AED), ~35 AED/sq.ft Dorchester Collection service fees, and a 20–25 minute drive via the Crescent and sub-sea tunnel to mainland Sheikh Zayed Road.",
+      "strengths": [
+        "Irreplaceable West Crescent apex peninsula plot (29,000 sq.m) delivering private beachfront and 270-degree Gulf vistas.",
+        "Blue-chip triad: Omniyat build quality, Foster + Partners architecture, and Dorchester Collection five-star management.",
+        "Ultra-low density (~86–89 residences) with private elevator foyers, private terrace plunge pools, and YODEZEEN interiors.",
+        "Exceptional lifestyle ecosystem: private residents-only beach club, bowling alley, cinema, equestrian/yacht concierge, and spa."
+      ],
+      "pitfallsAndWeaknesses": [
+        "High capital entry starting around 26M AED ($7.08M USD), with sky palaces exceeding 150M+ AED.",
+        "Elevated service charges (~35 AED/sq.ft) required to sustain Dorchester Collection hospitality and private beachfront upkeep.",
+        "West Crescent tip location adds 20–25 minutes transit time to Downtown Dubai or DIFC."
+      ],
+      "airbnbHolidayHomesPolicy": "Strictly private ultra-luxury residential building; short-term holiday rentals (Airbnb) are prohibited by community bylaws to preserve privacy.",
+      "guestParkingReality": "Two-level subterranean climate-controlled garage with private air-conditioned supercar boxes, EV chargers, and 24/7 Dorchester VIP valet.",
+      "soundproofingRating": "STC 58 dB (Triple-laminated marine acoustic curtain wall insulating suites from coastal wind).",
+      "elevatorPeakWaitReality": "< 18 seconds via private express lifts opening directly into private foyers.",
+      "hiddenOperatingCosts": "Empower district cooling charges plus ~35 AED/sq.ft Dorchester Collection service fees maintaining private beach, infinity pools, cinema, spa, and 24/7 concierge."
+    },
+    "ru": {
+      "honestVerdict": "Orla by Omniyat соединяет три главных драйвера капитализации ультрапрайма Дубая: архитектуру Foster + Partners, управление Dorchester Collection и уникальный полуостровной участок 29 000 кв. м на оконечности Западного полумесяца Пальмы. В отличие от плотной застройки ствола острова, здесь около 86–89 резиденций и один из лучших приватных пляжей всей Пальмы Джумейра. Покупателю стоит учитывать высокий входной чек (от ~26 млн AED), сервисный сбор ~35 AED/кв. фут за стандарты Dorchester и 20–25 минут пути через туннель до Sheikh Zayed Road.",
+      "strengths": [
+        "Уникальный полуостровной участок 29 000 кв. м на пике Западного полумесяца с обзором 270° и частным пляжем.",
+        "Высшая лига брендов: качество Omniyat, архитектура Foster + Partners и сервис Dorchester Collection.",
+        "Клубная плотность (~86–89 лотов), личные лифтовые холлы, бассейны на террасах и интерьеры YODEZEEN.",
+        "Закрытый пляжный клуб, спа, кинотеатр, сигарный лаунж, боулинг и собственный причал для яхт."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Высокий порог входа (от ~26 млн AED / $7.08M), а стоимость Sky Palaces превышает 150 млн AED.",
+        "Повышенный сервисный сбор (~35 AED/кв. фут) на содержание пляжа, кабан и сервиса Dorchester Collection.",
+        "Удалённость оконечности Западного полумесяца добавляет 20–25 минут до Даунтауна и DIFC."
+      ],
+      "airbnbHolidayHomesPolicy": "Закрытая частная резиденция: краткосрочная аренда (Airbnb) запрещена уставом для сохранения приватности владельцев.",
+      "guestParkingReality": "Двухуровневый подземный климат-контролируемый паркинг с боксами для суперкаров, зарядками EV и круглосуточным валет-сервисом Dorchester.",
+      "soundproofingRating": "STC 58 дБ (Трёхслойный ламинированный морской стеклопакет от ветра и прибоя).",
+      "elevatorPeakWaitReality": "Менее 18 секунд: приватные скоростные лифты с выходом прямо в личный холл квартиры.",
+      "hiddenOperatingCosts": "Счета Empower за охлаждение и ~35 AED/кв. фут на уход за пляжем, бассейнами, кинотеатром, спа и круглосуточный консьерж-сервис."
+    },
+    "ar": {
+      "honestVerdict": "يجمع مشروع Orla by Omniyat ثلاثة من أقوى عوامل القيمة في عقارات دبي الفاخرة: هندسة فوستر أند بارتنرز، وإدارة دورتشستر كوليكشن، وموقعاً استثنائياً على شبه جزيرة بمساحة 29,000 متر مربع في قمة الهلال الغربي لنخلة جميرا مع واحد من أجمل الشواطئ الخاصة على الجزيرة، مع مراعاة سعر الدخول (~26 مليون درهم فأكثر) ورسوم الخدمة (~35 درهماً/قدم مربع).",
+      "strengths": [
+        "موقع فريد على قمة الهلال الغربي بمساحة 29,000 م² وإطلالة بحرية 270 درجة وشاطئ خاص.",
+        "تحالف نخبة يضم أمنيات وفوستر أند بارتنرز وإدارة دورتشستر كوليكشن.",
+        "كثافة منخفضة (~86–89 وحدة) مع مصاعد خاصة ومسابح على التراسات وتصاميم YODEZEEN.",
+        "مرافق حصرية للملاك: نادٍ شاطئي خاص، سبا، سينما، صالة بولينغ، ومرسى لليخوت."
+      ],
+      "pitfallsAndWeaknesses": [
+        "عتبة استثمارية مرتفعة تبدأ من نحو 26 مليون درهم.",
+        "رسوم خدمات مرتفعة (~35 درهماً/قدم مربع) لتشغيل خدمات دورتشستر والشاطئ الخاص.",
+        "الموقع في طرف الهلال الغربي يستغرق 20–25 دقيقة للوصول إلى وسط مدينة دبي."
+      ],
+      "airbnbHolidayHomesPolicy": "مبنى سكني خاص بالكامل؛ يُحظر التأجير السياحي قصير الأجل عبر Airbnb.",
+      "guestParkingReality": "مواقف سفلية مكيفة من طابقين مع صناديق خاصة للسيارات الخارقة وخدمة صف السيارات من دورتشستر.",
+      "soundproofingRating": "STC 58 ديسيبل (زجاج بحري ثلاثي الطبقات عازل للصوت).",
+      "elevatorPeakWaitReality": "أقل من 18 ثانية عبر مصاعد سريعة تفتح مباشرة داخل المساكن.",
+      "hiddenOperatingCosts": "فواتير التبريد من إمباور بالإضافة إلى ~35 درهماً/قدم مربع لخدمات دورتشستر وصيانة الشاطئ الخاص."
+    },
+    "zh": {
+      "honestVerdict": "Orla by Omniyat 集齐了迪拜顶豪三大核心护城河：福斯特建筑事务所 (Foster + Partners) 设计、多切斯特精选酒店 (Dorchester Collection) 托管，以及棕榈岛西新月顶端29,000平方米半岛私属白沙滩。整盘仅约86–89套住宅，海滩品质堪称全岛翘楚。买家需考量约2600万迪拉姆起的门槛、约35 AED/平方英尺的高端物业费，以及经西新月与海底隧道前往市中心约20–25分钟的车程。",
+      "strengths": [
+        "西新月顶端29,000平方米绝版半岛地块，坐拥270度无遮挡海景与私人沙滩。",
+        "Omniyat + Foster + Partners + 多切斯特精选酒店顶级铁三角组合。",
+        "约86–89套极低密度配置，配私家电梯厅、露台泳池与 YODEZEEN 室内设计。",
+        "业主专享私密沙滩俱乐部、保龄球馆、私人影院、水疗中心及游艇礼宾服务。"
+      ],
+      "pitfallsAndWeaknesses": [
+        "起步门槛约2600万迪拉姆起，空中宫殿级产品超1.5亿迪拉姆。",
+        "物业费约35 AED/平方英尺，用于支撑多切斯特五星级酒店式服务与私人海滩养护。",
+        "位于西新月最顶端，前往市中心或 DIFC 需约20–25分钟车程。"
+      ],
+      "airbnbHolidayHomesPolicy": "严格私密住宅；业主公约明确禁止短租及 Airbnb 运营。",
+      "guestParkingReality": "两层恒温地下车库，配备独立恒温超跑车位箱、充电桩及多切斯特24小时VIP代客泊车。",
+      "soundproofingRating": "STC 58 dB（三层夹胶海洋级隔音幕墙，静谧阻隔海风声）。",
+      "elevatorPeakWaitReality": "候梯时间少于18秒，私家高速电梯直达入户。",
+      "hiddenOperatingCosts": "Empower集中供冷费用及约35 AED/平方英尺的多切斯特物业费（含私属沙滩、无边泳池、影院、水疗及24小时礼宾）。"
+    },
+    "de": {
+      "honestVerdict": "Orla by Omniyat vereint drei der stärksten Werttreiber im Dubais Ultra-Prime-Segment: Architektur von Foster + Partners, Service der Dorchester Collection und eine 29.000 m² große Halbinsel an der Spitze des West-Halbmonds von Palm Jumeirah mit einem der besten Privatstrände der Insel. Käufer sollten den Einstiegspreis ab ~26 Mio. AED, ~35 AED/sq.ft Servicegebühr und rund 20–25 Minuten Fahrt bis zur Sheikh Zayed Road einkalkulieren.",
+      "strengths": [
+        "Unwiederbringliche 29.000 m² Halbinsel am West-Halbmond mit 270°-Golfblick und Privatstrand.",
+        "Top-Allianz aus Omniyat, Foster + Partners und Dorchester Collection.",
+        "Geringe Dichte (~86–89 Einheiten) mit Privataufzügen, Terrassenpools und YODEZEEN-Interieurs.",
+        "Privater Beach Club, Spa, Kino, Bowlingbahn und eigener Yachtservice."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Hoher Kapitaleinsatz ab ca. 26 Mio. AED (Sky Palaces über 150 Mio. AED).",
+        "Servicegebühren von ~35 AED/sq.ft für Dorchester-Hospitality und Strandpflege.",
+        "20–25 Minuten Fahrzeit von der äußeren Halbmondspitze nach Downtown Dubai."
+      ],
+      "airbnbHolidayHomesPolicy": "Streng private Wohnanlage; kurzfristige Ferienvermietung (Airbnb) ist laut Hausordnung untersagt.",
+      "guestParkingReality": "Zweigeschossige klimatisierte Tiefgarage mit privaten Supercar-Boxen, E-Ladestationen und 24/7 Dorchester VIP-Valet.",
+      "soundproofingRating": "STC 58 dB (Dreifach-Verbundverglasung in Marinequalität gegen Küstenwind).",
+      "elevatorPeakWaitReality": "< 18 Sekunden über private Expressaufzüge direkt ins Apartmentfoyer.",
+      "hiddenOperatingCosts": "Empower-Fernkälte sowie ~35 AED/sq.ft Dorchester-Gebühr für Privatstrand, Pools, Kino, Spa und 24/7-Concierge."
+    },
+    "fr": {
+      "honestVerdict": "Orla by Omniyat réunit trois leviers majeurs du très haut de gamme à Dubaï : l'architecture Foster + Partners, la gestion Dorchester Collection et une péninsule de 29 000 m² à la pointe du croissant Ouest de Palm Jumeirah dotée de l'une des plus belles plages privées de l'île. À prévoir : un ticket d'entrée dès ~26M AED, ~35 AED/sq.ft de charges et 20–25 min de trajet vers Sheikh Zayed Road.",
+      "strengths": [
+        "Péninsule unique de 29 000 m² offrant une plage privée d'exception et des vues à 270°.",
+        "Trio d'excellence : Omniyat, Foster + Partners et Dorchester Collection.",
+        "Faible densité (~86–89 résidences) avec ascenseurs privés, bassins en terrasse et intérieurs YODEZEEN.",
+        "Beach club privé, spa, cinéma, bowling et conciergerie yachting."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Seuil d'investissement élevé dès ~26M AED (Sky Palaces à plus de 150M AED).",
+        "Charges de ~35 AED/sq.ft pour maintenir les prestations hôtelières Dorchester et la plage.",
+        "Temps d'accès de 20–25 minutes vers Downtown Dubai depuis l'extrémité du croissant."
+      ],
+      "airbnbHolidayHomesPolicy": "Résidence strictement privée ; les locations touristiques de courte durée (Airbnb) sont interdites.",
+      "guestParkingReality": "Garage souterrain climatisé sur deux niveaux avec boxes privés pour supercars, bornes EV et voiturier VIP Dorchester 24h/24.",
+      "soundproofingRating": "STC 58 dB (Triple vitrage acoustique marin isolant des vents côtiers).",
+      "elevatorPeakWaitReality": "< 18 secondes via des ascenseurs express ouvrant directement dans chaque foyer privé.",
+      "hiddenOperatingCosts": "Facturation Empower plus ~35 AED/sq.ft de charges Dorchester pour plage privée, piscines, cinéma, spa et conciergerie."
+    },
+    "it": {
+      "honestVerdict": "Orla by Omniyat unisce tre pilastri dell'ultra-lusso a Dubai: Foster + Partners, gestione Dorchester Collection e una penisola di 29.000 mq sulla punta del West Crescent di Palm Jumeirah con una delle migliori spiagge private dell'isola. Da considerare: ingresso da ~26M AED, spese di servizio ~35 AED/sq.ft e 20–25 minuti d'auto verso Sheikh Zayed Road.",
+      "strengths": [
+        "Penisola esclusiva di 29.000 mq sul West Crescent con spiaggia privata e vista mare a 270°.",
+        "Triade d'eccellenza: qualità Omniyat, architettura Foster + Partners e gestione Dorchester Collection.",
+        "Bassa densità (~86–89 residenze) con ascensori privati, piscine su terrazza e interni YODEZEEN.",
+        "Beach club privato per soli residenti, spa, cinema, bowling e servizio yacht."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Soglia d'ingresso elevata da ~26M AED (oltre 150M AED per gli Sky Palace).",
+        "Spese condominiali di ~35 AED/sq.ft per i servizi Dorchester e la manutenzione della spiaggia.",
+        "La punta del West Crescent richiede 20–25 minuti d'auto per Downtown Dubai."
+      ],
+      "airbnbHolidayHomesPolicy": "Edificio residenziale strettamente privato; gli affitti brevi (Airbnb) sono vietati dal regolamento.",
+      "guestParkingReality": "Garage sotterraneo climatizzato su due livelli con box privati per supercar, ricarica EV e valet VIP Dorchester h24.",
+      "soundproofingRating": "STC 58 dB (Tripli vetri acustici marini contro vento e mare).",
+      "elevatorPeakWaitReality": "< 18 secondi tramite ascensori espressi con sbarco diretto nell'atrio privato.",
+      "hiddenOperatingCosts": "Consumi Empower più ~35 AED/sq.ft di oneri Dorchester per spiaggia privata, piscine, cinema, spa e concierge h24."
+    },
+    "tr": {
+      "honestVerdict": "Orla by Omniyat, Dubai ultra lüks gayrimenkulünün üç güçlü unsurunu birleştiriyor: Foster + Partners mimarisi, Dorchester Collection yönetimi ve Palm Jumeirah Batı Hilali ucundaki 29.000 m² özel yarımada üzerindeki seçkin özel plaj. Alıcıların ~26M AED başlangıç fiyatını, ~35 AED/sq.ft aidatı ve Sheikh Zayed Road'a 20–25 dakikalık sürüşü dikkate alması gerekir.",
+      "strengths": [
+        "Batı Hilal ucunda 29.000 m² eşsiz yarımada arsası, özel plaj ve 270° Körfez manzarası.",
+        "Omniyat inşaat kalitesi, Foster + Partners mimarisi ve Dorchester Collection beş yıldızlı yönetimi.",
+        "~86–89 konutluk düşük yoğunluk, özel asansör holü, teras havuzu ve YODEZEEN iç tasarım.",
+        "Özel plaj kulübü, spa, sinema, bowling salonu ve yat konsiyerj hizmetleri."
+      ],
+      "pitfallsAndWeaknesses": [
+        "~26 milyon AED'den başlayan yüksek giriş sermayesi (Sky Palace'lar 150M+ AED).",
+        "Dorchester Collection hizmetleri ve özel plaj bakımı için ~35 AED/sq.ft yüksek aidat.",
+        "Batı Hilal ucu konumu Downtown Dubai'ye 20–25 dakikalık ulaşım süresi ekler."
+      ],
+      "airbnbHolidayHomesPolicy": "Tamamen özel konut projesi; site kuralları gereği Airbnb ve kısa dönem kiralama yasaktır.",
+      "guestParkingReality": "Özel klimalı süper otomobil bölmeleri, EV şarj istasyonları ve 7/24 Dorchester VIP valeli iki katlı yeraltı garajı.",
+      "soundproofingRating": "STC 58 dB (Kıyı rüzgarını izole eden üç katmanlı marine akustik cam cephe).",
+      "elevatorPeakWaitReality": "< 18 saniye; özel hızlı asansörler doğrudan daire antresine açılır.",
+      "hiddenOperatingCosts": "Empower soğutma giderleri artı özel plaj, havuzlar, sinema, spa ve 7/24 konsiyerj için ~35 AED/sq.ft Dorchester aidatı."
+    },
+    "hi": {
+      "honestVerdict": "ओरला बाय ओमनियात दुबई अल्ट्रा-प्राइम रियल एस्टेट के तीन सबसे मजबूत स्तंभों को जोड़ता है: Foster + Partners की वास्तुकला, Dorchester Collection प्रबंधन, और पाम जुमेराह के वेस्ट क्रिसेंट के सिरे पर 29,000 वर्ग मीटर का प्रायद्वीप प्लॉट और बेहतरीन निजी समुद्र तट। खरीदारों को ~26M AED से शुरुआती कीमत, ~35 AED/sq.ft सेवा शुल्क और मुख्य भूमि तक 20-25 मिनट की ड्राइव को ध्यान में रखना चाहिए।",
+      "strengths": [
+        "वेस्ट क्रिसेंट शीर्ष पर 29,000 वर्ग मीटर प्रायद्वीप प्लॉट, निजी बीच और 270° खाड़ी दृश्य।",
+        "ओमनियात गुणवत्ता, फोस्टर + पार्टनर्स आर्किटेक्चर और डॉर्चेस्टर कलेक्शन प्रबंधन।",
+        "कम घनत्व (~86–89 निवास), निजी लिफ्ट फ़ोयर, टेरेस पूल और YODEZEEN इंटीरियर।",
+        "निजी बीच क्लब, स्पा, सिनेमा, बॉलिंग एली और यॉट कंसीर्ज।"
+      ],
+      "pitfallsAndWeaknesses": [
+        "~26M AED ($7.08M) से उच्च प्रारंभिक निवेश (स्काई पैलेस 150M+ AED)।",
+        "Dorchester सेवा और निजी समुद्र तट के रखरखाव के लिए ~35 AED/sq.ft शुल्क।",
+        "वेस्ट क्रिसेंट के सिरे से डाउनटाउन दुबई पहुंचने में 20–25 मिनट का समय।"
+      ],
+      "airbnbHolidayHomesPolicy": "पूर्णतः निजी आवासीय भवन; निजता बनाए रखने के लिए Airbnb और अल्पकालिक किराया प्रतिबंधित है।",
+      "guestParkingReality": "दो-स्तरीय वातानुकूलित भूमिगत गैरेज, निजी सुपरकार बॉक्स, EV चार्जर और 24/7 VIP वैले।",
+      "soundproofingRating": "STC 58 dB (तटीय हवा को रोकने वाली ट्रिपल-लैमिनेटेड मरीन एकॉस्टिक ग्लेज़िंग)।",
+      "elevatorPeakWaitReality": "< 18 सेकंड; निजी एक्सप्रेस लिफ्ट सीधे अपार्टमेंट फ़ोयर में खुलती हैं।",
+      "hiddenOperatingCosts": "Empower कूलिंग शुल्क और निजी बीच, पूल, सिनेमा, स्पा व 24/7 कंसीर्ज के लिए ~35 AED/sq.ft शुल्क।"
+    },
+    "ur": {
+      "honestVerdict": "اورلا از امنیات دبئی کی الٹرا پرائم رئیل اسٹیٹ کے تین مضبوط ترین ستونوں کو یکجا کرتا ہے: Foster + Partners کا فن تعمیر، Dorchester Collection کا انتظام، اور پام جمیرہ کے ویسٹ کریسنٹ کے سرے پر 29,000 مربع میٹر کا جزیرہ نما اور بہترین نجی ساحل۔ خریداروں کو ~26 ملین درہم سے شروعاتی قیمت، ~35 درہم/مربع فٹ سروس چارجز اور شیخ زاید روڈ تک 20-25 منٹ کی ڈرائیو مدنظر رکھنی چاہیے۔",
+      "strengths": [
+        "ویسٹ کریسنٹ کے سرے پر 29,000 مربع میٹر کا نایاب پلاٹ، نجی ساحل اور 270 ڈگری سمندری نظارہ۔",
+        "امنیات کا معیار، فوسٹر + پارٹنرز کا ڈیزائن اور ڈورچیسٹر کلیکشن کا انتظام۔",
+        "کم گنجان آباد (~86–89 رہائش گاہیں)، نجی لفٹ، ٹیرس پولز اور YODEZEEN انٹیریئرز۔",
+        "نجی بیچ کلب، سپا، سنیما، بولنگ ایلی اور یاٹ کنسیئرج۔"
+      ],
+      "pitfallsAndWeaknesses": [
+        "~26 ملین درہم ($7.08M) سے زیادہ ابتدائی قیمت (اسکائی پیلس 150M+ درہم)۔",
+        "ڈورچیسٹر خدمات اور نجی ساحل کے لیے ~35 درہم/مربع فٹ سالانہ سروس چارجز۔",
+        "ویسٹ کریسنٹ کے سرے سے ڈاؤن ٹاؤن دبئی تک 20–25 منٹ کی ڈرائیو۔"
+      ],
+      "airbnbHolidayHomesPolicy": "مکمل طور پر نجی رہائشی عمارت؛ پرائیویسی کے لیے مختصر مدتی کرایہ (Airbnb) ممنوع ہے۔",
+      "guestParkingReality": "دو منزلہ ایئر کنڈیشنڈ زیر زمین گیراج، سپر کار باکسز، EV چارجرز اور 24/7 ڈورچیسٹر VIP ویلے۔",
+      "soundproofingRating": "STC 58 dB (ساحلی ہوا سے بچاؤ کے لیے ٹرپل لیمینیٹڈ میرین گلیزنگ)۔",
+      "elevatorPeakWaitReality": "< 18 سیکنڈ؛ نجی ایکسپریس لفٹ براہ راست اپارٹمنٹ فویئر میں کھلتی ہے۔",
+      "hiddenOperatingCosts": "Empower کولنگ بلز اور نجی ساحل، پولز، سنیما، سپا و 24/7 کنسیئرج کے لیے ~35 درہم/مربع فٹ فیس۔"
+    }
   }
 };

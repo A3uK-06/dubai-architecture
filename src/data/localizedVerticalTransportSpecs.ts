@@ -540,5 +540,17 @@ export const ZONING_I18N: Record<string, Record<string, string>> = {
     tr: "Her mega-penthouse fuayesine doğrudan açılan biyometrik özel konut asansörleri ve izole servis çekirdeği",
     hi: "प्रत्येक मेगा-पेंटहाउस फ़ोयर में सीधे खुलने वाले समर्पित बायोमेट्रिक निजी लिफ्ट और अलग सर्विस लिफ्ट कोर",
     ur: "ہر میگا پینٹ ہاؤس کے فویئر میں براہ راست کھلنے والی بائیومیٹرک نجی لفٹس اور علیحدہ سروس لفٹ کور"
+  },
+  "Private key-card express residential elevators opening straight into unit foyers with isolated back-of-house service shafts": {
+    en: "Private key-card express residential elevators opening straight into unit foyers with isolated back-of-house service shafts",
+    ru: "Приватные скоростные лифты по ключ-картам с выходом прямо в фойе резиденций и изолированными сервисными шахтами",
+    ar: "مصاعد سكنية سريعة ببطاقات دخول تفتح مباشرة في بهو الوحدات مع آبار خدمة خلفية معزولة",
+    zh: "刷卡直达入户玄关的私家高速住宅电梯，配备完全隔离的后勤服务井道",
+    de: "Private Express-Wohnaufzüge mit Schlüsselkarte direkt ins Wohnungsfoyer und isolierten Serviceschächten",
+    fr: "Ascenseurs résidentiels express à carte ouvrant directement dans les foyers avec gaines de service isolées",
+    it: "Ascensori residenziali express con key-card diretti negli ingressi e vani di servizio isolati",
+    tr: "İzole arka servis şaftlarıyla doğrudan daire fuayelerine açılan kartlı özel ekspres konut asansörleri",
+    hi: "अलग बैक-ऑफ-हाउस सर्विस शाफ्ट के साथ सीधे यूनिट फ़ोयर में खुलने वाले निजी की-कार्ड एक्सप्रेस आवासीय लिफ्ट",
+    ur: "علیحدہ بیک آف ہاؤس سروس شافٹس کے ساتھ براہ راست یونٹ فویئر میں کھلنے والی نجی کی کارڈ ایکسپریس لفٹس"
   }
 };

@@ -60,7 +60,7 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
           <div className="p-4 rounded-xl bg-sky-950/20 border border-sky-500/30 text-xs sm:text-sm text-slate-200 leading-relaxed print:bg-white print:border-slate-300 print:text-black">
             <div className="font-bold text-sky-400 mb-1 flex items-center gap-1.5 print:text-sky-800">
               <span>🚗</span>
-              <span>Вердикт для владельца авто и спорткаров:</span>
+              <span>{labels.floodSupercarVerdictLabel}</span>
             </div>
             {audit.floodResilience.humanVerdict}
           </div>
@@ -72,7 +72,7 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
               <span className="text-slate-200 font-semibold print:text-black">{audit.floodResilience.substationLevel}</span>
             </div>
             <div className="p-3 rounded-xl bg-white/5 border border-white/10 print:border-slate-300 print:bg-white">
-              <span className="text-slate-400 block print:text-slate-600">🌊 Дренаж и насосы:</span>
+              <span className="text-slate-400 block print:text-slate-600">🌊 {labels.floodDrainageLabel}</span>
               <span className="text-slate-200 font-semibold print:text-black">{audit.floodResilience.stormProtection}</span>
             </div>
           </div>
@@ -127,14 +127,14 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
                   {labels.windSwayTitle}
                 </h3>
                 <span className="text-xs text-slate-400 print:text-slate-600">
-                  Гаситель колебаний: <strong className="text-teal-300 print:text-teal-800">{audit.windSway.dampingSystem}</strong>
+                  {labels.windSwayDampingLabel} <strong className="text-teal-300 print:text-teal-800">{audit.windSway.dampingSystem}</strong>
                 </span>
               </div>
             </div>
 
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-teal-500/40 bg-teal-950/40 text-teal-300 text-xs font-mono font-bold print:border-slate-400 print:text-black print:bg-white">
               <span>📐 {labels.windSwayDeflectionLabel}:</span>
-              <span className="text-sm font-extrabold text-white print:text-black">~{audit.windSway.swayDeflectionMm} мм</span>
+              <span className="text-sm font-extrabold text-white print:text-black">~{audit.windSway.swayDeflectionMm} {labels.mmUnit}</span>
             </div>
           </div>
 
@@ -171,7 +171,7 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
                   {labels.socialTitle}
                 </h3>
                 <span className="text-xs text-slate-400 print:text-slate-600">
-                  Политика субаренды: <strong className="text-slate-200 print:text-black">{audit.socialFilter.holidayHomesPolicy}</strong>
+                  {labels.socialSubleaseLabel} <strong className="text-slate-200 print:text-black">{audit.socialFilter.holidayHomesPolicy}</strong>
                 </span>
               </div>
             </div>
@@ -193,7 +193,7 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
             <div className="p-3 rounded-xl bg-white/5 border border-white/10 print:border-slate-300 print:bg-white">
-              <span className="text-slate-400 block print:text-slate-600">🔐 Пропускной режим охраны:</span>
+              <span className="text-slate-400 block print:text-slate-600">🔐 {labels.socialSecurityAccessLabel}</span>
               <span className="text-slate-200 font-semibold print:text-black">{audit.socialFilter.securityLevel}</span>
             </div>
             <div className="p-3 rounded-xl bg-white/5 border border-white/10 print:border-slate-300 print:bg-white">
@@ -217,7 +217,7 @@ export default function ExplosiveInvestorAudit({ building }: ExplosiveInvestorAu
                   {labels.contractorTitle}
                 </h3>
                 <span className="text-xs text-slate-400 print:text-slate-600">
-                  Генподрядчик: <strong className="text-slate-200 print:text-black">{audit.contractorAutopsy.mainContractor}</strong>
+                  {labels.contractorMainLabel} <strong className="text-slate-200 print:text-black">{audit.contractorAutopsy.mainContractor}</strong>
                 </span>
               </div>
             </div>

@@ -517,6 +517,18 @@ export const BEDROCK_I18N: Record<string, Record<string, string>> = {
     tr: "Kıyı kalkarenit ana kayası üzerinde vibro-sıkıştırılmış deniz karbonat kumu",
     hi: "तटीय कैल्केरेनाइट बेडरॉक के ऊपर वाइब्रो-कॉम्पैक्टेड समुद्री कार्बोनेट रेत",
     ur: "ساحلی کیلسیرینائٹ چٹان کے اوپر وائبرے کمپیکٹڈ سمندری کاربونیٹ ریت"
+  },
+  "Deep dense coastal calcarenite limestone overlain by vibro-compacted marine carbonate sand": {
+    en: "Deep dense coastal calcarenite limestone overlain by vibro-compacted marine carbonate sand",
+    ru: "Глубокий плотный прибрежный калькаренит-известняк под слоем виброуплотнённого морского карбонатного песка",
+    ar: "حجر جيري كالكارينيت ساحلي عميق وكثيف تعلوه رمال كربوناتية بحرية مدكوكة بالاهتزاز",
+    zh: "深层致密海岸钙质砂岩灰岩，上覆振冲密实海相碳酸盐砂层",
+    de: "Tiefer dichter Küsten-Kalkarenit-Kalkstein überlagert von rüttelverdichtetem marinem Karbonatsand",
+    fr: "Calcaire calcarénite côtier profond recouvert de sable carbonaté marin vibro-compacté",
+    it: "Calcare calcarenite costiero profondo sormontato da sabbia carbonatica marina vibro-compattata",
+    tr: "Vibro-sıkıştırılmış deniz karbonat kumuyla örtülü derin yoğun kıyı kalkarenit kireçtaşı",
+    hi: "वाइब्रो-कॉम्पैक्टेड समुद्री कार्बोनेट रेत से ढका गहरा सघन तटीय कैल्केरेनाइट चूना पत्थर",
+    ur: "وائبرو کمپیکٹڈ سمندری کاربونیٹ ریت کے نیچے گہرا گھنا ساحلی کیلسیرینائٹ چونا پتھر"
   }
 };
 
@@ -749,5 +761,17 @@ export const RAFT_I18N: Record<string, Record<string, string>> = {
     tr: "Katodik korumalı 2,3 m su yalıtımlı deniz tipi betonarme radye temel",
     hi: "कैथोडिक सुरक्षा के साथ 2.3 मीटर वॉटरप्रूफ मरीन कंक्रीट मैट",
     ur: "کیتھوڈک تحفظ کے ساتھ 2.3 میٹر واٹر پروف میرین کنکریٹ رافٹ"
+  },
+  "2.5 m marine-grade waterproofed reinforced concrete mat with cathodic protection": {
+    en: "2.5 m marine-grade waterproofed reinforced concrete mat with cathodic protection",
+    ru: "2.5 м морская гидроизолированная железобетонная плита с катодной защитой",
+    ar: "حصيرة خرسانية بحرية مسلحة ومعزولة مائياً بسماكة 2.5 م مع حماية كاثودية",
+    zh: "2.5米厚海工级防水钢筋混凝土整板基础，配备阴极防腐保护",
+    de: "2,5 m abgedichtete Marine-Stahlbetonplatte mit kathodischem Schutz",
+    fr: "Radier en béton armé marin imperméabilisé de 2,5 m avec protection cathodique",
+    it: "Platea in cemento armato marino impermeabilizzata da 2,5 m con protezione catodica",
+    tr: "Katodik korumalı 2,5 m su yalıtımlı deniz tipi betonarme radye temel",
+    hi: "कैथोडिक सुरक्षा के साथ 2.5 मीटर मरीन-ग्रेड वॉटरप्रूफ प्रबलित कंक्रीट मैट",
+    ur: "کیتھوڈک تحفظ کے ساتھ 2.5 میٹر میرین گریڈ واٹر پروف مضبوط کنکریٹ رافٹ"
   }
 };

@@ -740,6 +740,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Ключевой жилой кластер вокруг масштабного расширения авиационного хаба DWC.",
     "structuralSystem": "Монолитный железобетонный рамный каркас с преднапряжёнными плитами и свайным фундаментом"
+  },
+  "orla-by-omniyat": {
+    "name": "Орла Омниьят (Orla by Omniyat)",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Ультра-люкс жилой комплекс",
+    "description": "Флагманский прибрежный курортно-жилой комплекс от Omniyat и легендарного бюро Foster + Partners под управлением Dorchester Collection, занимающий приватный полуостров площадью 29 000 кв. м на самой вершине Западного полумесяца Palm Jumeirah. Три ступенчатые каскадные башни (~60 м, 13 уровней) вмещают закрытую коллекцию из около 86–89 резиденций: симплексы и дуплексы с 2–4 спальнями, скай-паласы и частные пляжные виллы. Панорамные террасы с собственными инфинити-бассейнами, интерьеры YODEZEEN и прямой выход на один из лучших частных песчаных пляжей Пальмы формируют абсолютный эталон курортной жизни.",
+    "architecturalHighlights": [
+      "Три ступенчатые скульптурные башни от Foster + Partners на полуострове 29 000 кв. м на вершине Западного полумесяца",
+      "Круглосуточное управление и пятизвёздочный сервис от Dorchester Collection с приватным пляжным клубом",
+      "Один из лучших частных белых пляжей Пальмы Джумейра с собственным причалом для яхт",
+      "Панорама 270° на залив и скайлайн, приватные террасные бассейны и интерьеры студии YODEZEEN"
+    ],
+    "historicalNote": "Представлен Omniyat в конце 2022 года как флагманская пляжная резиденция Dorchester Collection на западной оконечности Пальмы Джумейра (сдача — 2027 год).",
+    "structuralSystem": "Ступенчатые монолитные железобетонные ядра жёсткости с длиннопролётными преднапряжёнными консольными террасами и морскими композитными рёбрами фасада"
   }
 };
 
@@ -1361,6 +1377,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "أُطلق لدعم التوسع السكني المحيط بمطار آل مكتوم الدولي.",
     "structuralSystem": "إطارات خرسانية مسلحة مع بلاطات لاحقة الشد وأساسات خازوقية"
+  },
+  "orla-by-omniyat": {
+    "name": "أورلا من أمنيات (Orla by Omniyat)",
+    "architect": "فوستر أند بارتنرز (Foster + Partners)",
+    "developer": "أمنيات (Omniyat)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "مجمع سكني فاخر على الشاطئ",
+    "description": "معلم ساحلي فائق الفخامة من تطوير أمنيات وتصميم مكتب فوستر أند بارتنرز، وتديره مجموعة دورتشستر كوليكشن على شبه جزيرة شاطئية خاصة بمساحة 29,000 متر مربع في قمة الهلال الغربي لنخلة جميرا. يتألف المشروع من ثلاثة أبراج متدرجة بارتفاع ~60 متراً تضم نحو 86–89 مسكناً حصرياً من شقق ودوبلكس وقصور سماوية وفلل شاطئية، مع مسابح خاصة على التراسات وتصاميم داخلية من YODEZEEN وأحد أجمل الشواطئ الرملية الخاصة على النخلة.",
+    "architecturalHighlights": [
+      "ثلاثة أبراج متدرجة بتصميم فوستر أند بارتنرز على شبه جزيرة بمساحة 29,000 متر مربع في الهلال الغربي",
+      "إدارة وضيافة فاخرة من فئة الخمس نجوم عبر دورتشستر كوليكشن ونادٍ شاطئي خاص",
+      "واجهة مباشرة على أحد أفضل الشواطئ الخاصة في نخلة جميرا مع مرسى لليخوت",
+      "إطلالات بانورامية 270 درجة على الخليج وأفق دبي مع مسابح خاصة وتصاميم YODEZEEN"
+    ],
+    "historicalNote": "كشفت عنه أمنيات أواخر 2022 ليكون أيقونة دورتشستر كوليكشن الشاطئية في أقصى غرب نخلة جميرا (التسليم في 2027).",
+    "structuralSystem": "هياكل خرسانية متدرجة متشابكة مع بلاطات تراس كابولية لاحقة الشد وزعانف واجهة مقاومة للبيئة البحرية"
   }
 };
 
@@ -2062,6 +2094,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "旨在成为围绕DWC国际航空枢纽超级扩建的核心高端居住板块。",
     "structuralSystem": "钢筋混凝土框架结构配后张预应力楼板与桩基基础"
+  },
+  "orla-by-omniyat": {
+    "name": "奥拉公馆 (Orla by Omniyat)",
+    "architect": "福斯特建筑事务所 (Foster + Partners)",
+    "developer": "Omniyat",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "海滨超奢华住宅度假村",
+    "description": "由 Omniyat 开发、福斯特建筑事务所 (Foster + Partners) 操刀设计并由多切斯特精选酒店 (Dorchester Collection) 托管运营的旗舰海滨住宅，独占朱美拉棕榈岛西新月顶端29,000平方米半岛私属沙滩。三座错落交织的阶梯式雕塑建筑（约60米/13层）仅限量容纳约86至89套2-4居室平层、复式、空中宫殿及海滨府邸，搭配 YODEZEEN 室内设计与私人露台泳池，私享棕榈岛最美私人白沙滩之一。",
+    "architecturalHighlights": [
+      "福斯特建筑事务所 (Foster + Partners) 在西新月顶端29,000平方米半岛打造的三座阶梯雕塑建筑",
+      "多切斯特精选酒店 (Dorchester Collection) 全方位五星级礼宾托管与私属海滩俱乐部",
+      "独占棕榈岛顶级私人白沙滩之一，并配备专属游艇停靠栈桥",
+      "270度无遮挡海湾及天际线全景，配露台私家无边泳池与 YODEZEEN 高定内饰"
+    ],
+    "historicalNote": "由 Omniyat 于2022年末发布，作为多切斯特精选酒店在棕榈岛西端的海滨旗舰作品，预计2027年交付。",
+    "structuralSystem": "交错现浇钢筋混凝土核心筒框架配大跨度后张预应力悬挑露台及海洋级复合遮阳鳍片"
   }
 };
 
@@ -2763,6 +2811,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Gestartet als zentrales Wohnquartier rund um den Ausbau des Flughafens DWC.",
     "structuralSystem": "Stahlbeton-Rahmenkonstruktion mit vorgespannten Decken und Pfahlgründung"
+  },
+  "orla-by-omniyat": {
+    "name": "Orla by Omniyat",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Ultra-Luxus-Strandresidenzen",
+    "description": "Flaggschiff-Resortresidenz von Omniyat und Foster + Partners unter Führung der Dorchester Collection auf einer 29.000 m² großen Strandhalbinsel an der Spitze des West-Halbmonds von Palm Jumeirah. Drei versetzt gestaffelte Gebäude (~60 m, 13 Ebenen) beherbergen rund 86–89 exklusive Residenzen, Sky Palaces und Strandvillen mit privaten Terrassenpools, Interieurs von YODEZEEN und direktem Zugang zu einem der feinsten Privatstrände der Palme.",
+    "architecturalHighlights": [
+      "Drei gestaffelte Skulpturentürme von Foster + Partners auf einer 29.000 m² Halbinsel",
+      "Exklusives Fünf-Sterne-Management durch die Dorchester Collection samt Privat-Beach-Club",
+      "Direkter Zugang zu einem der besten privaten Sandstrände auf Palm Jumeirah inklusive Yachtanleger",
+      "Unverbaubarer 270°-Panoramablick, private Plunge-Pools und Interieurs von YODEZEEN"
+    ],
+    "historicalNote": "Ende 2022 von Omniyat als Flaggschiff der Dorchester Collection am Westkap von Palm Jumeirah vorgestellt (Fertigstellung 2027).",
+    "structuralSystem": "Gestaffelte Stahlbeton-Schubkerne mit weit auskragenden Spannbeton-Terrassendecken und marinen Verbundlamellen"
   }
 };
 
@@ -3464,6 +3528,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Lancé pour accompagner l'expansion résidentielle autour du hub aéroportuaire DWC.",
     "structuralSystem": "Portiques en béton armé avec dalles précontraintes et fondations sur pieux"
+  },
+  "orla-by-omniyat": {
+    "name": "Orla by Omniyat",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Résidences Balnéaires d'Ultra-Luxe",
+    "description": "Sanctuaire résidentiel phare signé Foster + Partners pour Omniyat et géré par Dorchester Collection, implanté sur une péninsule privée de 29 000 m² à la pointe du croissant Ouest de Palm Jumeirah. Trois édifices sculpturaux en gradins (~60 m, 13 niveaux) accueillent environ 86 à 89 résidences d'exception, Sky Palaces et manoirs côtiers, dotés de piscines privatives en terrasse, d'intérieurs YODEZEEN et de l'une des plus belles plages privées de l'île.",
+    "architecturalHighlights": [
+      "Trois bâtiments sculpturaux en gradins signés Foster + Partners sur une péninsule de 29 000 m²",
+      "Gestion et conciergerie cinq étoiles Dorchester Collection avec beach-club privé",
+      "Accès direct à l'une des plus belles plages de sable blanc de Palm Jumeirah et ponton pour yachts",
+      "Vues panoramiques à 270° sur le Golfe, bassins privatifs et design intérieur YODEZEEN"
+    ],
+    "historicalNote": "Dévoilé par Omniyat fin 2022 comme résidence balnéaire phare de Dorchester Collection à l'extrémité ouest de Palm Jumeirah (livraison 2027).",
+    "structuralSystem": "Noyaux en béton armé décalés avec dalles de terrasse précontraintes en porte-à-faux et brise-soleil composites marins"
   }
 };
 
@@ -4165,6 +4245,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Lanciato come polo residenziale attorno al grande ampliamento dell'aeroporto DWC.",
     "structuralSystem": "Telai in cemento armato con solette post-tese e fondazioni su pali"
+  },
+  "orla-by-omniyat": {
+    "name": "Orla by Omniyat",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Residenze Balneari Ultra-Lusso",
+    "description": "Complesso residenziale fronte mare firmato Foster + Partners per Omniyat e gestito da Dorchester Collection su una penisola privata di 29.000 mq alla punta del West Crescent di Palm Jumeirah. Tre edifici sfalsati a gradoni (~60 m, 13 livelli) ospitano circa 86–89 residenze esclusive, Sky Palace e ville sulla spiaggia con piscine private in terrazza, interni YODEZEEN e accesso a una delle spiagge private più pregiate di Palm Jumeirah.",
+    "architecturalHighlights": [
+      "Tre edifici scultorei sfalsati progettati da Foster + Partners su una penisola di 29.000 mq",
+      "Gestione a cinque stelle Dorchester Collection con beach club privato e concierge dedicato",
+      "Affaccio diretto su una delle migliori spiagge private di Palm Jumeirah con pontile per yacht",
+      "Panorami a 270° sul Golfo, piscine private su terrazza e design d'interni YODEZEEN"
+    ],
+    "historicalNote": "Svelato da Omniyat a fine 2022 come santuario balneare di punta di Dorchester Collection sulla punta occidentale di Palm Jumeirah (consegna 2027).",
+    "structuralSystem": "Nuclei sfalsati in calcestruzzo armato con terrazze a sbalzo post-tese e schermature composite marine"
   }
 };
 
@@ -4866,6 +4962,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DWC Havalimanı'nın dev genişlemesi çevresindeki konut gelişiminin öncüsü.",
     "structuralSystem": "Art germeli döşemelere ve kazıklı temele sahip betonarme çerçeve"
+  },
+  "orla-by-omniyat": {
+    "name": "Orla by Omniyat",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Palm Jumeirah",
+    "type": "Ultra Lüks Sahil Rezidansları",
+    "description": "Omniyat tarafından geliştirilen, Foster + Partners imzalı ve Dorchester Collection tarafından yönetilen Orla, Palm Jumeirah Batı Hilali'nin ucundaki 29.000 m²'lik özel yarımadada yer alıyor. ~60 metre yüksekliğinde 13 katlı kademeli üç binadan oluşan proje, yaklaşık 86–89 özel rezidans, gökyüzü sarayı ve sahil malikanesi sunuyor. YODEZEEN iç tasarımları, teraslarda özel yüzme havuzları ve Palm'ın en seçkin özel kumsallarından birine doğrudan erişim sağlıyor.",
+    "architecturalHighlights": [
+      "Foster + Partners tasarımı 29.000 m² yarımada üzerinde kademeli üç heykelsi yapı",
+      "Dorchester Collection beş yıldızlı yönetimi, özel plaj kulübü ve vale ayrıcalıkları",
+      "Özel yat iskelesiyle Palm Jumeirah'nın en iyi beyaz kumlu özel plajlarından birinde cephe",
+      "270° kesintisiz Körfez manzarası, teras dalma havuzları ve YODEZEEN iç mekan tasarımı"
+    ],
+    "historicalNote": "Omniyat tarafından 2022 sonunda Palm Jumeirah'nın batı ucundaki amiral gemisi Dorchester Collection projesi olarak tanıtıldı (teslim 2027).",
+    "structuralSystem": "Uzun açıklıklı art germeli konsol teras döşemeleri ve deniz sınıfı kompozit kanatlara sahip kademeli betonarme çekirdekler"
   }
 };
 
@@ -5567,6 +5679,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DWC हवाई अड्डे के मेगा-विस्तार के आसपास आवासीय विकास के लिए लॉन्च।",
     "structuralSystem": "पोस्ट-टेंशन स्लैब और पाइल नींव के साथ प्रबलित कंक्रीट मोमेंट फ्रेम"
+  },
+  "orla-by-omniyat": {
+    "name": "ओरला बाय ओमनियात (Orla by Omniyat)",
+    "architect": "फोस्टर + पार्टनर्स (Foster + Partners)",
+    "developer": "Omniyat",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "अल्ट्रा-लक्ज़री बीचफ्रंट रेजिडेंस",
+    "description": "पाम जुमेराह के वेस्ट क्रिसेंट के शीर्ष पर 29,000 वर्ग मीटर के निजी प्रायद्वीप पर स्थित, ओरला बाय ओमनियात (Foster + Partners द्वारा डिज़ाइन और Dorchester Collection द्वारा प्रबंधित) एक प्रमुख अल्ट्रा-प्राइम आवासीय रिसॉर्ट है। ~60 मीटर ऊंचे 13 स्तरों में फैले तीन स्टेजर्ड टावरों में लगभग 86–89 आवास, स्काई पैलेस और समुद्र तट हवेलियाँ हैं। निजी टेरेस पूल, YODEZEEN इंटीरियर और पाम के सबसे बेहतरीन निजी समुद्र तटों में से एक इसे अद्वितीय बनाते हैं।",
+    "architecturalHighlights": [
+      "वेस्ट क्रिसेंट के शीर्ष पर 29,000 वर्ग मीटर प्रायद्वीप पर Foster + Partners के तीन स्टेजर्ड टावर",
+      "Dorchester Collection द्वारा पांच-सितारा प्रबंधन, निजी बीच क्लब और कंसीर्ज सेवा",
+      "निजी यॉट जेटी के साथ पाम जुमेराह के सर्वश्रेष्ठ सफेद रेतीले निजी समुद्र तटों में से एक",
+      "270-डिग्री खाड़ी दृश्य, निजी टेरेस प्लंज पूल और YODEZEEN द्वारा डिज़ाइन किए गए इंटीरियर"
+    ],
+    "historicalNote": "2022 के अंत में Omniyat द्वारा पाम जुमेराह के पश्चिमी सिरे पर Dorchester Collection के प्रमुख बीचफ्रंट प्रोजेक्ट के रूप में लॉन्च (2027 में पूर्ण)।",
+    "structuralSystem": "लॉन्ग-स्पैन पोस्ट-टेंशन कैंटिलीवर टेरेस डेक और मरीन-ग्रेड कंपोजिट फिन के साथ स्टेजर्ड प्रबलित कंक्रीट कोर फ्रेम"
   }
 };
 
@@ -6268,6 +6396,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DWC ایئرپورٹ کی میگا توسیع کے گرد رہائشی ترقی کے لیے لانچ کیا گیا۔",
     "structuralSystem": "پوسٹ ٹینشنڈ سلیبز اور پائل فاؤنڈیشن کے ساتھ مضبوط کنکریٹ مومنٹ فریمز"
+  },
+  "orla-by-omniyat": {
+    "name": "اورلا از امنیات (Orla by Omniyat)",
+    "architect": "فوسٹر + پارٹنرز (Foster + Partners)",
+    "developer": "Omniyat",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "الٹرا لگژری ساحلی رہائش گاہیں",
+    "description": "پام جمیرہ کے ویسٹ کریسنٹ کے آخری سرے پر 29,000 مربع میٹر کے نجی جزیرہ نما پر واقع، اورلا از امنیات (Foster + Partners کا ڈیزائن کردہ اور Dorchester Collection کے زیر انتظام) ایک شاندار ساحلی رہائشی پراجیکٹ ہے۔ تقریباً 60 میٹر بلند 13 منزلوں پر مشتمل تین خوبصورت ٹاورز میں 86 سے 89 لگژری رہائش گاہیں، اسکائی پیلس اور بیچ مینشنز شامل ہیں، جو نجی ٹیرس پولز، YODEZEEN انٹیریئرز اور پام کے بہترین نجی ساحلوں میں سے ایک تک براہ راست رسائی فراہم کرتے ہیں۔",
+    "architecturalHighlights": [
+      "ویسٹ کریسنٹ کے سرے پر 29,000 مربع میٹر جزیرہ نما پر Foster + Partners کے تین منفرد ٹاورز",
+      "Dorchester Collection کا فائیو اسٹار انتظام، پرائیویٹ بیچ کلب اور کنسیئرج سروس",
+      "نجی یاٹ جیٹی کے ساتھ پام جمیرہ کے بہترین سفید ریتلے نجی ساحل پر براہ راست واقع",
+      "270 ڈگری سمندری نظارے، نجی ٹیرس پولز اور YODEZEEN کے تیار کردہ اندرونی ڈیزائن"
+    ],
+    "historicalNote": "امنیات کی جانب سے 2022 کے آخر میں پام جمیرہ کے مغربی سرے پر ڈورچیسٹر کلیکشن کے فلیگ شپ ساحلی پراجیکٹ کے طور پر متعارف کرایا گیا (تکمیل 2027)۔",
+    "structuralSystem": "طویل اسپین پوسٹ ٹینشنڈ کینٹی لیور ٹیرس ڈیکس اور میرین گریڈ کمپوزٹ فنز کے ساتھ اسٹیگرڈ مضبوط کنکریٹ کور فریم"
   }
 };
 

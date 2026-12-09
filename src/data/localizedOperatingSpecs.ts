@@ -1251,6 +1251,18 @@ export const URBAN_I18N: Record<string, Record<string, string>> = {
     tr: "Palm Jumeirah gövdesindeki Palm West Beach boyunca Nakheel Mall ve Sheikh Zayed Road'a anında erişimli seçkin sahil arsası",
     hi: "पाम जुमेराह ट्रंक पर पाम वेस्ट बीच के किनारे प्रमुख समुद्र तटीय स्थान, नखील मॉल और शेख जायद रोड तक त्वरित पहुंच के साथ",
     ur: "پام جمیرا ٹرنک پر پام ویست بیچ کے ساتھ شاندار ساحلی پلاٹ، نخیل مال اور شیخ زاید روڈ تک فوری رسائی کے ساتھ"
+  },
+  "Positioned at the quietest apex of Palm Jumeirah's West Crescent with uninterrupted 270-degree sea frontage and sub-sea tunnel linkage to the Palm Trunk": {
+    en: "Positioned at the quietest apex of Palm Jumeirah's West Crescent with uninterrupted 270-degree sea frontage and sub-sea tunnel linkage to the Palm Trunk",
+    ru: "Расположен на самой тихой оконечности Западного полумесяца Пальм Джумейра с панорамной береговой линией 270° и подводным тоннелем к стволу острова",
+    ar: "موقع في أهدأ نقطة على قمة الهلال الغربي لنخلة جميرا مع واجهة بحرية متصلة بزاوية 270 درجة ونفق بحري متصل بجذع النخلة",
+    zh: "尊踞朱美拉棕榈岛西新月湾最静谧顶端半岛，享270度无遮挡海景岸线及海底隧道直连棕榈岛主干",
+    de: "An der ruhigsten Spitze des West Crescent von Palm Jumeirah mit unverbautem 270°-Meerblick und Unterwassertunnel zum Stamm",
+    fr: "Situé à l'extrémité la plus calme du croissant ouest de Palm Jumeirah avec façade maritime sur 270° et tunnel sous-marin",
+    it: "Posizionato sulla punta più tranquilla del West Crescent di Palm Jumeirah con fronte mare a 270° e tunnel sottomarino",
+    tr: "Palm Jumeirah Batı Hilal'in en sakin ucunda kesintisiz 270° deniz cephesi ve deniz altı tünel bağlantılı konum",
+    hi: "पाम जुमेराह के वेस्ट क्रिसेंट के सबसे शांत शीर्ष पर 270-डिग्री समुद्री फ्रंटेज और पाम ट्रंक से समुद्री सुरंग लिंक के साथ स्थित",
+    ur: "پام جمیرا کے ویسٹ کریسنٹ کے پرسکون ترین کونے پر 270 ڈگری سمندری فرنٹ اور زیرِ سمندر سرنگ کے رابطے کے ساتھ واقع"
   }
 };
 

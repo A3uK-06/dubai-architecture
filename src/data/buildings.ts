@@ -3998,6 +3998,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling consumption charges plus ~34 AED/sq.ft luxury service fees maintaining private cantilevered terrace pools, curved facade glass, and 24/7 private security."
     },
   },
+  {
+    id: "orla-by-omniyat",
+    legacyId: "DUB-046",
+    slug: "orla-by-omniyat",
+    image: "/images/buildings/orla-by-omniyat.webp",
+    name: "Orla by Omniyat",
+    heightMeters: 60,
+    heightFeet: 197,
+    floors: 13,
+    yearBuilt: 2027,
+    architect: "Foster + Partners",
+    architectFirm: "Foster + Partners",
+    developer: "Omniyat",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Under Construction",
+    rating: 5.0,
+    featured: true,
+    investmentYield: "5.8% - 7.1%",
+    startingPriceAed: "26,000,000 AED",
+    startingPriceUsd: "$7,080,000",
+    description:
+      "Crowning a 29,000-square-meter beachfront peninsula at the apex of Palm Jumeirah's West Crescent, Orla by Omniyat is a flagship ultra-prime residential resort crafted by Foster + Partners and managed by the legendary Dorchester Collection. Comprising three staggered, interlocking sculptural buildings spanning ~60 meters across 13 levels, the development accommodates an exclusive enclave of ~86–89 two-to-four-bedroom simplexes, duplex sky residences, sky palaces, and private beachfront mansions. Designed to embrace natural coastal breezes and uninterrupted 270-degree views of the Arabian Gulf and Dubai skyline, Orla pairs expansive private infinity-pool terraces and interiors by YODEZEEN with direct access to one of the finest private sandy beaches on Palm Jumeirah, signature beach club cabanas, and five-star Dorchester Collection hospitality.",
+    architecturalHighlights: [
+      "Three staggered sculptural towers designed by Foster + Partners on a 29,000-sqm peninsula at the West Crescent apex",
+      "Managed exclusively by Dorchester Collection with five-star concierge, private beach club, and valet hospitality",
+      "Direct frontage on one of Palm Jumeirah's best private white-sand beaches with private yacht jetty access",
+      "270-degree unobstructed Gulf and skyline vistas with private terrace plunge pools and YODEZEEN interiors"
+    ],
+    historicalNote: "Unveiled by Omniyat in late 2022 as Dorchester Collection's premier beachfront residential sanctuary at the western tip of Palm Jumeirah, scheduled for completion in 2027.",
+    structuralSystem: "Staggered reinforced concrete shear-core frames with long-span post-tensioned cantilevered terrace decks and marine-grade composite facade fins",
+    mainContractor: "Tier-1 UAE Marine & Luxury Specialist Contractor",
+    structuralEngineer: "Foster + Partners Engineering / WSP Middle East",
+    mepEngineer: "Buro Happold",
+    urbanIntegration: "Positioned at the quietest apex of Palm Jumeirah's West Crescent with uninterrupted 270-degree sea frontage and sub-sea tunnel linkage to the Palm Trunk",
+    foundation: {
+      pilesCount: 240,
+      pileDepthMeters: 45,
+      pileDiameterMeters: "1.2 m - 1.5 m",
+      raftThicknessMeters: "2.5 m marine-grade waterproofed reinforced concrete mat with cathodic protection",
+      bedrockType: "Deep dense coastal calcarenite limestone overlain by vibro-compacted marine carbonate sand",
+    },
+    windStructural: {
+      lateralSystem: "Three interlocked concrete core towers tied across podium transfer slabs with cantilevered deck diaphragms",
+      dampingMechanism: "Tiered chevron building massing dispersing open-Gulf lateral wind loads and seafront gusts",
+      maxApexSwayMeters: "± 0.04 m under 50-year coastal wind pressure",
+      concreteStrengthGrade: "C60 / C75 Marine Durability Structural Concrete",
+    },
+    facade: {
+      glazingType: "Floor-to-ceiling low-iron triple-laminated Low-E acoustic glazing framed by deep champagne-anodized shading overhangs",
+      shgcSolarCoefficient: "SHGC 0.19 (deep horizontal slab overhangs dramatically attenuate direct solar radiation)",
+      uValueWPerM2K: "1.20 W/m²K",
+      bmuCleaningSystem: "Roof-concealed articulated jib BMU traversing staggered tiered terraces",
+      cleaningCycleDays: "25 days full marine salt-spray rinse cycle",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis Luxury Private Foyer Express",
+      totalElevators: 11,
+      maxSpeedMs: 4.0,
+      doubleDeckCars: false,
+      zoningStrategy: "Private key-card express residential elevators opening straight into unit foyers with isolated back-of-house service shafts",
+      peakWaitingSeconds: "< 18 seconds across three staggered low-density cores",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Crescent Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 35.0,
+      acousticRatingDb: "STC 58 dB (Marine-grade triple-laminated glazing dampening coastal wind and surf)",
+      slabToSlabHeightMeters: 4.3,
+      clearCeilingHeightMeters: 3.6,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "85% - 89%",
+      balconyUsability: "Expansive wrap-around 270-degree sunlit sky decks featuring private infinity plunge pools and lush ZED Collective planters",
+    },
+    auditReview: {
+      honestVerdict: "Orla by Omniyat combines three of the strongest value drivers in Dubai ultra-prime real estate: Foster + Partners architecture, Dorchester Collection management, and an unmatched peninsula plot at the very tip of Palm Jumeirah's West Crescent. Unlike crowded mid-trunk towers, Orla offers ~86–89 residences on 29,000 sq.m of private beachfront—making its private beach arguably one of the finest on the entire island. Prospective buyers should factor in the high entry price (from ~26M AED), ~35 AED/sq.ft Dorchester Collection service fees, and a 20–25 minute drive via the Crescent and sub-sea tunnel to mainland Sheikh Zayed Road.",
+      strengths: [
+        "Irreplaceable West Crescent apex peninsula plot (29,000 sq.m) delivering private beachfront and 270-degree Gulf vistas.",
+        "Blue-chip triad: Omniyat build quality, Foster + Partners architecture, and Dorchester Collection five-star management.",
+        "Ultra-low density (~86–89 residences) with private elevator foyers, private terrace plunge pools, and YODEZEEN interiors.",
+        "Exceptional lifestyle ecosystem: private residents-only beach club, bowling alley, cinema, equestrian/yacht concierge, and spa."
+      ],
+      pitfallsAndWeaknesses: [
+        "High capital entry starting around 26M AED ($7.08M USD), with sky palaces exceeding 150M+ AED.",
+        "Elevated service charges (~35 AED/sq.ft) required to sustain Dorchester Collection hospitality and private beachfront upkeep.",
+        "West Crescent tip location adds 20–25 minutes transit time to Downtown Dubai or DIFC."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly private ultra-luxury residential building; short-term holiday rentals (Airbnb) are prohibited by community bylaws to preserve privacy.",
+      guestParkingReality: "Two-level subterranean climate-controlled garage with private air-conditioned supercar boxes, EV chargers, and 24/7 Dorchester VIP valet.",
+      soundproofingRating: "STC 58 dB (Triple-laminated marine acoustic curtain wall insulating suites from coastal wind).",
+      elevatorPeakWaitReality: "< 18 seconds via private express lifts opening directly into private foyers.",
+      hiddenOperatingCosts: "Empower district cooling charges plus ~35 AED/sq.ft Dorchester Collection service fees maintaining private beach, infinity pools, cinema, spa, and 24/7 concierge."
+    },
+  },
 ];
 
 /**

@@ -189,7 +189,7 @@ export default function PropertyQuizStandalone() {
 
       setIsCompleted(true);
     } catch (err: unknown) {
-      const msg = err instanceof Error ? err.message : "Не удалось отправить заявку. Попробуйте еще раз.";
+      const msg = err instanceof Error ? err.message : (siteLang === "ru" ? "Не удалось отправить заявку. Попробуйте еще раз." : "Failed to submit request. Please try again.");
       setErrorMsg(msg);
     } finally {
       setIsSubmitting(false);
@@ -202,7 +202,9 @@ export default function PropertyQuizStandalone() {
     const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME;
 
     const summaryText = encodeURIComponent(
-      `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+      siteLang === "ru"
+        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+        : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
     );
 
     if (channel === "whatsapp" && envWhatsApp && envWhatsApp !== "971500000000") {

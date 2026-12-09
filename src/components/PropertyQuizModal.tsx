@@ -235,7 +235,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
 
       setIsCompleted(true);
     } catch (err: unknown) {
-      const msg = err instanceof Error ? err.message : "Не удалось отправить заявку. Попробуйте еще раз.";
+      const msg = err instanceof Error ? err.message : (siteLang === "ru" ? "Не удалось отправить заявку. Попробуйте еще раз." : "Failed to submit request. Please try again.");
       setErrorMsg(msg);
     } finally {
       setIsSubmitting(false);
@@ -248,7 +248,9 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
     const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME;
 
     const summaryText = encodeURIComponent(
-      `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nОбъект: ${targetTower || "Персональный подбор"}\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+      siteLang === "ru"
+        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nОбъект: ${targetTower || "Персональный подбор"}\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+        : `Hello! I submitted a property inquiry on Dubai Architecture.\nTower: ${targetTower || "Custom selection"}\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
     );
 
     if (channel === "whatsapp" && envWhatsApp && envWhatsApp !== "971500000000") {
@@ -298,7 +300,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                 </span>
               </div>
               <p className="text-xs text-[#64748B]">
-                {targetTower ? `Объект: ${targetTower}` : tq.modalSubtitle}
+                {targetTower ? `${targetTower}` : tq.modalSubtitle}
               </p>
             </div>
           </div>

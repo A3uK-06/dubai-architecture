@@ -2696,6 +2696,308 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         dailyEssentialsOnFoot: "Прямой выход на 1,6-километровый променад Palm West Beach с элитными пляжными клубами и ресторанами, 6 минут пешком до бегового парка Al Ittihad Park и торгового центра Nakheel Mall."
       }
     }
+  },
+  "orla-by-omniyat": {
+    "en": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Permanently Protected 270° Peninsula Gulf & Skyline Vistas",
+        "assessment": "Occupying a 29,000 sq.m peninsula at the western tip of Palm Jumeirah's Crescent, Orla faces open sea on three sides. Maritime zoning forbids seaward construction, guaranteeing 270-degree Gulf, sunset, and Dubai Marina skyline views from Level 1 upwards.",
+        "protectedOrientations": [
+          "West / North-West (Open Arabian Gulf Sunset Horizon - 100% Permanently Protected)",
+          "South / South-West (Dubai Marina, Ain Dubai & Bluewaters Skyline - Permanently Protected)",
+          "East (Calm Palm Lagoon & Fronds)"
+        ],
+        "threatOrientations": [
+          "None seaward (Three-sided waterfront peninsula plot)"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "North-West & East (Soft morning light over the Palm Lagoon and breezy Gulf sunset terraces)",
+        "harshAspect": "South-West (Direct afternoon coastal sun; tempered by Foster + Partners deep overhanging terraces and SHGC 0.19 glass)",
+        "coolingEnergyImpact": "Low (-15% solar heat load via deep stepped cantilevered canopies and Empower District Cooling)",
+        "solarHeatGainRating": "Superior (Triple-laminated low-iron acoustic Low-E glazing, SHGC 0.19)",
+        "residentTip": "Staggered chevron massing creates sheltered terrace microclimates where residents enjoy late-afternoon breezes without harsh direct glare."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Car-Dependent",
+        "metroStation": "Atlantis Aquaventure Monorail Station (West Crescent tip access)",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Private Chauffeur / Dorchester Limousine",
+        "dailyEssentialsOnFoot": "Private residents beach club, fine dining, spa, cinema, bowling alley, and yacht pier on-site; 7 minutes by car to Atlantis Aquaventure & Atlantis The Royal restaurants."
+      }
+    },
+    "ru": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Вечная защита панорамы 270° на залив и Дубай Марину с полуострова",
+        "assessment": "Занимая полуостров площадью 29 000 кв. м на самой вершине Западного полумесяца Пальмы Джумейра, Orla открыта морю с трёх сторон. Морская застройка вокруг физически невозможна, что гарантирует панораму 270° на залив, закат и Dubai Marina уже с 1 этажа.",
+        "protectedOrientations": [
+          "Запад / Северо-Запад (Открытый Персидский залив и закат — 100% вечная защита)",
+          "Юг / Юго-Запад (Скайлайн Dubai Marina, Ain Dubai и Bluewaters — вечная защита)",
+          "Восток (Спокойная внутренняя лагуна Пальмы и ветви острова)"
+        ],
+        "threatOrientations": [
+          "Со стороны моря отсутствуют (полуостровной участок с выходом к воде с трёх сторон)"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Северо-Запад и Восток (Мягкий утренний свет над лагуной и свежие закатные бризы)",
+        "harshAspect": "Юго-Запад (Прямое послеобеденное солнце, нейтрализованное глубокими козырьками Foster + Partners и стеклом SHGC 0.19)",
+        "coolingEnergyImpact": "Низкое (-15% теплопритока благодаря ступенчатым консолям и центральному охлаждению Empower)",
+        "solarHeatGainRating": "Превосходный (Трёхслойный осветлённый стеклопакет Low-E, SHGC 0.19)",
+        "residentTip": "Ступенчатая шевронная геометрия башен защищает террасы от прямых бликов, позволяя комфортно отдыхать у личного бассейна даже днём."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Автомобильная зависимость",
+        "metroStation": "Станция монорельса Atlantis Aquaventure (Западный полумесяц)",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Частный шаттл / лимузин Dorchester",
+        "dailyEssentialsOnFoot": "Закрытый пляжный клуб, рестораны, спа, кинотеатр, боулинг и яхтенный пирс на территории; 7 минут на авто до ресторанов Atlantis The Royal."
+      }
+    },
+    "ar": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "إطلالة بحرية محمية 270 درجة من شبه جزيرة الهلال الغربي",
+        "assessment": "تقع أورلا على شبه جزيرة بمساحة 29,000 متر مربع في أقصى غرب نخلة جميرا محاطة بالمياه من ثلاث جهات، مما يضمن عدم وجود أي مبانٍ تحجب الرؤية مستقبلاً.",
+        "protectedOrientations": [
+          "الغرب / الشمال الغربي (أفق الخليج العربي والغروب — حماية دائمة 100%)",
+          "الجنوب / الجنوب الغربي (دبي مارينا وعين دبي — حماية دائمة)",
+          "الشرق (بحيرة النخلة الهادئة)"
+        ],
+        "threatOrientations": [
+          "لا توجد عوائق بحرية (شبه جزيرة محاطة بالمياه من ثلاث جهات)"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "الشمال الغربي والشرق (إضاءة صباحية لطيفة ونسيم بحري منعش)",
+        "harshAspect": "الجنوب الغربي (شمس العصر المباشرة، مخففة بالبروزات العميقة وزجاج SHGC 0.19)",
+        "coolingEnergyImpact": "منخفض (-15% بفضل التظليل المعماري وتبريد إمباور)",
+        "solarHeatGainRating": "ممتاز (زجاج ثلاثي عازل للحرارة والصوت SHGC 0.19)",
+        "residentTip": "التصميم المتدرج يوفر مناطق مظللة مريحة بجانب المسابح الخاصة على التراسات."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "يعتمد على السيارة",
+        "metroStation": "محطة مونوريل أتلانتس أكوافنتشر",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "سائق خاص / ليموزين دورتشستر",
+        "dailyEssentialsOnFoot": "نادٍ شاطئي خاص، مطاعم، سبا، سينما، بولينغ ومرسى لليخوت داخل المشروع؛ 7 دقائق بالسيارة إلى أتلانتس ذا رويال."
+      }
+    },
+    "zh": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "半岛三面环海，永久保障270°海湾与天际线视野",
+        "assessment": "Orla 独占棕榈岛西新月顶端29,000平方米半岛，三面直面阿拉伯湾，海事规划严禁向海侧开发，确保从首层起即享有270度无遮挡海湾日落与码头全景。",
+        "protectedOrientations": [
+          "西向 / 西北向（阿拉伯湾开阔海平线与日落 — 100% 永久保护）",
+          "南向 / 西南向（迪拜码头、迪拜眼及蓝水岛天际线 — 永久保护）",
+          "东向（内湾平静水域与棕榈叶景观）"
+        ],
+        "threatOrientations": [
+          "向海侧无遮挡（三面环海独立半岛地块）"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "西北向与东向（清晨柔和采光与傍晚清爽海风）",
+        "harshAspect": "西南向（午后海面日照，由福斯特大尺度悬挑遮阳与 SHGC 0.19 玻璃有效隔热）",
+        "coolingEnergyImpact": "低（阶梯遮阳挑檐与 Empower 集中供冷降低约15%制冷负荷）",
+        "solarHeatGainRating": "卓越（三层超白夹胶低辐射隔音幕墙，SHGC 0.19）",
+        "residentTip": "错落退台设计在露台形成微气候遮阴区，午后也能舒适享受私人戏水池。"
+      },
+      "walkability": {
+        "score": 48,
+        "category": "依赖私家车出行",
+        "metroStation": "Atlantis Aquaventure 单轨车站",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "私家专车 / 多切斯特礼宾车队",
+        "dailyEssentialsOnFoot": "园区内配私人沙滩俱乐部、餐饮、水疗、影院、保龄球馆及游艇码头；驱车7分钟即达皇家亚特兰蒂斯餐厅群。"
+      }
+    },
+    "de": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Dauerhaft geschützter 270°-Halbinselblick auf Golf und Skyline",
+        "assessment": "Auf einer 29.000 m² Halbinsel an der Spitze des West-Halbmonds blickt Orla auf drei Seiten aufs offene Meer — seeseitige Verbauung ist ausgeschlossen.",
+        "protectedOrientations": [
+          "West / Nordwest (Offener Arabischer Golf & Sonnenuntergang — 100% geschützt)",
+          "Süd / Südwest (Dubai Marina, Ain Dubai & Bluewaters — geschützt)",
+          "Ost (Ruhige Palmlagune & Wedel)"
+        ],
+        "threatOrientations": [
+          "Keine seeseitigen Sichtblockaden"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nordwest & Ost (Sanftes Morgenlicht und kühle Abendbrise)",
+        "harshAspect": "Südwest (Nachmittagssonne, gedämpft durch tiefe Auskragungen & SHGC 0,19)",
+        "coolingEnergyImpact": "Gering (-15% Wärmeeintrag durch gestaffelte Beschattung & Empower)",
+        "solarHeatGainRating": "Exzellent (Dreifach-Low-E-Akustikverglasung, SHGC 0,19)",
+        "residentTip": "Die gestaffelte Baukörpergeometrie schafft geschützte Mikroklimata auf den privaten Poolterrassen."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Autoabhängig",
+        "metroStation": "Atlantis Aquaventure Monorail Station",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Privatchauffeur / Dorchester Limousine",
+        "dailyEssentialsOnFoot": "Privater Beach Club, Gastronomie, Spa, Kino, Bowling & Yachtpier vor Ort; 7 Min. per Auto zum Atlantis The Royal."
+      }
+    },
+    "fr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Vues à 270° protégées à vie depuis la péninsule Ouest",
+        "assessment": "Établi sur une péninsule de 29 000 m² à la pointe du croissant Ouest, Orla donne sur la mer sur trois côtés, interdisant toute obstruction future côté golfe.",
+        "protectedOrientations": [
+          "Ouest / Nord-Ouest (Golfe Persique et couchers de soleil — protégé à 100%)",
+          "Sud / Sud-Ouest (Dubai Marina, Ain Dubai & Bluewaters — protégé)",
+          "Est (Lagune paisible de Palm Jumeirah)"
+        ],
+        "threatOrientations": [
+          "Aucune obstruction côté mer"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord-Ouest & Est (Lumière douce du matin et brises marines)",
+        "harshAspect": "Sud-Ouest (Soleil d'après-midi atténué par les débords Foster + Partners et vitrage SHGC 0,19)",
+        "coolingEnergyImpact": "Faible (-15% de charge thermique grâce aux terrasses en gradins et à Empower)",
+        "solarHeatGainRating": "Supérieur (Triple vitrage acoustique Low-E extra-clair, SHGC 0,19)",
+        "residentTip": "La volumétrie en gradins offre des terrasses ombragées agréables autour des bassins privés."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Dépendant de la voiture",
+        "metroStation": "Station Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Chauffeur privé / Limousine Dorchester",
+        "dailyEssentialsOnFoot": "Beach club privé, restaurants, spa, cinéma, bowling et ponton yacht sur place ; 7 min en voiture d'Atlantis The Royal."
+      }
+    },
+    "it": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Viste a 270° protette per sempre dalla penisola sul Golfo",
+        "assessment": "Su una penisola di 29.000 mq alla punta del West Crescent, Orla si affaccia sul mare su tre lati garantendo panorami permanenti dal primo livello.",
+        "protectedOrientations": [
+          "Ovest / Nord-Ovest (Golfo Persico e tramonti — protetto al 100%)",
+          "Sud / Sud-Ovest (Dubai Marina, Ain Dubai & Bluewaters — protetto)",
+          "Est (Laguna interna di Palm Jumeirah)"
+        ],
+        "threatOrientations": [
+          "Nessuna ostruzione lato mare"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord-Ovest & Est (Luce soffusa del mattino e brezze serali)",
+        "harshAspect": "Sud-Ovest (Sole pomeridiano mitigato da profondi aggetti e vetri SHGC 0,19)",
+        "coolingEnergyImpact": "Basso (-15% di carico termico con terrazze sfalsate ed Empower)",
+        "solarHeatGainRating": "Superiore (Triplo vetro acustico Low-E extra-chiaro, SHGC 0,19)",
+        "residentTip": "I volumi sfalsati creano zone d'ombra naturali sulle terrazze con piscina privata."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Dipendente dall'auto",
+        "metroStation": "Stazione Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Autista privato / Limousine Dorchester",
+        "dailyEssentialsOnFoot": "Beach club privato, ristoranti, spa, cinema, bowling e molo yacht in loco; 7 min d'auto da Atlantis The Royal."
+      }
+    },
+    "tr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Yarımadadan Kalıcı Olarak Korunan 270° Körfez ve Marina Manzarası",
+        "assessment": "Palm Jumeirah Batı Hilali ucundaki 29.000 m²'lik yarımadada üç tarafı denizle çevrili olan Orla, ilk kattan itibaren kesintisiz manzara sunar.",
+        "protectedOrientations": [
+          "Batı / Kuzeybatı (Açık Basra Körfezi ve gün batımı — %100 korumalı)",
+          "Güney / Güneybatı (Dubai Marina, Ain Dubai ve Bluewaters — korumalı)",
+          "Doğu (Sakin Palm Lagünü)"
+        ],
+        "threatOrientations": [
+          "Deniz yönünde manzara engeli yok"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Kuzeybatı ve Doğu (Yumuşak sabah ışığı ve serin Körfez esintisi)",
+        "harshAspect": "Güneybatı (Öğleden sonra güneşi derin saçaklar ve SHGC 0,19 camla dengelenir)",
+        "coolingEnergyImpact": "Düşük (Kademeli gölgeleme ve Empower ile -%15 ısı yükü)",
+        "solarHeatGainRating": "Üstün (Üç katmanlı ekstra şeffaf Low-E akustik cam, SHGC 0,19)",
+        "residentTip": "Kademeli kule formu, özel teras havuzlarının çevresinde gün boyu gölgeli alanlar oluşturur."
+      },
+      "walkability": {
+        "score": 48,
+        "category": "Araç Bağımlı",
+        "metroStation": "Atlantis Aquaventure Monorail İstasyonu",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "Özel Şoför / Dorchester Limuzin",
+        "dailyEssentialsOnFoot": "Tesis içinde özel plaj kulübü, restoranlar, spa, sinema, bowling ve yat iskelesi; Atlantis The Royal'e araçla 7 dakika."
+      }
+    },
+    "hi": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "प्रायद्वीप से स्थायी रूप से सुरक्षित 270° खाड़ी और स्काईलाइन दृश्य",
+        "assessment": "वेस्ट क्रिसेंट के सिरे पर 29,000 वर्ग मीटर के प्रायद्वीप पर स्थित ओरला तीन तरफ से खुले समुद्र की ओर है, जिससे भविष्य में कोई दृश्य अवरोध संभव नहीं है।",
+        "protectedOrientations": [
+          "पश्चिम / उत्तर-पश्चिम (अरब की खाड़ी और सूर्यास्त — 100% सुरक्षित)",
+          "दक्षिण / दक्षिण-पश्चिम (दुबई मरीना, ऐन दुबई और ब्लूवॉटर्स — सुरक्षित)",
+          "पूर्व (पाम लैगून)"
+        ],
+        "threatOrientations": [
+          "समुद्र की ओर कोई अवरोध नहीं"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "उत्तर-पश्चिम और पूर्व (सुबह की हल्की धूप और शीतल समुद्री हवा)",
+        "harshAspect": "दक्षिण-पश्चिम (दोपहर की धूप गहरे ओवरहैंग्स और SHGC 0.19 ग्लास से नियंत्रित)",
+        "coolingEnergyImpact": "कम (छायादार छतों और Empower कूलिंग से -15% ऊष्मा भार)",
+        "solarHeatGainRating": "उत्कृष्ट (ट्रिपल-लैमिनेटेड लो-ई एकॉस्टिक ग्लेज़िंग, SHGC 0.19)",
+        "residentTip": "स्टेजर्ड डिज़ाइन के कारण निजी टेरेस पूल के पास दिन भर आरामदायक छाया रहती है।"
+      },
+      "walkability": {
+        "score": 48,
+        "category": "कार-निर्भर",
+        "metroStation": "अटलांटिस एक्वावेंचर मोनोरेल स्टेशन",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "निजी शोफ़र / डोर्चेस्टर लिमोज़ीन",
+        "dailyEssentialsOnFoot": "परिसर में निजी बीच क्लब, फाइन डाइनिंग, स्पा, सिनेमा, बॉलिंग और यॉट जेटी; अटलांटिस द रॉयल से 7 मिनट की ड्राइव।"
+      }
+    },
+    "ur": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "جزیرہ نما سے ہمیشہ کے لیے محفوظ 270 ڈگری خلیج اور اسکائی لائن نظارے",
+        "assessment": "ویسٹ کریسنٹ کے سرے پر 29,000 مربع میٹر کے جزیرہ نما پر واقع اورلا تین اطراف سے کھلے سمندر سے گھرا ہے، جس سے پہلی منزل سے ہی مستقل نظارہ محفوظ ہے۔",
+        "protectedOrientations": [
+          "مغرب / شمال مغرب (خلیج عرب اور غروب آفتاب — 100% محفوظ)",
+          "جنوب / جنوب مغرب (دبئی مرینا، عین دبئی اور بلیو واٹرز — محفوظ)",
+          "مشرق (پام لیگون)"
+        ],
+        "threatOrientations": [
+          "سمندر کی جانب کوئی رکاوٹ نہیں"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "شمال مغرب اور مشرق (صبح کی نرم روشنی اور سمندری ہوا)",
+        "harshAspect": "جنوب مغرب (دوپہر کی دھوپ گہرے شیڈز اور SHGC 0.19 شیشے سے کنٹرول)",
+        "coolingEnergyImpact": "کم (سایہ دار ٹیرسز اور Empower کولنگ سے -15% گرمی)",
+        "solarHeatGainRating": "اعلیٰ ترین (ٹرپل لیمینیٹڈ لو-ای اکوسٹک گلیزنگ، SHGC 0.19)",
+        "residentTip": "اسٹیگرڈ ڈیزائن کی بدولت نجی ٹیرس پولز کے گرد دن بھر خوشگوار سایہ رہتا ہے۔"
+      },
+      "walkability": {
+        "score": 48,
+        "category": "گاڑی پر منحصر",
+        "metroStation": "اٹلانٹس ایکواوینچر مونو ریل اسٹیشن",
+        "metroDistanceMinutes": 7,
+        "metroAccessType": "نجی ڈرائیور / ڈورچیسٹر لیموزین",
+        "dailyEssentialsOnFoot": "کمپلیکس میں نجی بیچ کلب، ریسٹورنٹس، سپا، سنیما، بولنگ اور یاٹ جیٹی؛ اٹلانٹس دی رائل سے 7 منٹ کی ڈرائیو۔"
+      }
+    }
   }
 };
 

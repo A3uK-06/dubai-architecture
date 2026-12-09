@@ -249,6 +249,7 @@ export const DISTRICTS: District[] = [
       "Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando)",
       "The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection)",
       "Palm Flower (11-Penthouse Boutique Tower by Foster + Partners)",
+      "Orla by Omniyat (Dorchester Collection / Foster + Partners)",
       "Atlantis The Royal (KPF / WET Design)",
       "Burj Al Arab (adjacent Jumeirah coastline)",
       "The Palm Tower & AURA Skypool (240 m)",

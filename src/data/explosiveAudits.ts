@@ -71,7 +71,9 @@ export interface ExplosiveAuditLabels {
   floodTitle: string;
   floodScoreLabel: string;
   floodSupercarSafety: string;
+  floodSupercarVerdictLabel: string;
   floodSubstationLabel: string;
+  floodDrainageLabel: string;
   floodEngineeringNotice: string;
   
   // Concept 2: Starchitect & Trophy Asset
@@ -83,13 +85,17 @@ export interface ExplosiveAuditLabels {
   
   // Concept 3: Wind Sway & Acoustic
   windSwayTitle: string;
+  windSwayDampingLabel: string;
   windSwayDeflectionLabel: string;
+  mmUnit: string;
   windSwayComfortVerdict: string;
   windSwayGoldenFloorsLabel: string;
   windSwayEngineeringNotice: string;
   
   // Concept 4: Social Filter & Airbnb Radar
   socialTitle: string;
+  socialSubleaseLabel: string;
+  socialSecurityAccessLabel: string;
   socialScoreLabel: string;
   socialOwnerRatioLabel: string;
   socialLuggageTrafficVerdict: string;
@@ -97,6 +103,7 @@ export interface ExplosiveAuditLabels {
   
   // Concept 5: Contractor & MEP Autopsy
   contractorTitle: string;
+  contractorMainLabel: string;
   contractorAcousticScoreLabel: string;
   contractorNoiseVerdict: string;
   contractorPipelineLabel: string;
@@ -110,15 +117,6 @@ export interface ExplosiveAuditLabels {
   idealForLabel: string;
   notRecommendedForLabel: string;
   legalNotice: string;
-
-  // Extra card field labels
-  floodAutoVerdictLabel: string;
-  floodDrainageLabel: string;
-  windDampingLabel: string;
-  windMmUnit: string;
-  socialSubleaseLabel: string;
-  socialSecurityLabel: string;
-  contractorMainLabel: string;
 }
 
 export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> = {
@@ -129,7 +127,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Flood & Rain Resilience (Supercar Safety)",
     floodScoreLabel: "Flood Defense Index",
     floodSupercarSafety: "Parking & Garage Safety",
+    floodSupercarVerdictLabel: "Verdict for Vehicle & Supercar Owners:",
     floodSubstationLabel: "Critical Electrical Substations",
+    floodDrainageLabel: "Drainage & Storm Pumps:",
     floodEngineeringNotice: "Verified via ground datum elevation (MSL) and Dubai storm protection engineering specs.",
     starchitectTitle: "2. The Starchitect & Trophy Asset Index",
     starchitectPremiumLabel: "Architectural Brand Equity",
@@ -137,16 +137,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "20-Year Capital Liquidity",
     starchitectEngineeringNotice: "Benchmarked against global architectural heritage standards and UHNWI trophy assets.",
     windSwayTitle: "3. Wind Sway & Acoustic Reality on 60+ Floors",
+    windSwayDampingLabel: "Damping System:",
     windSwayDeflectionLabel: "Peak Lateral Deflection",
+    mmUnit: "mm",
     windSwayComfortVerdict: "High-Floor Living & Sleep Comfort",
     windSwayGoldenFloorsLabel: "Optimal Vibration-Free Floors",
     windSwayEngineeringNotice: "Calculated from wind tunnel tests (RWDI/CPP) and core structural damping mechanics.",
     socialTitle: "4. Social Filter & Airbnb Tolerance Radar",
+    socialSubleaseLabel: "Sublease Policy:",
+    socialSecurityAccessLabel: "Security & Access Control:",
     socialScoreLabel: "Privacy & Exclusivity Score",
     socialOwnerRatioLabel: "Permanent Resident Ratio",
     socialLuggageTrafficVerdict: "Atmosphere & Tourist Influx",
     socialEngineeringNotice: "Audited against Dubai DET holiday homes zoning and registered HOA residential bylaws.",
     contractorTitle: "5. Contractor & Building Quality Autopsy",
+    contractorMainLabel: "Main Contractor:",
     contractorAcousticScoreLabel: "Acoustic Isolation Rating",
     contractorNoiseVerdict: "Soundproofing & Neighbor Noise",
     contractorPipelineLabel: "Plumbing & Mechanical Quality",
@@ -157,14 +162,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Hidden Weaknesses & Trade-Offs",
     idealForLabel: "🎯 Ideal For (Who Should Buy):",
     notRecommendedForLabel: "⚠️ Not Recommended For (Who Should Avoid):",
-    legalNotice: "Independent analysis based on verified structural drawings, DLD registrations, and official RERA building data. Provided for due diligence purposes without developer bias.",
-    floodAutoVerdictLabel: "Verdict for car & supercar owners",
-    floodDrainageLabel: "Drainage & pumps",
-    windDampingLabel: "Damping system",
-    windMmUnit: "mm",
-    socialSubleaseLabel: "Short-term rental policy",
-    socialSecurityLabel: "Access & security control",
-    contractorMainLabel: "Main contractor"
+    legalNotice: "Independent analysis based on verified structural drawings, DLD registrations, and official RERA building data. Provided for due diligence purposes without developer bias."
   },
   ru: {
     mainBadge: "Независимый аудит • 5 скрытых архитектурных реальностей",
@@ -173,7 +171,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Устойчивость к ливням и потопам (Безопасность авто)",
     floodScoreLabel: "Индекс защиты от затопления",
     floodSupercarSafety: "Безопасность паркинга и гаражей",
+    floodSupercarVerdictLabel: "Вердикт для владельца авто и спорткаров:",
     floodSubstationLabel: "Размещение электроподстанций",
+    floodDrainageLabel: "Дренаж и насосы:",
     floodEngineeringNotice: "Основано на топографической отметке стилобата (MSL) и наличии шлюзовой защиты дренажа.",
     starchitectTitle: "2. Архитектурный статус и капитализация (Trophy Asset)",
     starchitectPremiumLabel: "Премия бренда архитектора",
@@ -181,16 +181,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "Ликвидность через 15–20 лет",
     starchitectEngineeringNotice: "Оценка на основе мирового реноме бюро и спроса среди ультра-богатых коллекционеров.",
     windSwayTitle: "3. Качка и акустика на 60+ этажах (Физика высоты)",
+    windSwayDampingLabel: "Гаситель колебаний:",
     windSwayDeflectionLabel: "Отклонение вершины при шторме",
+    mmUnit: "мм",
     windSwayComfortVerdict: "Комфорт сна и жизни на высоте",
     windSwayGoldenFloorsLabel: "Рекомендуемые «золотые этажи»",
     windSwayEngineeringNotice: "Рассчитано по результатам ветровых тестов (RWDI/CPP) и жесткости ядра здания.",
     socialTitle: "4. Радар приватности и туризма (Социальный фильтр)",
+    socialSubleaseLabel: "Политика субаренды:",
+    socialSecurityAccessLabel: "Пропускной режим охраны:",
     socialScoreLabel: "Индекс приватности и тишины",
     socialOwnerRatioLabel: "Доля постоянных резидентов",
     socialLuggageTrafficVerdict: "Атмосфера в лобби и у бассейна",
     socialEngineeringNotice: "Основано на правилах ТСЖ дома и официальном статусе краткосрочной аренды (DET Holiday Homes).",
     contractorTitle: "5. Вскрытие строительного качества (Что за гипсокартоном)",
+    contractorMainLabel: "Генподрядчик:",
     contractorAcousticScoreLabel: "Класс межквартирной шумоизоляции",
     contractorNoiseVerdict: "Слышимость соседей и сантехники",
     contractorPipelineLabel: "Надежность труб и стояков",
@@ -201,14 +206,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Подводные камни и слабые стороны",
     idealForLabel: "🎯 Идеально подходит (Кому покупать):",
     notRecommendedForLabel: "⚠️ Не рекомендуется (Кому лучше отказаться):",
-    legalNotice: "Анализ составлен на базе инженерных паспортов, топографических отметок, данных DLD и нормативов RERA. Защищен фактами и не содержит оценочных суждений о застройщике.",
-    floodAutoVerdictLabel: "Вердикт для владельца авто и спорткаров",
-    floodDrainageLabel: "Дренаж и насосы",
-    windDampingLabel: "Гаситель колебаний",
-    windMmUnit: "мм",
-    socialSubleaseLabel: "Политика субаренды",
-    socialSecurityLabel: "Пропускной режим охраны",
-    contractorMainLabel: "Генподрядчик"
+    legalNotice: "Анализ составлен на базе инженерных паспортов, топографических отметок, данных DLD и нормативов RERA. Защищен фактами и не содержит оценочных суждений о застройщике."
   },
   ar: {
     mainBadge: "تدقيق هندسي مستقل • 5 حقائق معمارية جوهرية",
@@ -217,7 +215,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. مقاومة الأمطار والسيول (أمان السيارات الفارهة)",
     floodScoreLabel: "مؤشر الحماية من الفيضانات",
     floodSupercarSafety: "أمان مواقف السيارات والقبو",
+    floodSupercarVerdictLabel: "الخلاصة لملاك السيارات الفارهة والرياضية:",
     floodSubstationLabel: "موقع محطات الكهرباء الرئيسية",
+    floodDrainageLabel: "تصريف المياه والمضخات:",
     floodEngineeringNotice: "مبني على منسوب أرضية المبنى مقارنة بسطح البحر ومضخات تصريف السيول.",
     starchitectTitle: "2. القيمة المعمارية ورمزية العقار (Trophy Asset)",
     starchitectPremiumLabel: "علاوة اسم المعماري العالمي",
@@ -225,16 +225,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "السيولة الرأسمالية خلال 20 عاماً",
     starchitectEngineeringNotice: "تقييم يستند إلى المكانة العالمية للمصمم وطلب المستثمرين الدوليين على العقارات الأيقونية.",
     windSwayTitle: "3. حركة البرج والعزل الصوتي في الطوابق العليا (60+)",
+    windSwayDampingLabel: "نظام تخميد الاهتزازات:",
     windSwayDeflectionLabel: "أقصى إزاحة لقمة البرج أثناء العواصف",
+    mmUnit: "ملم",
     windSwayComfortVerdict: "راحة النوم والمعيشة في الأعالي",
     windSwayGoldenFloorsLabel: "الطوابق الذهبية المثالية للسكن",
     windSwayEngineeringNotice: "محسوب وفق اختبارات نفق الرياح (RWDI) ونظام التخميد الإنشائي الداخلي.",
     socialTitle: "4. مؤشر الخصوصية وتنظيم الإيجار اليومي (Airbnb)",
+    socialSubleaseLabel: "سياسة التأجير من الباطن:",
+    socialSecurityAccessLabel: "نظام الأمن والتحكم بالدخول:",
     socialScoreLabel: "مؤشر الخصوصية والهدوء",
     socialOwnerRatioLabel: "نسبة السكان المالكين الدائمين",
     socialLuggageTrafficVerdict: "الأجواء في الردهة ومرافق المسبح",
     socialEngineeringNotice: "مبني على لوائح اتحاد الملاك ونظام ترخيص بيوت العطلات الصادر عن دائرة الاقتصاد والسياحة.",
     contractorTitle: "5. جودة المقاولات والتشطيبات الإنشائية الخفية",
+    contractorMainLabel: "المقاول الرئيسي:",
     contractorAcousticScoreLabel: "مستوى العزل الصوتي بين الشقق",
     contractorNoiseVerdict: "مستوى سماع الجيران والسباكة",
     contractorPipelineLabel: "جودة التمديدات والصرف الصحي",
@@ -245,14 +250,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "العيوب والتحديات الخفية",
     idealForLabel: "🎯 مناسب تماماً لـ (من يجب أن يشتري):",
     notRecommendedForLabel: "⚠️ لا يُنصح به لـ (من يجب أن يتجنبه):",
-    legalNotice: "تحليل حيادي يستند إلى المخططات الإنشائية وبيانات دائرة الأراضي والأملاك ولوائح ريرا.",
-    floodAutoVerdictLabel: "الحكم لمالكي السيارات والسيارات الفاخرة",
-    floodDrainageLabel: "التصريف والمضخات",
-    windDampingLabel: "نظام تخميد الاهتزازات",
-    windMmUnit: "مم",
-    socialSubleaseLabel: "سياسة التأجير قصير الأمد",
-    socialSecurityLabel: "نظام الدخول والأمن",
-    contractorMainLabel: "المقاول الرئيسي"
+    legalNotice: "تحليل حيادي يستند إلى المخططات الإنشائية وبيانات دائرة الأراضي والأملاك ولوائح ريرا."
   },
   zh: {
     mainBadge: "独立深度尽调 • 5大核心建筑现实维度",
@@ -261,7 +259,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. 防洪抗暴雨能力（豪车地库安全评级）",
     floodScoreLabel: "地块防汛安全指数",
     floodSupercarSafety: "地库及车位涉水安全性",
+    floodSupercarVerdictLabel: "豪车与跑车车主防汛建议：",
     floodSubstationLabel: "关键电力变电站机房位置",
+    floodDrainageLabel: "强排泵站与防倒灌系统：",
     floodEngineeringNotice: "基于建筑绝对标高基准面（MSL）与防洪液压闸门排水设计测算。",
     starchitectTitle: "2. 普利兹克大师效应与艺术资产指数（Trophy Asset）",
     starchitectPremiumLabel: "国际大师品牌溢价率",
@@ -269,16 +269,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "未来15–20年流动性溢价",
     starchitectEngineeringNotice: "综合全球地标建筑美学地位及超高净值（UHNWI）收藏家市场认可度评估。",
     windSwayTitle: "3. 60层以上超高空抗风晃动与睡眠舒适度",
+    windSwayDampingLabel: "抗风阻尼减震系统：",
     windSwayDeflectionLabel: "极端风阻下塔尖位移峰值",
+    mmUnit: "毫米",
     windSwayComfortVerdict: "高空居住与深度睡眠体感",
     windSwayGoldenFloorsLabel: "最佳静止黄金居住楼层",
     windSwayEngineeringNotice: "基于风洞测试（RWDI/CPP）数据与核心筒阻尼器阻尼比科学推导。",
     socialTitle: "4. 私密纯粹性与短租民宿管控雷达（Social Filter）",
+    socialSubleaseLabel: "短租与转租政策：",
+    socialSecurityAccessLabel: "门禁安保与访客管控：",
     socialScoreLabel: "圈层私密与安宁度评分",
     socialOwnerRatioLabel: "常住业主居住比例",
     socialLuggageTrafficVerdict: "大堂及公共设施游客流动率",
     socialEngineeringNotice: "核验迪拜旅游局（DET）短租民宿许可政策及大厦业主委员会公约。",
     contractorTitle: "5. 总包施工质量与石膏板背后的硬核工程",
+    contractorMainLabel: "工程总承包商：",
     contractorAcousticScoreLabel: "户间声学隔音评级",
     contractorNoiseVerdict: "邻里脚步与卫浴管道噪音",
     contractorPipelineLabel: "机电管道与振动隔离工艺",
@@ -289,14 +294,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "潜在短板与妥协之处",
     idealForLabel: "🎯 最适合购买的人群（精准推荐）：",
     notRecommendedForLabel: "⚠️ 建议谨慎入手的人群（劝退预警）：",
-    legalNotice: "所有结论均依托官方建筑图纸、土地局（DLD）历史成交与RERA规范，具备完全法律事实依据。",
-    floodAutoVerdictLabel: "车主与超跑停放结论",
-    floodDrainageLabel: "排水与泵站系统",
-    windDampingLabel: "抗风阻尼减振系统",
-    windMmUnit: "毫米",
-    socialSubleaseLabel: "短租与转租政策",
-    socialSecurityLabel: "门禁与安保级别",
-    contractorMainLabel: "总承包施工方"
+    legalNotice: "所有结论均依托官方建筑图纸、土地局（DLD）历史成交与RERA规范，具备完全法律事实依据。"
   },
   de: {
     mainBadge: "Unabhängige Due Diligence • 5 entscheidende Architektur-Faktoren",
@@ -305,7 +303,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Hochwasserschutz & Regenfestigkeit (Sportwagen-Sicherheit)",
     floodScoreLabel: "Überflutungsschutz-Index",
     floodSupercarSafety: "Sicherheit der Tiefgarage",
+    floodSupercarVerdictLabel: "Fazit für Fahrzeug- & Sportwagenbesitzer:",
     floodSubstationLabel: "Höhenlage der Transformatorstationen",
+    floodDrainageLabel: "Entwässerung & Hochwasserpumpen:",
     floodEngineeringNotice: "Geprüft anhand der Geländehöhe (MSL) und Hochwasserbarrieren der Entwässerung.",
     starchitectTitle: "2. Stararchitektur-Status & Trophy-Asset-Potenzial",
     starchitectPremiumLabel: "Architektenmarken-Aufschlag",
@@ -313,16 +313,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "Kapitalliquidität in 15–20 Jahren",
     starchitectEngineeringNotice: "Bewertet nach weltweiter architektonischer Relevanz und Nachfrage bei UHNWI-Käufern.",
     windSwayTitle: "3. Windschwankung & Akustik ab Etage 60 (Höhenphysik)",
+    windSwayDampingLabel: "Schwingungsdämpfer:",
     windSwayDeflectionLabel: "Max. Auslenkung der Spitze bei Sturm",
+    mmUnit: "mm",
     windSwayComfortVerdict: "Wohn- und Schlafkomfort in der Höhe",
     windSwayGoldenFloorsLabel: "Empfohlene «Goldene Wohnetagen»",
     windSwayEngineeringNotice: "Berechnet aus Windkanaltests (RWDI/CPP) und Dämpfungssystemen des Tragwerks.",
     socialTitle: "4. Privatsphäre-Radar & Ferienvermietung (Social Filter)",
+    socialSubleaseLabel: "Untervermietungs-Richtlinie:",
+    socialSecurityAccessLabel: "Sicherheits- & Zugangskontrolle:",
     socialScoreLabel: "Privatsphäre- und Ruhewert",
     socialOwnerRatioLabel: "Anteil dauerhafter Eigentümer",
     socialLuggageTrafficVerdict: "Touristenverkehr in Lobby und Pool",
     socialEngineeringNotice: "Geprüft anhand von DET-Ferienvermietungsauflagen und WEG-Gemeinschaftsordnungen.",
     contractorTitle: "5. Bauqualität & Generalunternehmer-Autopsie",
+    contractorMainLabel: "Generalunternehmer:",
     contractorAcousticScoreLabel: "Schalldämmungs-Klasse",
     contractorNoiseVerdict: "Nachbarschafts- und Rohrlärm",
     contractorPipelineLabel: "Rohrleitungs- und Entwässerungsqualität",
@@ -333,14 +338,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Versteckte Schwächen und Kompromisse",
     idealForLabel: "🎯 Ideal geeignet für (Empfehlung):",
     notRecommendedForLabel: "⚠️ Nicht empfohlen für (Abraten):",
-    legalNotice: "Rechtssicher und unabhängig auf Basis von Bauplänen, Grundbuch-Transaktionen (DLD) und RERA-Vorgaben.",
-    floodAutoVerdictLabel: "Urteil für Pkw- & Sportwagenbesitzer",
-    floodDrainageLabel: "Entwässerung & Pumpen",
-    windDampingLabel: "Schwingungsdämpfer",
-    windMmUnit: "mm",
-    socialSubleaseLabel: "Kurzzeitvermietung-Politik",
-    socialSecurityLabel: "Zutrittskontrolle & Sicherheit",
-    contractorMainLabel: "Generalunternehmer"
+    legalNotice: "Rechtssicher und unabhängig auf Basis von Bauplänen, Grundbuch-Transaktionen (DLD) und RERA-Vorgaben."
   },
   fr: {
     mainBadge: "Due Diligence Indépendante • 5 Vérités Architecturales Majeures",
@@ -349,7 +347,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Résilience aux Inondations et Fortes Pluies (Sécurité Véhicules)",
     floodScoreLabel: "Indice de Protection Inondation",
     floodSupercarSafety: "Sécurité des Parkings et Garages",
+    floodSupercarVerdictLabel: "Verdict pour propriétaires de véhicules et supercars :",
     floodSubstationLabel: "Position des Sous-Stations Électriques",
+    floodDrainageLabel: "Drainage et pompes d'évacuation :",
     floodEngineeringNotice: "Vérifié d'après la cote altimétrique (MSL) et les dispositifs anti-crue du réseau pluvial.",
     starchitectTitle: "2. Signature Architecturale et Valeur Trophée (Trophy Asset)",
     starchitectPremiumLabel: "Surcote Liée au Nom de l'Architecte",
@@ -357,16 +357,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "Liquidité et Valeur à 15–20 Ans",
     starchitectEngineeringNotice: "Évalué selon la notoriété internationale de l'agence et la demande des collectionneurs UHNWI.",
     windSwayTitle: "3. Oscillation au Vent et Confort Acoustique (Étage 60+)",
+    windSwayDampingLabel: "Amortisseur structural :",
     windSwayDeflectionLabel: "Déplacement Sommet en Cas de Tempête",
+    mmUnit: "mm",
     windSwayComfortVerdict: "Confort de Sommeil et Stabilité",
     windSwayGoldenFloorsLabel: "Étages Idéaux sans Vibration",
     windSwayEngineeringNotice: "Calculé à partir des essais en soufflerie (RWDI) et du système d'amortissement structural.",
     socialTitle: "4. Filtre Social et Régulation des Locations Courtes (Airbnb)",
+    socialSubleaseLabel: "Politique de sous-location :",
+    socialSecurityAccessLabel: "Contrôle d'accès & sécurité :",
     socialScoreLabel: "Indice d'Exclusivité et de Tranquillité",
     socialOwnerRatioLabel: "Proportion de Résidents Permanents",
     socialLuggageTrafficVerdict: "Flux de Valises et Touristes en Lobby",
     socialEngineeringNotice: "Conforme au règlement de copropriété et aux agréments touristiques délivrés par le DET.",
     contractorTitle: "5. Autopsie de la Qualité du Gros Œuvre et du Second Œuvre",
+    contractorMainLabel: "Entreprise générale :",
     contractorAcousticScoreLabel: "Indice d'Affaiblissement Acoustique",
     contractorNoiseVerdict: "Bruits de Voisinage et Chutes d'Eau",
     contractorPipelineLabel: "Qualité des Réseaux et Plomberie",
@@ -377,14 +382,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Points Faibles et Compromis Cachés",
     idealForLabel: "🎯 Idéal pour (Profil Recommandé) :",
     notRecommendedForLabel: "⚠️ Déconseillé pour (Profil à Éviter) :",
-    legalNotice: "Analyse impartiale fondée sur les plans d'exécution, le cadastre DLD et la réglementation RERA.",
-    floodAutoVerdictLabel: "Verdict pour propriétaires de voitures de sport",
-    floodDrainageLabel: "Drainage & pompes",
-    windDampingLabel: "Système d'amortissement",
-    windMmUnit: "mm",
-    socialSubleaseLabel: "Politique de sous-location",
-    socialSecurityLabel: "Contrôle d'accès & sécurité",
-    contractorMainLabel: "Entreprise générale"
+    legalNotice: "Analyse impartiale fondée sur les plans d'exécution, le cadastre DLD et la réglementation RERA."
   },
   it: {
     mainBadge: "Due Diligence Indipendente • 5 Realtà Architettoniche Fondamentali",
@@ -393,7 +391,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Resistenza alle Inondazioni (Sicurezza Auto di Pregio)",
     floodScoreLabel: "Indice di Difesa Allagamenti",
     floodSupercarSafety: "Sicurezza del Parcheggio Sotterraneo",
+    floodSupercarVerdictLabel: "Verdetto per proprietari di auto e supercar:",
     floodSubstationLabel: "Quota Altitudinale Cabine Elettriche",
+    floodDrainageLabel: "Drenaggio e pompe:",
     floodEngineeringNotice: "Verificato in base alla quota altimetrica del podio (MSL) e alle paratie idrauliche.",
     starchitectTitle: "2. Valore Architettonico e Trofeo Patrimoniale (Trophy Asset)",
     starchitectPremiumLabel: "Premio del Brand Architettonico",
@@ -401,16 +401,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "Liquidità Patrimoniale a 15–20 Anni",
     starchitectEngineeringNotice: "Rapportato al prestigio internazionale dello studio e all'interesse dei collezionisti UHNWI.",
     windSwayTitle: "3. Oscillazione del Vento ed Esperienza ai Piani Alti (60+)",
+    windSwayDampingLabel: "Sistema di smorzamento:",
     windSwayDeflectionLabel: "Spostamento Apicale con Vento Forte",
+    mmUnit: "mm",
     windSwayComfortVerdict: "Comfort di Sonno e Assenza di Nausea",
     windSwayGoldenFloorsLabel: "Piani d'Oro Consigliati per Abitare",
     windSwayEngineeringNotice: "Dati desunti da simulazioni in galleria del vento (RWDI) e smorzatori sismici/aerodinamici.",
     socialTitle: "4. Radar di Riservatezza e Affitti Turistici (Social Filter)",
+    socialSubleaseLabel: "Politica di subaffitto:",
+    socialSecurityAccessLabel: "Controllo accessi e sicurezza:",
     socialScoreLabel: "Indice di Tranquillità e Privacy",
     socialOwnerRatioLabel: "Percentuale di Proprietari Residenti",
     socialLuggageTrafficVerdict: "Traffico Turistico in Lobby e Piscina",
     socialEngineeringNotice: "Basato sulle norme condominiali e sulle licenze di locazione breve rilasciate dal DET.",
     contractorTitle: "5. Esame della Qualità Costruttiva e dell'Impiantistica",
+    contractorMainLabel: "Impresa generale:",
     contractorAcousticScoreLabel: "Classe di Isolamento Acustico",
     contractorNoiseVerdict: "Rumori di Calpestio e Scarichi Idrici",
     contractorPipelineLabel: "Qualità Tubature e Impianti Meccanici",
@@ -421,14 +426,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Compromessi e Criticità da Considerare",
     idealForLabel: "🎯 Ideale per (Consigliato a):",
     notRecommendedForLabel: "⚠️ Sconsigliato per (Da evitare per):",
-    legalNotice: "Analisi tecnica indipendente basata su documenti costruttivi ufficiali, registro DLD e norme RERA.",
-    floodAutoVerdictLabel: "Verdetto per possessori di auto e supercar",
-    floodDrainageLabel: "Drenaggio e pompe",
-    windDampingLabel: "Sistema di smorzamento",
-    windMmUnit: "mm",
-    socialSubleaseLabel: "Politica affitti brevi",
-    socialSecurityLabel: "Controllo accessi e sicurezza",
-    contractorMainLabel: "Appaltatore principale"
+    legalNotice: "Analisi tecnica indipendente basata su documenti costruttivi ufficiali, registro DLD e norme RERA."
   },
   tr: {
     mainBadge: "Bağımsız Ön İnceleme • 5 Hayati Mimari Gerçeklik",
@@ -437,7 +435,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. Sel ve Şiddetli Yağış Dayanıklılığı (Süper Araç Güvenliği)",
     floodScoreLabel: "Su Baskını Koruma Puanı",
     floodSupercarSafety: "Kapalı Otopark Güvenliği",
+    floodSupercarVerdictLabel: "Araç ve Süper Otomobil Sahipleri İçin Karar:",
     floodSubstationLabel: "Kritik Elektrik Trafolarının Konumu",
+    floodDrainageLabel: "Drenaj ve Tahliye Pompaları:",
     floodEngineeringNotice: "Deniz seviyesine göre zemin yüksekliği (MSL) ve tahliye kapakları ile doğrulanmıştır.",
     starchitectTitle: "2. Yıldız Mimar Prestiji ve Koleksiyon Değeri (Trophy Asset)",
     starchitectPremiumLabel: "Mimar Marka Primi Oranı",
@@ -445,16 +445,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "15–20 Yıllık Satış Likiditesi",
     starchitectEngineeringNotice: "Uluslararası mimarlık ödülleri ve küresel koleksiyoner ilgisine göre ölçümlenmiştir.",
     windSwayTitle: "3. 60+ Katlarda Rüzgar Salınımı ve Akustik Konfor",
+    windSwayDampingLabel: "Salınım Sönümleyici:",
     windSwayDeflectionLabel: "Fırtınada Zirve Noktası Esneme Payı",
+    mmUnit: "mm",
     windSwayComfortVerdict: "Yüksekte Uyku ve Yaşam Konforu",
     windSwayGoldenFloorsLabel: "Sarsıntısız İdeal «Altın Katlar»",
     windSwayEngineeringNotice: "Rüzgar tüneli testleri (RWDI) ve bina çekirdeği sönümleyici mekanizmalarına dayanır.",
     socialTitle: "4. Sosyal Filtre ve Günlük Kiralama (Airbnb) Radarı",
+    socialSubleaseLabel: "Alt Kiralama Politikası:",
+    socialSecurityAccessLabel: "Güvenlik ve Geçiş Kontrolü:",
     socialScoreLabel: "Gizlilik ve Huzur Puanı",
     socialOwnerRatioLabel: "Sürekli Yaşayan Ev Sahibi Oranı",
     socialLuggageTrafficVerdict: "Lobi ve Havuzdaki Turist Yoğunluğu",
     socialEngineeringNotice: "DET turizm ruhsatı düzenlemeleri ve bina yönetim planı esas alınmıştır.",
     contractorTitle: "5. Ana Yüklenici Kalitesi ve Gizli Tesisat Otopsisi",
+    contractorMainLabel: "Ana Yüklenici:",
     contractorAcousticScoreLabel: "Daireler Arası Ses Yalıtım Sınıfı",
     contractorNoiseVerdict: "Komşu ve Sıhhi Tesisat Ses Geçirgenliği",
     contractorPipelineLabel: "Boru Kalitesi ve Titreşim Önleme",
@@ -465,14 +470,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "Gizli Kusurlar ve Tavizler",
     idealForLabel: "🎯 Kimler İçin İdeal (Önerilen Profil):",
     notRecommendedForLabel: "⚠️ Kimler İçin Uygun Değil (Uzak Durması Gerekenler):",
-    legalNotice: "Resmi mimari projelere, DLD tapu kayıtlarına ve RERA yönetmeliklerine dayanan hukuken korumalı tarafsız analiz.",
-    floodAutoVerdictLabel: "Araç ve süper otomobil sahipleri için karar",
-    floodDrainageLabel: "Drenaj ve pompalar",
-    windDampingLabel: "Titreşim sönümleyici",
-    windMmUnit: "mm",
-    socialSubleaseLabel: "Kısa dönem kiralama politikası",
-    socialSecurityLabel: "Giriş kontrolü ve güvenlik",
-    contractorMainLabel: "Ana yüklenici"
+    legalNotice: "Resmi mimari projelere, DLD tapu kayıtlarına ve RERA yönetmeliklerine dayanan hukuken korumalı tarafsız analiz."
   },
   hi: {
     mainBadge: "स्वतंत्र निष्पक्ष ऑडिट • 5 महत्वपूर्ण वास्तुशिल्प वास्तविकताएं",
@@ -481,7 +479,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. बाढ़ और भारी बारिश प्रतिरोध (लक्जरी कारों की सुरक्षा)",
     floodScoreLabel: "बाढ़ सुरक्षा सूचकांक",
     floodSupercarSafety: "बेसमेंट और गैरेज सुरक्षा",
+    floodSupercarVerdictLabel: "कार और सुपरकार मालिकों के लिए निर्णय:",
     floodSubstationLabel: "विद्युत सबस्टेशन की ऊंचाई",
+    floodDrainageLabel: "जल निकासी और पंप:",
     floodEngineeringNotice: "समुद्र तल से जमीन की ऊंचाई (MSL) और जल निकासी सुरक्षा के आधार पर सत्यापित।",
     starchitectTitle: "2. स्टार आर्किटेक्ट प्रतिष्ठा और ट्रॉफी एसेट मूल्य",
     starchitectPremiumLabel: "आर्किटेक्ट ब्रांड प्रीमियम",
@@ -489,16 +489,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "15–20 साल की पूंजीगत तरलता",
     starchitectEngineeringNotice: "वैश्विक वास्तुशिल्प प्रतिष्ठा और अंतरराष्ट्रीय खरीदारों की मांग के आधार पर आकलित।",
     windSwayTitle: "3. 60+ मंजिलों पर हवा का झूला और ध्वनि प्रभाव",
+    windSwayDampingLabel: "कंपन डैम्पिंग सिस्टम:",
     windSwayDeflectionLabel: "तूफान में शीर्ष विचलन",
+    mmUnit: "मिमी",
     windSwayComfortVerdict: "ऊंचाई पर नींद और रहने का आराम",
     windSwayGoldenFloorsLabel: "कंपन-मुक्त अनुशंसित स्वर्ण मंजिलें",
     windSwayEngineeringNotice: "विंड टनल परीक्षण (RWDI) और संरचनात्मक डैम्पर्स के आधार पर परिकलित।",
     socialTitle: "4. सामाजिक फ़िल्टर और दैनिक किराये (Airbnb) की जांच",
+    socialSubleaseLabel: "सबलीज़ नीति:",
+    socialSecurityAccessLabel: "सुरक्षा और एक्सेस नियंत्रण:",
     socialScoreLabel: "गोपनीयता और शांति स्कोर",
     socialOwnerRatioLabel: "स्थायी निवासी अनुपात",
     socialLuggageTrafficVerdict: "लॉबी और पूल में पर्यटकों की भीड़",
     socialEngineeringNotice: "दुबई DET हॉलिडे होम नियमों और सोसाइटी उप-नियमों के आधार पर सत्यापित।",
     contractorTitle: "5. ठेकेदार की गुणवत्ता और छिपी हुई पाइपलाइन जांच",
+    contractorMainLabel: "मुख्य ठेकेदार:",
     contractorAcousticScoreLabel: "ध्वनि इन्सुलेशन रेटिंग",
     contractorNoiseVerdict: "पड़ोसियों और प्लंबिंग की आवाज",
     contractorPipelineLabel: "पाइपलाइन और मैकेनिकल गुणवत्ता",
@@ -509,14 +514,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "छिपी हुई कमजोरियां और समझौते",
     idealForLabel: "🎯 किसके लिए आदर्श है (किसे खरीदना चाहिए):",
     notRecommendedForLabel: "⚠️ किसके लिए अनुशंसित नहीं है (किसे बचना चाहिए):",
-    legalNotice: "इंजीनियरिंग योजनाओं, DLD डेटा और RERA नियमों पर आधारित कानूनी रूप से सुरक्षित निष्पक्ष विश्लेषण।",
-    floodAutoVerdictLabel: "कार और सुपरकार मालिकों के लिए निष्कर्ष",
-    floodDrainageLabel: "ड्रेनेज और पंप",
-    windDampingLabel: "कंपन डंपिंग सिस्टम",
-    windMmUnit: "मिमी",
-    socialSubleaseLabel: "अल्पकालिक किराया नीति",
-    socialSecurityLabel: "एक्सेस और सुरक्षा नियंत्रण",
-    contractorMainLabel: "मुख्य ठेकेदार"
+    legalNotice: "इंजीनियरिंग योजनाओं, DLD डेटा और RERA नियमों पर आधारित कानूनी रूप से सुरक्षित निष्पक्ष विश्लेषण।"
   },
   ur: {
     mainBadge: "غیر جانبدارانہ آڈٹ • 5 بنیادی آرکیٹیکچرل حقائق",
@@ -525,7 +523,9 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     floodTitle: "1. طوفانی بارش اور سیلاب سے بچاؤ (سپر کارز کا تحفظ)",
     floodScoreLabel: "سیلابی تحفظ انڈیکس",
     floodSupercarSafety: "پارکنگ اور گیراج کا تحفظ",
+    floodSupercarVerdictLabel: "گاڑی اور سپر کار مالکان کے لیے فیصلہ:",
     floodSubstationLabel: "بجلی کے سب اسٹیشنز کا مقام",
+    floodDrainageLabel: "نکاسی آب اور پمپس:",
     floodEngineeringNotice: "سطح سمندر سے بنیاد کی بلندی (MSL) اور نکاسی آب کے گیٹس کی بنیاد پر تصدیق شدہ۔",
     starchitectTitle: "2. عالمی معمار کا برانڈ اور ٹرافی اثاثہ (Trophy Asset)",
     starchitectPremiumLabel: "معمار کے نام کا اضافی پریمیم",
@@ -533,16 +533,21 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     starchitectLiquidityHorizon: "15 سے 20 سالہ کیپیٹل لیکویڈیٹی",
     starchitectEngineeringNotice: "عالمی شہرت یافتہ آرکیٹیکچرل فرموں اور بین الاقوامی سرمایہ کاروں کی مانگ پر مبنی۔",
     windSwayTitle: "3. 60+ منزلوں پر ہوا کا دباؤ اور توازن (بلندی کی فزکس)",
+    windSwayDampingLabel: "لرزش روک نظام:",
     windSwayDeflectionLabel: "طوفان میں عمارت کی لچک کا انحراف",
+    mmUnit: "ملی میٹر",
     windSwayComfortVerdict: "بلندی پر نیند اور رہائش کا سکون",
     windSwayGoldenFloorsLabel: "سکون دہ 'سنہری رہائشی منزلیں'",
     windSwayEngineeringNotice: "ونڈ ٹنل ٹیسٹنگ (RWDI) اور عمارتی کور کے ڈیمپرز کی بنیاد پر اخذ کردہ۔",
     socialTitle: "4. پرائیویسی فلٹر اور یومیہ کرایہ داری (Airbnb)",
+    socialSubleaseLabel: "سب لیز پالیسی:",
+    socialSecurityAccessLabel: "سیکیورٹی اور داخلی کنٹرول:",
     socialScoreLabel: "خاموشی اور پرائیویسی اسکور",
     socialOwnerRatioLabel: "مستقل رہائشی مالکان کا تناسب",
     socialLuggageTrafficVerdict: "سیاحوں کی آمدورفت اور ماحول",
     socialEngineeringNotice: "دبئی DET چھٹیوں کے گھروں کے قواعد اور بلڈنگ سوسائٹی کے ضوابط کے مطابق۔",
     contractorTitle: "5. بلڈر کی تعمیراتی کوالٹی اور اندرونی پائپ لائنز",
+    contractorMainLabel: "مرکزی ٹھیکیدار:",
     contractorAcousticScoreLabel: "فلیٹوں کے درمیان ساؤنڈ پروفنگ گریڈ",
     contractorNoiseVerdict: "پڑوسیوں اور نکاسی کی آوازیں",
     contractorPipelineLabel: "پائپ لائنز اور سیوریج کی مضبوطی",
@@ -553,14 +558,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     pitfallsTitle: "پوشیدہ خامیاں اور سمجھوتے",
     idealForLabel: "🎯 کس کے لیے بہترین ہے (کس کو خریدنا چاہیے):",
     notRecommendedForLabel: "⚠️ کس کے لیے موزوں نہیں ہے (کس کو گریز کرنا چاہیے):",
-    legalNotice: "آرکیٹیکچرل ڈرائنگز، لینڈ ڈیپارٹمنٹ ڈیٹا اور ریرا کے ضوابط پر مبنی غیر جانبدارانہ جائزہ۔",
-    floodAutoVerdictLabel: "کار اور سپر کار مالکان کے لیے فیصلہ",
-    floodDrainageLabel: "نکاسی آب اور پمپس",
-    windDampingLabel: "ڈیمپنگ سسٹم",
-    windMmUnit: "ملی میٹر",
-    socialSubleaseLabel: "مختصر مدتی کرایہ کی پالیسی",
-    socialSecurityLabel: "سیکیورٹی اور رسائی کنٹرول",
-    contractorMainLabel: "مرکزی ٹھیکیدار"
+    legalNotice: "آرکیٹیکچرل ڈرائنگز، لینڈ ڈیپارٹمنٹ ڈیٹا اور ریرا کے ضوابط پر مبنی غیر جانبدارانہ جائزہ۔"
   }
 };
 

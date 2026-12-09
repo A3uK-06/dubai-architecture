@@ -82,6 +82,43 @@ for (const file of fs.readdirSync("src/components")) {
   });
 }
 
+// 5. Verify no hardcoded Cyrillic JSX/UI leaks in components (outside ru: blocks and dedicated RU views)
+const RU_ALLOWED_FILES = new Set(["AboutClient.tsx", "AffiliateDisclosureClient.tsx", "EditorialPolicyClient.tsx", "GoogleAnalytics.tsx"]);
+for (const file of fs.readdirSync("src/components")) {
+  if (!file.endsWith(".tsx") || RU_ALLOWED_FILES.has(file)) continue;
+  const lines = fs.readFileSync(path.join("src/components", file), "utf8").split("\n");
+  let inRuBlock = false;
+  let ruDepth = 0;
+  lines.forEach((l, i) => {
+    if (!inRuBlock && /^\s*ru\s*:\s*\{/.test(l)) {
+      inRuBlock = true;
+      ruDepth = (l.match(/\{/g) || []).length - (l.match(/\}/g) || []).length;
+      if (ruDepth <= 0) inRuBlock = false;
+      return;
+    }
+    if (inRuBlock) {
+      ruDepth += (l.match(/\{/g) || []).length - (l.match(/\}/g) || []).length;
+      if (ruDepth <= 0) inRuBlock = false;
+      return;
+    }
+    const prev = i > 0 ? lines[i - 1] : "";
+    if (
+      /[\u0400-\u04FF]/.test(l) &&
+      !/^\s*\/\//.test(l) &&
+      !/^\s*\{\/\*/.test(l) &&
+      !/^\s*(en|ru|ar|zh|de|fr|it|tr|hi|ur)\s*:/.test(l) &&
+      !/code:\s*["']ru["']/.test(l) &&
+      !/\.includes\(["']/.test(l) &&
+      !/startsWith\(["']Другая страна/.test(l) &&
+      !/lang\s*===\s*["']ru["']/.test(l) &&
+      !/siteLang\s*===\s*["']ru["']/.test(l) &&
+      !/siteLang\s*===\s*["']ru["']/.test(prev)
+    ) {
+      fail(`src/components/${file}:${i + 1} has hardcoded Cyrillic text: ${l.trim()}`);
+    }
+  });
+}
+
 if (failures > 0) {
   console.error(`\n💥 i18n verification failed with ${failures} error(s).`);
   process.exit(1);

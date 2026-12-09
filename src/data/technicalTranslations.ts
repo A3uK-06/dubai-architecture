@@ -466,6 +466,74 @@ export function translateBuildingSpecs(building: Building, lang: LanguageCode): 
     b.status = STATUS_I18N[b.status][lang] as Building["status"];
   }
 
+  // Market Badges (Private Portfolio, Private Placement, Institutional, Trophy Asset, Cultural Icon)
+  const MARKET_BADGES_I18N: Record<string, Record<string, string>> = {
+    "Private Portfolio": {
+      ru: "Частный портфель",
+      ar: "محفظة خاصة",
+      zh: "私人藏品组合",
+      de: "Privates Portfolio",
+      fr: "Portefeuille Privé",
+      it: "Portafoglio Privato",
+      tr: "Özel Portföy",
+      hi: "निजी पोर्टफोलियो",
+      ur: "نجی پورٹ فولیو",
+    },
+    "Private Placement": {
+      ru: "Закрытое размещение",
+      ar: "طرح خاص",
+      zh: "私募配售",
+      de: "Privatplatzierung",
+      fr: "Placement Privé",
+      it: "Collocamento Privato",
+      tr: "Özel Yerleştirme",
+      hi: "निजी प्लेसमेंट",
+      ur: "پرائیویٹ پلیسمنٹ",
+    },
+    "Institutional": {
+      ru: "Институциональный актив",
+      ar: "أصل مؤسسي",
+      zh: "机构级资产",
+      de: "Institutionell",
+      fr: "Institutionnel",
+      it: "Istituzionale",
+      tr: "Kurumsal Varlık",
+      hi: "संस्थागत संपत्ति",
+      ur: "ادارہ جاتی اثاثہ",
+    },
+    "Trophy Asset": {
+      ru: "Трофейный актив",
+      ar: "أصل استثماري فريد",
+      zh: "稀世典藏资产",
+      de: "Trophy-Asset",
+      fr: "Actif Trophée",
+      it: "Asset Trofeo",
+      tr: "Koleksiyon Varlığı",
+      hi: "ट्रॉफी एसेट",
+      ur: "ٹرافی اثاثہ",
+    },
+    "Cultural Icon": {
+      ru: "Культурная икона",
+      ar: "أيقونة ثقافية",
+      zh: "城市文化地标",
+      de: "Kulturelle Ikone",
+      fr: "Icône Culturelle",
+      it: "Icona Culturale",
+      tr: "Kültürel İkon",
+      hi: "सांस्कृतिक प्रतीक",
+      ur: "ثقافتی علامت",
+    },
+  };
+  if (b.startingPriceAed && MARKET_BADGES_I18N[b.startingPriceAed]?.[lang]) {
+    b.startingPriceAed = MARKET_BADGES_I18N[b.startingPriceAed][lang];
+  }
+  if (b.startingPriceUsd && MARKET_BADGES_I18N[b.startingPriceUsd]?.[lang]) {
+    b.startingPriceUsd = MARKET_BADGES_I18N[b.startingPriceUsd][lang];
+  }
+  if (b.investmentYield && MARKET_BADGES_I18N[b.investmentYield]?.[lang]) {
+    b.investmentYield = MARKET_BADGES_I18N[b.investmentYield][lang];
+  }
+
   // Foundation
   if (b.foundation) {
     const rawBedrock = b.foundation.bedrockType;
@@ -563,11 +631,123 @@ export function translateBuildingSpecs(building: Building, lang: LanguageCode): 
       (lang === "ru" ? TECH_TERMS_RU[rawConc] : undefined) ||
       rawConc;
 
+    let localizedSway = b.windStructural.maxApexSwayMeters;
+    const SWAY_SUFFIXES: Record<string, [RegExp, string][]> = {
+      ru: [
+        [/at the spire under 50-year storm design winds/g, "на шпиле при расчётном штормовом ветре (раз в 50 лет)"],
+        [/under peak typhoon wind loads/g, "при пиковых тайфунных ветровых нагрузках"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(исключительная жёсткость за счёт спиральной аэродинамики)"],
+        [/\(ultra-rigid structural torus\)/g, "(сверхжёсткий несущий тор)"],
+        [/\(very low sway due to cubic geometry\)/g, "(минимальная раскачка за счёт кубической геометрии)"],
+        [/at (\d+m) apex/g, "на вершине $1"],
+        [/under 50-year maximum design wind event/g, "при максимальном расчётном ветре (раз в 50 лет)"],
+        [/under 50-year design hurricane winds/g, "при расчётном ураганном ветре (раз в 50 лет)"],
+        [/under 50-year design marine storm winds/g, "при расчётном морском шторме (раз в 50 лет)"],
+        [/under 50-year marine design wind loads/g, "при расчётной морской ветровой нагрузке (раз в 50 лет)"],
+        [/under 50-year coastal wind pressure/g, "при береговом ветровом давлении (раз в 50 лет)"],
+        [/under 50-year Gulf coastal gust loads/g, "при прибрежных порывах ветра в Заливе (раз в 50 лет)"],
+        [/under 50-year coastal wind conditions/g, "при расчётных прибрежных ветрах (раз в 50 лет)"],
+        [/ m /g, " м "],
+      ],
+      ar: [
+        [/at the spire under 50-year storm design winds/g, "عند القمة تحت أحمال رياح العواصف التصميمية (كل 50 عاماً)"],
+        [/under peak typhoon wind loads/g, "تحت أحمال الرياح القصوى للأعاصير"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(صلابة استثنائية بفضل الديناميكية الهوائية الملتفة)"],
+        [/\(ultra-rigid structural torus\)/g, "(حلقة إنشائية فائقة الصلابة)"],
+        [/\(very low sway due to cubic geometry\)/g, "(تمايل منخفض جداً بفضل الهندسة المكعبة)"],
+        [/at (\d+m) apex/g, "عند قمة $1"],
+        [/under 50-year maximum design wind event/g, "عند أقصى حمل رياح تصميمي (كل 50 عاماً)"],
+        [/under 50-year design hurricane winds/g, "تحت رياح الأعاصير التصميمية (كل 50 عاماً)"],
+        [/under 50-year design marine storm winds/g, "تحت رياح العواصف البحرية التصميمية (كل 50 عاماً)"],
+        [/under 50-year marine design wind loads/g, "تحت أحمال الرياح البحرية التصميمية (كل 50 عاماً)"],
+        [/under 50-year coastal wind pressure/g, "تحت ضغط الرياح الساحلية (كل 50 عاماً)"],
+        [/under 50-year Gulf coastal gust loads/g, "تحت هبات الرياح الساحلية للخليج (كل 50 عاماً)"],
+        [/under 50-year coastal wind conditions/g, "تحت ظروف الرياح الساحلية (كل 50 عاماً)"],
+        [/ m /g, " م "],
+      ],
+      zh: [
+        [/at the spire under 50-year storm design winds/g, "（50年一遇设计暴风荷载下塔尖位移）"],
+        [/under peak typhoon wind loads/g, "（峰值台风风荷载下）"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "（螺旋气动造型带来极高结构刚度）"],
+        [/\(ultra-rigid structural torus\)/g, "（超高刚度环形结构）"],
+        [/\(very low sway due to cubic geometry\)/g, "（立方体几何形态大幅降低风振）"],
+        [/at (\d+m) apex/g, "（$1 塔尖处）"],
+        [/under 50-year maximum design wind event/g, "（50年一遇最大设计风荷载下）"],
+        [/under 50-year design hurricane winds/g, "（50年一遇设计飓风风荷载下）"],
+        [/under 50-year design marine storm winds/g, "（50年一遇海上风暴设计风荷载下）"],
+        [/under 50-year marine design wind loads/g, "（50年一遇海洋设计风荷载下）"],
+        [/under 50-year coastal wind pressure/g, "（50年一遇海岸风压下）"],
+        [/under 50-year Gulf coastal gust loads/g, "（50年一遇海湾沿岸阵风荷载下）"],
+        [/under 50-year coastal wind conditions/g, "（50年一遇海岸风况下）"],
+        [/ m /g, " 米 "],
+      ],
+      de: [
+        [/at the spire under 50-year storm design winds/g, "an der Spitze bei 50-jährigem Bemessungssturm"],
+        [/under peak typhoon wind loads/g, "bei maximaler Taifun-Windlast"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(außergewöhnlich steif durch gedrehte Aerodynamik)"],
+        [/\(ultra-rigid structural torus\)/g, "(ultrasteifer Struktur-Torus)"],
+        [/\(very low sway due to cubic geometry\)/g, "(sehr geringe Auslenkung durch kubische Geometrie)"],
+        [/at (\d+m) apex/g, "an der $1-Spitze"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "bei 50-jährigem Bemessungswind"],
+      ],
+      fr: [
+        [/at the spire under 50-year storm design winds/g, "à la flèche sous vents de tempête cinquantennaux"],
+        [/under peak typhoon wind loads/g, "sous rafales de typhon de pointe"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(rigidité exceptionnelle par aérodynamique torsadée)"],
+        [/\(ultra-rigid structural torus\)/g, "(tore structural ultra-rigide)"],
+        [/\(very low sway due to cubic geometry\)/g, "(très faible oscillation grâce à la géométrie cubique)"],
+        [/at (\d+m) apex/g, "au sommet à $1"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "sous vent de calcul cinquantennal"],
+      ],
+      it: [
+        [/at the spire under 50-year storm design winds/g, "alla guglia sotto venti di tempesta cinquantennali"],
+        [/under peak typhoon wind loads/g, "sotto raffiche di tifone di picco"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(rigidità eccezionale grazie all'aerodinamica ritorta)"],
+        [/\(ultra-rigid structural torus\)/g, "(toro strutturale ultra-rigido)"],
+        [/\(very low sway due to cubic geometry\)/g, "(oscillazione minima grazie alla geometria cubica)"],
+        [/at (\d+m) apex/g, "alla sommità di $1"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "sotto vento di progetto cinquantennale"],
+      ],
+      tr: [
+        [/at the spire under 50-year storm design winds/g, "50 yıllık tasarım fırtınasında kule tepesinde"],
+        [/under peak typhoon wind loads/g, "zirve tayfun rüzgar yükleri altında"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(burgu aerodinamik sayesinde olağanüstü rijitlik)"],
+        [/\(ultra-rigid structural torus\)/g, "(ultra rijit yapısal torus)"],
+        [/\(very low sway due to cubic geometry\)/g, "(kübik geometri sayesinde çok düşük salınım)"],
+        [/at (\d+m) apex/g, "$1 zirvesinde"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "50 yıllık tasarım rüzgar yükü altında"],
+      ],
+      hi: [
+        [/at the spire under 50-year storm design winds/g, "50-वर्षीय तूफानी हवाओं में शिखर पर"],
+        [/under peak typhoon wind loads/g, "चरम टाइफून पवन भार के तहत"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(ट्विस्टेड एयरोडायनामिक्स के कारण असाधारण कठोरता)"],
+        [/\(ultra-rigid structural torus\)/g, "(अति-कठोर संरचनात्मक टोरस)"],
+        [/\(very low sway due to cubic geometry\)/g, "(क्यूबिक ज्यामिति के कारण अत्यंत कम झूलन)"],
+        [/at (\d+m) apex/g, "$1 शिखर पर"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "50-वर्षीय तटीय पवन भार के तहत"],
+      ],
+      ur: [
+        [/at the spire under 50-year storm design winds/g, "50 سالہ طوفانی ہواؤں میں چوٹی پر"],
+        [/under peak typhoon wind loads/g, "شدید طوفانی ہوا کے دباؤ کے تحت"],
+        [/\(exceptionally rigid due to twisted aerodynamics\)/g, "(خم دار ایروڈائنامکس کی بدولت غیر معمولی مضبوطی)"],
+        [/\(ultra-rigid structural torus\)/g, "(انتہائی مضبوط ساختی ٹورس)"],
+        [/\(very low sway due to cubic geometry\)/g, "(مکعب شکل کی بدولت انتہائی کم لرزش)"],
+        [/at (\d+m) apex/g, "$1 کی چوٹی پر"],
+        [/under 50-year (maximum design wind event|design hurricane winds|design marine storm winds|marine design wind loads|coastal wind pressure|Gulf coastal gust loads|coastal wind conditions)/g, "50 سالہ ساحلی ہوا کے دباؤ کے تحت"],
+      ],
+    };
+    if (SWAY_SUFFIXES[lang]) {
+      for (const [re, rep] of SWAY_SUFFIXES[lang]) {
+        localizedSway = localizedSway.replace(re, rep);
+      }
+    }
+
     b.windStructural = {
       ...b.windStructural,
       lateralSystem: localizedLat,
       dampingMechanism: localizedDamp,
       concreteStrengthGrade: localizedConc,
+      maxApexSwayMeters: localizedSway,
     };
   }
 
@@ -586,49 +766,118 @@ export function translateBuildingSpecs(building: Building, lang: LanguageCode): 
       rawBmu;
 
     let cycle = b.facade.cleaningCycleDays;
-    if (lang === "ru") {
+    const CLEANING_CYCLE_I18N: Record<string, Record<string, string>> = {
+      "Continuous maintenance": {
+        ru: "Непрерывное обслуживание",
+        ar: "صيانة وتنظيف مستمر على مدار العام",
+        zh: "全天候持续维护清洗",
+        de: "Kontinuierliche Wartung",
+        fr: "Maintenance continue",
+        it: "Manutenzione continua",
+        tr: "Kesintisiz bakım",
+        hi: "निरंतर रखरखाव",
+        ur: "مسلسل دیکھ بھال",
+      },
+    };
+    if (CLEANING_CYCLE_I18N[cycle]?.[lang]) {
+      cycle = CLEANING_CYCLE_I18N[cycle][lang];
+    } else if (lang === "ru") {
       cycle = cycle
-        .replace("days for a full exterior wash cycle", "дней на полный цикл мойки")
+        .replace("days for a full exterior wash cycle", "дней (полный цикл мойки фасада)")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "дней (ускоренная морская промывка от соли)")
+        .replace("days full coastal facade & GFRC shell rinse", "дней (полная промывка берегового фасада и GFRC)")
+        .replace("days full marine salt-rinse cycle", "дней (полный цикл морской промывки)")
+        .replace("days full exterior wash cycle", "дней (полный цикл мойки фасада)")
+        .replace("days full exterior cleaning cycle", "дней (полный цикл очистки фасада)")
+        .replace("days full facade cycle", "дней (полный цикл фасада)")
         .replace("days continuous", "дней (непрерывно)")
         .replace("days", "дней");
     } else if (lang === "de") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "Tage für einen vollen Waschzyklus")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "Tage (beschleunigte Meeressalz-Spülung)")
+        .replace("days full coastal facade & GFRC shell rinse", "Tage (vollständige Küstenfassaden- & GFRC-Spülung)")
+        .replace("days full marine salt-rinse cycle", "Tage (Meersalz-Spülzyklus)")
+        .replace("days full exterior wash cycle", "Tage (voller Außenwaschzyklus)")
+        .replace("days full exterior cleaning cycle", "Tage (voller Reinigungszyklus)")
+        .replace("days full facade cycle", "Tage (voller Fassadenzyklus)")
         .replace("days continuous", "Tage (kontinuierlich)")
         .replace("days", "Tage");
     } else if (lang === "fr") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "jours pour un cycle de lavage complet")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "jours (rinçage accéléré au sel marin)")
+        .replace("days full coastal facade & GFRC shell rinse", "jours (rinçage complet façade côtière & GFRC)")
+        .replace("days full marine salt-rinse cycle", "jours (cycle complet de rinçage marin)")
+        .replace("days full exterior wash cycle", "jours (cycle de lavage complet)")
+        .replace("days full exterior cleaning cycle", "jours (cycle de nettoyage complet)")
+        .replace("days full facade cycle", "jours (cycle façade complet)")
         .replace("days continuous", "jours (en continu)")
         .replace("days", "jours");
     } else if (lang === "ar") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "يوماً لدورة غسيل كاملة للواجهة")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "يوماً (دورة شطف متسارعة لإزالة أملاح البحر)")
+        .replace("days full coastal facade & GFRC shell rinse", "يوماً (شطف شامل للواجهة الساحلية وهيكل GFRC)")
+        .replace("days full marine salt-rinse cycle", "يوماً (دورة شطف بحري كاملة)")
+        .replace("days full exterior wash cycle", "يوماً (دورة غسيل خارجية كاملة)")
+        .replace("days full exterior cleaning cycle", "يوماً (دورة تنظيف خارجية كاملة)")
+        .replace("days full facade cycle", "يوماً (دورة كاملة للواجهة)")
         .replace("days continuous", "يوماً (بشكل مستمر)")
         .replace("days", "يوماً");
     } else if (lang === "it") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "giorni per un ciclo di lavaggio completo")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "giorni (risciacquo accelerato da salsedine)")
+        .replace("days full coastal facade & GFRC shell rinse", "giorni (risciacquo completo facciata costiera e GFRC)")
+        .replace("days full marine salt-rinse cycle", "giorni (ciclo completo di risciacquo marino)")
+        .replace("days full exterior wash cycle", "giorni (ciclo completo lavaggio esterno)")
+        .replace("days full exterior cleaning cycle", "giorni (ciclo completo pulizia esterna)")
+        .replace("days full facade cycle", "giorni (ciclo completo facciata)")
         .replace("days continuous", "giorni (continuo)")
         .replace("days", "giorni");
     } else if (lang === "tr") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "gün (tam dış cephe yıkama döngüsü)")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "gün (hızlandırılmış deniz tuzu durulama döngüsü)")
+        .replace("days full coastal facade & GFRC shell rinse", "gün (tam sahil cephesi ve GFRC durulama)")
+        .replace("days full marine salt-rinse cycle", "gün (tam deniz tuzu durulama döngüsü)")
+        .replace("days full exterior wash cycle", "gün (tam dış cephe yıkama döngüsü)")
+        .replace("days full exterior cleaning cycle", "gün (tam dış cephe temizlik döngüsü)")
+        .replace("days full facade cycle", "gün (tam cephe döngüsü)")
         .replace("days continuous", "gün (kesintisiz)")
         .replace("days", "gün");
     } else if (lang === "zh") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "天完成一次完整外立面清洗周期")
-        .replace("days continuous", "天 (持续作业)")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "天（海盐喷雾加速冲洗周期）")
+        .replace("days full coastal facade & GFRC shell rinse", "天完成海岸立面与GFRC外壳全面冲洗")
+        .replace("days full marine salt-rinse cycle", "天完成海盐全面冲洗周期")
+        .replace("days full exterior wash cycle", "天完成外立面全面清洗周期")
+        .replace("days full exterior cleaning cycle", "天完成外立面全面清洁周期")
+        .replace("days full facade cycle", "天完成全立面维护周期")
+        .replace("days continuous", "天（持续作业）")
         .replace("days", "天");
     } else if (lang === "hi") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "दिन (पूर्ण बाहरी धुलाई चक्र)")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "दिन (त्वरित समुद्री नमक धुलाई चक्र)")
+        .replace("days full coastal facade & GFRC shell rinse", "दिन (तटीय फसाड और GFRC शेल धुलाई)")
+        .replace("days full marine salt-rinse cycle", "दिन (पूर्ण समुद्री नमक-धुलाई चक्र)")
+        .replace("days full exterior wash cycle", "दिन (पूर्ण बाहरी धुलाई चक्र)")
+        .replace("days full exterior cleaning cycle", "दिन (पूर्ण बाहरी सफाई चक्र)")
+        .replace("days full facade cycle", "दिन (पूर्ण फसाड चक्र)")
         .replace("days continuous", "दिन (लगातार)")
         .replace("days", "दिन");
     } else if (lang === "ur") {
       cycle = cycle
         .replace("days for a full exterior wash cycle", "دن (مکمل بیرونی واش سائیکل)")
+        .replace("days (accelerated marine salt-spray rinse cycle)", "دن (تیز رفتار سمندری نمک دھلائی سائیکل)")
+        .replace("days full coastal facade & GFRC shell rinse", "دن (مکمل ساحلی فساڈ اور GFRC دھلائی)")
+        .replace("days full marine salt-rinse cycle", "دن (مکمل سمندری نمک دھلائی سائیکل)")
+        .replace("days full exterior wash cycle", "دن (مکمل بیرونی واش سائیکل)")
+        .replace("days full exterior cleaning cycle", "دن (مکمل بیرونی صفائی سائیکل)")
+        .replace("days full facade cycle", "دن (مکمل فساڈ سائیکل)")
         .replace("days continuous", "دن (مسلسل)")
         .replace("days", "دن");
     }
