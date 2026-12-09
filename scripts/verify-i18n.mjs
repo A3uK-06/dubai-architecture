@@ -21,6 +21,13 @@ for (const lang of ["RU", "AR", "ZH", "DE", "FR", "IT", "TR", "HI", "UR"]) {
   if (missing.length > 0) {
     fail(`localizedContent.ts LOCALIZED_BUILDINGS_${lang} is missing ${missing.length} buildings: ${missing.join(", ")}`);
   }
+  const missingStruct = buildingSlugs.filter((s) => {
+    const m = slice.match(new RegExp(`"${s}":\\s*\\{[\\s\\S]*?\\n  \\}`));
+    return m && !m[0].includes('"structuralSystem"');
+  });
+  if (missingStruct.length > 0) {
+    fail(`localizedContent.ts LOCALIZED_BUILDINGS_${lang} is missing structuralSystem for ${missingStruct.length} buildings: ${missingStruct.join(", ")}`);
+  }
 }
 
 // 2. Verify all districts exist in all 9 non-English localizedDistricts/*.ts
@@ -117,6 +124,32 @@ for (const file of fs.readdirSync("src/components")) {
       fail(`src/components/${file}:${i + 1} has hardcoded Cyrillic text: ${l.trim()}`);
     }
   });
+}
+
+// 6. Verify no untranslated common English UI labels leak into non-English dictionaries
+const forbiddenInNonEn = [
+  { file: "src/data/investorRealityCheck.ts", pattern: /"[^"\n]*View Blocker Radar[^"\n]*"/g, maxAllowed: 1 },
+  { file: "src/data/dldSync.ts", pattern: /DLD Open Data/g, maxAllowed: 2 },
+  { file: "src/data/localizedMatrix.ts", pattern: /Chiller-Free/g, maxAllowed: 1 },
+  { file: "src/i18n/translations.ts", pattern: /"chillerLabel":\s*"Chiller"/g, maxAllowed: 1 },
+  { file: "src/i18n/translations.ts", pattern: /"MICRO-LOCATION COMPARATIVE AUDIT"/g, maxAllowed: 1 },
+  { file: "src/i18n/translations.ts", pattern: /"TRANSIT MOBILITY & BOTTLENECK AUDIT"/g, maxAllowed: 1 },
+  { file: "src/i18n/translations.ts", pattern: /"OPERATING REALITY & INFRASTRUCTURE"/g, maxAllowed: 1 },
+];
+for (const { file, pattern, maxAllowed } of forbiddenInNonEn) {
+  const content = fs.readFileSync(file, "utf8");
+  const count = (content.match(pattern) || []).length;
+  if (count > maxAllowed) {
+    fail(`${file} has ${count} occurrences of ${pattern} (expected at most ${maxAllowed} for English only)`);
+  }
+}
+
+// 7. Verify all 10 languages exist in QUIZ_I18N
+const quizSrc = fs.readFileSync("src/data/localizedQuiz.ts", "utf8");
+for (const lang of ["en", "ru", "ar", "zh", "de", "fr", "it", "tr", "hi", "ur"]) {
+  if (!new RegExp(`\\n  ${lang}:\\s*\\{`).test(quizSrc)) {
+    fail(`src/data/localizedQuiz.ts is missing language block: ${lang}`);
+  }
 }
 
 if (failures > 0) {

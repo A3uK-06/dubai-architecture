@@ -73,7 +73,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "Архитектурная экспертиза для жизни и инвестиций",
     sectionBadge: "Независимый аудит • Виды, микроклимат и пешеходность",
     sectionSubtitle: "Реальные инженерно-бытовые параметры, о которых молчат риелторы: защита панорамных видов от застройки, перегрев фасадов на солнце и честная доступность метро.",
-    viewRadarTitle: "Радар перекрытия вида (View Blocker Radar)",
+    viewRadarTitle: "Радар перекрытия вида",
     viewStatusLabel: "Статус защиты панорамы",
     protectedOrientations: "Навсегда защищенные ракурсы",
     threatOrientations: "Риск перекрытия будущей застройкой",
@@ -99,7 +99,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "التدقيق المعماري للمستثمرين والسكان",
     sectionBadge: "فحص مستقل • حماية الإطلالة والمناخ الموضعي",
     sectionSubtitle: "معايير هندسية حقيقية تتجاوز تسويق الوسطاء: ضمان بقاء الإطلالة، والحمل الحراري للشمس، وقابلية المشي الفعلية.",
-    viewRadarTitle: "رادار حجب الإطلالة (View Blocker Radar)",
+    viewRadarTitle: "رادار حجب الإطلالة",
     viewStatusLabel: "حالة أمان الإطلالة البانورامية",
     protectedOrientations: "الواجهات المحمية بشكل دائم",
     threatOrientations: "مخاطر حجب الرؤية بمشاريع مستقبلية",
@@ -125,7 +125,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "投资者与住户专属建筑现实审计",
     sectionBadge: "客观独立尽调 • 景观遮挡雷达与微气候实测",
     sectionSubtitle: "超越传统房产中介话术的核心硬核参数：永久景观保留度、沙漠西晒热负荷与真实步行通勤指数。",
-    viewRadarTitle: "景观遮挡预警雷达 (View Blocker Radar)",
+    viewRadarTitle: "景观遮挡预警雷达",
     viewStatusLabel: "天际线与景观安全等级",
     protectedOrientations: "永久受保护全景朝向",
     threatOrientations: "未来临近地块遮挡潜在风险",
@@ -151,7 +151,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "Architektur-Due-Diligence für Investoren & Bewohner",
     sectionBadge: "Unabhängiger Realitätscheck • Sichtachsen & Mikroklima",
     sectionSubtitle: "Reale ingenieurtechnische Parameter abseits von Maklerversprechen: Schutz vor Sichtbehinderung, Sonneneinstrahlung und echte Fußgängerfreundlichkeit.",
-    viewRadarTitle: "Blickachsen-Radar (View Blocker Radar)",
+    viewRadarTitle: "Blickachsen-Radar",
     viewStatusLabel: "Sicherheitsstatus des Panoramablicks",
     protectedOrientations: "Dauerhaft geschützte Blickwinkel",
     threatOrientations: "Gefahr durch zukünftige Nachbarbauten",
@@ -177,7 +177,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "Audit Architectural pour Investisseurs et Résidents",
     sectionBadge: "Due Diligence Indépendante • Vues et Microclimat",
     sectionSubtitle: "Les données techniques fondamentales ignorées par les courtiers : préservation des vues panoramiques, exposition solaire et accessibilité piétonne réelle.",
-    viewRadarTitle: "Radar d'Obstruction Visuelle (View Blocker)",
+    viewRadarTitle: "Radar d'Obstruction Visuelle",
     viewStatusLabel: "Statut de Protection de la Vue",
     protectedOrientations: "Orientations Définitivement Protégées",
     threatOrientations: "Risque de Construction Futures Adjacentes",
@@ -203,7 +203,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "Analisi Architettonica per Investitori e Residenti",
     sectionBadge: "Due Diligence Indipendente • Vista e Microclima",
     sectionSubtitle: "I parametri ingegneristici autentici omessi dai broker: protezione della vista panoramica, surriscaldamento solare e reale camminabilità.",
-    viewRadarTitle: "Radar Ostruzione Visiva (View Blocker Radar)",
+    viewRadarTitle: "Radar Ostruzione Visiva",
     viewStatusLabel: "Garanzia di Protezione della Vista",
     protectedOrientations: "Visuali Protette in Modo Permanente",
     threatOrientations: "Rischio Ostruzione da Nuovi Cantieri",
@@ -229,7 +229,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "Yatırımcı ve Sakinler İçin Mimari Gerçeklik Denetimi",
     sectionBadge: "Bağımsız Ön İnceleme • Manzara ve İklim Analizi",
     sectionSubtitle: "Emlakçıların paylaşmadığı gerçek mühendislik parametreleri: kalıcı manzara garantisi, güneş ısıl yükü ve gerçek yürüme mesafeleri.",
-    viewRadarTitle: "Manzara Engelleme Radarı (View Blocker Radar)",
+    viewRadarTitle: "Manzara Engelleme Radarı",
     viewStatusLabel: "Panoramik Manzara Güvenlik Durumu",
     protectedOrientations: "Kalıcı Olarak Korunan Cepheler",
     threatOrientations: "Gelecekteki İnşaat Engelleme Riski",
@@ -255,7 +255,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "निवेशकों और निवासियों के लिए वास्तुशिल्प वास्तविकता ऑडिट",
     sectionBadge: "स्वतंत्र निष्पक्ष विश्लेषण • दृश्य सुरक्षा और सूक्ष्म जलवायु",
     sectionSubtitle: "दलालों के विज्ञापनों से परे वास्तविक इंजीनियरिंग पैरामीटर: स्थायी पैनोरमा सुरक्षा, धूप का ताप भार, और वास्तविक पैदल दूरी।",
-    viewRadarTitle: "दृश्य अवरोधक रडार (View Blocker Radar)",
+    viewRadarTitle: "दृश्य अवरोधक रडार",
     viewStatusLabel: "पैनोरमा दृश्य सुरक्षा स्थिति",
     protectedOrientations: "स्थायी रूप से संरक्षित दिशाएं",
     threatOrientations: "भविष्य के निर्माण से रुकावट का खतरा",
@@ -281,7 +281,7 @@ export const INVESTOR_AUDIT_LABELS: Record<LanguageCode, InvestorAuditLabels> = 
     sectionTitle: "سرمایہ کاروں اور رہائشیوں کے لیے آرکیٹیکچرل حقیقت کا آڈٹ",
     sectionBadge: "غیر جانبدارانہ جانچ • منظر کی حفاظت اور مائیکرو کلائمیٹ",
     sectionSubtitle: "پراپرٹی ڈیلروں سے پوشیدہ انجینئرنگ حقائق: پینورامک منظر کا مستقل تحفظ، سورج کی تپش، اور پیدل رسائی کی سچائی۔",
-    viewRadarTitle: "منظر رکاوٹ ریڈار (View Blocker Radar)",
+    viewRadarTitle: "منظر رکاوٹ ریڈار",
     viewStatusLabel: "منظر کے تحفظ کی حیثیت",
     protectedOrientations: "مستقل طور پر محفوظ رُخ",
     threatOrientations: "مستقبل کی تعمیرات سے ممکنہ خطرہ",
@@ -536,7 +536,7 @@ export function getBuildingInvestorReality(
   // 1. Check if building has bespoke handcrafted data for this language
   const towerBespoke = BESPOKE_INVESTOR_AUDITS_I18N[building.id] || (building.slug ? BESPOKE_INVESTOR_AUDITS_I18N[building.slug] : undefined);
   if (towerBespoke) {
-    const bespoke = towerBespoke[lang] || towerBespoke.en;
+    const bespoke = towerBespoke[lang];
     if (bespoke) {
       return {
         viewRadar: bespoke.viewRadar,
@@ -619,7 +619,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   ru: {
     title: "Фильтры аудита и комфорта жизни",
     protectedView: "🛡️ Гарантированный вид",
-    chillerFree: "❄️ Chiller-Free (без счетов за холод)",
+    chillerFree: "❄️ Без счетов за охлаждение",
     walkToMetro: "🚶 Пешком до метро",
     goldenVisa: "🏛️ Золотая виза (от 2 млн AED)",
     allTowersBadge: "Все проверенные башни"
@@ -627,7 +627,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   ar: {
     title: "فلاتر التدقيق المعماري والمعيشي",
     protectedView: "🛡️ إطلالة محمية",
-    chillerFree: "❄️ تبريد مجاني (Chiller-Free)",
+    chillerFree: "❄️ تبريد مجاني مشمول",
     walkToMetro: "🚶 سيراً إلى المترو",
     goldenVisa: "🏛️ تأشيرة ذهبية (2+ مليون درهم)",
     allTowersBadge: "جميع الأبراج المعتمدة"
@@ -635,7 +635,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   zh: {
     title: "投资尽调与宜居特色筛选",
     protectedView: "🛡️ 永久无遮挡视野",
-    chillerFree: "❄️ 免冷气费 (Chiller-Free)",
+    chillerFree: "❄️ 免冷气费",
     walkToMetro: "🚶 步行即达地铁",
     goldenVisa: "🏛️ 黄金签证资格 (200万+迪拉姆)",
     allTowersBadge: "全部核验地标塔楼"
@@ -643,7 +643,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   de: {
     title: "Investoren- & Wohnqualitätsfilter",
     protectedView: "🛡️ Unverbaubarer Blick",
-    chillerFree: "❄️ Kälte inklusive (Chiller-Free)",
+    chillerFree: "❄️ Kühlung inklusive",
     walkToMetro: "🚶 Fußweg zur Metro",
     goldenVisa: "🏛️ Golden Visa (ab 2M AED)",
     allTowersBadge: "Alle geprüften Türme"
@@ -667,7 +667,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   tr: {
     title: "Yatırımcı ve Yaşam Kalitesi Filtreleri",
     protectedView: "🛡️ Kalıcı Manzara",
-    chillerFree: "❄️ Soğutma Aidatta (Chiller-Free)",
+    chillerFree: "❄️ Soğutma Aidatta Dahil",
     walkToMetro: "🚶 Metroya Yürüme Mesafesi",
     goldenVisa: "🏛️ Golden Visa (2M+ AED)",
     allTowersBadge: "Tüm Doğrulanmış Kuleler"
@@ -683,7 +683,7 @@ export const LIFESTYLE_FILTERS_I18N: Record<LanguageCode, LifestyleFilterLabels>
   ur: {
     title: "سرمایہ کاری اور رہائشی سہولت کے فلٹرز",
     protectedView: "🛡️ مستقل محفوظ نظارہ",
-    chillerFree: "❄️ مفت کولنگ (Chiller-Free)",
+    chillerFree: "❄️ مفت کولنگ شامل",
     walkToMetro: "🚶 میٹرو تک پیدل رسائی",
     goldenVisa: "🏛️ گولڈن ویزا (2M+ درہم)",
     allTowersBadge: "تمام تصدیق شدہ ٹاورز"

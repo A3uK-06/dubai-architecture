@@ -50,12 +50,12 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   ru: {
     acousticTag: "Высокая акустическая защита (STC 55+)",
-    chillerTag: "Бесплатное кондиционирование (Chiller-Free)",
+    chillerTag: "Бесплатное кондиционирование",
     amenitiesTag: "Премиальная инфраструктура и лобби",
     badge: "Сравнительный анализ привлекательности",
     title: (d) => `Инвестиционная привлекательность и комфорт проживания${d ? `: ${d}` : ""}`,
-    subtitle: "Сравнение ключевых факторов владения: чистая доходность с учетом сервисных сборов (Service Charges), эксплуатационные расходы, пешая доступность и стратегия сдачи (Airbnb vs долгосрочная аренда).",
-    dldVerified: "Верифицировано DLD Open Data",
+    subtitle: "Сравнение ключевых факторов владения: чистая доходность с учетом сервисных сборов, эксплуатационные расходы, пешая доступность и стратегия сдачи (краткосрочная и долгосрочная аренда).",
+    dldVerified: "Верифицировано по данным DLD",
     colTower: "Проект / Башня",
     colDeveloper: "Девелопер",
     colYield: "Доходность (Gross / Net)",
@@ -73,7 +73,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   ar: {
     acousticTag: "عزل صوتي فائق (STC 55+)",
-    chillerTag: "ميزة تبريد مجاني وتوفير تشغيلي (Chiller-Free)",
+    chillerTag: "ميزة تبريد مجاني وتوفير تشغيلي",
     amenitiesTag: "ردهة فاخرة ومرافق سكنية متكاملة",
     badge: "مصفوفة العائد الاستثماري وجودة المعيشة",
     title: (d) => `مقارنة العائد الاستثماري وجودة السكن${d ? `: ${d}` : ""}`,
@@ -96,7 +96,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   zh: {
     acousticTag: "卓越声学降噪隔音（STC 55+）",
-    chillerTag: "免空调制冷费优势（Chiller-Free 低运营成本）",
+    chillerTag: "免空调制冷费优势（低运营成本）",
     amenitiesTag: "豪华挑高入户大堂与高端住户配套设施",
     badge: "投资回报与宜居性全景矩阵",
     title: (d) => `投资回报率与居住舒适度对比${d ? `：${d}` : ""}`,
@@ -119,7 +119,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   de: {
     acousticTag: "Hervorragende Schalldämmung (STC 55+)",
-    chillerTag: "Chiller-Free Betriebskostenvorteil",
+    chillerTag: "Kühlung in Nebenkosten enthalten",
     amenitiesTag: "Erstklassige Lobby & Resident-Annehmlichkeiten",
     badge: "Investitions- & Lebensqualitäts-Matrix",
     title: (d) => `Mietrenditen- & Wohnqualitäts-Audit${d ? `: ${d}` : ""}`,
@@ -142,7 +142,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   fr: {
     acousticTag: "Isolation acoustique supérieure (STC 55+)",
-    chillerTag: "Avantage charges : Climatisation incluse (Chiller-Free)",
+    chillerTag: "Avantage charges : Climatisation incluse",
     amenitiesTag: "Hall de prestige & équipements de standing",
     badge: "Matrice d'Investissement & Confort de Vie",
     title: (d) => `Audit des Rendements Locatifs & Confort${d ? ` : ${d}` : ""}`,
@@ -165,7 +165,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   it: {
     acousticTag: "Isolamento acustico superiore (STC 55+)",
-    chillerTag: "Climatizzazione inclusa (Vantaggio Chiller-Free)",
+    chillerTag: "Climatizzazione inclusa nelle spese",
     amenitiesTag: "Lobby di prestigio e servizi per i residenti",
     badge: "Matrice di Rendimento e Vivibilità",
     title: (d) => `Audit di Rendimento e Vivibilità${d ? `: ${d}` : ""}`,
@@ -188,7 +188,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   tr: {
     acousticTag: "Üstün Akustik İzolasyon (STC 55+)",
-    chillerTag: "Ücretsiz Soğutma OPEX Avantajı (Chiller-Free)",
+    chillerTag: "Ücretsiz Soğutma Avantajı",
     amenitiesTag: "Seçkin Lobi ve Rezidans Sosyal Alanları",
     badge: "Yatırım Getirisi ve Yaşam Konforu Matrisi",
     title: (d) => `Yatırım Getirisi ve Yaşam Kalitesi Denetimi${d ? `: ${d}` : ""}`,
@@ -211,7 +211,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   hi: {
     acousticTag: "बेहतर ध्वनिक इन्सुलेशन (STC 55+)",
-    chillerTag: "चिलर-फ्री परिचालन लाभ (Chiller-Free)",
+    chillerTag: "निःशुल्क कूलिंग परिचालन लाभ",
     amenitiesTag: "प्रमुख लॉबी एवं निवासी सुविधाएं",
     badge: "निवेश एवं जीवन स्तर मैट्रिक्स",
     title: (d) => `निवेश रिटर्न एवं जीवन गुणवत्ता ऑडिट${d ? `: ${d}` : ""}`,
@@ -234,7 +234,7 @@ export const MATRIX_I18N: Record<LanguageCode, MatrixI18nLabels> = {
   },
   ur: {
     acousticTag: "بہترین صوتی تنہائی (STC 55+)",
-    chillerTag: "مفت ایئر کنڈیشننگ بچت (Chiller-Free)",
+    chillerTag: "مفت ایئر کنڈیشننگ کی بچت",
     amenitiesTag: "شاندار لابی اور رہائشی سہولیات",
     badge: "سرمایہ کاری اور معیار زندگی میٹرکس",
     title: (d) => `سرمایہ کاری منافع اور رہائشی معیار کا تجزیہ${d ? `: ${d}` : ""}`,

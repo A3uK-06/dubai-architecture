@@ -234,7 +234,20 @@ export default function DldTransactionLedger({ building }: DldTransactionLedgerP
             })()}
           </span>
         </div>
-        <span className="font-semibold text-[#8C6A48] tracking-wider uppercase text-xs">SOURCE: DLD / MOLLAK</span>
+        <span className="font-semibold text-[#8C6A48] tracking-wider uppercase text-xs">
+          {({
+            en: "SOURCE: DLD / MOLLAK",
+            ru: "ИСТОЧНИК: DLD / MOLLAK",
+            ar: "المصدر: دائرة الأراضي والأملاك / ملاك",
+            zh: "数据来源：DLD / MOLLAK",
+            de: "QUELLE: DLD / MOLLAK",
+            fr: "SOURCE : DLD / MOLLAK",
+            it: "FONTE: DLD / MOLLAK",
+            tr: "KAYNAK: DLD / MOLLAK",
+            hi: "स्रोत: DLD / MOLLAK",
+            ur: "ماخذ: DLD / مولک",
+          } as Record<string, string>)[lang] || "SOURCE: DLD / MOLLAK"}
+        </span>
       </div>
     </section>
   );

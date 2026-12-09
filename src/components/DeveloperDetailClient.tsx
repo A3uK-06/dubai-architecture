@@ -24,8 +24,8 @@ export default function DeveloperDetailClient({
   const { formatPriceString } = useCurrency();
   const tD = DEVELOPERS_PAGE_I18N[lang] || DEVELOPERS_PAGE_I18N.en;
 
-  const homeUrl = "/";
-  const devListUrl = "/developers/";
+  const homeUrl = localeHref("/", lang);
+  const devListUrl = localeHref("/developers/", lang);
 
   const developer = useMemo(() => {
     return getLocalizedDeveloper(initialDeveloper, lang);

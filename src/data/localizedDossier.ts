@@ -101,7 +101,7 @@ export const DOSSIER_I18N: Record<LanguageCode, DossierLabels> = {
     sec1Title: "1. Заключение технического аудитора",
     verifiedStrengths: "Подтвержденные преимущества",
     operationalFlaws: "Скрытые минусы и операционные риски",
-    sec2Title: "2. Радар перекрытия вида (View Blocker)",
+    sec2Title: "2. Радар перекрытия вида",
     unobstructableFrontline: "100% защищенная первая линия",
     sec3Title: "3. Инсоляция и тепловая нагрузка фасада",
     sec4Title: "4. Пешеходность и доступность метро",

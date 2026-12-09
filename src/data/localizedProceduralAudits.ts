@@ -194,7 +194,7 @@ export function buildLocalizedProceduralAudit(
           engineeringBasis: `地块绝对高程基准面：+${elevation}米 MSL。`
         },
         starchitect: {
-          tier: isStarchitect ? "大师级署名地标资产（Signature Asset）" : "核心地段优质建筑资产（Prime Tier）",
+          tier: isStarchitect ? "大师级署名地标资产" : "核心地段优质建筑资产",
           architectBrandPremiumPercent: starchitectPremium,
           humanVerdict: isStarchitect 
             ? `由国际知名大师团队（${building.architectFirm || building.architect}）亲笔执笔。天际线辨识度高，确保15–20年后的转手流动性与溢价。`

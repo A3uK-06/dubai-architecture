@@ -4,13 +4,13 @@ export const COOLING_I18N: Record<string, Record<string, string>> = {
   "Empower District Cooling": {
     en: "Empower District Cooling",
     ru: "Центральное районное охлаждение Empower",
-    ar: "تبريد المناطق المركزي من إمباور (Empower)",
+    ar: "تبريد المناطق المركزي من إمباور",
     zh: "Empower区域集中供冷系统",
     de: "Empower Fernkälte",
     fr: "Refroidissement urbain Empower",
     it: "Teleriscaldamento e raffrescamento urbano Empower",
     tr: "Empower Bölgesel Soğutma Sistemi",
-    hi: "एम्पॉवर जिला शीतलन (Empower District Cooling)",
+    hi: "एम्पॉवर जिला शीतलन",
     ur: "ایم پاور سنٹرلائزڈ ڈسٹرکٹ کولنگ سسٹم"
   },
   "Dedicated onsite water-cooled absorption chillers": {
@@ -40,7 +40,7 @@ export const COOLING_I18N: Record<string, Record<string, string>> = {
   "Empower Palm District Cooling": {
     en: "Empower Palm District Cooling",
     ru: "Централизованная сеть Palm District Cooling (Empower)",
-    ar: "تبريد مناطق نخلة جميرا المركزي من إمباور (Palm District Cooling)",
+    ar: "تبريد مناطق نخلة جميرا المركزي من إمباور",
     zh: "Empower朱美拉棕榈岛专属区域深冷中央供冷网络",
     de: "Empower Palm Fernkälte",
     fr: "Refroidissement urbain Empower Palm",
@@ -52,13 +52,13 @@ export const COOLING_I18N: Record<string, Record<string, string>> = {
   "Palma District Cooling": {
     en: "Palma District Cooling",
     ru: "Районное охлаждение Palma District Cooling",
-    ar: "تبريد المناطق من بالما (Palma District Cooling)",
+    ar: "تبريد المناطق من بالما",
     zh: "Palma专属区域集中供冷管网",
     de: "Palma Fernkälte",
     fr: "Refroidissement urbain Palma",
     it: "Teleraffrescamento Palma",
     tr: "Palma Bölgesel Soğutma",
-    hi: "पाल्मा जिला शीतलन (Palma District Cooling)",
+    hi: "पाल्मा जिला शीतलन",
     ur: "پالما ڈسٹرکٹ کولنگ نیٹ ورک"
   },
   "Palma / Empower District Cooling": {
@@ -100,13 +100,13 @@ export const COOLING_I18N: Record<string, Record<string, string>> = {
   "Emaar District Cooling": {
     en: "Emaar District Cooling",
     ru: "Централизованное районное охлаждение Emaar District Cooling",
-    ar: "تبريد المناطق المركزي الخاص بشركة إعمار (Emaar District Cooling)",
+    ar: "تبريد المناطق المركزي الخاص بشركة إعمار",
     zh: "伊玛尔（Emaar）专属低碳高能效区域集中制冷系统",
     de: "Emaar Fernkälte",
     fr: "Refroidissement urbain Emaar",
     it: "Teleraffrescamento Emaar",
     tr: "Emaar Bölgesel Soğutma",
-    hi: "एमार जिला शीतलन (Emaar District Cooling)",
+    hi: "एमार जिला शीतलन",
     ur: "اعمار ڈسٹرکٹ سنٹرل کولنگ سسٹم"
   },
   "Nakheel Marine District Cooling": {
@@ -201,10 +201,10 @@ export const BILLING_I18N: Record<string, Record<string, string>> = {
     ru: "Бесплатный чиллер (включено в сервис)",
     ar: "تبريد مجاني (مشمول في رسوم الخدمات)",
     zh: "免空调费（已全额包含于基础物业维护费）",
-    de: "Chiller-Free (in Nebenkosten enthalten)",
-    fr: "Climatisation incluse (Chiller-Free dans les charges)",
-    it: "Climatizzazione inclusa (Chiller-Free nelle spese condominiali)",
-    tr: "Ücretsiz Soğutma (Aidat dahili / Chiller-Free)",
+    de: "Kühlung inklusive (in Nebenkosten enthalten)",
+    fr: "Climatisation incluse dans les charges",
+    it: "Climatizzazione inclusa nelle spese condominiali",
+    tr: "Ücretsiz Soğutma (Aidat dahili)",
     hi: "चिलर-फ्री (सेवा शुल्क में शामिल)",
     ur: "چلرز بل سے مستثنیٰ (سروس چارجز میں شامل)"
   }

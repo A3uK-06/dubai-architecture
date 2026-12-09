@@ -193,7 +193,7 @@ export const EXPLOSIVE_AUDIT_LABELS: Record<LanguageCode, ExplosiveAuditLabels> 
     socialScoreLabel: "Индекс приватности и тишины",
     socialOwnerRatioLabel: "Доля постоянных резидентов",
     socialLuggageTrafficVerdict: "Атмосфера в лобби и у бассейна",
-    socialEngineeringNotice: "Основано на правилах ТСЖ дома и официальном статусе краткосрочной аренды (DET Holiday Homes).",
+    socialEngineeringNotice: "Основано на правилах ТСЖ дома и официальном статусе краткосрочной аренды (лицензия DET).",
     contractorTitle: "5. Вскрытие строительного качества (Что за гипсокартоном)",
     contractorMainLabel: "Генподрядчик:",
     contractorAcousticScoreLabel: "Класс межквартирной шумоизоляции",

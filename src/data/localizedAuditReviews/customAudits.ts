@@ -781,7 +781,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "Круглосуточный валет-паркинг 24/7; самостоятельная парковка гостей ограничена и требует валет-талона.",
       soundproofingRating: "STC 56 дБ (Морской триплекс исключительного качества; слышен мягкий шум прибоя, звуки улицы заблокированы).",
       elevatorPeakWaitReality: "< 35 секунд благодаря скоростным лифтам-экспрессам на скайбридж.",
-      hiddenOperatingCosts: "Охлаждение включено (Chiller-Free), что компенсирует повышенный взнос на обслуживание конструкций бассейна."
+      hiddenOperatingCosts: "Охлаждение включено в сервисный сбор, что компенсирует повышенный взнос на обслуживание конструкций бассейна."
     },
     ar: {
       honestVerdict: "الدرة المتوجة لمنطقة جميرا بيتش ريزيدنس (JBR). يحقق أعلى متوسط سعر يومي لتأجير العطلات (ADR) في ساحل دبي بفضل المسبح المعلق الأشهر عالمياً والوصول المباشر للشاطئ. ومع ذلك، يعاني الممشى من ازدحام مروري ملحوظ في عطلة نهاية الأسبوع.",
@@ -799,7 +799,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "خدمة صف سيارات (فاليه) على مدار 24 ساعة؛ المواقف الذاتية للزوار مقيدة ببطاقات الفاليه.",
       soundproofingRating: "STC 56 ديسيبل (زجاج عازل بحري فائق؛ أمواج البحر مسموعة بهدوء وضجيج المركبات محجوب).",
       elevatorPeakWaitReality: "أقل من 35 ثانية بمصاعد سريعة مخصصة للربط مع الجسر المعلق.",
-      hiddenOperatingCosts: "التبريد مشمول بالخدمات الأساسية (Chiller-Free) مما يعوض تكاليف صيانة المسبح المعلق."
+      hiddenOperatingCosts: "التبريد مشمول بالخدمات الأساسية مما يعوض تكاليف صيانة المسبح المعلق."
     },
     zh: {
       honestVerdict: "JBR 海滨区无可争议的皇冠明珠。凭借荣获吉尼斯世界纪录的顶层无边际泳池与尊享私属沙滩，常年保持迪拜海滨度假物业最高平均日租金（ADR）。但 JBR 步行街周末交通拥堵常态化，且顶层网红泳池在高峰季须提前预约方可入场。",
@@ -817,7 +817,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "24 小时全天候代客泊车（Valet）服务；访客自主地面停车受限，需凭代客泊车凭证入场。",
       soundproofingRating: "STC 56 分贝（顶配海事级特种隔音夹胶中空玻璃；室内仅闻舒缓海浪声，全面隔绝车流嘈杂）。",
       elevatorPeakWaitReality: "配备直通空中连桥的专属高速穿梭梯，候梯时长小于 35 秒。",
-      hiddenOperatingCosts: "空调冷气费已全额免除（Chiller-Free），平衡了天桥高空钢结构泳池所产生的高额公摊维保。"
+      hiddenOperatingCosts: "空调冷气费已全额免除，平衡了天桥高空钢结构泳池所产生的高额公摊维保。"
     },
     de: {
       honestVerdict: "Die unbestrittene Krone von JBR. Erzielt dank des weltberühmten Rooftop-Pools und Strandzugangs die höchsten Ferienvermietungspreise (ADR) an Dubais Küste. Der Wochenendverkehr in JBR ist jedoch berüchtigt, und der Zugang zum Infinity-Pool erfordert zu Spitzenzeiten eine Voranmeldung.",
@@ -835,7 +835,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "24/7 Valet-Service; Selbstparkerplätze für Besucher sind streng reglementiert.",
       soundproofingRating: "STC 56 dB (Hervorragendes Akustikglas in Marinequalität; Meeresrauschen hörbar, Straßenlärm blockiert).",
       elevatorPeakWaitReality: "< 35 Sekunden dank eigener Express-Aufzüge zur Skybridge.",
-      hiddenOperatingCosts: "Chiller-Free Abrechnung federt die höheren Instandhaltungsgebühren für den Skybridge-Pool ab."
+      hiddenOperatingCosts: "Die inklusive Kühlung federt die höheren Instandhaltungsgebühren für den Skybridge-Pool ab."
     },
     fr: {
       honestVerdict: "Le joyau incontesté de JBR. Il affiche les tarifs journaliers moyens (ADR) les plus élevés du littoral dubaïote grâce à sa piscine à débordement suspendue et son accès direct à la plage. La circulation du week-end à JBR est toutefois dense, et la piscine sur le toit exige une réservation en haute saison.",
@@ -853,7 +853,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "Service voiturier disponible 24h/24 ; stationnement libre visiteurs restreint.",
       soundproofingRating: "STC 56 dB (Verre acoustique de qualité marine ; bercé par les vagues, circulation bloquée).",
       elevatorPeakWaitReality: "< 35 secondes grâce à des navettes rapides réservées à la passerelle sommitale.",
-      hiddenOperatingCosts: "Formule Chiller-Free compensant les frais d'entretien accrus liés au bassin suspendu."
+      hiddenOperatingCosts: "La climatisation incluse compense les frais d'entretien accrus liés au bassin suspendu."
     },
     it: {
       honestVerdict: "La corona indiscussa di JBR. Raggiunge le tariffe giornaliere medie (ADR) più elevate della costa di Dubai grazie alla celebre infinity pool sul tetto e all'accesso diretto alla spiaggia. Il traffico del weekend a JBR è tuttavia intenso, e l'accesso alla piscina panoramica richiede la prenotazione in alta stagione.",
@@ -871,7 +871,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "Servizio car valet attivo 24/7; parcheggio visitatori autonomo soggetto a limitazioni.",
       soundproofingRating: "STC 56 dB (Vetro acustico marino; onde del mare percepibili, rumore stradale completamente bloccato).",
       elevatorPeakWaitReality: "< 35 secondi con navette dedicate ad alta velocità verso lo skybridge.",
-      hiddenOperatingCosts: "Condizionamento incluso (Chiller-Free) che compensa le maggiori spese per la struttura della piscina."
+      hiddenOperatingCosts: "Condizionamento incluso che compensa le maggiori spese per la struttura della piscina."
     },
     tr: {
       honestVerdict: "JBR'ın tartışmasız zirvesi. Dünyaca ünlü çatı katı sonsuzluk havuzu ve özel plaj erişimi sayesinde sahil şeridinde en yüksek ortalama günlük tatil kiralaması (ADR) getirisine sahiptir. Ancak JBR'ın hafta sonu trafiği yoğundur ve çatı havuzu yoğun saatlerde önceden rezervasyon gerektirir.",
@@ -889,7 +889,7 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       guestParkingReality: "Tam 24/7 vale hizmeti; misafirler için bağımsız otopark kısıtlıdır ve vale fişi gerektirir.",
       soundproofingRating: "STC 56 dB (Üst düzey deniz sınıfı akustik cam; dalgalar duyulabilir, araç gürültüsü tamamen kesilir).",
       elevatorPeakWaitReality: "Skybridge'e çıkan özel hızlı asansörlerle 35 saniyenin altında bekleme.",
-      hiddenOperatingCosts: "Klima tüketiminin aidata dahil olması (Chiller-Free), havuz yapısı bakım masraflarını dengeler."
+      hiddenOperatingCosts: "Klima tüketiminin aidata dahil olması, havuz yapısı bakım masraflarını dengeler."
     },
     hi: {
       honestVerdict: "जेबीआर का निर्विवाद मुकुट। विश्व प्रसिद्ध रूफटॉप पूल और समुद्र तट तक सीधी पहुंच के कारण तटीय दुबई में उच्चतम अल्पकालिक अवकाश किराया (एडीआर) उत्पन्न करता है। हालांकि, जेबीआर सप्ताहांत यातायात भारी होता है, और व्यस्त घंटों के दौरान रूफटॉप पूल तक पहुंच के लिए अग्रिम बुकिंग की आवश्यकता होती है।",

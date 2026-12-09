@@ -52,7 +52,7 @@ export const DLD_LEDGER_I18N: Record<LanguageCode, DldLedgerUiLabels> = {
     unitYear: "/yr"
   },
   ru: {
-    verifiedBadge: "Официальные данные DLD Open Data",
+    verifiedBadge: "Официальные открытые данные DLD",
     title: "Реестр зарегистрированных сделок (DLD)",
     subtitle: (name) => `Фактические сделки купли-продажи и ипотеки в ${name}, зарегистрированные Земельным департаментом Дубая.`,
     medianPriceLabel: "Медиана за кв. фут",
@@ -76,7 +76,7 @@ export const DLD_LEDGER_I18N: Record<LanguageCode, DldLedgerUiLabels> = {
     unitYear: "/год"
   },
   ar: {
-    verifiedBadge: "بيانات رسمية معتمدة من DLD Open Data",
+    verifiedBadge: "بيانات رسمية معتمدة من دائرة الأراضي والأملاك (DLD)",
     title: "سجل صفقات دائرة الأراضي والأملاك (DLD)",
     subtitle: (name) => `صفقات البيع والرهن العقاري الرسمية المسجلة لدى دائرة الأراضي والأملاك في ${name}.`,
     medianPriceLabel: "متوسط السعر / قدم²",
@@ -124,7 +124,7 @@ export const DLD_LEDGER_I18N: Record<LanguageCode, DldLedgerUiLabels> = {
     unitYear: "/年"
   },
   de: {
-    verifiedBadge: "Verifizierter DLD Open Data Datenstrom",
+    verifiedBadge: "Verifizierter offener DLD-Datenstrom",
     title: "Dubai Land Department Transaktionsregister",
     subtitle: (name) => `Tatsächlich beim Grundbuchamt DLD registrierte Kaufverträge und Hypotheken für ${name}.`,
     medianPriceLabel: "Medianpreis / sq.ft",
@@ -148,7 +148,7 @@ export const DLD_LEDGER_I18N: Record<LanguageCode, DldLedgerUiLabels> = {
     unitYear: "/Jahr"
   },
   fr: {
-    verifiedBadge: "Flux Officiel de Données DLD Open Data",
+    verifiedBadge: "Flux officiel de données ouvertes DLD",
     title: "Registre des Transactions Foncières (DLD)",
     subtitle: (name) => `Transactions réelles de vente et d'hypothèque enregistrées auprès du Dubai Land Department pour ${name}.`,
     medianPriceLabel: "Prix Médian / pi²",
@@ -172,7 +172,7 @@ export const DLD_LEDGER_I18N: Record<LanguageCode, DldLedgerUiLabels> = {
     unitYear: "/an"
   },
   it: {
-    verifiedBadge: "Flusso Dati Ufficiale DLD Open Data",
+    verifiedBadge: "Flusso dati aperti ufficiale DLD",
     title: "Registro Transazioni Immobiliari (DLD)",
     subtitle: (name) => `Atti di compravendita e ipoteche effettivamente registrati presso il Dubai Land Department per ${name}.`,
     medianPriceLabel: "Prezzo Mediano / sq.ft",
@@ -285,15 +285,15 @@ export function getLocalizedDldSyncPeriod(lang: LanguageCode, refDate: Date = ne
 
   switch (lang) {
     case "ru":
-      return `${prevQ} ${prevYear} / ${currentQ} ${year} (Синхронизация DLD Open Data)`;
+      return `${prevQ} ${prevYear} / ${currentQ} ${year} (Синхронизация с реестром DLD)`;
     case "ar":
       return `الربع ${prevQuarterNum} ${prevYear} / الربع ${currentQuarterNum} ${year} (مزامنة DLD المباشرة)`;
     case "zh":
       return `${prevYear}年第${prevQuarterNum}季度 / ${year}年第${currentQuarterNum}季度 (DLD官方实时同步)`;
     case "de":
-      return `${prevQ} ${prevYear} / ${currentQ} ${year} (Live DLD Open Data Sync)`;
+      return `${prevQ} ${prevYear} / ${currentQ} ${year} (Live-Synchronisierung DLD)`;
     case "fr":
-      return `T${prevQuarterNum} ${prevYear} / T${currentQuarterNum} ${year} (Synchro DLD Open Data)`;
+      return `T${prevQuarterNum} ${prevYear} / T${currentQuarterNum} ${year} (Synchronisation directe DLD)`;
     case "it":
       return `${prevQ} ${prevYear} / ${currentQ} ${year} (Sincronizzazione DLD)`;
     case "tr":

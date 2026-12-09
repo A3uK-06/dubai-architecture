@@ -55,7 +55,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "Выделенные гостевые места на паркинге подиума или услуга консьерж-парковки (валет).",
     soundproofing: (spec) => spec || "STC 50–54 дБ (Двойной акустический стеклопакет, высокая межквартирная изоляция)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "Охлаждение включено в сервисный сбор (Chiller-Free), защищая владельца от отдельных счетов за кондиционирование.",
+    costsChillerFree: "Охлаждение включено в сервисный сбор, защищая владельца от отдельных счетов за кондиционирование.",
     costsDistrictCooling: (p) => `Сборы за резервирование мощности районного охлаждения (${p}) плюс отчисления в обязательный резервный фонд.`
   },
   ar: {
@@ -72,7 +72,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "مواقف زوار مخصصة في مبنى البوديوم أو متوفرة عبر خدمة صف السيارات (فاليه).",
     soundproofing: (spec) => spec || "STC 50–54 ديسيبل (واجهة زجاجية مزدوجة عازلة للصوت، عزل فائق بين الوحدات)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "التبريد مشمول بالكامل في رسوم الصيانة الأساسية (Chiller-Free)، مما يحمي المالك من فواتير منفصلة.",
+    costsChillerFree: "التبريد مشمول بالكامل في رسوم الصيانة الأساسية، مما يحمي المالك من فواتير منفصلة.",
     costsDistrictCooling: (p) => `رسوم سعة تبريد المناطق الإلزامية (${p}) بالإضافة إلى مخصصات صندوق الصيانة السنوي.`
   },
   zh: {
@@ -89,7 +89,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "访客停车位设于裙楼指定专属区域，或通过大厦代客泊车（Valet）服务提供。",
     soundproofing: (spec) => spec || "STC 50–54 分贝（双层中空隔音玻璃幕墙体系，优异户间声学降噪）",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "免冷气费政策（Chiller-Free）免除业主的单独空调电费负担，统一计入基础物业费中。",
+    costsChillerFree: "免冷气费政策免除业主的单独空调电费负担，统一计入基础物业费中。",
     costsDistrictCooling: (p) => `区域供冷基础容量费（${p}）加上年度公摊资本重置基金计提。`
   },
   de: {
@@ -106,7 +106,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "Besucherparkplätze auf ausgewiesenen Podiumsplätzen oder über Valet-Service zugänglich.",
     soundproofing: (spec) => spec || "STC 50–54 dB (Doppelverglaste Akustikfassade, hohe Schallisolierung zwischen Einheiten)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "Chiller-Free Abrechnung schützt den Eigentümer vor separaten Kältekosten; es fällt nur die Standardgebühr an.",
+    costsChillerFree: "Kostenfreie Kühlung schützt den Eigentümer vor separaten Kältekosten; es fällt nur die Standardgebühr an.",
     costsDistrictCooling: (p) => `Fernkälte-Kapazitätsgebühren (${p}) plus jährliche Rücklagen für die Gebäudeerhaltung.`
   },
   fr: {
@@ -123,7 +123,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "Stationnement visiteurs attribué sur des emplacements dédiés au podium ou via voiturier.",
     soundproofing: (spec) => spec || "STC 50–54 dB (Façade à double vitrage acoustique, isolation soignée entre appartements)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "La formule Chiller-Free protège le propriétaire des surcoûts individuels de climatisation, inclus dans les charges.",
+    costsChillerFree: "La climatisation incluse protège le propriétaire des surcoûts individuels de refroidissement, intégrés aux charges.",
     costsDistrictCooling: (p) => `Frais fixes de capacité de climatisation urbaine (${p}) et provisions annuelles pour travaux d'entretien.`
   },
   it: {
@@ -140,7 +140,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "Posti auto per visitatori disponibili nel podio o tramite comodo servizio di car valet.",
     soundproofing: (spec) => spec || "STC 50–54 dB (Facciata con doppio vetro acustico, alto isolamento tra alloggi)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "La fatturazione Chiller-Free protegge il proprietario da spese energetiche separate per l'aria condizionata.",
+    costsChillerFree: "La climatizzazione inclusa protegge il proprietario da spese energetiche separate per l'aria condizionata.",
     costsDistrictCooling: (p) => `Costi di capacità fissa del raffrescamento distrettuale (${p}) e quote del fondo di riserva per manutenzione.`
   },
   tr: {
@@ -157,7 +157,7 @@ export const AUDIT_TEMPLATES: Record<LanguageCode, {
     guestParking: "Podyum katında ayrılmış misafir otopark alanları veya vale hizmeti ile sağlanmaktadır.",
     soundproofing: (spec) => spec || "STC 50–54 dB (Çift camlı akustik cephe, daireler arası yüksek ses yalıtımı)",
     elevatorPeakWait: (wait) => wait,
-    costsChillerFree: "Klima tüketimi aidata dahildir (Chiller-Free), bu durum mülk sahibini sürpriz soğutma faturalarından korur.",
+    costsChillerFree: "Klima tüketimi aidata dahildir, bu durum mülk sahibini sürpriz soğutma faturalarından korur.",
     costsDistrictCooling: (p) => `Bölge soğutma kapasite bedelleri (${p}) artı yıllık zorunlu bakım ve yenileme rezervi kesintileri.`
   },
   hi: {

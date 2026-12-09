@@ -771,7 +771,9 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "أطول ناطحة سحاب في العالم بتصميم مستوحى من زهرة الزنبق الصحراوية",
       "نواة خرسانية مدعمة بثلاثة أجنحة تقاوم الرياح العاتية",
       "يضم فندق أرماني العالمي ومنصات المراقبة الأعلى عالمياً"
-    ]
+    ],
+    "historicalNote": "وُثّق بشكل بارز في أرشيف dubai-architecture.info منذ مراحل بنائه الأولى حين كان يُعرف باسم «برج دبي».",
+    "structuralSystem": "نواة خرسانية مسلحة مدعمة بثلاثة أجنحة مع دعامات عرضية عالية الأداء"
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -783,7 +785,9 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم هندسي مثلث الأضلاع يمثل بوابة دبي المالية",
       "مصاعد زجاجية بانورامية سريعة على الواجهة الخارجية"
-    ]
+    ],
+    "historicalNote": "الأبراج الأيقونية الرائدة الموثقة منذ انطلاق أرشيف dubai-architecture.info في عام 2006.",
+    "structuralSystem": "هيكل مركب من الفولاذ والخرسانة مع تاج شبكي فراغي مثلث الشكل"
   },
   "burj-al-arab": {
     "name": "برج العرب",
@@ -795,7 +799,9 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم شراع بحري فريد بأعلى بهو فندقي في العالم بارتفاع 182 متراً",
       "مهبط طائرات هليكوبتر معلق على ارتفاع 212 متراً"
-    ]
+    ],
+    "historicalNote": "المعيار المعماري للفخامة الإماراتية منذ انطلاق هذا الأرشيف.",
+    "structuralSystem": "هيكل خارجي فولاذي شبكي مع صاري خرساني مثلث وجدران قص"
   },
   "cayan-tower": {
     "name": "برج كيان",
@@ -807,7 +813,9 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "دوران هندسي بمقدار 90 درجة من الأساسات حتى القمة",
       "تصميم ديناميكي هوائي حاصل على جوائز عالمية"
-    ]
+    ],
+    "historicalNote": "تم توثيقه خلال عملية إصلاح الجدار البحري لأساساته الشهيرة بين عامي 2007 و2008.",
+    "structuralSystem": "نواة خرسانية أسطوانية مصبوبة في الموقع مع أعمدة محيطية مائلة"
   },
   "museum-of-the-future": {
     "name": "متحف المستقبل",
@@ -819,7 +827,9 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "هيكل انسيابي بارامتري بدون أعمدة داخلية",
       "1024 لوحاً من الفولاذ المقاوم للصدأ صنعت بأنظمة الروبوت"
-    ]
+    ],
+    "historicalNote": "الوريث الرمزي الحديث لأبراج الإمارات في أرشيف dubai-architecture.info.",
+    "structuralSystem": "هيكل فولاذي شبكي قطري (دياغريد) مع أساس حلقي خرساني مسبق الإجهاد"
   },
   "one-zaabeel": {
     "name": "ون زعبيل",
@@ -831,7 +841,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "جسر 'ذا لينك' المعلق بطول 230 متراً ووزن 9000 طن",
       "يضم أول منتجع حضري لعلامة ون آند أونلي الفاخرة"
-    ]
+    ],
+    "structuralSystem": "جدران نواة خرسانية مسلحة مع دعامات فولاذية مركبة وجملونات جسرية"
   },
   "atlantis-the-royal": {
     "name": "أتلانتس ذا رويال",
@@ -856,7 +867,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "description": "أطول برج سكني في العالم سابقاً بارتفاع 413 متراً و101 طابق في دبي مارينا.",
     "architecturalHighlights": [
       "101 طابق سكني وقبة كلاسيكية مزخرفة"
-    ]
+    ],
+    "structuralSystem": "جدار نواة خرسانية مسلحة مع إطار أعمدة محيطية"
   },
   "marina-101": {
     "name": "مارينا 101",
@@ -867,7 +879,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "description": "ثاني أطول برج في الإمارات بارتفاع 425 متراً في الطرف الشمالي لدبي مارينا.",
     "architecturalHighlights": [
       "تاج معماري مميز بارتفاع 45 متراً فوق السحاب"
-    ]
+    ],
+    "structuralSystem": "نواة قص خرسانية مسلحة عالية المقاومة مع إطارات دعامات خرسانية"
   },
   "address-downtown": {
     "name": "العنوان داون تاون",
@@ -878,7 +891,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "description": "برج فندقي وسكني بارتفاع 302 متراً بتصميم آرت ديكو المعاصر بجوار نافورة دبي ودبي مول.",
     "architecturalHighlights": [
       "إطلالات مباشرة على برج خليفة ونافورة دبي"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة وهيكل بلاطات مسطحة"
   },
   "almas-tower": {
     "name": "برج الماس",
@@ -889,7 +903,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "description": "مقر بورصة دبي للماس بارتفاع 360 متراً بتصميم مستوحى من أوجه الماس المصقول.",
     "architecturalHighlights": [
       "أطول برج في JLT وخزائن الماس الأشد حراسة في الشرق الأوسط"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة مع دعامات شعاعية عرضية"
   },
   "the-opus": {
     "name": "ذا أوبس",
@@ -901,7 +916,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "فراغ نحتي منحني في قلب المكعب الزجاجي وجسر علوي بارتفاع 71 متراً",
       "يضم فندق مي دبي بتصميم داخلي كامل من زاها حديد"
-    ]
+    ],
+    "structuralSystem": "برجان توأمان من الخرسانة المسلحة يربطهما جسر علوي من الجملونات الفولاذية المنحنية"
   },
   "sobha-seahaven": {
     "name": "شوبا سي هافن",
@@ -912,7 +928,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "description": "أبراج بحرية فائقة الفخامة في دبي هاربر بإطلالات 360 درجة على نخلة جميرا ومارينا اليخوت.",
     "architecturalHighlights": [
       "انحناءات مستوحاة من خطوط اليخوت الفارهة"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة ونظام بلاطات مسطحة مع دعامات محيطية"
   },
   "the-index-tower": {
     "name": "ذا إندكس تاور",
@@ -924,7 +941,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم بيئي يقلل امتصاص الحرارة بنسبة 40%",
       "ردهة سكايلوبي معلقة في الطابق 30 تفصل المكاتب عن الشقق السكنية"
-    ]
+    ],
+    "structuralSystem": "أكتاف خرسانية ضخمة في الطرفين مع فضاءات مركزية خالية من الأعمدة"
   },
   "wasl-tower": {
     "name": "برج وصل",
@@ -936,7 +954,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "واجهة من الخزف اللولبي الموفر للطاقة",
       "شقق فاخرة بإدارة فندق ماندرين أورينتال"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة مع أعمدة محيطية ملتفة مركبة من الفولاذ والخرسانة"
   },
   "burj-binghatti-jacob-co": {
     "name": "برج بن غاطي جاكوب آند كو",
@@ -948,7 +967,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "مرشح ليكون أطول برج سكني في العالم",
       "بنتهاوس البليونيرات في القمة الكريستالية"
-    ]
+    ],
+    "structuralSystem": "نواة مركزية من الخرسانة فائقة المقاومة مع دعامات وأعمدة ضخمة"
   },
   "ciel-tower": {
     "name": "برج سييل",
@@ -960,7 +980,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "الرقم القياسي العالمي لأطول فندق (365 متراً)",
       "مسبح إنفينيتي بانورامي في الطابق 81"
-    ]
+    ],
+    "structuralSystem": "جدران نواة خرسانية مسلحة مع إطارات محيطية مركبة"
   },
   "franck-muller-aeternitas": {
     "name": "فرانك مولر إيترنيتاس",
@@ -972,7 +993,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "ارتفاع 450 متراً و106 طوابق",
       "ساعة فرانك مولر الفلكية الأيقونية في قمة البرج"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة ضخمة مع جملونات دعامات مركبة من الفولاذ والخرسانة"
   },
   "il-primo": {
     "name": "إل بريمو",
@@ -984,7 +1006,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "إطلالات مباشرة على أوبرا دبي ونافورة دبي وبرج خليفة",
       "مساحات تبدأ من 500 حتى 1050 متراً مربعاً"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة مع بلاطات واسعة الفضاء مسبقة الإجهاد"
   },
   "uptown-tower": {
     "name": "أبتاون تاور",
@@ -996,7 +1019,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم ماسي يحاكي أوجه الألماس المشرقة",
       "حاصل على شهادة الاستدامة الذهبية LEED Gold"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة مع أعمدة محيطية ضخمة مركبة"
   },
   "the-palm-tower": {
     "name": "ذا بالم تاور",
@@ -1022,7 +1046,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم حلزوني حاصل على براءة اختراع مع أحواض سباحة معلقة",
       "أعلى عوائد إيجارية سياحية قصيرة الأجل في JVC"
-    ]
+    ],
+    "structuralSystem": "نواة أسطوانية من الخرسانة المسلحة مع بلاطات شعاعية كابولية مسبقة الإجهاد"
   },
   "vela-by-omniyat": {
     "name": "فيلا من أمنيات",
@@ -1034,7 +1059,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "38 وحدة فائقة الفخامة فقط على 30 طابقاً",
       "مسابح كابولية على شكل حرف L وإدارة دورشستر الفندقية"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة مع فضاءات واسعة مسبقة الإجهاد وإطارات كابولية فولاذية"
   },
   "dubai-creek-residences": {
     "name": "دبي كريك رزيدنسز",
@@ -1046,7 +1072,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "الواجهة البحرية الأولى لمارينا الخور",
       "إطلالات خلابة على غروب الشمس وبرج خليفة"
-    ]
+    ],
+    "structuralSystem": "إطار خرساني مسلح مع جدران نواة قص"
   },
   "address-sky-view": {
     "name": "العنوان سكاي فيو",
@@ -1058,7 +1085,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "جسر سكايلينك المعلق بطول 85 متراً ومنصة زجاجية معلقة",
       "اتصال مباشر بمترو دبي ودبي مول"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية مسلحة متصلة بجسر علوي من الجملونات الفولاذية الإنشائية"
   },
   "mercedes-benz-places": {
     "name": "مرسيدس-بنز بليسز",
@@ -1070,7 +1098,8 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "architecturalHighlights": [
       "تصميم ديناميكي انسيابي مستوحى من سيارات مرسيدس الفارهة",
       "واجهة كهروضوئية شمسية مدمجة بمساحة 75,000 قدم مربع"
-    ]
+    ],
+    "structuralSystem": "نواة خرسانية عالية الأداء مع أعمدة محيطية منحنية مركبة"
   },
   "burj-azizi": {
     "name": "برج عزيزي (Burj Azizi)",

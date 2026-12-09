@@ -1,3 +1,10 @@
+import { LanguageCode } from "@/i18n/languages";
+import {
+  LOCALIZED_DEVELOPERS,
+  DEVELOPER_TIER_I18N,
+  DEVELOPER_ESCROW_I18N,
+} from "./localizedDevelopers";
+
 export interface Developer {
   id: string;
   slug: string;
@@ -428,12 +435,25 @@ const DEVELOPERS_RU: Record<string, Partial<Developer>> = {
 };
 
 export function getLocalizedDeveloper(developer: Developer, lang: string): Developer {
-  if (lang !== "ru") return developer;
-  const loc = DEVELOPERS_RU[developer.slug.toLowerCase()];
-  if (!loc) return developer;
+  const code = (lang || "en") as LanguageCode;
+  if (code === "en") return developer;
+
+  const loc =
+    code === "ru"
+      ? DEVELOPERS_RU[developer.slug.toLowerCase()]
+      : LOCALIZED_DEVELOPERS[code]?.[developer.slug.toLowerCase()];
+
+  const localizedTier =
+    (DEVELOPER_TIER_I18N[developer.tier]?.[code] as Developer["tier"]) || developer.tier;
+  const localizedEscrow =
+    (DEVELOPER_ESCROW_I18N[developer.dldEscrowRating]?.[code] as Developer["dldEscrowRating"]) ||
+    developer.dldEscrowRating;
+
   return {
     ...developer,
-    ...loc,
-    highlights: loc.highlights || developer.highlights,
+    ...(loc || {}),
+    tier: localizedTier,
+    dldEscrowRating: localizedEscrow,
+    highlights: loc?.highlights || developer.highlights,
   };
 }
