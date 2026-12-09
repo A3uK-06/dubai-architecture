@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (45 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (46 TOWERS)
 ================================================================================
 
 ---
@@ -737,6 +737,22 @@ Service Charge (Mollak): 34 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Conceived by Lord Norman Foster and Foster + Partners for Alpago Properties on the coveted West Beach frontage of Palm Jumeirah, Palm Flower is an architectural collector's trophy comprising just 11 bespoke mega-penthouses across 12 sculptural levels. Inspired by the delicate symmetry of a blossoming desert flower, the low-rise boutique tower features sweeping cantilevered petal-like floorplates encased in floor-to-ceiling ultra-clear structural glazing. Each full-floor sanctuary—crowned by a two-storey sky mega-penthouse—features private direct-to-foyer elevator access, expansive 360-degree wrap-around waterfront terraces, private cantilevered infinity pools overlooking the Arabian Gulf and Dubai Marina skyline, and private subterranean gallery garages.
 
+---
+Tower: Orla by Omniyat
+Slug: orla-by-omniyat
+URL: https://dubai-architecture.info/buildings/orla-by-omniyat/
+Architectural Height: 60 m (197 ft)
+Floors: 13
+Completion Year: 2027
+District: Palm Jumeirah
+Architect: Foster + Partners
+Developer: Omniyat
+Structural System: Staggered reinforced concrete shear-core frames with long-span post-tensioned cantilevered terrace decks and marine-grade composite facade fins
+Estimated Gross Yield: 5.8% - 7.1%
+Service Charge (Mollak): 35 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Crowning a 29,000-square-meter beachfront peninsula at the apex of Palm Jumeirah's West Crescent, Orla by Omniyat is a flagship ultra-prime residential resort crafted by Foster + Partners and managed by the legendary Dorchester Collection. Comprising three staggered, interlocking sculptural buildings spanning ~60 meters across 13 levels, the development accommodates an exclusive enclave of ~86–89 two-to-four-bedroom simplexes, duplex sky residences, sky palaces, and private beachfront mansions. Designed to embrace natural coastal breezes and uninterrupted 270-degree views of the Arabian Gulf and Dubai skyline, Orla pairs expansive private infinity-pool terraces and interiors by YODEZEEN with direct access to one of the finest private sandy beaches on Palm Jumeirah, signature beach club cabanas, and five-star Dorchester Collection hospitality.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -774,7 +790,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Orla by Omniyat (Dorchester Collection / Foster + Partners), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---
