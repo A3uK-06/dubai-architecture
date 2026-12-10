@@ -432,6 +432,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
     tr: "Az katlı en-boy oranı ilave sönümleyici olmadan olağanüstü yapısal rijitlik sağlar",
     hi: "कम ऊंचाई वाला पहलू अनुपात सहायक डैम्पर्स के बिना असाधारण संरचनात्मक कठोरता प्रदान करता है",
     ur: "متوازن پھیلاؤ والی ساخت بنا کسی اضافی ڈیمپر کے بے پناہ مضبوطی فراہم کرتی ہے"
+  },
+  "Aerodynamic horizontal facade fins and stepped coastal massing reducing sea-breeze uplift": {
+    "en": "Aerodynamic horizontal facade fins and stepped coastal massing reducing sea-breeze uplift",
+    "ru": "Аэродинамические горизонтальные фасадные рёбра и ступенчатый прибрежный силуэт, снижающие ветровой подпор",
+    "ar": "زعانف واجهة أفقية ديناميكية هوائية وكتلة ساحلية متدرجة تقلل من ضغط الرياح البحرية",
+    "zh": "空气动力学水平立面鳍片与阶梯式滨海形体，有效削减海风上托力",
+    "de": "Aerodynamische horizontale Fassadenlamellen und gestaffelte Kubatur zur Windlastreduktion",
+    "fr": "Ailettes de façade horizontales aérodynamiques et volumétrie en gradins réduisant la portance éolienne",
+    "it": "Alette orizzontali aerodinamiche e volumi sfalsati che riducono la spinta dei venti marini",
+    "tr": "Deniz rüzgarı kaldırma etkisini azaltan aerodinamik yatay cephe kanatları ve kademeli kütle",
+    "hi": "समुद्री हवा के दबाव को कम करने वाले एयरोडायनामिक क्षैतिज फिन और स्टेप्ड तटीय डिज़ाइन",
+    "ur": "سمندری ہوا کے دباؤ کو کم کرنے والے ایروڈائنامک افقی فنز اور اسٹیپڈ ساحلی ڈیزائن"
   }
 };
 
@@ -747,6 +759,18 @@ export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
     tr: "C50/60 beton",
     hi: "C50/60 कंक्रीट",
     ur: "C50/60 معیاری کنکریٹ"
+  },
+  "C50 / C60 Marine Durability Concrete": {
+    "en": "C50 / C60 Marine Durability Concrete",
+    "ru": "Бетон класса C50 / C60 повышенной морской стойкости",
+    "ar": "خرسانة متانة بحرية بدرجة C50 / C60",
+    "zh": "C50 / C60 海工高耐久混凝土",
+    "de": "C50 / C60 Marine-Hochleistungsbeton",
+    "fr": "Béton marin haute durabilité C50 / C60",
+    "it": "Calcestruzzo marino ad alta durabilità C50 / C60",
+    "tr": "C50 / C60 Deniz Dayanımlı Beton",
+    "hi": "C50 / C60 मरीन ड्यूरेबिलिटी कंक्रीट",
+    "ur": "C50 / C60 میرین ڈیوریبلٹی کنکریٹ"
   }
 };
 
@@ -798,5 +822,17 @@ export const LATERAL_EXTRA_I18N: Record<string, Record<string, string>> = {
     tr: "BAE sismik ve rüzgar yönetmeliklerine uygun tasarlanmış eşleştirilmiş donatılı kayma çekirdekleri",
     hi: "संयुक्त अरब अमीरात भूकंपीय और पवन कोड के लिए डिज़ाइन किए गए युग्मित प्रबलित कतरनी कोर",
     ur: "یو اے ای کے زلزلہ اور طوفانی ہواؤں کے کوڈز کے تحت تیار کردہ جوڑے ہوئے شیئر کورز"
+  },
+  "Reinforced concrete shear cores integrated with post-tensioned floor diaphragms": {
+    "en": "Reinforced concrete shear cores integrated with post-tensioned floor diaphragms",
+    "ru": "Железобетонные ядра жёсткости, объединённые с преднапряжёнными дисками перекрытий",
+    "ar": "نوى قص خرسانية مسلحة مدمجة مع أغشية بلاطات لاحقة الشد",
+    "zh": "钢筋混凝土剪力核心筒与后张预应力楼板刚性隔板协同受力体系",
+    "de": "Stahlbeton-Schubkerne integriert mit vorgespannten Deckenscheiben",
+    "fr": "Noyaux de contreventement en béton armé intégrés aux diaphragmes précontraints",
+    "it": "Nuclei di taglio in cemento armato integrati con diaframmi post-tesi",
+    "tr": "Art germeli döşeme diyaframlarıyla bütünleşik betonarme perde çekirdekler",
+    "hi": "पोस्ट-टेंशन फ्लोर डायाफ्राम के साथ एकीकृत प्रबलित कंक्रीट शीयर कोर",
+    "ur": "پوسٹ ٹینشنڈ فلور ڈایافرامز کے ساتھ مربوط مضبوط کنکریٹ شیئر کورز"
   }
 };

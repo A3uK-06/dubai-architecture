@@ -378,6 +378,18 @@ export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
     tr: "STC 54 dB (havaalanı standardında özel akustik zayıflatma cephe kabuğu)",
     hi: "STC 54 dB (विशिष्ट हवाई अड्डे के ध्वनिक क्षीणन लिफाफा)",
     ur: "STC 54 dB (ہوائی جہازوں کے شور کو روکنے والی ایئرپورٹ گریڈ فساڈ شیلڈ)"
+  },
+  "STC 55 dB (Double-laminated marine sliding glass dampening Crescent waves and breeze)": {
+    "en": "STC 55 dB (Double-laminated marine sliding glass dampening Crescent waves and breeze)",
+    "ru": "STC 55 дБ (Двойной ламинированный морской раздвижной стеклопакет, гасящий шум волн и ветра)",
+    "ar": "STC 55 ديسيبل (زجاج بحري مزدوج مصفح يمتص صوت أمواج الهلال والرياح)",
+    "zh": "STC 55 dB（双层海工夹胶推拉隔音玻璃，有效消减海浪与海风声）",
+    "de": "STC 55 dB (Doppelt laminiertes Marine-Schiebeglas dämpft Wellen- und Windgeräusche)",
+    "fr": "STC 55 dB (Double vitrage marin feuilleté atténuant les vagues et la brise du Croissant)",
+    "it": "STC 55 dB (Doppio vetro scorrevole marino stratificato contro onde e brezza)",
+    "tr": "STC 55 dB (Hilal dalgalarını ve rüzgarı sönümleyen çift lamine marine sürme cam)",
+    "hi": "STC 55 dB (क्रिसेंट की लहरों और हवा को शांत करने वाला डबल-लैमिनेटेड मरीन स्लाइडिंग ग्लास)",
+    "ur": "STC 55 dB (کریسنٹ کی لہروں اور ہوا کے شور کو دبانے والا ڈبل لیمینیٹڈ میرین سلائیڈنگ گلاس)"
   }
 };
 
@@ -840,6 +852,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
     tr: "Kristal tatlı su lagününe bakan derin gölgeli açık hava locaları",
     hi: "क्रिस्टल मीठे पानी के लैगून की अनदेखी गहरी छायांकित आउटडोर लॉगगिआस",
     ur: "شفاف میٹھے پانی کے جھیل کا سکون بخش نظارہ پیش کرنے والی سایہ دار گہری لاجیا بالکنیاں"
+  },
+  "Deep private wrap-around yacht-deck terraces suited for outdoor dining and oceanfront lounging": {
+    "en": "Deep private wrap-around yacht-deck terraces suited for outdoor dining and oceanfront lounging",
+    "ru": "Глубокие приватные круговые террасы в стиле яхтенных палуб для ужинов на свежем воздухе и отдыха у океана",
+    "ar": "تراسات خاصة عميقة محيطة على طراز أسطح اليخوت مثالية لتناول الطعام والاسترخاء أمام البحر",
+    "zh": "深邃私家环绕式游艇甲板露台，适合户外晚宴与海滨休憩",
+    "de": "Tiefe umlaufende Yachtdeck-Terrassen für Outdoor-Dining und Entspannung am Meer",
+    "fr": "Profondes terrasses privées façon pont de yacht idéales pour les dîners face à la mer",
+    "it": "Ampie terrazze private avvolgenti stile ponte di yacht per pranzi all'aperto vista mare",
+    "tr": "Açık havada yemek ve deniz kenarında dinlenmeye uygun derin özel yat güvertesi terasları",
+    "hi": "आउटडोर डाइनिंग और समुद्र के सामने विश्राम के लिए गहरे निजी रैप-अराउंड यॉट-डेक टेरेस",
+    "ur": "آؤٹ ڈور ڈائننگ اور سمندر کے سامنے آرام کے لیے گہرے نجی ریپ اراؤنڈ یاٹ ڈیک ٹیرسز"
   }
 };
 

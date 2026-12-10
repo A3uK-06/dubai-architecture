@@ -444,6 +444,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
     tr: "Seramik frit desenli, çift camlı yüksek performanslı yansıtıcı cam",
     hi: "सिरेमिक फ्रिट के साथ डबल-ग्लेज़्ड उच्च-प्रदर्शन परावर्तक ग्लास",
     ur: "سیرامک ڈیزائن کے ساتھ ڈبل گلیزڈ ہائی پرفارمنس ریفلیکٹو گلاس"
+  },
+  "Floor-to-ceiling double-glazed Low-E acoustic sliding curtain wall with thermally broken champagne-anodized aluminum frames": {
+    "en": "Floor-to-ceiling double-glazed Low-E acoustic sliding curtain wall with thermally broken champagne-anodized aluminum frames",
+    "ru": "Раздвижное панорамное остекление в пол с двойным акустическим Low-E стеклопакетом и терморазрывным анодированным профилем цвета шампань",
+    "ar": "واجهة زجاجية منزلقة من الأرض إلى السقف بزجاج مزدوج عازل للصوت Low-E وإطارات ألمنيوم مؤكسد بلون الشمبانيا",
+    "zh": "落地双层中空Low-E隔音推拉玻璃幕墙，配香槟色阳极氧化断桥铝合金框",
+    "de": "Raumhohe Zweifach-Low-E-Akustikschiebefassade mit thermisch getrennten champagner-eloxierten Alurahmen",
+    "fr": "Mur-rideau coulissant toute hauteur double vitrage acoustique Low-E à rupture de pont thermique bronze champagne",
+    "it": "Facciata scorrevole a tutta altezza con doppio vetro acustico Low-E e telai a taglio termico color champagne",
+    "tr": "Isı bariyerli şampanya eloksal alüminyum çerçeveli, tavandan tabana çift camlı Low-E akustik sürme cephe",
+    "hi": "थर्मली ब्रोकन शैंपेन-एनोडाइज्ड एल्युमीनियम फ्रेम के साथ फ्लोर-टू-सीलिंग डबल-ग्लेज़्ड लो-ई एकॉस्टिक स्लाइडिंग कर्टेन वॉल",
+    "ur": "تھرملی بروکن شیمپین ایلومینیم فریم کے ساتھ فرش تا چھت ڈبل گلیزڈ لو-ای اکوسٹک سلائیڈنگ کرٹن وال"
   }
 };
 
@@ -891,5 +903,17 @@ export const BMU_I18N: Record<string, Record<string, string>> = {
     tr: "Teleskopik bomlu çatıya monte otomatik vinç BMU üniteleri",
     hi: "टेलीस्कोपिंग जिब्स के साथ स्वचालित छत पर लगे क्रेन बीएमयू यूनिट",
     ur: "ٹیلی اسکوپک بازوؤں کے ساتھ چھت پر نصب خودکار فساڈ مینٹیننس کرینز"
+  },
+  "Integrated rooftop rail davit arms with mobile coastal terrace cradle access": {
+    "en": "Integrated rooftop rail davit arms with mobile coastal terrace cradle access",
+    "ru": "Встроенные кровельные рельсовые консольные балки (давиты) с мобильными люльками вдоль террас",
+    "ar": "أذرع رافعة مدمجة على السطح مع منصات صيانة متحركة للواجهات الساحلية",
+    "zh": "屋顶集成轨道式吊臂擦窗机配沿海露台移动吊篮",
+    "de": "Integrierte Dachschienen-Auslegerarme mit mobiler Küstenterrassen-Befahranlage",
+    "fr": "Potences sur rail en toiture avec nacelle mobile longeant les terrasses côtières",
+    "it": "Bracci davit integrati su binario in copertura con cestello mobile lungo le terrazze",
+    "tr": "Çatı raylı entegre vinç kolları ve hareketli sahil terası bakım sepeti",
+    "hi": "मोबाइल तटीय टेरेस क्रैडल एक्सेस के साथ एकीकृत रूफटॉप रेल डेविट आर्म्स",
+    "ur": "موبائل ساحلی ٹیرس کریڈل رسائی کے ساتھ مربوط روف ٹاپ ریل ڈیوٹ آرمز"
   }
 };
