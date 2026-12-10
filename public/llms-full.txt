@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (46 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (47 TOWERS)
 ================================================================================
 
 ---
@@ -753,6 +753,22 @@ Service Charge (Mollak): 35 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Crowning a 29,000-square-meter beachfront peninsula at the apex of Palm Jumeirah's West Crescent, Orla by Omniyat is a flagship ultra-prime residential resort crafted by Foster + Partners and managed by the legendary Dorchester Collection. Comprising three staggered, interlocking sculptural buildings spanning ~60 meters across 13 levels, the development accommodates an exclusive enclave of ~86–89 two-to-four-bedroom simplexes, duplex sky residences, sky palaces, and private beachfront mansions. Designed to embrace natural coastal breezes and uninterrupted 270-degree views of the Arabian Gulf and Dubai skyline, Orla pairs expansive private infinity-pool terraces and interiors by YODEZEEN with direct access to one of the finest private sandy beaches on Palm Jumeirah, signature beach club cabanas, and five-star Dorchester Collection hospitality.
 
+---
+Tower: Ellington Beach House
+Slug: ellington-beach-house
+URL: https://dubai-architecture.info/buildings/ellington-beach-house/
+Architectural Height: 35 m (115 ft)
+Floors: 8
+Completion Year: 2024
+District: Palm Jumeirah
+Architect: RSP
+Developer: Ellington Properties
+Structural System: Reinforced concrete flat-slab structural frame with post-tensioned cantilevered wrap-around balconies and marine-protected travertine cladding
+Estimated Gross Yield: 7.4% - 9.1%
+Service Charge (Mollak): 24.5 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Positioned along the serene East Crescent of Palm Jumeirah, Ellington Beach House (EBH) is a completed boutique coastal sanctuary crafted by design-led developer Ellington Properties and RSP Architects. Drawing inspiration from superyacht architecture, the 8-storey waterfront residence pairs crisp white architectural lines, travertine stone facades, and champagne-bronze louvers with expansive floor-to-ceiling glass. Comprising ~123 curated 1-to-4-bedroom residences and private-pool penthouses, the building is celebrated across Dubai's prime rental market for Ellington's tactile craftsmanship—Italian marble countertops, bespoke joinery, integrated Gaggenau/Miele-tier appliances—alongside a resort-grade 40-meter beachfront infinity pool, private beach access, padel court, and hydrotherapy spa.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -790,7 +806,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Orla by Omniyat (Dorchester Collection / Foster + Partners), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Orla by Omniyat (Dorchester Collection / Foster + Partners), Ellington Beach House (Boutique Beachfront by Ellington / RSP), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---

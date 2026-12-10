@@ -756,6 +756,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Представлен Omniyat в конце 2022 года как флагманская пляжная резиденция Dorchester Collection на западной оконечности Пальмы Джумейра (сдача — 2027 год).",
     "structuralSystem": "Ступенчатые монолитные железобетонные ядра жёсткости с длиннопролётными преднапряжёнными консольными террасами и морскими композитными рёбрами фасада"
+  },
+  "ellington-beach-house": {
+    "name": "Эллингтон Бич Хаус (Ellington Beach House)",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Бутиковый жилой комплекс",
+    "description": "Сданный бутиковый пляжный комплекс от дизайн-девелопера Ellington Properties и бюро RSP на спокойном Восточном полумесяце Palm Jumeirah. 8-этажное здание в эстетике суперъяхт сочетает чистые белые линии, травертин, ламели цвета шампань-бронза и панорамное остекление в пол. Коллекция из ~123 резиденций (от 1 до 4 спален и пентхаусы с собственными бассейнами) славится эталонным качеством отделки Ellington — итальянский мрамор, столярные изделия на заказ, встроенная техника европейских брендов, 40-метровый пляжный инфинити-бассейн, частный пляж, падел-корт и спа-зона — что обеспечивает стабильно высокий спрос и ставку аренды.",
+    "architecturalHighlights": [
+      "Яхтенная архитектура от RSP с натуральным травертином и ламелями цвета шампань-бронза",
+      "Сданный клубный дом на ~123 резиденции с фирменной премиальной отделкой Ellington Properties",
+      "40-метровый пляжный инфинити-бассейн, кабаны, собственный белый пляж, падел-корт и велнес-клуб",
+      "Высокая арендная доходность (7.4%–9.1%) благодаря ликвидным форматам 1–4 спален на Пальме"
+    ],
+    "historicalNote": "Завершён и сдан в конце 2024 года как дебютный ультрапрайм-проект Ellington Properties на береговой линии Восточного полумесяца Пальмы.",
+    "structuralSystem": "Монолитный железобетонный безригельный каркас с преднапряжёнными консольными балконами и навесным фасадом из морского травертина"
   }
 };
 
@@ -1422,6 +1438,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "كشفت عنه أمنيات أواخر 2022 ليكون أيقونة دورتشستر كوليكشن الشاطئية في أقصى غرب نخلة جميرا (التسليم في 2027).",
     "structuralSystem": "هياكل خرسانية متدرجة متشابكة مع بلاطات تراس كابولية لاحقة الشد وزعانف واجهة مقاومة للبيئة البحرية"
+  },
+  "ellington-beach-house": {
+    "name": "إلينغتون بيتش هاوس (Ellington Beach House)",
+    "architect": "RSP",
+    "developer": "إلينغتون العقارية (Ellington Properties)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "مجمع سكني بوتيكي على الشاطئ",
+    "description": "ملاذ ساحلي مكتمل بتصميم مستوحى من اليخوت الفاخرة من تطوير إلينغتون العقارية ومكتب RSP على الهلال الشرقي الهادئ لنخلة جميرا. يضم المبنى المكون من 8 طوابق نحو 123 وحدة سكنية (1 إلى 4 غرف نوم وبنتهاوس بمسابح خاصة)، ويشتهر بجودة التشطيبات الفائقة من إلينغتون، والرخام الإيطالي، ومسبح إنفينيتي بطول 40 متراً على الشاطئ الخاص، وملعب بادل، ومنتجع صحي، مما يضمن طلباً إيجارياً مرتفعاً وعوائد قوية.",
+    "architecturalHighlights": [
+      "عمارة مستوحاة من اليخوت بتصميم RSP مع حجر الترافرتين ولمسات البرونز الشمباني",
+      "مشروع بوتيكي جاهز يضم ~123 مسكناً بجودة تشطيبات إلينغتون المرجعية",
+      "مسبح إنفينيتي شاطئي بطول 40 متراً، شاطئ رملي خاص، ملعب بادل ونادٍ صحي",
+      "عوائد إيجارية مرتفعة (7.4%–9.1%) بفضل الطلب القوي على شقق النخلة الجاهزة"
+    ],
+    "historicalNote": "اكتمل تسليمه في أواخر 2024 كأول مشروع شاطئي فائق الفخامة لشركة إلينغتون العقارية على الهلال الشرقي لنخلة جميرا.",
+    "structuralSystem": "هيكل خرساني مسطح متجانس مع شرفات كابولية لاحقة الشد وتكسية حجر ترافرتين مقاومة للملوحة البحرية"
   }
 };
 
@@ -2139,6 +2171,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "由 Omniyat 于2022年末发布，作为多切斯特精选酒店在棕榈岛西端的海滨旗舰作品，预计2027年交付。",
     "structuralSystem": "交错现浇钢筋混凝土核心筒框架配大跨度后张预应力悬挑露台及海洋级复合遮阳鳍片"
+  },
+  "ellington-beach-house": {
+    "name": "艾灵顿海滩公馆 (Ellington Beach House)",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "精品海滨住宅",
+    "description": "由以设计见长的开发商 Ellington Properties 携手 RSP 建筑事务所打造，坐落于朱美拉棕榈岛宁静东新月一线的已交付精品海滨住宅。8层游艇俱乐部风格建筑融汇白色简洁线条、石灰华石材、香槟古铜百叶与落地玻璃幕墙，仅设约123套1至4居室及带私家泳池顶层豪宅。项目以 Ellington 标杆级精装交付品质、40米海景无边泳池、私属白沙滩与高租金回报率著称。",
+    "architecturalHighlights": [
+      "RSP 打造的游艇灵感低密建筑，外立面采用石灰华石材与香槟古铜格栅",
+      "已竣工交付约123户精品社区，秉承 Ellington Properties 顶级室内精装工艺",
+      "40米一线海景无边泳池、私家白沙滩、板式网球场及水疗康养会所",
+      "凭借棕榈岛稀缺现房精品定位，实现7.4%–9.1%的高租金收益率"
+    ],
+    "historicalNote": "于2024年末竣工交付，是 Ellington Properties 在朱美拉棕榈岛东新月的首个超一线海滨力作。",
+    "structuralSystem": "现浇钢筋混凝土无梁平板框架配后张预应力悬挑环绕阳台及耐海蚀石灰华幕墙系统"
   }
 };
 
@@ -2856,6 +2904,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Ende 2022 von Omniyat als Flaggschiff der Dorchester Collection am Westkap von Palm Jumeirah vorgestellt (Fertigstellung 2027).",
     "structuralSystem": "Gestaffelte Stahlbeton-Schubkerne mit weit auskragenden Spannbeton-Terrassendecken und marinen Verbundlamellen"
+  },
+  "ellington-beach-house": {
+    "name": "Ellington Beach House",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "Palm Jumeirah",
+    "type": "Boutique-Strandresidenz",
+    "description": "Fertiggestelltes Boutique-Strandrefugium von Ellington Properties und RSP Architects am ruhigen Ost-Halbmond von Palm Jumeirah. Inspiriert vom Superyacht-Design verbindet das 8-stöckige Gebäude weißen Architekturbeton, Travertin und Champagner-Bronze-Lamellen. Rund 123 Einheiten (1–4 Schlafzimmer & Penthouses) überzeugen durch Ellingtons erstklassige Innenausstattung, einen 40-m-Infinity-Pool am Privatstrand und hohe Mietrenditen.",
+    "architecturalHighlights": [
+      "Vom Yachtdesign inspirierte Architektur von RSP mit Travertin und Champagner-Bronze-Akzenten",
+      "Fertiggestelltes Boutique-Projekt (~123 Einheiten) mit Ellingtons herausragender Verarbeitungsqualität",
+      "40-Meter-Infinity-Pool direkt am Privatstrand, Padel-Court und Hydrotherapie-Spa",
+      "Starke Mietrendite (7,4%–9,1%) durch hohe Nachfrage nach bezugsfertigem Design-Wohnen"
+    ],
+    "historicalNote": "Ende 2024 fertiggestellt und übergeben als erstes Ultra-Prime-Strandprojekt von Ellington Properties auf Palm Jumeirah.",
+    "structuralSystem": "Stahlbeton-Flachdeckenkonstruktion mit vorgespannten Kragbalkonen und maritim geschützter Travertinfassade"
   }
 };
 
@@ -3573,6 +3637,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Dévoilé par Omniyat fin 2022 comme résidence balnéaire phare de Dorchester Collection à l'extrémité ouest de Palm Jumeirah (livraison 2027).",
     "structuralSystem": "Noyaux en béton armé décalés avec dalles de terrasse précontraintes en porte-à-faux et brise-soleil composites marins"
+  },
+  "ellington-beach-house": {
+    "name": "Ellington Beach House",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "Palm Jumeirah",
+    "type": "Résidence Balnéaire Boutique",
+    "description": "Sanctuaire côtier livré, signé Ellington Properties et RSP Architects sur le croissant Est de Palm Jumeirah. Inspiré de l'univers des superyachts, cet immeuble de 8 étages associe lignes blanches épurées, pierre de travertin et brise-soleil bronze champagne. Ses ~123 résidences (1 à 4 chambres et penthouses) se distinguent par des finitions haut de gamme, une piscine à débordement de 40 m sur plage privée, terrain de padel et forte rentabilité locative.",
+    "architecturalHighlights": [
+      "Architecture inspirée du yachting par RSP en pierre de travertin et bronze champagne",
+      "Résidence boutique livrée (~123 lots) réputée pour la qualité d'exécution d'Ellington Properties",
+      "Piscine à débordement de 40 m face à la plage privée, court de padel et spa bien-être",
+      "Rendement locatif élevé (7,4%–9,1%) porté par la demande immédiate sur le croissant"
+    ],
+    "historicalNote": "Livré fin 2024 comme premier projet balnéaire ultra-prime d'Ellington Properties sur le croissant Est de Palm Jumeirah.",
+    "structuralSystem": "Structure en dalles plates de béton armé avec balcons précontraints en porte-à-faux et parement en travertin marin"
   }
 };
 
@@ -4290,6 +4370,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Svelato da Omniyat a fine 2022 come santuario balneare di punta di Dorchester Collection sulla punta occidentale di Palm Jumeirah (consegna 2027).",
     "structuralSystem": "Nuclei sfalsati in calcestruzzo armato con terrazze a sbalzo post-tese e schermature composite marine"
+  },
+  "ellington-beach-house": {
+    "name": "Ellington Beach House",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "Palm Jumeirah",
+    "type": "Residenza Boutique sul Mare",
+    "description": "Esclusivo complesso balneare completato da Ellington Properties e RSP Architects sull'East Crescent di Palm Jumeirah. Ispirato al design dei superyacht, l'edificio di 8 piani unisce linee bianche, travertino e frangisole bronzo champagne. Circa 123 residenze (1–4 camere e attici) offrono finiture d'eccellenza firmate Ellington, piscina infinity da 40 m su spiaggia privata, campo da padel e ottima redditività da locazione.",
+    "architecturalHighlights": [
+      "Architettura ispirata agli yacht firmata RSP con rivestimenti in travertino e bronzo champagne",
+      "Complesso boutique completato (~123 unità) celebre per la qualità costruttiva di Ellington",
+      "Piscina a sfioro da 40 m fronte spiaggia privata, campo da padel e spa idroterapica",
+      "Elevati rendimenti locativi (7,4%–9,1%) grazie alla forte domanda di appartamenti pronti"
+    ],
+    "historicalNote": "Completato e consegnato a fine 2024 come primo progetto fronte mare ultra-prime di Ellington Properties a Palm Jumeirah.",
+    "structuralSystem": "Telaio in calcestruzzo armato a soletta piana con balconi post-tesi a sbalzo e rivestimento in travertino marino"
   }
 };
 
@@ -5007,6 +5103,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Omniyat tarafından 2022 sonunda Palm Jumeirah'nın batı ucundaki amiral gemisi Dorchester Collection projesi olarak tanıtıldı (teslim 2027).",
     "structuralSystem": "Uzun açıklıklı art germeli konsol teras döşemeleri ve deniz sınıfı kompozit kanatlara sahip kademeli betonarme çekirdekler"
+  },
+  "ellington-beach-house": {
+    "name": "Ellington Beach House",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "Palm Jumeirah",
+    "type": "Butik Sahil Rezidansı",
+    "description": "Ellington Properties ve RSP Architects tarafından Palm Jumeirah Doğu Hilali'nde tamamlanan butik sahil rezidansı. Süperyat estetiğinden ilham alan 8 katlı yapı; beyaz mimari hatları, traverten taşı ve şampanya-bronz güneş kırıcılarıyla öne çıkıyor. Yaklaşık 123 adet 1–4 yatak odalı daire ve özel havuzlu penthouse; Ellington'ın üstün iç mekan işçiliği, özel plajda 40 metrelik sonsuzluk havuzu, padel kortu ve yüksek kira getirisi sunuyor.",
+    "architecturalHighlights": [
+      "RSP imzalı süperyat esintili mimari, traverten taş ve şampanya-bronz cephe detayları",
+      "Ellington Properties'in ödüllü iç mekan kalitesiyle teslim edilmiş ~123 ünitelik butik proje",
+      "Özel kumsalda 40 metrelik sonsuzluk havuzu, padel kortu ve hidroterapi spa merkezi",
+      "Palm Jumeirah'da hazır daire talebiyle desteklenen yüksek kira getirisi (%7,4–%9,1)"
+    ],
+    "historicalNote": "2024 sonunda tamamlanarak Ellington Properties'in Palm Jumeirah Doğu Hilali'ndeki ilk sahil projesi olarak teslim edildi.",
+    "structuralSystem": "Art germeli konsol balkonlara ve deniz dayanımlı traverten kaplamaya sahip betonarme düz döşeme sistemi"
   }
 };
 
@@ -5724,6 +5836,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2022 के अंत में Omniyat द्वारा पाम जुमेराह के पश्चिमी सिरे पर Dorchester Collection के प्रमुख बीचफ्रंट प्रोजेक्ट के रूप में लॉन्च (2027 में पूर्ण)।",
     "structuralSystem": "लॉन्ग-स्पैन पोस्ट-टेंशन कैंटिलीवर टेरेस डेक और मरीन-ग्रेड कंपोजिट फिन के साथ स्टेजर्ड प्रबलित कंक्रीट कोर फ्रेम"
+  },
+  "ellington-beach-house": {
+    "name": "एलिंगटन बीच हाउस (Ellington Beach House)",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "बुटीक बीचफ्रंट रेजिडेंस",
+    "description": "पाम जुमेराह के शांत ईस्ट क्रिसेंट पर एलिंगटन प्रॉपर्टीज (Ellington Properties) और RSP आर्किटेक्ट्स द्वारा निर्मित एक तैयार (Completed) बुटीक बीचफ्रंट प्रोजेक्ट। सुपरयॉट डिज़ाइन से प्रेरित इस 8-मंजिला इमारत में ट्रैवर्टीन पत्थर, शैंपेन-ब्रॉन्ज़ लाउवर्स और फ्लोर-टू-सीलिंग ग्लास का उपयोग किया गया है। ~123 आवासों (1–4 बेडरूम और पेंटहाउस) वाला यह प्रोजेक्ट उच्च श्रेणी की फिनिशिंग, 40 मीटर के इन्फिनिटी पूल, निजी समुद्र तट और उच्च किराया आय (7.4%–9.1%) के लिए जाना जाता है।",
+    "architecturalHighlights": [
+      "RSP द्वारा सुपरयॉट-प्रेरित वास्तुकला, ट्रैवर्टीन पत्थर और शैंपेन-ब्रॉन्ज़ फिनिश",
+      "Ellington Properties की उत्कृष्ट इंटीरियर गुणवत्ता के साथ तैयार ~123 बुटीक आवास",
+      "निजी समुद्र तट पर 40-मीटर इन्फिनिटी पूल, पैडल कोर्ट और हाइड्रोथेरेपी स्पा",
+      "पाम जुमेराह पर तैयार लग्ज़री इकाइयों की मांग से प्रेरित मजबूत किराया प्रतिफल (7.4%–9.1%)"
+    ],
+    "historicalNote": "2024 के अंत में पाम जुमेराह के ईस्ट क्रिसेंट पर Ellington Properties के पहले बीचफ्रंट प्रोजेक्ट के रूप में पूर्ण।",
+    "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर बालकनियों और मरीन-प्रोटेक्टेड ट्रैवर्टीन क्लैडिंग के साथ प्रबलित कंक्रीट फ्लैट-स्लैब फ्रेम"
   }
 };
 
@@ -6441,6 +6569,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "امنیات کی جانب سے 2022 کے آخر میں پام جمیرہ کے مغربی سرے پر ڈورچیسٹر کلیکشن کے فلیگ شپ ساحلی پراجیکٹ کے طور پر متعارف کرایا گیا (تکمیل 2027)۔",
     "structuralSystem": "طویل اسپین پوسٹ ٹینشنڈ کینٹی لیور ٹیرس ڈیکس اور میرین گریڈ کمپوزٹ فنز کے ساتھ اسٹیگرڈ مضبوط کنکریٹ کور فریم"
+  },
+  "ellington-beach-house": {
+    "name": "ایلنگٹن بیچ ہاؤس (Ellington Beach House)",
+    "architect": "RSP",
+    "developer": "Ellington Properties",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "بوتیک ساحلی رہائش گاہ",
+    "description": "پام جمیرہ کے پرسکون مشرقی ہلال پر ایلنگٹن پراپرٹیز (Ellington Properties) اور RSP آرکیٹیکٹس کا مکمل شدہ بوتیک ساحلی پراجیکٹ۔ سپر یاٹ طرزِ تعمیر سے متاثر 8 منزلہ عمارت ٹراورٹائن پتھر، شیمپین برونز لوورز اور فرش تا چھت شیشے کا امتزاج پیش کرتی ہے۔ تقریباً 123 لگژری اپارٹمنٹس اور پینٹ ہاؤسز اعلیٰ ترین معیارِ تعمیر، 40 میٹر انفینٹی پول، نجی ساحل اور شاندار کرایہ داری منافع (7.4%–9.1%) کے لیے مشہور ہیں۔",
+    "architecturalHighlights": [
+      "RSP کا سپر یاٹ طرز کا ڈیزائن، ٹراورٹائن پتھر اور شیمپین برونز فنشنگ",
+      "Ellington Properties کے بہترین اندرونی معیار کے ساتھ مکمل شدہ ~123 بوتیک رہائش گاہیں",
+      "نجی ساحل پر 40 میٹر انفینٹی پول، پیڈل کورٹ اور ہائیڈرو تھراپی سپا",
+      "پام جمیرہ پر تیار یونٹس کی مانگ کے باعث مضبوط کرایہ داری منافع (7.4%–9.1%)"
+    ],
+    "historicalNote": "2024 کے آخر میں پام جمیرہ کے مشرقی ہلال پر ایلنگٹن پراپرٹیز کے پہلے ساحلی پراجیکٹ کے طور پر مکمل ہوا۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور بالکونیوں اور میرین گریڈ ٹراورٹائن کلیڈنگ کے ساتھ مضبوط کنکریٹ فلیٹ سلیب فریم"
   }
 };
 

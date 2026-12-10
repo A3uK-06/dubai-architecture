@@ -4095,6 +4095,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling charges plus ~35 AED/sq.ft Dorchester Collection service fees maintaining private beach, infinity pools, cinema, spa, and 24/7 concierge."
     },
   },
+  {
+    id: "ellington-beach-house",
+    legacyId: "DUB-047",
+    slug: "ellington-beach-house",
+    image: "/images/buildings/ellington-beach-house.webp",
+    name: "Ellington Beach House",
+    heightMeters: 35,
+    heightFeet: 115,
+    floors: 8,
+    yearBuilt: 2024,
+    architect: "RSP",
+    architectFirm: "RSP Architects Planners & Engineers",
+    developer: "Ellington Properties",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "7.4% - 9.1%",
+    startingPriceAed: "4,700,000 AED",
+    startingPriceUsd: "$1,280,000",
+    description:
+      "Positioned along the serene East Crescent of Palm Jumeirah, Ellington Beach House (EBH) is a completed boutique coastal sanctuary crafted by design-led developer Ellington Properties and RSP Architects. Drawing inspiration from superyacht architecture, the 8-storey waterfront residence pairs crisp white architectural lines, travertine stone facades, and champagne-bronze louvers with expansive floor-to-ceiling glass. Comprising ~123 curated 1-to-4-bedroom residences and private-pool penthouses, the building is celebrated across Dubai's prime rental market for Ellington's tactile craftsmanship—Italian marble countertops, bespoke joinery, integrated Gaggenau/Miele-tier appliances—alongside a resort-grade 40-meter beachfront infinity pool, private beach access, padel court, and hydrotherapy spa.",
+    architecturalHighlights: [
+      "Superyacht-inspired low-rise beachfront architecture by RSP with travertine stone and champagne-bronze metallic accents",
+      "Completed boutique collection of ~123 residences renowned for Ellington Properties' benchmark interior fit-out quality",
+      "40-meter beachfront infinity pool deck, sunken cabanas, private sandy beach, padel court, and indoor-outdoor wellness club",
+      "Strong rental performance on Palm Jumeirah driven by accessible boutique entry pricing and turnkey design-led interiors"
+    ],
+    historicalNote: "Completed and handed over in late 2024 as Ellington Properties' debut ultra-prime beachfront project on Palm Jumeirah's East Crescent.",
+    structuralSystem: "Reinforced concrete flat-slab structural frame with post-tensioned cantilevered wrap-around balconies and marine-protected travertine cladding",
+    mainContractor: "Tier-1 UAE Residential Specialist Contractor",
+    structuralEngineer: "RSP Architects Planners & Engineers",
+    mepEngineer: "RSP / UAE Marine MEP Consultants",
+    urbanIntegration: "Situated directly on the East Crescent beachfront promenade of Palm Jumeirah with private beach frontage and sub-sea tunnel access to the Palm Trunk",
+    foundation: {
+      pilesCount: 128,
+      pileDepthMeters: 38,
+      pileDiameterMeters: "1.0 m - 1.2 m",
+      raftThicknessMeters: "2.0 m waterproofed marine reinforced concrete mat over subterranean garage",
+      bedrockType: "Vibro-compacted marine carbonate sand over coastal calcarenite bedrock with cathodic protection",
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete shear cores integrated with post-tensioned floor diaphragms",
+      dampingMechanism: "Aerodynamic horizontal facade fins and stepped coastal massing reducing sea-breeze uplift",
+      maxApexSwayMeters: "± 0.015 m under 50-year coastal wind loads",
+      concreteStrengthGrade: "C50 / C60 Marine Durability Concrete",
+    },
+    facade: {
+      glazingType: "Floor-to-ceiling double-glazed Low-E acoustic sliding curtain wall with thermally broken champagne-anodized aluminum frames",
+      shgcSolarCoefficient: "SHGC 0.22 (deep cantilevered sun decks and travertine fins provide passive coastal shading)",
+      uValueWPerM2K: "1.35 W/m²K",
+      bmuCleaningSystem: "Integrated rooftop rail davit arms with mobile coastal terrace cradle access",
+      cleaningCycleDays: "21 days (accelerated beachfront salt-spray rinse)",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis Luxury Boutique Series",
+      totalElevators: 6,
+      maxSpeedMs: 2.5,
+      doubleDeckCars: false,
+      zoningStrategy: "Two dedicated residential lift lobbies with direct private-foyer access for penthouse tiers and separate service lift",
+      peakWaitingSeconds: "< 18 seconds across 8 low-density residential levels",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Crescent Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 24.5,
+      acousticRatingDb: "STC 55 dB (Double-laminated marine sliding glass dampening Crescent waves and breeze)",
+      slabToSlabHeightMeters: 3.8,
+      clearCeilingHeightMeters: 3.15,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "86% - 90%",
+      balconyUsability: "Deep private wrap-around yacht-deck terraces suited for outdoor dining and oceanfront lounging",
+    },
+    auditReview: {
+      honestVerdict: "Ellington Beach House delivers one of the strongest risk-adjusted rental yields on Palm Jumeirah's Crescent. Unlike ultra-prime towers requiring 25M–60M AED tickets, EBH offers ready-to-rent 1-to-4-bedroom residences from ~4.7M AED with Ellington's signature gallery-grade interior finishes, private beach access, and a 40m infinity pool. Because handover is already complete, buyers eliminate off-plan construction risk and immediately tap into Palm Jumeirah's premium corporate and seasonal tenant demand. Trade-offs include slightly lower ceiling heights (~3.15 m clear) compared to 50M+ AED super-prime neighbours and ~15–20 minutes driving time from the East Crescent back to Sheikh Zayed Road.",
+      strengths: [
+        "Completed ready asset: immediate rental cash flow and zero off-plan delivery risk.",
+        "Benchmark Ellington Properties interior craftsmanship (travertine, custom cabinetry, integrated European appliances) commanding top-quartile rents.",
+        "Accessible Palm Crescent entry point (~4.7M+ AED) driving high net rental yields (7.4%–9.1%) and strong resale liquidity.",
+        "Resort-grade beachfront amenities: 40m infinity pool, private beach, padel court, steam/sauna spa, and kids club."
+      ],
+      pitfallsAndWeaknesses: [
+        "3.15 m clear ceiling height is refined for mid-rise luxury but lower than 3.6–4.0 m ultra-prime Crescent mansions.",
+        "East Crescent location entails a 15–20 minute drive via the Palm sub-sea tunnel and Trunk to mainland Dubai.",
+        "Evening and weekend traffic bottlenecks at the Palm Trunk gateway."
+      ],
+      airbnbHolidayHomesPolicy: "Permitted selectively under DET holiday-home licensing and HOA guidelines, making 1–2 BR units highly lucrative for seasonal winter short-term rentals.",
+      guestParkingReality: "Subterranean basement podium parking with dedicated resident bays, EV chargers, and 24/7 valet drop-off at the sculptural porte-cochère.",
+      soundproofingRating: "STC 55 dB (Acoustic laminated sliding doors and solid masonry partitions).",
+      elevatorPeakWaitReality: "< 18 seconds across 8 low-density levels.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~24.5 AED/sq.ft service charges—noticeably leaner than 35+ AED/sq.ft branded hotel residences on the Crescent."
+    },
+  },
 ];
 
 /**

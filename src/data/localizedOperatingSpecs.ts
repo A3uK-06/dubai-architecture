@@ -1263,6 +1263,18 @@ export const URBAN_I18N: Record<string, Record<string, string>> = {
     tr: "Palm Jumeirah Batı Hilal'in en sakin ucunda kesintisiz 270° deniz cephesi ve deniz altı tünel bağlantılı konum",
     hi: "पाम जुमेराह के वेस्ट क्रिसेंट के सबसे शांत शीर्ष पर 270-डिग्री समुद्री फ्रंटेज और पाम ट्रंक से समुद्री सुरंग लिंक के साथ स्थित",
     ur: "پام جمیرا کے ویسٹ کریسنٹ کے پرسکون ترین کونے پر 270 ڈگری سمندری فرنٹ اور زیرِ سمندر سرنگ کے رابطے کے ساتھ واقع"
+  },
+  "Situated directly on the East Crescent beachfront promenade of Palm Jumeirah with private beach frontage and sub-sea tunnel access to the Palm Trunk": {
+    "en": "Situated directly on the East Crescent beachfront promenade of Palm Jumeirah with private beach frontage and sub-sea tunnel access to the Palm Trunk",
+    "ru": "Расположен прямо на пляжном променаде Восточного полумесяца Palm Jumeirah с собственным пляжем и выездом через подводный туннель на ствол Пальмы",
+    "ar": "يقع مباشرة على ممشى شاطئ الهلال الشرقي لنخلة جميرا مع واجهة شاطئية خاصة ونفق بحري يربطه بجذع النخلة",
+    "zh": "坐落于朱美拉棕榈岛东新月一线海滨步道，拥有私属沙滩并通过海底隧道直连棕榈岛主干道",
+    "de": "Direkt an der Strandpromenade des Ost-Halbmonds von Palm Jumeirah gelegen mit Privatstrand und Unterwassertunnel zum Palm Trunk",
+    "fr": "Situé directement sur la promenade de plage du croissant Est de Palm Jumeirah avec plage privée et accès par tunnel sous-marin au Tronc",
+    "it": "Situato direttamente sul lungomare dell'East Crescent di Palm Jumeirah con spiaggia privata e accesso tramite tunnel sottomarino al Trunk",
+    "tr": "Palm Jumeirah Doğu Hilali sahil yürüyüş yolunda özel plaj cephesi ve Palm gövdesine sualtı tüneli bağlantısıyla konumlu",
+    "hi": "पाम जुमेराह के ईस्ट क्रिसेंट बीचफ्रंट प्रोमेनेड पर निजी समुद्र तट और पाम ट्रंक तक सब-सी टनल एक्सेस के साथ स्थित",
+    "ur": "پام جمیرہ کے مشرقی ہلال کے ساحلی پرومینیڈ پر نجی ساحل اور پام ٹرنک تک زیر آب سرنگ کی رسائی کے ساتھ واقع"
   }
 };
 

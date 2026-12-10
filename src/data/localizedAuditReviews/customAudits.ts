@@ -2431,5 +2431,197 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       "elevatorPeakWaitReality": "< 18 سیکنڈ؛ نجی ایکسپریس لفٹ براہ راست اپارٹمنٹ فویئر میں کھلتی ہے۔",
       "hiddenOperatingCosts": "Empower کولنگ بلز اور نجی ساحل، پولز، سنیما، سپا و 24/7 کنسیئرج کے لیے ~35 درہم/مربع فٹ فیس۔"
     }
+  },
+  "ellington-beach-house": {
+    "en": {
+      "honestVerdict": "Ellington Beach House delivers one of the strongest risk-adjusted rental yields on Palm Jumeirah's Crescent. Unlike ultra-prime towers requiring 25M–60M AED tickets, EBH offers ready-to-rent 1-to-4-bedroom residences from ~4.7M AED with Ellington's signature gallery-grade interior finishes, private beach access, and a 40m infinity pool. Because handover is already complete, buyers eliminate off-plan construction risk and immediately tap into Palm Jumeirah's premium corporate and seasonal tenant demand. Trade-offs include slightly lower ceiling heights (~3.15 m clear) compared to 50M+ AED super-prime neighbours and ~15–20 minutes driving time from the East Crescent back to Sheikh Zayed Road.",
+      "strengths": [
+        "Completed ready asset: immediate rental cash flow and zero off-plan delivery risk.",
+        "Benchmark Ellington Properties interior craftsmanship (travertine, custom cabinetry, integrated European appliances) commanding top-quartile rents.",
+        "Accessible Palm Crescent entry point (~4.7M+ AED) driving high net rental yields (7.4%–9.1%) and strong resale liquidity.",
+        "Resort-grade beachfront amenities: 40m infinity pool, private beach, padel court, steam/sauna spa, and kids club."
+      ],
+      "pitfallsAndWeaknesses": [
+        "3.15 m clear ceiling height is refined for mid-rise luxury but lower than 3.6–4.0 m ultra-prime Crescent mansions.",
+        "East Crescent location entails a 15–20 minute drive via the Palm sub-sea tunnel and Trunk to mainland Dubai.",
+        "Evening and weekend traffic bottlenecks at the Palm Trunk gateway."
+      ],
+      "airbnbHolidayHomesPolicy": "Permitted selectively under DET holiday-home licensing and HOA guidelines, making 1–2 BR units highly lucrative for seasonal winter short-term rentals.",
+      "guestParkingReality": "Subterranean basement podium parking with dedicated resident bays, EV chargers, and 24/7 valet drop-off at the sculptural porte-cochère.",
+      "soundproofingRating": "STC 55 dB (Acoustic laminated sliding doors and solid masonry partitions).",
+      "elevatorPeakWaitReality": "< 18 seconds across 8 low-density levels.",
+      "hiddenOperatingCosts": "Empower district cooling consumption charges plus ~24.5 AED/sq.ft service charges—noticeably leaner than 35+ AED/sq.ft branded hotel residences on the Crescent."
+    },
+    "ru": {
+      "honestVerdict": "Ellington Beach House обеспечивает одну из лучших доходностей на полумесяце Palm Jumeirah по соотношению риска и прибыли. В отличие от суперпрайм-башен с порогом 25–60 млн AED, здесь можно войти в готовый объект от ~4.7 млн AED, получая фирменную дизайнерскую отделку Ellington, приватный пляж и 40-метровый инфинити-бассейн. Поскольку дом уже сдан, инвестор сразу запускает аренду без строительных рисков. Из компромиссов — высота потолков в чистоте ~3.15 м и 15–20 минут езды от Восточного полумесяца до Sheikh Zayed Road.",
+      "strengths": [
+        "Готовый сданный объект: мгновенный арендный поток и полное отсутствие рисков долгостроя.",
+        "Эталонное качество отделки Ellington (травертин, авторская мебель, встроенная техника) позволяет сдавать лоты по верхней планке рынка.",
+        "Доступный вход на полумесяц Пальмы (от ~4.7 млн AED) обеспечивает высокую доходность (7.4%–9.1%) и быструю ликвидность.",
+        "Развитая курортная база: 40-метровый инфинити-бассейн, частный пляж, падел-корт, спа и детский клуб."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Чистая высота потолков 3.15 м уступает 3.6–4.0 м в соседних ультрапрайм-особняках стоимостью 50+ млн AED.",
+        "Дорога с Восточного полумесяца через подводный туннель и ствол Пальмы занимает 15–20 минут до материка.",
+        "Заторы на выезде со ствола Palm Jumeirah в вечерние часы и выходные."
+      ],
+      "airbnbHolidayHomesPolicy": "Краткосрочная аренда допускается по лицензии DET и регламенту HOA, что делает 1–2-спальные квартиры сверхдоходными в зимний сезон.",
+      "guestParkingReality": "Подземный паркинг подиума с закреплёнными местами, зарядками EV и круглосуточным валет-сервисом у главного въезда.",
+      "soundproofingRating": "STC 55 дБ (Акустические раздвижные стеклопакеты и массивные межапартаментные перегородки).",
+      "elevatorPeakWaitReality": "Менее 18 секунд на 8 малоэтажных уровнях.",
+      "hiddenOperatingCosts": "Счета Empower за охлаждение + ~24.5 AED/кв. фут сервисного сбора — заметно экономнее, чем 35+ AED/кв. фут в отельных брендах полумесяца."
+    },
+    "ar": {
+      "honestVerdict": "يقدم مشروع Ellington Beach House واحداً من أفضل العوائد الإيجارية المعدلة بالمخاطر على هلال نخلة جميرا. على عكس الأبراج التي تتطلب 25–60 مليون درهم، يوفر المشروع وحدات جاهزة للإيجار تبدأ من ~4.7 مليون درهم بتشطيبات إلينغتون المميزة وشاطئ خاص ومسبح 40 متراً، مع ارتفاع أسقف ~3.15 م ومسافة 15–20 دقيقة إلى شارع الشيخ زايد.",
+      "strengths": [
+        "أصل عقاري مكتمل وجاهز يدر دخلاً فورياً دون مخاطر قيد الإنشاء.",
+        "جودة تشطيبات إلينغتون المرجعية التي تجذب أعلى شريحة من المستأجرين.",
+        "سعر دخول مناسب لهلال النخلة (~4.7+ مليون درهم) يعزز العائد الإيجاري (7.4%–9.1%).",
+        "مرافق منتجعية متكاملة: مسبح إنفينيتي 40 م، شاطئ خاص، ملعب بادل، وسبا."
+      ],
+      "pitfallsAndWeaknesses": [
+        "ارتفاع السقف الصافي 3.15 م أقل مقارنة بالقصور المجاورة التي تتجاوز 3.6–4.0 م.",
+        "الموقع على الهلال الشرقي يتطلب 15–20 دقيقة للوصول إلى البر الرئيسي.",
+        "ازدحام مدخل جذع نخلة جميرا في عطلات نهاية الأسبوع."
+      ],
+      "airbnbHolidayHomesPolicy": "مسموح بتصريح بيوت العطلات (DET) وفق ضوابط الملاك، مما يعزز عوائد الشقق ذات 1–2 غرفة نوم شتاءً.",
+      "guestParkingReality": "مواقف سفلية مخصصة للملاك مع شواحن كهربائية وخدمة صف سيارات 24/7.",
+      "soundproofingRating": "STC 55 ديسيبل (أبواب زجاجية منزلقة عازلة للصوت وجدران صلبة).",
+      "elevatorPeakWaitReality": "أقل من 18 ثانية عبر 8 طوابق منخفضة الكثافة.",
+      "hiddenOperatingCosts": "فواتير تبريد إمباور ورسوم خدمات ~24.5 درهم/قدم مربع (أقل بكثير من المشاريع الفندقية المجاورة)."
+    },
+    "zh": {
+      "honestVerdict": "Ellington Beach House 提供了棕榈岛新月环上风险收益比极佳的租金回报表现。不同于动辄2500万–6000万迪拉姆起的超奢品牌项目，EBH 以约470万迪拉姆起的门槛提供现房交付、Ellington 标杆级精装品质、私属沙滩及40米无边泳池，买家可即买即租、零期房交付风险。主要权衡在于3.15米净层高及东新月通往市区约15–20分钟车程。",
+      "strengths": [
+        "已竣工现房资产：即刻产生现金流，彻底消除期房交付延迟风险。",
+        "Ellington Properties 顶级精装工艺（石灰华、定制木作、欧系嵌入厨电）支撑高租金溢价。",
+        "约470万迪拉姆起的棕榈岛新月环稀缺入场门槛，实现7.4%–9.1%高净租金回报。",
+        "度假级配套：40米海景无边泳池、私家沙滩、板式网球场、桑拿水疗及儿童俱乐部。"
+      ],
+      "pitfallsAndWeaknesses": [
+        "3.15米净层高虽属精品中层高标准，但略低于周边5000万+迪拉姆顶豪的3.6–4.0米。",
+        "位于东新月，经海底隧道及主干道前往迪拜大陆主干道需15–20分钟。",
+        "周末晚间棕榈岛主干道出入口易出现交通缓行。"
+      ],
+      "airbnbHolidayHomesPolicy": "在 DET 度假屋牌照与业主委员会规章框架下允许合规短租，1–2居室冬季短租收益极佳。",
+      "guestParkingReality": "地下裙楼车库配备专属业主车位、EV充电桩及24小时代客泊车。",
+      "soundproofingRating": "STC 55 dB（夹胶隔音落地推拉门与实心砌体隔墙）。",
+      "elevatorPeakWaitReality": "8层低密结构，候梯时间少于18秒。",
+      "hiddenOperatingCosts": "Empower集中供冷费用及约24.5 AED/平方英尺物业费——显著低于新月环35+ AED/平方英尺的酒店托管项目。"
+    },
+    "de": {
+      "honestVerdict": "Ellington Beach House bietet eine der attraktivsten risikobereinigten Mietrenditen auf dem Halbmond von Palm Jumeirah. Statt 25–60 Mio. AED Einstiegspreis erhalten Käufer ab ~4,7 Mio. AED bezugsfertige Einheiten mit Ellingtons erstklassiger Ausstattung, Privatstrand und 40-m-Pool. Kompromisse sind ~3,15 m Deckenhöhe und 15–20 Min. Fahrt zur Sheikh Zayed Road.",
+      "strengths": [
+        "Fertiggestelltes Objekt: sofortige Mieteinnahmen ohne Bauverzugsrisiko.",
+        "Herausragende Ellington-Ausstattung (Travertin, Einbaumöbel, europäische Markengeräte) sichert Spitzenmieten.",
+        "Attraktiver Palm-Crescent-Einstieg (~4,7+ Mio. AED) mit 7,4%–9,1% Mietrendite und starker Liquidität.",
+        "40-m-Infinity-Pool, Privatstrand, Padel-Platz, Spa und Kids Club."
+      ],
+      "pitfallsAndWeaknesses": [
+        "3,15 m lichte Deckenhöhe liegt unter den 3,6–4,0 m benachbarter Ultra-Prime-Objekte.",
+        "15–20 Minuten Fahrt vom Ost-Halbmond durch den Tunnel aufs Festland.",
+        "Wochenendstau an der Zufahrt zum Palm Trunk."
+      ],
+      "airbnbHolidayHomesPolicy": "Mit DET-Lizenz und gemäß HOA-Regeln selektiv erlaubt — 1–2-SZ-Apartments erzielen im Winter starke Kurzzeitmieten.",
+      "guestParkingReality": "Tiefgarage mit festen Bewohnerstellplätzen, E-Ladestationen und 24/7 Valet-Service.",
+      "soundproofingRating": "STC 55 dB (Akustik-Verbundschiebetüren und massive Trennwände).",
+      "elevatorPeakWaitReality": "< 18 Sekunden über 8 niedrige Ebenen.",
+      "hiddenOperatingCosts": "Empower-Fernkälte plus ~24,5 AED/sq.ft Servicegebühr — deutlich schlanker als 35+ AED/sq.ft in Hotelresidenzen."
+    },
+    "fr": {
+      "honestVerdict": "Ellington Beach House offre l'un des meilleurs rendements locatifs ajustés au risque du croissant de Palm Jumeirah. Dès ~4,7M AED pour un bien livré clé en main, les acheteurs bénéficient des finitions galerie d'Ellington, d'une plage privée et d'une piscine de 40 m, avec pour seuls compromis une hauteur sous plafond de ~3,15 m et 15–20 min vers Sheikh Zayed Road.",
+      "strengths": [
+        "Actif livré et prêt à louer : revenus locatifs immédiats sans risque de chantier.",
+        "Finitions de référence Ellington Properties (travertin, menuiserie sur mesure) garantissant des loyers élevés.",
+        "Ticket d'entrée accessible sur le Croissant (~4,7M+ AED) générant 7,4%–9,1% de rendement brut.",
+        "Piscine à débordement de 40 m, plage privée, court de padel, spa et club enfants."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Hauteur sous plafond de 3,15 m inférieure aux 3,6–4,0 m des palais ultra-prime voisins.",
+        "15–20 minutes de trajet via le tunnel sous-marin depuis le croissant Est.",
+        "Ralentissements le week-end à l'entrée du tronc de Palm Jumeirah."
+      ],
+      "airbnbHolidayHomesPolicy": "Autorisé sous licence DET et règlement de copropriété, rendant les 1–2 chambres très rentables en location saisonnière hivernale.",
+      "guestParkingReality": "Parking souterrain avec places dédiées, bornes EV et voiturier 24h/24.",
+      "soundproofingRating": "STC 55 dB (Baies vitrées coulissantes acoustiques et cloisons pleines).",
+      "elevatorPeakWaitReality": "< 18 secondes sur 8 niveaux à faible densité.",
+      "hiddenOperatingCosts": "Facturation Empower plus ~24,5 AED/sq.ft de charges — nettement inférieur aux 35+ AED/sq.ft des résidences hôtelières."
+    },
+    "it": {
+      "honestVerdict": "Ellington Beach House offre uno dei migliori rendimenti locativi ponderati per il rischio sul Crescent di Palm Jumeirah. A partire da ~4,7M AED per unità già completate, garantisce finiture di pregio Ellington, spiaggia privata e piscina da 40 m senza rischi di cantiere. Compromessi: altezza soffitti ~3,15 m e 15–20 min verso Sheikh Zayed Road.",
+      "strengths": [
+        "Immobile completato e pronto: rendita immediata e zero rischi di consegna off-plan.",
+        "Qualità costruttiva Ellington (travertino, falegnameria su misura, elettrodomestici europei) ai vertici per canoni d'affitto.",
+        "Ingresso accessibile sul Crescent (~4,7M+ AED) con rendimenti del 7,4%–9,1% ed elevata liquidità.",
+        "Piscina infinity da 40 m, spiaggia privata, campo da padel, spa e area bimbi."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Altezza interna di 3,15 m inferiore rispetto ai 3,6–4,0 m delle ville ultra-prime vicine.",
+        "15–20 minuti di guida dall'East Crescent attraverso il tunnel fino alla terraferma.",
+        "Traffico nei weekend all'ingresso del tronco di Palm Jumeirah."
+      ],
+      "airbnbHolidayHomesPolicy": "Consentito selettivamente con licenza DET e linee guida HOA: i tagli 1–2 camere rendono molto negli affitti invernali.",
+      "guestParkingReality": "Garage sotterraneo con posti assegnati, colonnine EV e servizio valet h24.",
+      "soundproofingRating": "STC 55 dB (Porte scorrevoli acustiche stratificate e pareti in muratura).",
+      "elevatorPeakWaitReality": "< 18 secondi su 8 livelli a bassa densità.",
+      "hiddenOperatingCosts": "Consumi Empower più ~24,5 AED/sq.ft di spese — ben più contenute dei 35+ AED/sq.ft dei brand alberghieri."
+    },
+    "tr": {
+      "honestVerdict": "Ellington Beach House, Palm Jumeirah Hilali'nde risk-getiri dengesi en güçlü kira getirilerinden birini sunar. 25–60M AED gerektiren ultra lüks kulelerin aksine ~4,7M AED'den başlayan hazır daireleriyle Ellington kalitesi, özel plaj ve 40 m havuz sunar. Ödün verilen noktalar ~3,15 m tavan yüksekliği ve ana karaya 15–20 dakikalık sürüştür.",
+      "strengths": [
+        "Tamamlanmış hazır varlık: sıfır inşaat riski ve anında kira nakit akışı.",
+        "Yüksek kira rakamları sağlayan referans Ellington iç mekan kalitesi (traverten, özel dolaplar).",
+        "~4,7M+ AED giriş fiyatıyla %7,4–%9,1 kira getirisi ve güçlü ikinci el likiditesi.",
+        "40 m sonsuzluk havuzu, özel kumsal, padel kortu, spa ve çocuk kulübü."
+      ],
+      "pitfallsAndWeaknesses": [
+        "3,15 m net tavan yüksekliği, 50M+ AED ultra lüks komşuların 3,6–4,0 m tavanlarına göre daha düşüktür.",
+        "Doğu Hilal'den tünel üzerinden ana karaya 15–20 dakikalık sürüş mesafesi.",
+        "Hafta sonu akşamları Palm gövde girişinde trafik yoğunluğu."
+      ],
+      "airbnbHolidayHomesPolicy": "DET tatil evi lisansı ve site kuralları kapsamında izin verilmekte olup 1–2 yatak odalı üniteler kış sezonunda çok kazançlıdır.",
+      "guestParkingReality": "Özel sakin yerleri, EV şarjları ve 7/24 valeli yeraltı otoparkı.",
+      "soundproofingRating": "STC 55 dB (Akustik lamine sürme camlar ve dolu duvar bölmeler).",
+      "elevatorPeakWaitReality": "8 düşük yoğunluklu katta < 18 saniye.",
+      "hiddenOperatingCosts": "Empower soğutma giderleri artı ~24,5 AED/sq.ft aidat — 35+ AED/sq.ft otel rezidanslarına göre oldukça makul."
+    },
+    "hi": {
+      "honestVerdict": "एलिंगटन बीच हाउस पाम जुमेराह के क्रिसेंट पर सबसे बेहतरीन जोखिम-समायोजित किराया प्रतिफल प्रदान करता है। 25M–60M AED वाले टावरों के विपरीत, यह ~4.7M AED से तैयार 1–4 बेडरूम घर, शानदार फिनिशिंग, निजी बीच और 40m पूल देता है। इसकी सीमाएँ ~3.15 मीटर छत की ऊंचाई और मुख्य भूमि तक 15–20 मिनट की ड्राइव हैं।",
+      "strengths": [
+        "तैयार (Completed) संपत्ति: बिना निर्माण जोखिम के तुरंत किराया आय।",
+        "Ellington की प्रीमियम फिनिशिंग (ट्रैवर्टीन, कस्टम कैबिनेटरी) जो उच्चतम किराया दिलाती है।",
+        "पाम क्रिसेंट पर सुलभ कीमत (~4.7M+ AED) जिससे 7.4%–9.1% किराया उपज मिलती है।",
+        "40m इन्फिनिटी पूल, निजी बीच, पैडल कोर्ट, स्पा और किड्स क्लब।"
+      ],
+      "pitfallsAndWeaknesses": [
+        "3.15 मीटर छत की ऊंचाई पड़ोसी 50M+ AED अल्ट्रा-प्राइम हवेलियों से कम है।",
+        "ईस्ट क्रिसेंट से टनल के रास्ते मुख्य दुबई तक 15–20 मिनट की ड्राइव।",
+        "सप्ताहांत की शाम को पाम ट्रंक गेटवे पर ट्रैफिक की भीड़।"
+      ],
+      "airbnbHolidayHomesPolicy": "DET हॉलिडे-होम लाइसेंस और HOA नियमों के तहत अनुमति प्राप्त, जिससे 1–2 BR इकाइयाँ सर्दियों में बेहद लाभदायक हैं।",
+      "guestParkingReality": "समर्पित रेजिडेंट बे, EV चार्जर और 24/7 वैले के साथ भूमिगत पार्किंग।",
+      "soundproofingRating": "STC 55 dB (एकॉस्टिक लैमिनेटेड स्लाइडिंग दरवाजे और ठोस दीवारें)।",
+      "elevatorPeakWaitReality": "8 कम घनत्व वाली मंजिलों पर < 18 सेकंड।",
+      "hiddenOperatingCosts": "Empower कूलिंग शुल्क और ~24.5 AED/sq.ft सेवा शुल्क — ब्रांडेड होटल टावरों (35+ AED) से काफी किफायती।"
+    },
+    "ur": {
+      "honestVerdict": "ایلنگٹن بیچ ہاؤس پام جمیرہ کے کریسنٹ پر بہترین رسک ایڈجسٹڈ کرایہ داری منافع فراہم کرتا ہے۔ 25–60 ملین درہم والے ٹاورز کے برعکس، یہ ~4.7 ملین درہم سے تیار 1–4 بیڈروم رہائش گاہیں، ایلنگٹن کی اعلیٰ فنشنگ، نجی ساحل اور 40 میٹر پول پیش کرتا ہے۔ اس کی حدود ~3.15 میٹر چھت کی اونچائی اور شیخ زاید روڈ تک 15–20 منٹ کی ڈرائیو ہیں۔",
+      "strengths": [
+        "مکمل شدہ تیار اثاثہ: تعمیراتی خطرے کے بغیر فوری کرایہ کی آمدنی۔",
+        "ایلنگٹن کی معیاری اندرونی فنشنگ جو مارکیٹ میں سب سے زیادہ کرایہ دلاتی ہے۔",
+        "پام کریسنٹ پر ~4.7M+ درہم کی مناسب قیمت، جس سے 7.4%–9.1% منافع اور تیز فروخت ملتی ہے۔",
+        "40 میٹر انفینٹی پول، نجی ساحل، پیڈل کورٹ، سپا اور کڈز کلب۔"
+      ],
+      "pitfallsAndWeaknesses": [
+        "3.15 میٹر چھت کی اونچائی قریبی 50M+ درہم محلات (3.6–4.0m) سے کم ہے۔",
+        "مشرقی ہلال سے سرنگ کے ذریعے مین لینڈ دبئی تک 15–20 منٹ کی ڈرائیو۔",
+        "ویک اینڈ کی شاموں میں پام ٹرنک کے داخلی راستے پر ٹریفک کا دباؤ۔"
+      ],
+      "airbnbHolidayHomesPolicy": "DET ہالیڈے ہوم لائسنس اور HOA قوانین کے تحت اجازت ہے، جو 1–2 بیڈروم یونٹس کو سردیوں میں انتہائی منافع بخش بناتی ہے۔",
+      "guestParkingReality": "مخصوص پارکنگ، EV چارجرز اور 24/7 ویلے کے ساتھ زیر زمین گیراج۔",
+      "soundproofingRating": "STC 55 dB (اکوسٹک لیمینیٹڈ سلائیڈنگ دروازے اور مضبوط دیواریں)۔",
+      "elevatorPeakWaitReality": "8 کم گنجان منزلوں پر < 18 سیکنڈ۔",
+      "hiddenOperatingCosts": "Empower کولنگ بلز اور ~24.5 درہم/مربع فٹ سروس چارجز — ہوٹل برانڈز (35+ درہم) سے کافی کم۔"
+    }
   }
 };

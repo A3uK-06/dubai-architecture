@@ -529,6 +529,18 @@ export const BEDROCK_I18N: Record<string, Record<string, string>> = {
     tr: "Vibro-sıkıştırılmış deniz karbonat kumuyla örtülü derin yoğun kıyı kalkarenit kireçtaşı",
     hi: "वाइब्रो-कॉम्पैक्टेड समुद्री कार्बोनेट रेत से ढका गहरा सघन तटीय कैल्केरेनाइट चूना पत्थर",
     ur: "وائبرو کمپیکٹڈ سمندری کاربونیٹ ریت کے نیچے گہرا گھنا ساحلی کیلسیرینائٹ چونا پتھر"
+  },
+  "Vibro-compacted marine carbonate sand over coastal calcarenite bedrock with cathodic protection": {
+    "en": "Vibro-compacted marine carbonate sand over coastal calcarenite bedrock with cathodic protection",
+    "ru": "Виброуплотнённый морской карбонатный песок поверх прибрежного калькаренита с катодной защитой",
+    "ar": "رمال كربوناتية بحرية مدمجة بالاهتزاز فوق صخر كلكارينيت ساحلي مع حماية كاثودية",
+    "zh": "振动压实海洋碳酸盐砂下卧海岸钙屑砂岩基岩，配阴极防腐保护",
+    "de": "Rüttelverdichteter mariner Karbonatsand über Küsten-Kalkarenit mit kathodischem Schutz",
+    "fr": "Sable carbonaté marin vibro-compacté sur calcarénite côtière avec protection cathodique",
+    "it": "Sabbia carbonatica marina vibro-compattata su calcarenite costiera con protezione catodica",
+    "tr": "Katodik korumalı kıyı kalkareniti üzerinde titreşimle sıkıştırılmış deniz karbonat kumu",
+    "hi": "कैथोडिक सुरक्षा के साथ तटीय कैल्केरेनाइट बेडरॉक पर वाइब्रो-कॉम्पैक्टेड मरीन कार्बोनेट रेत",
+    "ur": "کیتھوڈک تحفظ کے ساتھ ساحلی کیلکیرینائٹ بیڈروک پر وائبرو کمپیکٹڈ میرین کاربونیٹ ریت"
   }
 };
 
@@ -773,5 +785,17 @@ export const RAFT_I18N: Record<string, Record<string, string>> = {
     tr: "Katodik korumalı 2,5 m su yalıtımlı deniz tipi betonarme radye temel",
     hi: "कैथोडिक सुरक्षा के साथ 2.5 मीटर मरीन-ग्रेड वॉटरप्रूफ प्रबलित कंक्रीट मैट",
     ur: "کیتھوڈک تحفظ کے ساتھ 2.5 میٹر میرین گریڈ واٹر پروف مضبوط کنکریٹ رافٹ"
+  },
+  "2.0 m waterproofed marine reinforced concrete mat over subterranean garage": {
+    "en": "2.0 m waterproofed marine reinforced concrete mat over subterranean garage",
+    "ru": "2.0 м морская гидроизолированная железобетонная плита над подземным паркингом",
+    "ar": "حصيرة خرسانية بحرية مسلحة ومعزولة مائياً بسماكة 2.0 م فوق المرآب السفلي",
+    "zh": "2.0米厚海工级防水钢筋混凝土整板基础（下设地下车库）",
+    "de": "2,0 m abgedichtete Marine-Stahlbetonplatte über der Tiefgarage",
+    "fr": "Radier marin imperméabilisé de 2,0 m au-dessus du garage souterrain",
+    "it": "Platea marina impermeabilizzata da 2,0 m sopra il garage sotterraneo",
+    "tr": "Yeraltı otoparkı üzerinde 2,0 m su yalıtımlı deniz tipi betonarme radye temel",
+    "hi": "भूमिगत गैरेज के ऊपर 2.0 मीटर वॉटरप्रूफ मरीन प्रबलित कंक्रीट मैट",
+    "ur": "زیر زمین گیراج کے اوپر 2.0 میٹر واٹر پروف میرین مضبوط کنکریٹ رافٹ"
   }
 };

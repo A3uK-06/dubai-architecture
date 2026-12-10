@@ -2998,6 +2998,298 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         "dailyEssentialsOnFoot": "کمپلیکس میں نجی بیچ کلب، ریسٹورنٹس، سپا، سنیما، بولنگ اور یاٹ جیٹی؛ اٹلانٹس دی رائل سے 7 منٹ کی ڈرائیو۔"
       }
     }
+  },
+  "ellington-beach-house": {
+    "en": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Permanent East Crescent Gulf & Burj Al Arab Horizon Views",
+        "assessment": "Set directly on the private beachfront of Palm Jumeirah's East Crescent, Ellington Beach House looks straight out over open Arabian Gulf waters toward Burj Al Arab and Jumeirah coastline on one side, and across the calm inner Palm Lagoon on the other.",
+        "protectedOrientations": [
+          "East / South-East (Open Arabian Gulf & Burj Al Arab Coastline - 100% Permanently Protected)",
+          "West / North-West (Inner Palm Jumeirah Lagoon & Fronds Vista)"
+        ],
+        "threatOrientations": [
+          "Adjacent low-rise Crescent plots laterally; zero seaward obstruction"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "West & North-West (Pleasant afternoon lagoon light and evening sea breeze)",
+        "harshAspect": "East / South-East (Morning Gulf sunlight shaded by cantilevered yacht-deck balconies and travertine fins)",
+        "coolingEnergyImpact": "Low (-12% solar gain via deep horizontal overhangs and SHGC 0.22 glazing)",
+        "solarHeatGainRating": "Superior (Double-glazed Low-E marine acoustic sliding glass, SHGC 0.22)",
+        "residentTip": "Lagoon-facing West suites stay noticeably cooler in the morning, while Gulf-facing suites enjoy dramatic sunrise light and direct pool-to-beach views."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Somewhat Walkable",
+        "metroStation": "Atlantis Aquaventure Monorail Station (East Crescent)",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Car / Taxi Required",
+        "dailyEssentialsOnFoot": "On-site 40m infinity pool, private sandy beach, padel court, steam/sauna spa, and clubhouse; 6 minutes by car to Atlantis Aquaventure & Atlantis The Royal fine dining."
+      }
+    },
+    "ru": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Вечная панорама открытого залива и Бурдж-Аль-Араб с Восточного полумесяца",
+        "assessment": "Расположенный на первой береговой линии Восточного полумесяца Palm Jumeirah, Ellington Beach House выходит на открытый Персидский залив и силуэт Бурдж-Аль-Араб с одной стороны и на спокойную внутреннюю лагуну Пальмы с другой.",
+        "protectedOrientations": [
+          "Восток / Юго-Восток (Открытый Персидский залив и Бурдж-Аль-Араб — 100% вечная защита)",
+          "Запад / Северо-Запад (Внутренняя лагуна Palm Jumeirah и ветви острова)"
+        ],
+        "threatOrientations": [
+          "Соседние малоэтажные участки полумесяца по бокам; со стороны моря преград нет"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Запад и Северо-Запад (Мягкий послеобеденный свет над лагуной и вечерний морской бриз)",
+        "harshAspect": "Восток / Юго-Восток (Утреннее солнце над заливом, затенённое глубокими балконами и рёбрами из травертина)",
+        "coolingEnergyImpact": "Низкое (-12% теплопритока благодаря консольным террасам и остеклению SHGC 0.22)",
+        "solarHeatGainRating": "Превосходный (Двойное морское акустическое остекление Low-E, SHGC 0.22)",
+        "residentTip": "Апартаменты с видом на лагуну прохладнее утром, а восточные лоты дарят рассветы над заливом и вид на 40-метровый бассейн."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Частичная пешеходность (рекомендуется авто)",
+        "metroStation": "Станция монорельса Atlantis Aquaventure (Восточный полумесяц)",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Требуется авто / такси",
+        "dailyEssentialsOnFoot": "На территории: 40-метровый инфинити-бассейн, частный пляж, падел-корт, спа и клубный лаунж; 6 минут на авто до ресторанов Atlantis The Royal."
+      }
+    },
+    "ar": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "إطلالات دائمة على الخليج وبرج العرب من الهلال الشرقي",
+        "assessment": "يقع مباشرة على شاطئ الهلال الشرقي لنخلة جميرا بإطلالة بحرية مفتوحة على الخليج وبرج العرب من جهة وبحيرة النخلة الهادئة من جهة أخرى.",
+        "protectedOrientations": [
+          "الشرق / الجنوب الشرقي (الخليج العربي وبرج العرب — حماية دائمة 100%)",
+          "الغرب / الشمال الغربي (بحيرة نخلة جميرا الداخلية)"
+        ],
+        "threatOrientations": [
+          "لا توجد عوائق بحرية؛ جوار جانبي منخفض الارتفاع"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "الغرب والشمال الغربي (إضاءة لطيفة فوق البحيرة ونسيم مسائي)",
+        "harshAspect": "الشرق / الجنوب الشرقي (شمس الصباح مظللة بالشرفات الكابولية وزعانف الترافرتين)",
+        "coolingEnergyImpact": "منخفض (-12% بفضل التظليل العميق وزجاج SHGC 0.22)",
+        "solarHeatGainRating": "ممتاز (زجاج مزدوج عازل للحرارة والصوت SHGC 0.22)",
+        "residentTip": "الوحدات المطلة على البحيرة أكثر برودة صباحاً بينما توفر الشرقية إطلالة مباشرة على الشروق والمسبح."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "مناسب جزئياً للمشي",
+        "metroStation": "محطة مونوريل أتلانتس أكوافنتشر",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "سيارة / تاكسي",
+        "dailyEssentialsOnFoot": "مسبح 40 م، شاطئ خاص، ملعب بادل وسبا في الموقع؛ 6 دقائق بالسيارة إلى أتلانتس ذا رويال."
+      }
+    },
+    "zh": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "东新月永久保障阿拉伯湾与帆船酒店海平线视野",
+        "assessment": "项目坐落于棕榈岛东新月私属沙滩一线，一侧直面阿拉伯湾开阔海域与帆船酒店海岸线，另一侧俯瞰平静的内湾棕榈叶景观。",
+        "protectedOrientations": [
+          "东向 / 东南向（阿拉伯湾与帆船酒店海岸线 — 100% 永久保护）",
+          "西向 / 西北向（棕榈岛内湾及棕榈叶全景）"
+        ],
+        "threatOrientations": [
+          "向海侧无遮挡；两侧为低层度假邻地块"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "西向与西北向（柔和午后内湾光线与傍晚海风）",
+        "harshAspect": "东向 / 东南向（晨间海面日照由悬挑阳台与石灰华格栅有效遮挡）",
+        "coolingEnergyImpact": "低（深挑檐遮阳与 SHGC 0.22 玻璃减少约12%热负荷）",
+        "solarHeatGainRating": "卓越（双层Low-E海洋级隔音推拉幕墙，SHGC 0.22）",
+        "residentTip": "朝西内湾户型早晨更凉爽，朝东海景户型坐拥海上日出与40米泳池直视景观。"
+      },
+      "walkability": {
+        "score": 50,
+        "category": "适度可步行（建议配车）",
+        "metroStation": "Atlantis Aquaventure 单轨车站",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "需自驾或出租车",
+        "dailyEssentialsOnFoot": "社区内即享40米无边泳池、私属沙滩、板式网球场与水疗中心；驱车6分钟直达皇家亚特兰蒂斯餐饮区。"
+      }
+    },
+    "de": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Dauerhafter Blick auf Golf und Burj Al Arab vom Ost-Halbmond",
+        "assessment": "Direkt am Privatstrand des Ost-Halbmonds gelegen, blickt das Gebäude frei auf den Arabischen Golf samt Burj Al Arab sowie auf die ruhige Palmlagune.",
+        "protectedOrientations": [
+          "Ost / Südost (Arabischer Golf & Burj Al Arab — 100% geschützt)",
+          "West / Nordwest (Innere Palm Jumeirah Lagune)"
+        ],
+        "threatOrientations": [
+          "Keine seeseitigen Sichtblockaden"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "West & Nordwest (Angenehmes Nachmittagslicht & Abendbrise)",
+        "harshAspect": "Ost / Südost (Morgensonne durch Kragbalkone & Travertin-Lamellen beschattet)",
+        "coolingEnergyImpact": "Gering (-12% Wärmeeintrag mit SHGC 0,22)",
+        "solarHeatGainRating": "Exzellent (Doppel-Low-E-Akustikschiebeglas, SHGC 0,22)",
+        "residentTip": "Lagunenseitige Einheiten bleiben morgens kühler; Ost-Einheiten bieten Sonnenaufgang und Poolblick."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Eingeschränkt fußläufig",
+        "metroStation": "Atlantis Aquaventure Monorail Station",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Auto / Taxi erforderlich",
+        "dailyEssentialsOnFoot": "40-m-Pool, Privatstrand, Padel-Court & Spa vor Ort; 6 Min. per Auto zum Atlantis The Royal."
+      }
+    },
+    "fr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Vues permanentes sur le Golfe et le Burj Al Arab",
+        "assessment": "Situé en front de mer sur le croissant Est, Ellington Beach House offre des vues ouvertes sur le golfe Persique et le Burj Al Arab ainsi que sur la lagune.",
+        "protectedOrientations": [
+          "Est / Sud-Est (Golfe Persique & Burj Al Arab — protégé à 100%)",
+          "Ouest / Nord-Ouest (Lagune intérieure de Palm Jumeirah)"
+        ],
+        "threatOrientations": [
+          "Aucune obstruction côté mer"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Ouest & Nord-Ouest (Lumière douce sur la lagune et brise du soir)",
+        "harshAspect": "Est / Sud-Est (Soleil matinal atténué par les balcons en porte-à-faux et brise-soleil en travertin)",
+        "coolingEnergyImpact": "Faible (-12% de charge solaire avec vitrage SHGC 0,22)",
+        "solarHeatGainRating": "Supérieur (Double vitrage coulissant acoustique Low-E, SHGC 0,22)",
+        "residentTip": "Les logements côté lagune restent plus frais le matin ; le côté Golfe offre lever du soleil et vue piscine."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Partiellement accessible à pied",
+        "metroStation": "Station Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Voiture / Taxi requis",
+        "dailyEssentialsOnFoot": "Piscine 40 m, plage privée, padel et spa sur place ; 6 min en voiture d'Atlantis The Royal."
+      }
+    },
+    "it": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Viste permanenti su Golfo e Burj Al Arab dall'East Crescent",
+        "assessment": "Direttamente sulla spiaggia dell'East Crescent, gode di viste aperte verso il Burj Al Arab da un lato e sulla tranquilla laguna di Palm Jumeirah dall'altro.",
+        "protectedOrientations": [
+          "Est / Sud-Est (Golfo Persico & Burj Al Arab — protetto al 100%)",
+          "Ovest / Nord-Ovest (Laguna interna di Palm Jumeirah)"
+        ],
+        "threatOrientations": [
+          "Nessuna ostruzione lato mare"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Ovest & Nord-Ovest (Luce pomeridiana morbida e brezza serale)",
+        "harshAspect": "Est / Sud-Est (Sole mattutino schermato da balconi a sbalzo e frangisole in travertino)",
+        "coolingEnergyImpact": "Basso (-12% di carico solare con vetri SHGC 0,22)",
+        "solarHeatGainRating": "Superiore (Doppio vetro scorrevole acustico Low-E, SHGC 0,22)",
+        "residentTip": "Gli affacci sulla laguna restano più freschi al mattino; quelli sul Golfo offrono alba e vista piscina."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Parzialmente pedonale",
+        "metroStation": "Stazione Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Auto / Taxi necessario",
+        "dailyEssentialsOnFoot": "Piscina da 40 m, spiaggia privata, padel e spa in loco; 6 min d'auto da Atlantis The Royal."
+      }
+    },
+    "tr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Doğu Hilal'den Kalıcı Körfez ve Burj Al Arab Manzarası",
+        "assessment": "Doğu Hilal'in özel sahilinde yer alan Ellington Beach House, bir yanda Burj Al Arab ve açık Körfez'e, diğer yanda sakin Palm Lagünü'ne bakar.",
+        "protectedOrientations": [
+          "Doğu / Güneydoğu (Basra Körfezi ve Burj Al Arab — %100 korumalı)",
+          "Batı / Kuzeybatı (Palm Jumeirah İç Lagünü)"
+        ],
+        "threatOrientations": [
+          "Deniz yönünde engel yok"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Batı ve Kuzeybatı (Yumuşak öğleden sonra ışığı ve akşam esintisi)",
+        "harshAspect": "Doğu / Güneydoğu (Sabah güneşi konsol balkonlar ve traverten kanatlarla gölgelenir)",
+        "coolingEnergyImpact": "Düşük (SHGC 0,22 cam ve gölgelemeyle -%12 ısı yükü)",
+        "solarHeatGainRating": "Üstün (Çift camlı Low-E marine akustik sürme cam, SHGC 0,22)",
+        "residentTip": "Lagüne bakan daireler sabahları daha serindir; Körfez cephesi gün doğumu ve 40 m havuz manzarası sunar."
+      },
+      "walkability": {
+        "score": 50,
+        "category": "Kısmen Yürünebilir",
+        "metroStation": "Atlantis Aquaventure Monorail İstasyonu",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Araç / Taksi Gerekli",
+        "dailyEssentialsOnFoot": "Tesis içinde 40 m sonsuzluk havuzu, özel plaj, padel kortu ve spa; Atlantis The Royal'e araçla 6 dakika."
+      }
+    },
+    "hi": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "ईस्ट क्रिसेंट से स्थायी खाड़ी और बुर्ज अल अरब क्षितिज दृश्य",
+        "assessment": "पाम जुमेराह के ईस्ट क्रिसेंट के निजी समुद्र तट पर स्थित, यह एक तरफ खुले अरब की खाड़ी व बुर्ज अल अरब और दूसरी तरफ शांत पाम लैगून की ओर देखता है।",
+        "protectedOrientations": [
+          "पूर्व / दक्षिण-पूर्व (अरब की खाड़ी और बुर्ज अल अरब — 100% सुरक्षित)",
+          "पश्चिम / उत्तर-पश्चिम (आंतरिक पाम लैगून दृश्य)"
+        ],
+        "threatOrientations": [
+          "समुद्र की ओर कोई अवरोध नहीं"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "पश्चिम और उत्तर-पश्चिम (सुखद दोपहर की रोशनी और शाम की समुद्री हवा)",
+        "harshAspect": "पूर्व / दक्षिण-पूर्व (सुबह की धूप कैंटिलीवर बालकनी और ट्रैवर्टीन फिन से नियंत्रित)",
+        "coolingEnergyImpact": "कम (गहरे ओवरहैंग और SHGC 0.22 ग्लास से -12% ऊष्मा भार)",
+        "solarHeatGainRating": "उत्कृष्ट (डबल-ग्लेज़्ड लो-ई मरीन एकॉस्टिक स्लाइडिंग ग्लास, SHGC 0.22)",
+        "residentTip": "लैगून की ओर वाले घर सुबह ठंडे रहते हैं, जबकि खाड़ी की ओर वाले सूर्योदय और 40m पूल का दृश्य देते हैं।"
+      },
+      "walkability": {
+        "score": 50,
+        "category": "आंशिक रूप से चलने योग्य",
+        "metroStation": "अटलांटिस एक्वावेंचर मोनोरेल स्टेशन",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "कार / टैक्सी आवश्यक",
+        "dailyEssentialsOnFoot": "परिसर में 40m पूल, निजी बीच, पैडल कोर्ट और स्पा; अटलांटिस द रॉयल से 6 मिनट की ड्राइव।"
+      }
+    },
+    "ur": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "مشرقی ہلال سے خلیج اور برج العرب کے مستقل نظارے",
+        "assessment": "پام جمیرہ کے مشرقی ہلال کے نجی ساحل پر واقع یہ عمارت ایک طرف کھلی خلیج عرب و برج العرب اور دوسری طرف پرسکون پام لیگون کا نظارہ دیتی ہے۔",
+        "protectedOrientations": [
+          "مشرق / جنوب مشرق (خلیج عرب اور برج العرب — 100% محفوظ)",
+          "مغرب / شمال مغرب (اندرونی پام لیگون)"
+        ],
+        "threatOrientations": [
+          "سمندر کی جانب کوئی رکاوٹ نہیں"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "مغرب اور شمال مغرب (خوشگوار روشنی اور شام کی سمندری ہوا)",
+        "harshAspect": "مشرق / جنوب مشرق (صبح کی دھوپ بالکونیوں اور ٹراورٹائن شیڈز سے کنٹرول)",
+        "coolingEnergyImpact": "کم (SHGC 0.22 شیشے اور شیڈنگ سے -12% گرمی)",
+        "solarHeatGainRating": "اعلیٰ ترین (ڈبل گلیزڈ لو-ای میرین اکوسٹک سلائیڈنگ گلاس، SHGC 0.22)",
+        "residentTip": "لیگون رخ یونٹس صبح کے وقت زیادہ ٹھنڈے رہتے ہیں جبکہ خلیجی رخ طلوعِ آفتاب اور 40 میٹر پول کا منظر پیش کرتے ہیں۔"
+      },
+      "walkability": {
+        "score": 50,
+        "category": "جزوی طور پر پیدل چلنے کے قابل",
+        "metroStation": "اٹلانٹس ایکواوینچر مونو ریل اسٹیشن",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "گاڑی / ٹیکسی درکار",
+        "dailyEssentialsOnFoot": "کمپلیکس میں 40 میٹر انفینٹی پول، نجی ساحل، پیڈل کورٹ اور سپا؛ اٹلانٹس دی رائل سے 6 منٹ کی ڈرائیو۔"
+      }
+    }
   }
 };
 

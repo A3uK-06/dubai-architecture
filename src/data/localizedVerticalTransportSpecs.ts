@@ -552,5 +552,17 @@ export const ZONING_I18N: Record<string, Record<string, string>> = {
     tr: "İzole arka servis şaftlarıyla doğrudan daire fuayelerine açılan kartlı özel ekspres konut asansörleri",
     hi: "अलग बैक-ऑफ-हाउस सर्विस शाफ्ट के साथ सीधे यूनिट फ़ोयर में खुलने वाले निजी की-कार्ड एक्सप्रेस आवासीय लिफ्ट",
     ur: "علیحدہ بیک آف ہاؤس سروس شافٹس کے ساتھ براہ راست یونٹ فویئر میں کھلنے والی نجی کی کارڈ ایکسپریس لفٹس"
+  },
+  "Two dedicated residential lift lobbies with direct private-foyer access for penthouse tiers and separate service lift": {
+    "en": "Two dedicated residential lift lobbies with direct private-foyer access for penthouse tiers and separate service lift",
+    "ru": "Два выделенных жилых лифтовых холла с прямым выходом в фойе пентхаусов и отдельным сервисным лифтом",
+    "ar": "بهوان مخصصان لمصاعد السكان مع دخول مباشر إلى بهو البنتهاوس ومصعد خدمة منفصل",
+    "zh": "两个专属住宅电梯厅，顶层复式直达私人门厅，另设独立服务梯",
+    "de": "Zwei separate Wohnaufzugslobbys mit direktem Foyerzugang für Penthouses sowie separater Serviceaufzug",
+    "fr": "Deux halls d'ascenseurs résidentiels dédiés avec accès direct au foyer des penthouses et monte-charge séparé",
+    "it": "Due lobby ascensori residenziali dedicate con sbarco diretto negli attici e montacarichi di servizio separato",
+    "tr": "Penthouse katlarına doğrudan özel fuaye erişimli iki ayrı konut asansör lobisi ve ayrı servis asansörü",
+    "hi": "पेंटहाउस स्तरों के लिए सीधे निजी-फ़ोयर एक्सेस के साथ दो समर्पित आवासीय लिफ्ट लॉबी और अलग सर्विस लिफ्ट",
+    "ur": "پینٹ ہاؤسز کے لیے براہ راست نجی فویئر تک رسائی کے ساتھ دو مخصوص رہائشی لفٹ لابیز اور علیحدہ سروس لفٹ"
   }
 };
