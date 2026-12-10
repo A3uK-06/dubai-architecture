@@ -4141,15 +4141,15 @@ export const BUILDINGS: Building[] = [
     windStructural: {
       lateralSystem: "Reinforced concrete shear cores integrated with post-tensioned floor diaphragms",
       dampingMechanism: "Aerodynamic horizontal facade fins and stepped coastal massing reducing sea-breeze uplift",
-      maxApexSwayMeters: "± 0.015 m under 50-year coastal wind loads",
+      maxApexSwayMeters: "± 0.015 m",
       concreteStrengthGrade: "C50 / C60 Marine Durability Concrete",
     },
     facade: {
       glazingType: "Floor-to-ceiling double-glazed Low-E acoustic sliding curtain wall with thermally broken champagne-anodized aluminum frames",
-      shgcSolarCoefficient: "SHGC 0.22 (deep cantilevered sun decks and travertine fins provide passive coastal shading)",
+      shgcSolarCoefficient: "SHGC 0.22",
       uValueWPerM2K: "1.35 W/m²K",
       bmuCleaningSystem: "Integrated rooftop rail davit arms with mobile coastal terrace cradle access",
-      cleaningCycleDays: "21 days (accelerated beachfront salt-spray rinse)",
+      cleaningCycleDays: "21 days",
     },
     verticalTransport: {
       elevatorManufacturer: "Schindler / Otis Luxury Boutique Series",
@@ -4157,7 +4157,7 @@ export const BUILDINGS: Building[] = [
       maxSpeedMs: 2.5,
       doubleDeckCars: false,
       zoningStrategy: "Two dedicated residential lift lobbies with direct private-foyer access for penthouse tiers and separate service lift",
-      peakWaitingSeconds: "< 18 seconds across 8 low-density residential levels",
+      peakWaitingSeconds: "< 18 seconds",
     },
     operatingSpecs: {
       coolingProvider: "Empower District Cooling (Palm Crescent Network)",
