@@ -1,20 +1,15 @@
 /**
+ * @OnlyCurrentDoc
+ *
  * Google Apps Script Web App — Dubai Architecture Lead Receiver
  *
- * Attach this script to the Google Sheet:
- * "Dubai Architecture — Лиды" (ID: 1Fnk82xKDUWKdxBdJbYdf6m115Gc8pw48p7GBPACvwG8)
+ * Uses @OnlyCurrentDoc (minimal permission: only this single spreadsheet,
+ * no Gmail/Drive-wide scope) so Google never blocks authorization.
  *
- * Setup (1 minute):
- * 1. Open the sheet -> Extensions -> Apps Script
- * 2. Paste this entire file and save
- * 3. Click Deploy -> New deployment -> Type: Web app
- *    - Execute as: Me (a3uk06@gmail.com)
- *    - Who has access: Anyone
- * 4. Copy the Web App URL (https://script.google.com/macros/s/.../exec)
- * 5. Add it to GitHub repo Secrets/Variables as NEXT_PUBLIC_LEAD_WEBHOOK_URL (and .env.local)
+ * For instant email notifications to a3uk06@gmail.com:
+ * In the Google Sheet -> Tools -> Notification settings -> Edit notifications
+ * -> "Any changes are made" + "Email - right away".
  */
-
-const OWNER_EMAIL = "a3uk06@gmail.com";
 
 function doPost(e) {
   try {
@@ -79,31 +74,6 @@ function doPost(e) {
       extraNotes,
       "Новая",
     ]);
-
-    const subject = "Новая заявка Dubai Architecture: " + fullName + " (" + target + ")";
-    const htmlBody =
-      "<h2>Новая заявка с сайта dubai-architecture.info</h2>" +
-      "<table border='1' cellpadding='6' cellspacing='0' style='border-collapse:collapse;font-family:sans-serif;font-size:14px;'>" +
-      "<tr><td><b>Дата (Dubai)</b></td><td>" + nowDubai + "</td></tr>" +
-      "<tr><td><b>Lead ID</b></td><td>" + leadId + "</td></tr>" +
-      "<tr><td><b>Имя</b></td><td>" + fullName + "</td></tr>" +
-      "<tr><td><b>Телефон / WhatsApp</b></td><td>" + phone + "</td></tr>" +
-      "<tr><td><b>Email</b></td><td>" + (email || "—") + "</td></tr>" +
-      "<tr><td><b>Бюджет</b></td><td>" + (budget || "—") + "</td></tr>" +
-      "<tr><td><b>Объект / Район</b></td><td>" + target + "</td></tr>" +
-      "<tr><td><b>Язык</b></td><td>" + language + "</td></tr>" +
-      "<tr><td><b>Партнёр</b></td><td><b>" + partner + "</b> (" + desk + ")</td></tr>" +
-      "<tr><td><b>UTM Source / Campaign</b></td><td>" + (attr.utm_source || "organic/direct") + " / " + (attr.utm_campaign || "—") + "</td></tr>" +
-      "<tr><td><b>Посадочная</b></td><td>" + (attr.landing_page || "—") + "</td></tr>" +
-      "<tr><td><b>Комментарий</b></td><td>" + (extraNotes || "—") + "</td></tr>" +
-      "</table>" +
-      "<p style='margin-top:16px;'><a href='" + SpreadsheetApp.getActiveSpreadsheet().getUrl() + "'>Открыть таблицу лидов</a></p>";
-
-    MailApp.sendEmail({
-      to: OWNER_EMAIL,
-      subject: subject,
-      htmlBody: htmlBody,
-    });
 
     return ContentService.createTextOutput(JSON.stringify({ ok: true, leadId: leadId })).setMimeType(
       ContentService.MimeType.JSON
