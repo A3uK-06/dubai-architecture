@@ -32,6 +32,8 @@ export interface LeadRoutingResult {
 
 const LEAD_WEBHOOK_URL =
   process.env.NEXT_PUBLIC_LEAD_WEBHOOK_URL || process.env.NEXT_PUBLIC_LEAD_WORKER_URL;
+const LEAD_EMAIL_ENDPOINT =
+  process.env.NEXT_PUBLIC_LEAD_EMAIL_ENDPOINT || "https://formsubmit.co/ajax/a3uk06@gmail.com";
 
 /**
  * Determines appropriate advisory desk based on client language.
@@ -63,26 +65,66 @@ export async function dispatchLead(lead: LeadData): Promise<LeadRoutingResult> {
   const leadId = `LEAD-${Date.now()}-${Math.random().toString(36).substring(2, 6)}`;
   let delivered = false;
 
+  const fullName = [lead.name, lead.lastName].filter(Boolean).join(" ") || "Не указано";
+  const target = lead.targetTower || lead.district || "Общий каталог";
+  const budget = [lead.budget, lead.currency].filter(Boolean).join(" ") || "—";
+  const attr = lead.attribution || {};
+
+  const tasks: Promise<boolean>[] = [];
+
   if (LEAD_WEBHOOK_URL) {
-    try {
-      const response = await fetch(LEAD_WEBHOOK_URL, {
+    tasks.push(
+      fetch(LEAD_WEBHOOK_URL, {
         method: "POST",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({ ...lead, leadId }),
-      });
-      if (response.ok) {
-        delivered = true;
-      } else {
-        console.warn("Lead webhook returned non-OK status:", response.status);
-      }
-    } catch (err) {
-      console.warn("Lead webhook failed:", err);
-    }
-  } else {
-    console.info(
-      "NEXT_PUBLIC_LEAD_WEBHOOK_URL is not configured. Lead logged locally:",
-      lead
+      })
+        .then((res) => res.ok)
+        .catch((err) => {
+          console.warn("Lead sheet webhook failed:", err);
+          return false;
+        })
     );
+  }
+
+  if (LEAD_EMAIL_ENDPOINT) {
+    tasks.push(
+      fetch(LEAD_EMAIL_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          _subject: `Новая заявка Dubai Architecture: ${fullName} (${target})`,
+          _template: "table",
+          _captcha: "false",
+          "Lead ID": leadId,
+          Имя: fullName,
+          "Телефон / WhatsApp": lead.phone,
+          Email: lead.email || "—",
+          Бюджет: budget,
+          "Объект / Район": target,
+          Язык: lead.language.toUpperCase(),
+          Партнёр: routing.agencyDesk,
+          "UTM Source": attr.utm_source || "organic/direct",
+          "Посадочная": attr.landing_page || "—",
+          Комментарий: lead.comment || "—",
+        }),
+      })
+        .then((res) => res.ok)
+        .catch((err) => {
+          console.warn("Lead email notification failed:", err);
+          return false;
+        })
+    );
+  }
+
+  if (tasks.length > 0) {
+    const results = await Promise.all(tasks);
+    delivered = results.some(Boolean);
+  } else {
+    console.info("No lead webhook configured. Lead logged locally:", lead);
   }
 
   // Local storage retention (fail-safe)
