@@ -44,3 +44,7 @@ next-env.d.ts
 # google cloud service account keys
 service_account*.json
 *indexing-credentials*.json
+
+# private local leads export & Excel lock files
+4me/*Лиды*.xlsx
+4me/~$*
