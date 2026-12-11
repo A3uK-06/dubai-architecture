@@ -564,5 +564,17 @@ export const ZONING_I18N: Record<string, Record<string, string>> = {
     "tr": "Penthouse katlarına doğrudan özel fuaye erişimli iki ayrı konut asansör lobisi ve ayrı servis asansörü",
     "hi": "पेंटहाउस स्तरों के लिए सीधे निजी-फ़ोयर एक्सेस के साथ दो समर्पित आवासीय लिफ्ट लॉबी और अलग सर्विस लिफ्ट",
     "ur": "پینٹ ہاؤسز کے لیے براہ راست نجی فویئر تک رسائی کے ساتھ دو مخصوص رہائشی لفٹ لابیز اور علیحدہ سروس لفٹ"
+  },
+  "Dedicated residential lift cores per tower with private-foyer access for Sky Mansions and penthouses": {
+    "en": "Dedicated residential lift cores per tower with private-foyer access for Sky Mansions and penthouses",
+    "ru": "Выделенные жилые лифтовые ядра в каждой башне с прямым выходом в фойе для Sky Mansions и пентхаусов",
+    "ar": "أنوية مصاعد سكنية مخصصة لكل برج مع دخول مباشر لبهو القصور السماوية والبنتهاوس",
+    "zh": "每栋独立住宅电梯核，空中府邸与顶层豪宅专享私家门厅直达",
+    "de": "Separate Wohnaufzugskerne je Turm mit direktem Foyerzugang für Sky Mansions und Penthouses",
+    "fr": "Noyaux d'ascenseurs dédiés par tour avec accès privé pour les Sky Mansions et penthouses",
+    "it": "Vani ascensori dedicati per ogni torre con sbarco privato per Sky Mansion e attici",
+    "tr": "Her kulede Sky Mansion ve penthouse'lar için özel fuayeli ayrılmış konut asansör çekirdekleri",
+    "hi": "स्काई मेंशन और पेंटहाउस के लिए निजी-फ़ोयर एक्सेस के साथ प्रत्येक टावर में समर्पित लिफ्ट कोर",
+    "ur": "اسکائی مینشنز اور پینٹ ہاؤسز کے لیے نجی فویئر رسائی کے ساتھ ہر ٹاور میں مخصوص لفٹ کورز"
   }
 };

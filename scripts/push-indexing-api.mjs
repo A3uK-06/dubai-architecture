@@ -139,6 +139,7 @@ function computeUrlPriorityScore(url) {
 
   const iconicTowers = [
     "burj-khalifa",
+    "serenia-living",
     "ellington-beach-house",
     "orla-by-omniyat",
     "burj-azizi",

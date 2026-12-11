@@ -456,6 +456,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
     "tr": "Isı bariyerli şampanya eloksal alüminyum çerçeveli, tavandan tabana çift camlı Low-E akustik sürme cephe",
     "hi": "थर्मली ब्रोकन शैंपेन-एनोडाइज्ड एल्युमीनियम फ्रेम के साथ फ्लोर-टू-सीलिंग डबल-ग्लेज़्ड लो-ई एकॉस्टिक स्लाइडिंग कर्टेन वॉल",
     "ur": "تھرملی بروکن شیمپین ایلومینیم فریم کے ساتھ فرش تا چھت ڈبل گلیزڈ لو-ای اکوسٹک سلائیڈنگ کرٹن وال"
+  },
+  "Floor-to-ceiling double-glazed Low-E acoustic curtain wall with champagne-bronze aluminum mullions": {
+    "en": "Floor-to-ceiling double-glazed Low-E acoustic curtain wall with champagne-bronze aluminum mullions",
+    "ru": "Панорамное остекление в пол с двойным акустическим Low-E стеклопакетом и профилем цвета шампань-бронза",
+    "ar": "واجهة زجاجية من الأرض إلى السقف بزجاج مزدوج عازل للصوت Low-E وإطارات برونزية بلون الشمبانيا",
+    "zh": "落地双层中空Low-E隔音玻璃幕墙，配香槟古铜铝合金竖框",
+    "de": "Raumhohe Zweifach-Low-E-Akustikvorhangfassade mit champagner-bronzefarbenen Profilen",
+    "fr": "Mur-rideau toute hauteur double vitrage acoustique Low-E à meneaux bronze champagne",
+    "it": "Facciata continua a tutta altezza con doppio vetro acustico Low-E e montanti bronzo champagne",
+    "tr": "Şampanya-bronz alüminyum kayıtlı, tavandan tabana çift camlı Low-E akustik giydirme cephe",
+    "hi": "शैंपेन-ब्रॉन्ज़ एल्युमीनियम मुलियन्स के साथ फ्लोर-टू-सीलिंग डबल-ग्लेज़्ड लो-ई एकॉस्टिक कर्टेन वॉल",
+    "ur": "شیمپین برونز ایلومینیم فریم کے ساتھ فرش تا چھت ڈبل گلیزڈ لو-ای اکوسٹک کرٹن وال"
   }
 };
 
@@ -915,5 +927,17 @@ export const BMU_I18N: Record<string, Record<string, string>> = {
     "tr": "Çatı raylı entegre vinç kolları ve hareketli sahil terası bakım sepeti",
     "hi": "मोबाइल तटीय टेरेस क्रैडल एक्सेस के साथ एकीकृत रूफटॉप रेल डेविट आर्म्स",
     "ur": "موبائل ساحلی ٹیرس کریڈل رسائی کے ساتھ مربوط روف ٹاپ ریل ڈیوٹ آرمز"
+  },
+  "Roof-mounted articulated track BMU cradles servicing stepped glass facades": {
+    "en": "Roof-mounted articulated track BMU cradles servicing stepped glass facades",
+    "ru": "Кровельные рельсовые шарнирные люльки BMU для обслуживания ступенчатых стеклянных фасадов",
+    "ar": "رافعات صيانة مفصلية على السطح لخدمة الواجهات الزجاجية المتدرجة",
+    "zh": "屋顶轨道式铰接擦窗机吊篮，全面覆盖阶梯式玻璃幕墙",
+    "de": "Dachgeführte Gelenk-BMU-Befahranlagen für gestaffelte Glasfassaden",
+    "fr": "Nacelles BMU articulées sur rail en toiture desservant les façades en gradins",
+    "it": "Cestelli BMU articolati su binario in copertura per facciate vetrate sfalsate",
+    "tr": "Kademeli cam cephelere hizmet veren çatı raylı mafsallı BMU sepetleri",
+    "hi": "स्टेप्ड ग्लास फसाड के लिए रूफ-माउंटेड आर्टिकुलेटेड ट्रैक BMU क्रैडल",
+    "ur": "اسٹیپڈ گلاس فساڈ کے لیے روف ماؤنٹڈ آرٹیکولیٹڈ ٹریک BMU کریڈلز"
   }
 };

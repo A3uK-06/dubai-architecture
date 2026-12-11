@@ -797,5 +797,17 @@ export const RAFT_I18N: Record<string, Record<string, string>> = {
     "tr": "Yeraltı otoparkı üzerinde 2,0 m su yalıtımlı deniz tipi betonarme radye temel",
     "hi": "भूमिगत गैरेज के ऊपर 2.0 मीटर वॉटरप्रूफ मरीन प्रबलित कंक्रीट मैट",
     "ur": "زیر زمین گیراج کے اوپر 2.0 میٹر واٹر پروف میرین مضبوط کنکریٹ رافٹ"
+  },
+  "2.2 m waterproofed marine reinforced concrete mat with cathodic protection": {
+    "en": "2.2 m waterproofed marine reinforced concrete mat with cathodic protection",
+    "ru": "2.2 м морская гидроизолированная железобетонная плита с катодной защитой",
+    "ar": "حصيرة خرسانية بحرية مسلحة ومعزولة مائياً بسماكة 2.2 م مع حماية كاثودية",
+    "zh": "2.2米厚海工级防水钢筋混凝土整板基础，配备阴极防腐保护",
+    "de": "2,2 m abgedichtete Marine-Stahlbetonplatte mit kathodischem Schutz",
+    "fr": "Radier marin imperméabilisé de 2,2 m avec protection cathodique",
+    "it": "Platea marina impermeabilizzata da 2,2 m con protezione catodica",
+    "tr": "Katodik korumalı 2,2 m su yalıtımlı deniz tipi betonarme radye temel",
+    "hi": "कैथोडिक सुरक्षा के साथ 2.2 मीटर वॉटरप्रूफ मरीन प्रबलित कंक्रीट मैट",
+    "ur": "کیتھوڈک تحفظ کے ساتھ 2.2 میٹر واٹر پروف میرین مضبوط کنکریٹ رافٹ"
   }
 };

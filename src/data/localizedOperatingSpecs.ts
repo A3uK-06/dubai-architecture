@@ -390,6 +390,18 @@ export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
     "tr": "STC 55 dB (Hilal dalgalarını ve rüzgarı sönümleyen çift lamine marine sürme cam)",
     "hi": "STC 55 dB (क्रिसेंट की लहरों और हवा को शांत करने वाला डबल-लैमिनेटेड मरीन स्लाइडिंग ग्लास)",
     "ur": "STC 55 dB (کریسنٹ کی لہروں اور ہوا کے شور کو دبانے والا ڈبل لیمینیٹڈ میرین سلائیڈنگ گلاس)"
+  },
+  "STC 56 dB (Double-laminated marine Low-E glazing dampening coastal wind and surf)": {
+    "en": "STC 56 dB (Double-laminated marine Low-E glazing dampening coastal wind and surf)",
+    "ru": "STC 56 дБ (Двойной ламинированный морской стеклопакет Low-E, гасящий шум ветра и прибоя)",
+    "ar": "STC 56 ديسيبل (زجاج بحري مزدوج مصفح Low-E يمتص ضجيج الرياح والأمواج)",
+    "zh": "STC 56 dB（双层海工夹胶Low-E玻璃，有效阻隔海风与海浪声）",
+    "de": "STC 56 dB (Doppelt laminiertes Marine-Low-E-Glas dämpft Wind und Brandung)",
+    "fr": "STC 56 dB (Double vitrage marin feuilleté Low-E atténuant vent et ressac)",
+    "it": "STC 56 dB (Doppio vetro marino stratificato Low-E contro vento e onde)",
+    "tr": "STC 56 dB (Kıyı rüzgarını ve dalga sesini azaltan çift lamine marine Low-E cam)",
+    "hi": "STC 56 dB (तटीय हवा और लहरों को शांत करने वाला डबल-लैमिनेटेड मरीन लो-ई ग्लास)",
+    "ur": "STC 56 dB (ساحلی ہوا اور لہروں کو دبانے والا ڈبل لیمینیٹڈ میرین لو-ای گلاس)"
   }
 };
 
@@ -864,6 +876,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
     "tr": "Açık havada yemek ve deniz kenarında dinlenmeye uygun derin özel yat güvertesi terasları",
     "hi": "आउटडोर डाइनिंग और समुद्र के सामने विश्राम के लिए गहरे निजी रैप-अराउंड यॉट-डेक टेरेस",
     "ur": "آؤٹ ڈور ڈائننگ اور سمندر کے سامنے آرام کے لیے گہرے نجی ریپ اراؤنڈ یاٹ ڈیک ٹیرسز"
+  },
+  "Expansive cantilevered beachfront terraces designed for outdoor dining and Burj Al Arab viewing": {
+    "en": "Expansive cantilevered beachfront terraces designed for outdoor dining and Burj Al Arab viewing",
+    "ru": "Просторные консольные пляжные террасы для ужинов на открытом воздухе и любования Бурдж-Аль-Араб",
+    "ar": "تراسات شاطئية كابولية واسعة مصممة لتناول الطعام ومشاهدة برج العرب",
+    "zh": "宽阔悬挑海滨露台，专为户外晚宴与观赏帆船酒店而设",
+    "de": "Großzügige auskragende Strandterrassen für Outdoor-Dining und Burj-Al-Arab-Blick",
+    "fr": "Vastes terrasses balnéaires en porte-à-faux pour dîner face au Burj Al Arab",
+    "it": "Ampie terrazze fronte mare a sbalzo ideali per cene all'aperto vista Burj Al Arab",
+    "tr": "Açık havada yemek ve Burj Al Arab manzarası için tasarlanmış geniş konsol sahil terasları",
+    "hi": "आउटडोर डाइनिंग और बुर्ज अल अरब के नज़ारों के लिए विशाल कैंटिलीवर बीचफ्रंट टेरेस",
+    "ur": "آؤٹ ڈور ڈائننگ اور برج العرب کے نظاروں کے لیے کشادہ کینٹی لیور ساحلی ٹیرسز"
   }
 };
 
@@ -1299,6 +1323,18 @@ export const URBAN_I18N: Record<string, Record<string, string>> = {
     "tr": "Palm Jumeirah Doğu Hilali sahil yürüyüş yolunda özel plaj cephesi ve Palm gövdesine sualtı tüneli bağlantısıyla konumlu",
     "hi": "पाम जुमेराह के ईस्ट क्रिसेंट बीचफ्रंट प्रोमेनेड पर निजी समुद्र तट और पाम ट्रंक तक सब-सी टनल एक्सेस के साथ स्थित",
     "ur": "پام جمیرہ کے مشرقی ہلال کے ساحلی پرومینیڈ پر نجی ساحل اور پام ٹرنک تک زیر آب سرنگ کی رسائی کے ساتھ واقع"
+  },
+  "Situated at the West Crescent gateway of Palm Jumeirah with direct private beach access and rapid sub-sea tunnel connection to the Palm Trunk": {
+    "en": "Situated at the West Crescent gateway of Palm Jumeirah with direct private beach access and rapid sub-sea tunnel connection to the Palm Trunk",
+    "ru": "Расположен у въезда на Западный полумесяц Palm Jumeirah с прямым выходом на частный пляж и быстрым выездом через подводный туннель на ствол Пальмы",
+    "ar": "يقع عند مدخل الهلال الغربي لنخلة جميرا مع شاطئ خاص ونفق بحري سريع يربطه بجذع النخلة",
+    "zh": "坐落于朱美拉棕榈岛西新月门户，直通私属沙滩并经海底隧道快速连接棕榈岛主干道",
+    "de": "Am Eingang des West-Halbmonds von Palm Jumeirah mit direktem Privatstrand und schneller Unterwassertunnel-Anbindung",
+    "fr": "Situé à l'entrée du croissant Ouest de Palm Jumeirah avec plage privée directe et tunnel sous-marin vers le Tronc",
+    "it": "Situato all'ingresso del West Crescent di Palm Jumeirah con spiaggia privata e rapido tunnel sottomarino verso il Trunk",
+    "tr": "Palm Jumeirah Batı Hilali girişinde özel plaj erişimi ve Palm gövdesine hızlı sualtı tüneli bağlantısıyla konumlu",
+    "hi": "पाम जुमेराह के वेस्ट क्रिसेंट प्रवेश पर निजी समुद्र तट और पाम ट्रंक तक तेज़ सब-सी टनल कनेक्शन के साथ स्थित",
+    "ur": "پام جمیرہ کے ویسٹ کریسنٹ کے داخلی راستے پر نجی ساحل اور پام ٹرنک تک تیز زیر آب سرنگ کی رسائی کے ساتھ واقع"
   }
 };
 

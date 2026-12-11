@@ -772,6 +772,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Завершён и сдан в конце 2024 года как дебютный ультрапрайм-проект Ellington Properties на береговой линии Восточного полумесяца Пальмы.",
     "structuralSystem": "Монолитный железобетонный безригельный каркас с преднапряжёнными консольными балконами и навесным фасадом из морского травертина"
+  },
+  "serenia-living": {
+    "name": "Серения Ливинг (Serenia Living)",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "Палм Джумейра (Palm Jumeirah)",
+    "type": "Премиальный жилой кластер",
+    "description": "Сданный в конце 2025 года четырёхбашенный ультрапрайм-кластер на въезде на полумесяц Palm Jumeirah от девелопера Palma Holding и архитектора Хейзел Вонг. 15-этажные ступенчатые корпуса (~70 м) вмещают 226 резиденций — от 2–4-спальных апартаментов до полуэтажных, полноэтажных пентхаусов и двухуровневых Sky Mansions с панорамными видами на Бурдж-Аль-Араб, Atlantis и Дубай Марину, 88-метровым инфинити-бассейном и частным белым пляжем.",
+    "architecturalHighlights": [
+      "Четыре ступенчатые прибрежные башни от архитектора Хейзел Вонг (WSW Architects) для Palma Holding",
+      "Сданный ультрапрайм-кластер из 226 резиденций, включая Sky Mansions и полноэтажные пентхаусы",
+      "Прямые панорамные виды на Бурдж-Аль-Араб, Персидский залив и скайлайн Dubai Marina",
+      "88-метровый пляжный инфинити-бассейн, частный пляж, приватный кинотеатр и велнес-спа"
+    ],
+    "historicalNote": "Завершён в конце 2025 года как флагманский ультра-люкс проект Palma Holding рядом с Serenia Residences на Пальме Джумейра.",
+    "structuralSystem": "Железобетонные ядра жёсткости с преднапряжёнными консольными террасами и морским витражным остеклением"
   }
 };
 
@@ -1454,6 +1470,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "اكتمل تسليمه في أواخر 2024 كأول مشروع شاطئي فائق الفخامة لشركة إلينغتون العقارية على الهلال الشرقي لنخلة جميرا.",
     "structuralSystem": "هيكل خرساني مسطح متجانس مع شرفات كابولية لاحقة الشد وتكسية حجر ترافرتين مقاومة للملوحة البحرية"
+  },
+  "serenia-living": {
+    "name": "سيرينيا ليفينغ (Serenia Living)",
+    "architect": "هازل وونغ (WSW Architects)",
+    "developer": "بالما القابضة (Palma Holding)",
+    "district": "نخلة جميرا (Palm Jumeirah)",
+    "type": "مجمع سكني فاخر على الشاطئ",
+    "description": "مجمع شاطئي مكتمل مكون من أربعة أبراج فائقة الفخامة عند مدخل هلال نخلة جميرا من تطوير بالما القابضة وتصميم المعمارية هازل وونغ. يضم 226 وحدة سكنية (من 2 إلى 4 غرف نوم وبنتهاوس وقصور سماوية دوبلكس) بإطلالات بانورامية على برج العرب وأتلانتس ودبي مارينا، مع مسبح إنفينيتي بطول 88 متراً وشاطئ خاص.",
+    "architecturalHighlights": [
+      "أربعة أبراج شاطئية متدرجة بتصميم هازل وونغ (WSW Architects) لشركة بالما القابضة",
+      "مجمع جاهز يضم 226 مسكناً فاخراً بما في ذلك القصور السماوية والبنتهاوس",
+      "إطلالات بانورامية مباشرة على برج العرب والخليج العربي ودبي مارينا",
+      "مسبح إنفينيتي بطول 88 متراً، شاطئ رملي خاص، سينما خاصة ومنتجع صحي"
+    ],
+    "historicalNote": "اكتمل تسليمه في أواخر 2025 كأبرز مشاريع بالما القابضة الفاخرة على نخلة جميرا.",
+    "structuralSystem": "إطارات خرسانية مسلحة مع تراسات كابولية لاحقة الشد وواجهات زجاجية بحرية"
   }
 };
 
@@ -2187,6 +2219,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "于2024年末竣工交付，是 Ellington Properties 在朱美拉棕榈岛东新月的首个超一线海滨力作。",
     "structuralSystem": "现浇钢筋混凝土无梁平板框架配后张预应力悬挑环绕阳台及耐海蚀石灰华幕墙系统"
+  },
+  "serenia-living": {
+    "name": "塞雷尼亚生活 (Serenia Living)",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "朱美拉棕榈岛 (Palm Jumeirah)",
+    "type": "高端海滨住宅集群",
+    "description": "由 Palma Holding 开发、知名建筑师 Hazel Wong 设计的四栋阶梯式海滨超奢住宅集群，雄踞朱美拉棕榈岛西新月门户。项目于2025年末竣工交付，共226套2至4居室海景公寓、整层顶层豪宅及复式空中府邸 (Sky Mansions)，直面帆船酒店与迪拜码头天际线，配备88米海景无边泳池与私属白沙滩。",
+    "architecturalHighlights": [
+      "Palma Holding 联袂建筑师 Hazel Wong 打造的四栋阶梯式海滨建筑群",
+      "已竣工交付226套高端住宅，囊括空中府邸与整层顶层复式",
+      "直面帆船酒店 (Burj Al Arab)、阿拉伯湾与迪拜码头天际线全景",
+      "88米海滨无边泳池、私属沙滩、私人影院及高端水疗健身会所"
+    ],
+    "historicalNote": "于2025年末竣工交付，是 Palma Holding 在棕榈岛打造的旗舰级超奢海滨社区。",
+    "structuralSystem": "钢筋混凝土剪力核心筒配后张预应力悬挑露台与海洋级玻璃幕墙"
   }
 };
 
@@ -2920,6 +2968,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Ende 2024 fertiggestellt und übergeben als erstes Ultra-Prime-Strandprojekt von Ellington Properties auf Palm Jumeirah.",
     "structuralSystem": "Stahlbeton-Flachdeckenkonstruktion mit vorgespannten Kragbalkonen und maritim geschützter Travertinfassade"
+  },
+  "serenia-living": {
+    "name": "Serenia Living",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "Palm Jumeirah",
+    "type": "Premium-Strandcluster",
+    "description": "Fertiggestelltes Vier-Turm-Strandensemble von Palma Holding und Architektin Hazel Wong am Eingang zum West-Halbmond von Palm Jumeirah. 226 Residenzen (2–4-SZ-Apartments, Penthouses und Sky Mansions) bieten Panoramablick auf das Burj Al Arab, einen 88-Meter-Infinity-Pool und Privatstrand.",
+    "architecturalHighlights": [
+      "Vier gestaffelte Strandtürme von Hazel Wong (WSW Architects) für Palma Holding",
+      "Fertiggestelltes Ensemble mit 226 Residenzen inklusive Sky Mansions",
+      "Direkter Blick auf Burj Al Arab, Arabischen Golf und Dubai Marina",
+      "88-Meter-Infinity-Pool, Privatstrand, Privatkino und Wellness-Spa"
+    ],
+    "historicalNote": "Ende 2025 als Flaggschiff-Strandprojekt von Palma Holding auf Palm Jumeirah fertiggestellt.",
+    "structuralSystem": "Stahlbeton-Schubkerne mit vorgespannten Kragterrassen und Marine-Vorhangfassade"
   }
 };
 
@@ -3653,6 +3717,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Livré fin 2024 comme premier projet balnéaire ultra-prime d'Ellington Properties sur le croissant Est de Palm Jumeirah.",
     "structuralSystem": "Structure en dalles plates de béton armé avec balcons précontraints en porte-à-faux et parement en travertin marin"
+  },
+  "serenia-living": {
+    "name": "Serenia Living",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "Palm Jumeirah",
+    "type": "Complexe Résidentiel Balnéaire",
+    "description": "Ensemble balnéaire achevé de quatre tours signé Palma Holding et Hazel Wong à l'entrée du croissant Ouest de Palm Jumeirah. Ses 226 résidences (2 à 4 chambres, penthouses et Sky Mansions) offrent des vues sur le Burj Al Arab, une piscine à débordement de 88 m et une plage privée.",
+    "architecturalHighlights": [
+      "Quatre tours côtières en gradins conçues par Hazel Wong (WSW Architects)",
+      "226 résidences livrées dont des Sky Mansions et penthouses plein étage",
+      "Vues directes sur le Burj Al Arab, le Golfe et Dubai Marina",
+      "Piscine à débordement de 88 m, plage privée, cinéma et spa bien-être"
+    ],
+    "historicalNote": "Livré fin 2025 comme projet phare ultra-prime de Palma Holding sur Palm Jumeirah.",
+    "structuralSystem": "Noyaux de contreventement en béton armé avec terrasses précontraintes en porte-à-faux"
   }
 };
 
@@ -4386,6 +4466,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Completato e consegnato a fine 2024 come primo progetto fronte mare ultra-prime di Ellington Properties a Palm Jumeirah.",
     "structuralSystem": "Telaio in calcestruzzo armato a soletta piana con balconi post-tesi a sbalzo e rivestimento in travertino marino"
+  },
+  "serenia-living": {
+    "name": "Serenia Living",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "Palm Jumeirah",
+    "type": "Complesso Residenziale Fronte Mare",
+    "description": "Complesso balneare completato di quattro torri sviluppato da Palma Holding e progettato da Hazel Wong all'ingresso del West Crescent di Palm Jumeirah. Le 226 residenze (2–4 camere, attici e Sky Mansion) offrono viste sul Burj Al Arab, piscina infinity da 88 m e spiaggia privata.",
+    "architecturalHighlights": [
+      "Quattro torri fronte mare sfalsate progettate da Hazel Wong (WSW Architects)",
+      "226 residenze completate incluse Sky Mansion e attici a piano intero",
+      "Viste panoramiche dirette su Burj Al Arab, Golfo e Dubai Marina",
+      "Piscina a sfioro da 88 m, spiaggia privata, cinema e spa fronte mare"
+    ],
+    "historicalNote": "Completato a fine 2025 come progetto di punta di Palma Holding su Palm Jumeirah.",
+    "structuralSystem": "Nuclei di taglio in cemento armato con terrazze post-tese a sbalzo e facciata continua marina"
   }
 };
 
@@ -5119,6 +5215,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2024 sonunda tamamlanarak Ellington Properties'in Palm Jumeirah Doğu Hilali'ndeki ilk sahil projesi olarak teslim edildi.",
     "structuralSystem": "Art germeli konsol balkonlara ve deniz dayanımlı traverten kaplamaya sahip betonarme düz döşeme sistemi"
+  },
+  "serenia-living": {
+    "name": "Serenia Living",
+    "architect": "Hazel Wong (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "Palm Jumeirah",
+    "type": "Premium Sahil Rezidans Kümesi",
+    "description": "Palma Holding ve mimar Hazel Wong imzalı, Palm Jumeirah Batı Hilali girişinde tamamlanmış dört kuleli sahil kompleksi. 226 rezidans (2–4 yatak odalı daireler, penthouse'lar ve Sky Mansion'lar) Burj Al Arab manzarası, 88 metrelik sonsuzluk havuzu ve özel kumsal sunar.",
+    "architecturalHighlights": [
+      "Palma Holding için Hazel Wong (WSW Architects) tasarımı dört kademeli sahil kulesi",
+      "Sky Mansion'lar dahil 226 lüks rezidanslık tamamlanmış küme",
+      "Burj Al Arab, Basra Körfezi ve Dubai Marina'ya doğrudan panoramik bakış",
+      "88 metrelik sonsuzluk havuzu, özel plaj, sinema ve lüks spa"
+    ],
+    "historicalNote": "2025 sonunda Palma Holding'in Palm Jumeirah amiral gemisi olarak teslim edildi.",
+    "structuralSystem": "Art germeli konsol teras döşemelerine ve marine cam cepheye sahip betonarme perde çekirdekler"
   }
 };
 
@@ -5852,6 +5964,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2024 के अंत में पाम जुमेराह के ईस्ट क्रिसेंट पर Ellington Properties के पहले बीचफ्रंट प्रोजेक्ट के रूप में पूर्ण।",
     "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर बालकनियों और मरीन-प्रोटेक्टेड ट्रैवर्टीन क्लैडिंग के साथ प्रबलित कंक्रीट फ्लैट-स्लैब फ्रेम"
+  },
+  "serenia-living": {
+    "name": "सेरेनिया लिविंग (Serenia Living)",
+    "architect": "हेज़ल वोंग (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "पाम जुमेराह (Palm Jumeirah)",
+    "type": "प्रीमियम बीचफ्रंट क्लस्टर",
+    "description": "पाम जुमेराह के वेस्ट क्रिसेंट के प्रवेश द्वार पर Palma Holding और वास्तुकार हेज़ल वोंग द्वारा निर्मित चार-टावर वाला तैयार (Completed) अल्ट्रा-प्राइम बीचफ्रंट क्लस्टर। 226 आवासों (2–4 बेडरूम, पेंटहाउस और स्काई मेंशन) में बुर्ज अल अरब के नज़ारे, 88-मीटर इन्फिनिटी पूल और निजी समुद्र तट शामिल हैं।",
+    "architecturalHighlights": [
+      "Palma Holding के लिए हेज़ल वोंग द्वारा डिज़ाइन किए गए चार स्टेप्ड बीचफ्रंट टावर",
+      "स्काई मेंशन और फुल-फ्लोर पेंटहाउस सहित 226 तैयार आवास",
+      "बुर्ज अल अरब, अरब की खाड़ी और दुबई मरीना के सीधे पैनोरमिक दृश्य",
+      "88-मीटर इन्फिनिटी पूल, निजी समुद्र तट, निजी सिनेमा और वेलनेस स्पा"
+    ],
+    "historicalNote": "2025 के अंत में पाम जुमेराह पर Palma Holding के प्रमुख प्रोजेक्ट के रूप में पूर्ण।",
+    "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर टेरेस स्लैब और मरीन कर्टेन वॉलिंग के साथ प्रबलित कंक्रीट शीयर-कोर फ्रेम"
   }
 };
 
@@ -6585,6 +6713,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2024 کے آخر میں پام جمیرہ کے مشرقی ہلال پر ایلنگٹن پراپرٹیز کے پہلے ساحلی پراجیکٹ کے طور پر مکمل ہوا۔",
     "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور بالکونیوں اور میرین گریڈ ٹراورٹائن کلیڈنگ کے ساتھ مضبوط کنکریٹ فلیٹ سلیب فریم"
+  },
+  "serenia-living": {
+    "name": "سیرینیا لیونگ (Serenia Living)",
+    "architect": "ہیزل وونگ (WSW Architects)",
+    "developer": "Palma Holding",
+    "district": "پام جمیرہ (Palm Jumeirah)",
+    "type": "پریمیم ساحلی رہائشی کلسٹر",
+    "description": "پام جمیرہ کے ویسٹ کریسنٹ کے داخلی راستے پر Palma Holding اور معمار ہیزل وونگ کا تیار کردہ چار ٹاورز پر مشتمل الٹرا پرائم ساحلی کلسٹر۔ 226 رہائش گاہوں (2–4 بیڈروم، پینٹ ہاؤسز اور اسکائی مینشنز) میں برج العرب کے نظارے، 88 میٹر انفینٹی پول اور نجی ساحل شامل ہیں۔",
+    "architecturalHighlights": [
+      "Palma Holding کے لیے ہیزل وونگ کے ڈیزائن کردہ چار اسٹیپڈ ساحلی ٹاورز",
+      "اسکائی مینشنز اور فل فلور پینٹ ہاؤسز سمیت 226 مکمل شدہ رہائش گاہیں",
+      "برج العرب، خلیج عرب اور دبئی مرینا کے براہ راست نظارے",
+      "88 میٹر انفینٹی پول، نجی ساحل، پرائیویٹ سنیما اور ویلنیس سپا"
+    ],
+    "historicalNote": "2025 کے آخر میں پام جمیرہ پر Palma Holding کے فلیگ شپ پراجیکٹ کے طور پر مکمل ہوا۔",
+    "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور ٹیرس سلیبز اور میرین کرٹن والنگ کے ساتھ مضبوط کنکریٹ شیئر کور فریم"
   }
 };
 

@@ -2623,5 +2623,197 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       "elevatorPeakWaitReality": "8 کم گنجان منزلوں پر < 18 سیکنڈ۔",
       "hiddenOperatingCosts": "Empower کولنگ بلز اور ~24.5 درہم/مربع فٹ سروس چارجز — ہوٹل برانڈز (35+ درہم) سے کافی کم۔"
     }
+  },
+  "serenia-living": {
+    "en": {
+      "honestVerdict": "Serenia Living stands out on Palm Jumeirah as a completed, ultra-prime residential sanctuary offering immediate handover and commanding panoramic views of Burj Al Arab without the 35+ AED/sq.ft hotel-branded service charges. Palma Holding's proven track record from neighboring Serenia Residences translates into strong build quality, an 88-meter beachfront infinity pool, and high corporate/family tenant demand. Buyers should weigh the 7.5M+ AED entry price and the 15-minute drive via the Crescent tunnel to reach Sheikh Zayed Road.",
+      "strengths": [
+        "Completed ready asset (late 2025 handover) eliminating off-plan construction risk.",
+        "Panoramic sightlines toward Burj Al Arab, Jumeirah coastline, and Dubai Marina.",
+        "88-meter infinity pool, private sandy beach, wellness spa, and 10,000+ sq.ft fitness club.",
+        "Leaner ~26 AED/sq.ft service charges compared to hotel-managed Crescent neighbours."
+      ],
+      "pitfallsAndWeaknesses": [
+        "High entry ticket (~7.5M+ AED) for 2-bedroom layouts, scaling above 30M AED for Sky Mansions.",
+        "Weekend congestion at the Palm Trunk gateway and sub-sea tunnel.",
+        "Car-dependent Crescent location with limited walkable external retail."
+      ],
+      "airbnbHolidayHomesPolicy": "Strictly regulated under HOA residential guidelines; primarily oriented toward long-term luxury leases and owner-occupiers.",
+      "guestParkingReality": "Subterranean podium parking with dedicated resident bays, EV chargers, and 24/7 valet.",
+      "soundproofingRating": "STC 56 dB (Marine-grade double-laminated acoustic curtain wall).",
+      "elevatorPeakWaitReality": "< 18 seconds across 4 dedicated tower cores.",
+      "hiddenOperatingCosts": "Empower district cooling consumption charges plus ~26 AED/sq.ft service charges maintaining the 88m pool and private beach."
+    },
+    "ru": {
+      "honestVerdict": "Serenia Living — один из лучших готовых ультрапрайм-кластеров на Palm Jumeirah с прямым видом на Бурдж-Аль-Араб и без завышенных отельных сборов (35+ AED/кв. фут). Проверенная репутация Palma Holding, 88-метровый инфинити-бассейн и собственный пляж обеспечивают стабильный спрос со стороны состоятельных семей и корпоративных арендаторов. Из компромиссов — порог входа от ~7.5 млн AED и 15 минут езды до Sheikh Zayed Road.",
+      "strengths": [
+        "Готовый сданный комплекс (конец 2025 г.) без строительных рисков.",
+        "Панорамный вид на Бурдж-Аль-Араб, побережье Джумейры и Дубай Марину.",
+        "88-метровый инфинити-бассейн, частный белый пляж, спа и фитнес-клуб.",
+        "Сбалансированный сервисный сбор (~26 AED/кв. фут) ниже отельных комплексов."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Высокий порог входа (~7.5+ млн AED) и 30+ млн AED за Sky Mansions.",
+        "Выходные пробки на въезде на ствол Пальмы и в подводном туннеле.",
+        "Зависимость от автомобиля из-за удалённости от внешней торговой инфраструктуры."
+      ],
+      "airbnbHolidayHomesPolicy": "Строго регламентировано уставом HOA; основной фокус на долгосрочной аренде и собственниках.",
+      "guestParkingReality": "Подземный паркинг подиума с закреплёнными местами, зарядками EV и круглосуточным валетом.",
+      "soundproofingRating": "STC 56 дБ (Двойной ламинированный морской стеклопакет).",
+      "elevatorPeakWaitReality": "Менее 18 секунд в 4 выделенных лифтовых ядрах.",
+      "hiddenOperatingCosts": "Счета Empower за охлаждение + ~26 AED/кв. фут за содержание 88-метрового бассейна и пляжа."
+    },
+    "ar": {
+      "honestVerdict": "يبرز مشروع Serenia Living كمجمع سكني مكتمل فائق الفخامة على نخلة جميرا بإطلالات مباشرة على برج العرب ورسوم خدمة متوازنة (~26 درهماً/قدم مربع) مقارنة بالمشاريع الفندقية، مع مسبح 88 متراً وشاطئ خاص، مع مراعاة سعر الدخول (~7.5 مليون درهم فأكثر) ومسافة 15 دقيقة إلى شارع الشيخ زايد.",
+      "strengths": [
+        "مشروع مكتمل وجاهز للتسليم الفوري دون مخاطر قيد الإنشاء.",
+        "إطلالات بانورامية على برج العرب وساحل جميرا ودبي مارينا.",
+        "مسبح إنفينيتي بطول 88 متراً، شاطئ خاص، وسبا ونادٍ رياضي.",
+        "رسوم خدمة معتدلة (~26 درهماً/قدم مربع) مقارنة بالمنتجعات الفندقية."
+      ],
+      "pitfallsAndWeaknesses": [
+        "سعر دخول مرتفع (~7.5+ مليون درهم).",
+        "ازدحام عطلة نهاية الأسبوع عند مدخل النخلة والنفق.",
+        "الاعتماد على السيارة للتنقل الخارجي."
+      ],
+      "airbnbHolidayHomesPolicy": "تخضع لضوابط صارمة من جمعية الملاك؛ موجهة أساساً للإيجار طويل الأجل والملاك.",
+      "guestParkingReality": "مواقف سفلية مخصصة مع شواحن EV وخدمة صف سيارات 24/7.",
+      "soundproofingRating": "STC 56 ديسيبل (زجاج بحري مزدوج عازل للصوت).",
+      "elevatorPeakWaitReality": "أقل من 18 ثانية عبر 4 أنوية مصاعد مخصصة.",
+      "hiddenOperatingCosts": "فواتير تبريد إمباور ورسوم ~26 درهماً/قدم مربع لصيانة المسبح والشاطئ."
+    },
+    "zh": {
+      "honestVerdict": "Serenia Living 作为朱美拉棕榈岛已竣工的超奢现房集群，兼具直面帆船酒店的绝佳视野与相对合理的物业费（约26 AED/平方英尺，显著低于35+ AED的酒店托管项目）。88米海景无边泳池与私属沙滩吸引大量高端家庭租客，买家需考量750万迪拉姆起的门槛及约15分钟前往主干道的车程。",
+      "strengths": [
+        "已竣工现房资产，彻底消除期房交付风险。",
+        "直面帆船酒店、朱美拉海岸线与迪拜码头全景。",
+        "配备88米无边泳池、私人白沙滩、水疗中心及大型健身俱乐部。",
+        "约26 AED/平方英尺物业费较同环线酒店住宅更具性价比。"
+      ],
+      "pitfallsAndWeaknesses": [
+        "两居室起步约750万迪拉姆，Sky Mansions超3000万迪拉姆。",
+        "周末棕榈岛主干道与海底隧道出入口车流较为集中。",
+        "新月环位置依赖私家车出行，步行商业配套有限。"
+      ],
+      "airbnbHolidayHomesPolicy": "受业主协会严格规范，主要面向长期高端租赁与自住业主。",
+      "guestParkingReality": "地下裙楼车库配备专属车位、充电桩及24小时代客泊车。",
+      "soundproofingRating": "STC 56 dB（海洋级双层夹胶隔音幕墙）。",
+      "elevatorPeakWaitReality": "四栋独立电梯核，候梯时间少于18秒。",
+      "hiddenOperatingCosts": "Empower集中供冷账单及约26 AED/平方英尺物业费（涵盖88米泳池与私属沙滩养护）。"
+    },
+    "de": {
+      "honestVerdict": "Serenia Living überzeugt auf Palm Jumeirah als bezugsfertiges Ultra-Prime-Ensemble mit Burj-Al-Arab-Blick und moderateren Servicegebühren (~26 AED/sq.ft) als Hotelmarken. 88-m-Pool und Privatstrand sichern starke Mietnachfrage; zu beachten sind ~7,5 Mio. AED Einstiegspreis und 15 Min. Fahrt zur Sheikh Zayed Road.",
+      "strengths": [
+        "Bezugsfertiges Objekt ohne Baurisiko.",
+        "Direkter Blick auf Burj Al Arab, Jumeirah-Küste und Dubai Marina.",
+        "88-Meter-Infinity-Pool, Privatstrand, Spa und Fitnessclub.",
+        "Schlankere ~26 AED/sq.ft Gebühr gegenüber Hotelresidenzen."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Hoher Einstiegspreis (~7,5+ Mio. AED).",
+        "Wochenendverkehr am Palm-Trunk-Tunnel.",
+        "Autoabhängige Lage auf dem Crescent."
+      ],
+      "airbnbHolidayHomesPolicy": "Streng durch HOA geregelt; primär für Langzeitmieten und Eigennutzer.",
+      "guestParkingReality": "Tiefgarage mit festen Stellplätzen, E-Ladestationen und 24/7 Valet.",
+      "soundproofingRating": "STC 56 dB (Marine-Doppelverbundverglasung).",
+      "elevatorPeakWaitReality": "< 18 Sekunden über 4 Turmkerne.",
+      "hiddenOperatingCosts": "Empower-Fernkälte plus ~26 AED/sq.ft für 88-m-Pool und Privatstrand."
+    },
+    "fr": {
+      "honestVerdict": "Serenia Living se distingue comme un complexe achevé ultra-prime offrant vue sur le Burj Al Arab et des charges plus modérées (~26 AED/sq.ft) que les résidences hôtelières. Piscine de 88 m et plage privée soutiennent la demande locative ; ticket d'entrée dès ~7,5M AED.",
+      "strengths": [
+        "Actif livré et prêt, sans risque de construction.",
+        "Vues directes sur le Burj Al Arab, la côte et Dubai Marina.",
+        "Piscine de 88 m, plage privée, spa et salle de sport.",
+        "Charges maîtrisées (~26 AED/sq.ft) face aux hôtels voisins."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Ticket d'entrée élevé (~7,5M+ AED).",
+        "Ralentissements le week-end au tunnel du Tronc.",
+        "Dépendance à la voiture sur le Croissant."
+      ],
+      "airbnbHolidayHomesPolicy": "Strictement encadré par la copropriété ; orienté baux longue durée et propriétaires.",
+      "guestParkingReality": "Parking souterrain avec places dédiées, bornes EV et voiturier 24h/24.",
+      "soundproofingRating": "STC 56 dB (Double vitrage acoustique marin).",
+      "elevatorPeakWaitReality": "< 18 secondes sur 4 noyaux dédiés.",
+      "hiddenOperatingCosts": "Empower plus ~26 AED/sq.ft pour la piscine de 88 m et la plage privée."
+    },
+    "it": {
+      "honestVerdict": "Serenia Living è un complesso completato ultra-prime con vista sul Burj Al Arab e spese più contenute (~26 AED/sq.ft) rispetto ai brand alberghieri. Piscina da 88 m e spiaggia privata garantiscono forte domanda; ingresso da ~7,5M AED.",
+      "strengths": [
+        "Immobile completato e pronto senza rischi di cantiere.",
+        "Viste panoramiche su Burj Al Arab e Dubai Marina.",
+        "Piscina infinity da 88 m, spiaggia privata e spa.",
+        "Oneri più snelli (~26 AED/sq.ft) rispetto agli hotel vicini."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Prezzo d'ingresso elevato (~7,5M+ AED).",
+        "Traffico nei weekend al tunnel di Palm Jumeirah.",
+        "Posizione dipendente dall'auto."
+      ],
+      "airbnbHolidayHomesPolicy": "Regolamentato dal regolamento HOA; orientato a locazioni lunghe e residenti.",
+      "guestParkingReality": "Garage sotterraneo con posti dedicati, colonnine EV e valet h24.",
+      "soundproofingRating": "STC 56 dB (Vetri acustici marini doppi).",
+      "elevatorPeakWaitReality": "< 18 secondi su 4 nuclei ascensori.",
+      "hiddenOperatingCosts": "Consumi Empower più ~26 AED/sq.ft per piscina da 88 m e spiaggia."
+    },
+    "tr": {
+      "honestVerdict": "Serenia Living, Palm Jumeirah'da Burj Al Arab manzaralı, tamamlanmış ve otel markalarına göre daha makul aidatlı (~26 AED/sq.ft) bir ultra lüks projedir. 88 m havuz ve özel plaj yüksek talep yaratır; giriş ~7,5M AED'den başlar.",
+      "strengths": [
+        "Teslim edilmiş hazır proje, sıfır inşaat riski.",
+        "Burj Al Arab ve Dubai Marina'ya doğrudan panoramik bakış.",
+        "88 m sonsuzluk havuzu, özel plaj ve spa.",
+        "Otel rezidanslarına kıyasla daha düşük ~26 AED/sq.ft aidat."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Yüksek giriş bütçesi (~7,5M+ AED).",
+        "Hafta sonu Palm tünelinde trafik yoğunluğu.",
+        "Araç bağımlı Hilal konumu."
+      ],
+      "airbnbHolidayHomesPolicy": "Site yönetimi kurallarıyla sınırlandırılmış; ağırlıklı uzun dönem kiralama.",
+      "guestParkingReality": "Özel yerler, EV şarjı ve 7/24 valeli yeraltı otoparkı.",
+      "soundproofingRating": "STC 56 dB (Çift katmanlı marine akustik cam).",
+      "elevatorPeakWaitReality": "4 ayrı çekirdekte < 18 saniye.",
+      "hiddenOperatingCosts": "Empower giderleri artı 88 m havuz ve plaj için ~26 AED/sq.ft aidat."
+    },
+    "hi": {
+      "honestVerdict": "सेरेनिया लिविंग पाम जुमेराह पर बुर्ज अल अरब के नज़ारों और ~26 AED/sq.ft के संतुलित शुल्क के साथ एक तैयार अल्ट्रा-प्राइम प्रोजेक्ट है। 88m पूल और निजी बीच मजबूत किराया मांग देते हैं; शुरुआती कीमत ~7.5M+ AED है।",
+      "strengths": [
+        "तैयार (Completed) संपत्ति, शून्य निर्माण जोखिम।",
+        "बुर्ज अल अरब और दुबई मरीना के सीधे पैनोरमिक दृश्य।",
+        "88-मीटर इन्फिनिटी पूल, निजी बीच और वेलनेस स्पा।",
+        "होटल-ब्रांडेड पड़ोसियों की तुलना में कम (~26 AED/sq.ft) सेवा शुल्क।"
+      ],
+      "pitfallsAndWeaknesses": [
+        "उच्च शुरुआती कीमत (~7.5M+ AED)।",
+        "सप्ताहांत में पाम टनल पर ट्रैफिक।",
+        "कार-निर्भर क्रिसेंट स्थान।"
+      ],
+      "airbnbHolidayHomesPolicy": "HOA नियमों के तहत नियंत्रित; मुख्य रूप से दीर्घकालिक पट्टों और मालिकों के लिए।",
+      "guestParkingReality": "समर्पित बे, EV चार्जर और 24/7 वैले के साथ भूमिगत पार्किंग।",
+      "soundproofingRating": "STC 56 dB (मरीन डबल-लैमिनेटेड एकॉस्टिक ग्लास)।",
+      "elevatorPeakWaitReality": "4 समर्पित कोर में < 18 सेकंड।",
+      "hiddenOperatingCosts": "Empower कूलिंग और 88m पूल व बीच के लिए ~26 AED/sq.ft शुल्क।"
+    },
+    "ur": {
+      "honestVerdict": "سیرینیا لیونگ پام جمیرہ پر برج العرب کے نظاروں اور ~26 درہم/مربع فٹ کے متوازن چارجز کے ساتھ ایک مکمل شدہ الٹرا پرائم پراجیکٹ ہے۔ 88 میٹر پول اور نجی ساحل مضبوط کرایہ کی طلب پیدا کرتے ہیں؛ شروعاتی قیمت ~7.5M+ درہم ہے۔",
+      "strengths": [
+        "مکمل شدہ تیار اثاثہ، تعمیراتی خطرے سے پاک۔",
+        "برج العرب اور دبئی مرینا کے براہ راست نظارے۔",
+        "88 میٹر انفینٹی پول، نجی ساحل اور ویلنیس سپا۔",
+        "ہوٹل برانڈز کے مقابلے میں کم (~26 درہم/مربع فٹ) سروس چارجز۔"
+      ],
+      "pitfallsAndWeaknesses": [
+        "بلند ابتدائی قیمت (~7.5M+ درہم)۔",
+        "ویک اینڈ پر پام ٹنل میں ٹریفک۔",
+        "گاڑی پر منحصر لوکیشن۔"
+      ],
+      "airbnbHolidayHomesPolicy": "HOA قوانین کے تحت سختی سے منظم؛ بنیادی طور پر طویل مدتی کرایہ داروں اور مالکان کے لیے۔",
+      "guestParkingReality": "مخصوص پارکنگ، EV چارجرز اور 24/7 ویلے کے ساتھ زیر زمین گیراج۔",
+      "soundproofingRating": "STC 56 dB (میرین ڈبل لیمینیٹڈ اکوسٹک گلاس)۔",
+      "elevatorPeakWaitReality": "4 مخصوص لفٹ کورز میں < 18 سیکنڈ۔",
+      "hiddenOperatingCosts": "Empower کولنگ اور 88 میٹر پول و ساحل کے لیے ~26 درہم/مربع فٹ فیس۔"
+    }
   }
 };

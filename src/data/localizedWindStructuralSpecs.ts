@@ -444,6 +444,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
     "tr": "Deniz rüzgarı kaldırma etkisini azaltan aerodinamik yatay cephe kanatları ve kademeli kütle",
     "hi": "समुद्री हवा के दबाव को कम करने वाले एयरोडायनामिक क्षैतिज फिन और स्टेप्ड तटीय डिज़ाइन",
     "ur": "سمندری ہوا کے دباؤ کو کم کرنے والے ایروڈائنامک افقی فنز اور اسٹیپڈ ساحلی ڈیزائن"
+  },
+  "Stepped four-tower massing and horizontal slab overhangs reducing Gulf wind uplift": {
+    "en": "Stepped four-tower massing and horizontal slab overhangs reducing Gulf wind uplift",
+    "ru": "Ступенчатый четырёхбашенный силуэт и горизонтальные свесы перекрытий, снижающие ветровой подпор",
+    "ar": "كتلة متدرجة من أربعة أبراج وبروزات أفقية تقلل من ضغط الرياح",
+    "zh": "四塔阶梯式形体与水平挑檐，有效削减海湾风荷载上托力",
+    "de": "Gestaffelte Vier-Turm-Kubatur und horizontale Überhänge zur Windlastreduktion",
+    "fr": "Volumétrie en gradins à quatre tours et débords horizontaux réduisant la portance éolienne",
+    "it": "Volumi sfalsati a quattro torri e aggetti orizzontali contro la spinta del vento",
+    "tr": "Rüzgar kaldırma etkisini azaltan kademeli dört kule formu ve yatay çıkmalar",
+    "hi": "हवा के दबाव को कम करने वाले स्टेप्ड चार-टावर डिज़ाइन और क्षैतिज ओवरहैंग",
+    "ur": "ہوا کے دباؤ کو کم کرنے والا چار ٹاورز کا اسٹیپڈ ڈیزائن اور افقی شیڈز"
   }
 };
 

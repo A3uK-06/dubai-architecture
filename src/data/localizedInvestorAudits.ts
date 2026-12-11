@@ -3290,6 +3290,298 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         "dailyEssentialsOnFoot": "کمپلیکس میں 40 میٹر انفینٹی پول، نجی ساحل، پیڈل کورٹ اور سپا؛ اٹلانٹس دی رائل سے 6 منٹ کی ڈرائیو۔"
       }
     }
+  },
+  "serenia-living": {
+    "en": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Protected Burj Al Arab, Crescent & Palm Lagoon Panoramas",
+        "assessment": "Positioned at the West Crescent gateway of Palm Jumeirah, Serenia Living captures uninterrupted seaward views toward Burj Al Arab and Jumeirah Beach alongside inner Palm Lagoon vistas.",
+        "protectedOrientations": [
+          "East / North-East (Burj Al Arab & Open Arabian Gulf - 100% Permanently Protected)",
+          "South / South-West (Dubai Marina Skyline & Palm Lagoon)"
+        ],
+        "threatOrientations": [
+          "Adjacent low-rise Crescent plots laterally"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "North-East & East (Morning sunrise over Burj Al Arab and cooler afternoon shade)",
+        "harshAspect": "South-West (Afternoon sun tempered by deep cantilevered terraces and SHGC 0.21 glass)",
+        "coolingEnergyImpact": "Low (-13% solar gain via horizontal overhangs and Empower District Cooling)",
+        "solarHeatGainRating": "Superior (Double-glazed Low-E marine acoustic curtain wall, SHGC 0.21)",
+        "residentTip": "East-facing residences enjoy iconic Burj Al Arab sunrises and stay pleasantly shaded during peak afternoon heat."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Car-Dependent",
+        "metroStation": "Atlantis Aquaventure Monorail Station",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Car / Taxi Required",
+        "dailyEssentialsOnFoot": "On-site 88m infinity pool, private beach, spa, cinema, and fitness club; 6 minutes by car to Nakheel Mall and Atlantis restaurants."
+      }
+    },
+    "ru": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Защищённая панорама Бурдж-Аль-Араб и лагуны Пальмы",
+        "assessment": "Расположенный на въезде на Западный полумесяц Пальмы Джумейра, Serenia Living открывает прямые виды на Бурдж-Аль-Араб и Персидский залив с одной стороны и на лагуну с другой.",
+        "protectedOrientations": [
+          "Восток / Северо-Восток (Бурдж-Аль-Араб и открытый залив — 100% вечная защита)",
+          "Юг / Юго-Запад (Скайлайн Dubai Marina и лагуна Пальмы)"
+        ],
+        "threatOrientations": [
+          "Соседние малоэтажные участки полумесяца по бокам"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Северо-Восток и Восток (Рассветы над Бурдж-Аль-Араб и тень во второй половине дня)",
+        "harshAspect": "Юго-Запад (Послеобеденное солнце смягчено глубокими консолями и стеклом SHGC 0.21)",
+        "coolingEnergyImpact": "Низкое (-13% теплопритока благодаря козырькам и охлаждению Empower)",
+        "solarHeatGainRating": "Превосходный (Двойной морской стеклопакет Low-E, SHGC 0.21)",
+        "residentTip": "Восточные резиденции дарят рассветы на фоне Бурдж-Аль-Араб и остаются прохладными в дневной пик."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Автомобильная зависимость",
+        "metroStation": "Станция монорельса Atlantis Aquaventure",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Требуется авто / такси",
+        "dailyEssentialsOnFoot": "На территории: 88-метровый бассейн, частный пляж, спа, кинотеатр и фитнес-клуб; 6 минут на авто до Nakheel Mall."
+      }
+    },
+    "ar": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "إطلالات محمية على برج العرب وبحيرة النخلة",
+        "assessment": "يقع عند مدخل الهلال الغربي لنخلة جميرا بإطلالة مفتوحة نحو برج العرب والخليج العربي من جهة وبحيرة النخلة من جهة أخرى.",
+        "protectedOrientations": [
+          "الشرق / الشمال الشرقي (برج العرب والخليج العربي — حماية دائمة 100%)",
+          "الجنوب / الجنوب الغربي (دبي مارينا وبحيرة النخلة)"
+        ],
+        "threatOrientations": [
+          "جوار جانبي منخفض الارتفاع"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "الشمال الشرقي والشرق (شروق الشمس فوق برج العرب وظل مسائي)",
+        "harshAspect": "الجنوب الغربي (شمس العصر مخففة بالتراسات العميقة وزجاج SHGC 0.21)",
+        "coolingEnergyImpact": "منخفض (-13% بفضل التظليل وتبريد إمباور)",
+        "solarHeatGainRating": "ممتاز (زجاج مزدوج Low-E عازل للصوت والحرارة SHGC 0.21)",
+        "residentTip": "توفر الوحدات الشرقية شروق الشمس على برج العرب وتظل باردة بعد الظهر."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "يعتمد على السيارة",
+        "metroStation": "محطة مونوريل أتلانتس أكوافنتشر",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "سيارة / تاكسي",
+        "dailyEssentialsOnFoot": "مسبح 88 م، شاطئ خاص، سبا، سينما ونادٍ رياضي في الموقع؛ 6 دقائق بالسيارة إلى نخيل مول."
+      }
+    },
+    "zh": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "永久保护帆船酒店与棕榈湾全景视野",
+        "assessment": "坐落于棕榈岛西新月门户，一侧直面帆船酒店与开阔阿拉伯湾，另一侧俯瞰内湾景观。",
+        "protectedOrientations": [
+          "东向 / 东北向（帆船酒店与阿拉伯湾 — 100% 永久保护）",
+          "南向 / 西南向（迪拜码头天际线与棕榈湾）"
+        ],
+        "threatOrientations": [
+          "两侧为低层度假邻地块"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "东北向与东向（清晨帆船酒店日出，午后阴凉舒适）",
+        "harshAspect": "西南向（午后日照由悬挑露台与 SHGC 0.21 玻璃有效隔热）",
+        "coolingEnergyImpact": "低（水平挑檐与 Empower 供冷降低约13%热负荷）",
+        "solarHeatGainRating": "卓越（双层Low-E海洋级隔音玻璃，SHGC 0.21）",
+        "residentTip": "朝东户型坐拥帆船酒店日出景观，且下午室内更为凉爽。"
+      },
+      "walkability": {
+        "score": 49,
+        "category": "依赖私家车出行",
+        "metroStation": "Atlantis Aquaventure 单轨车站",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "需自驾或出租车",
+        "dailyEssentialsOnFoot": "社区内享88米无边泳池、私属沙滩、水疗、影院与健身房；驱车6分钟可达 Nakheel Mall。"
+      }
+    },
+    "de": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Geschützter Blick auf Burj Al Arab und Palmlagune",
+        "assessment": "Am Eingang des West-Halbmonds gelegen, bietet Serenia Living freien Blick auf das Burj Al Arab und die Palmlagune.",
+        "protectedOrientations": [
+          "Ost / Nordost (Burj Al Arab & Arabischer Golf — 100% geschützt)",
+          "Süd / Südwest (Dubai Marina & Palmlagune)"
+        ],
+        "threatOrientations": [
+          "Seitlich angrenzende niedrige Bebauung"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nordost & Ost (Sonnenaufgang über dem Burj Al Arab, Nachmittagsschatten)",
+        "harshAspect": "Südwest (Nachmittagssonne gedämpft durch Kragterrassen & SHGC 0,21)",
+        "coolingEnergyImpact": "Gering (-13% Wärmeeintrag durch Überhänge & Empower)",
+        "solarHeatGainRating": "Exzellent (Doppel-Low-E-Akustikverglasung, SHGC 0,21)",
+        "residentTip": "Ost-Einheiten genießen den Sonnenaufgang am Burj Al Arab und bleiben nachmittags kühler."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Autoabhängig",
+        "metroStation": "Atlantis Aquaventure Monorail Station",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Auto / Taxi erforderlich",
+        "dailyEssentialsOnFoot": "88-m-Pool, Privatstrand, Spa, Kino & Fitnessstudio vor Ort; 6 Min. zur Nakheel Mall."
+      }
+    },
+    "fr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Vues protégées sur le Burj Al Arab et la lagune",
+        "assessment": "À l'entrée du croissant Ouest, Serenia Living offre des vues dégagées sur le Burj Al Arab et la lagune de Palm Jumeirah.",
+        "protectedOrientations": [
+          "Est / Nord-Est (Burj Al Arab & Golfe Persique — protégé à 100%)",
+          "Sud / Sud-Ouest (Dubai Marina & Lagune)"
+        ],
+        "threatOrientations": [
+          "Parcelles basses adjacentes latéralement"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord-Est & Est (Lever de soleil sur le Burj Al Arab, ombre l'après-midi)",
+        "harshAspect": "Sud-Ouest (Soleil d'après-midi atténué par les terrasses et vitrage SHGC 0,21)",
+        "coolingEnergyImpact": "Faible (-13% de charge thermique avec Empower)",
+        "solarHeatGainRating": "Supérieur (Double vitrage acoustique Low-E marin, SHGC 0,21)",
+        "residentTip": "Les unités orientées à l'Est profitent du lever du soleil sur le Burj Al Arab et restent fraîches."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Dépendant de la voiture",
+        "metroStation": "Station Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Voiture / Taxi requis",
+        "dailyEssentialsOnFoot": "Piscine 88 m, plage privée, spa, cinéma et salle de sport sur place ; 6 min de Nakheel Mall."
+      }
+    },
+    "it": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Viste protette su Burj Al Arab e laguna di Palm",
+        "assessment": "All'ingresso del West Crescent, Serenia Living guarda direttamente il Burj Al Arab e la laguna di Palm Jumeirah.",
+        "protectedOrientations": [
+          "Est / Nord-Est (Burj Al Arab & Golfo Persico — protetto al 100%)",
+          "Sud / Sud-Ovest (Dubai Marina & Laguna)"
+        ],
+        "threatOrientations": [
+          "Lotti bassi adiacenti lateralmente"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord-Est & Est (Alba sul Burj Al Arab e ombra pomeridiana)",
+        "harshAspect": "Sud-Ovest (Sole pomeridiano mitigato da terrazze a sbalzo e vetri SHGC 0,21)",
+        "coolingEnergyImpact": "Basso (-13% di carico solare con Empower)",
+        "solarHeatGainRating": "Superiore (Doppio vetro acustico Low-E marino, SHGC 0,21)",
+        "residentTip": "Le unità a Est godono dell'alba sul Burj Al Arab restando fresche nel pomeriggio."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Dipendente dall'auto",
+        "metroStation": "Stazione Monorail Atlantis Aquaventure",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Auto / Taxi necessario",
+        "dailyEssentialsOnFoot": "Piscina da 88 m, spiaggia privata, spa, cinema e palestra in loco; 6 min da Nakheel Mall."
+      }
+    },
+    "tr": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "Korunan Burj Al Arab ve Palm Lagünü Manzarası",
+        "assessment": "Batı Hilal girişinde yer alan Serenia Living, Burj Al Arab ve Palm Lagünü'ne kesintisiz bakar.",
+        "protectedOrientations": [
+          "Doğu / Kuzeydoğu (Burj Al Arab & Basra Körfezi — %100 korumalı)",
+          "Güney / Güneybatı (Dubai Marina & Palm Lagünü)"
+        ],
+        "threatOrientations": [
+          "Yanlarda alçak katlı komşu parseller"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Kuzeydoğu ve Doğu (Burj Al Arab üzerinde gün doğumu ve öğleden sonra gölgesi)",
+        "harshAspect": "Güneybatı (Öğleden sonra güneşi konsollar ve SHGC 0,21 camla dengelenir)",
+        "coolingEnergyImpact": "Düşük (Saçaklar ve Empower ile -%13 ısı yükü)",
+        "solarHeatGainRating": "Üstün (Çift katmanlı Low-E marine akustik cam, SHGC 0,21)",
+        "residentTip": "Doğu cepheli daireler Burj Al Arab gün doğumunu izler ve öğleden sonra serin kalır."
+      },
+      "walkability": {
+        "score": 49,
+        "category": "Araç Bağımlı",
+        "metroStation": "Atlantis Aquaventure Monorail İstasyonu",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Araç / Taksi Gerekli",
+        "dailyEssentialsOnFoot": "Tesis içinde 88 m havuz, özel plaj, spa, sinema ve spor salonu; Nakheel Mall'a 6 dakika."
+      }
+    },
+    "hi": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "सुरक्षित बुर्ज अल अरब और पाम लैगून पैनोरमा",
+        "assessment": "पाम जुमेराह के वेस्ट क्रिसेंट प्रवेश पर स्थित, सेरेनिया लिविंग से बुर्ज अल अरब और पाम लैगून के निर्बाध दृश्य दिखते हैं।",
+        "protectedOrientations": [
+          "पूर्व / उत्तर-पूर्व (बुर्ज अल अरब और अरब की खाड़ी — 100% सुरक्षित)",
+          "दक्षिण / दक्षिण-पश्चिम (दुबई मरीना और पाम लैगून)"
+        ],
+        "threatOrientations": [
+          "किनारों पर कम ऊंचाई वाले पड़ोसी प्लॉट"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "उत्तर-पूर्व और पूर्व (बुर्ज अल अरब पर सूर्योदय और दोपहर की छाया)",
+        "harshAspect": "दक्षिण-पश्चिम (दोपहर की धूप कैंटिलीवर और SHGC 0.21 ग्लास से नियंत्रित)",
+        "coolingEnergyImpact": "कम (ओवरहैंग्स और Empower कूलिंग से -13% ऊष्मा भार)",
+        "solarHeatGainRating": "उत्कृष्ट (डबल-ग्लेज़्ड लो-ई मरीन एकॉस्टिक ग्लास, SHGC 0.21)",
+        "residentTip": "पूर्व-मुखी घर बुर्ज अल अरब पर सूर्योदय का आनंद देते हैं और दोपहर में ठंडे रहते हैं।"
+      },
+      "walkability": {
+        "score": 49,
+        "category": "कार-निर्भर",
+        "metroStation": "अटलांटिस एक्वावेंचर मोनोरेल स्टेशन",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "कार / टैक्सी आवश्यक",
+        "dailyEssentialsOnFoot": "परिसर में 88m पूल, निजी बीच, स्पा, सिनेमा और जिम; नखील मॉल से 6 मिनट।"
+      }
+    },
+    "ur": {
+      "viewRadar": {
+        "riskLevel": "protected",
+        "status": "محفوظ برج العرب اور پام لیگون کے نظارے",
+        "assessment": "ویسٹ کریسنٹ کے داخلی راستے پر واقع سیرینیا لیونگ سے برج العرب اور پام لیگون کے کھلے نظارے نظر آتے ہیں۔",
+        "protectedOrientations": [
+          "مشرق / شمال مشرق (برج العرب اور خلیج عرب — 100% محفوظ)",
+          "جنوب / جنوب مغرب (دبئی مرینا اور پام لیگون)"
+        ],
+        "threatOrientations": [
+          "اطراف میں کم بلند پڑوسی پلاٹس"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "شمال مشرق اور مشرق (برج العرب پر طلوع آفتاب اور دوپہر کا سایہ)",
+        "harshAspect": "جنوب مغرب (دوپہر کی دھوپ ٹیرس اور SHGC 0.21 شیشے سے کنٹرول)",
+        "coolingEnergyImpact": "کم (شیڈنگ اور Empower کولنگ سے -13% گرمی)",
+        "solarHeatGainRating": "اعلیٰ ترین (ڈبل گلیزڈ لو-ای میرین اکوسٹک گلاس، SHGC 0.21)",
+        "residentTip": "مشرق رخ یونٹس برج العرب پر طلوعِ آفتاب کا نظارہ دیتے ہیں اور دوپہر کو ٹھنڈے رہتے ہیں۔"
+      },
+      "walkability": {
+        "score": 49,
+        "category": "گاڑی پر منحصر",
+        "metroStation": "اٹلانٹس ایکواوینچر مونو ریل اسٹیشن",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "گاڑی / ٹیکسی درکار",
+        "dailyEssentialsOnFoot": "کمپلیکس میں 88 میٹر پول، نجی ساحل، سپا، سنیما اور جم؛ نخیل مال سے 6 منٹ۔"
+      }
+    }
   }
 };
 

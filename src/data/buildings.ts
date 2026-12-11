@@ -4192,6 +4192,103 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling consumption charges plus ~24.5 AED/sq.ft service charges—noticeably leaner than 35+ AED/sq.ft branded hotel residences on the Crescent."
     },
   },
+  {
+    id: "serenia-living",
+    legacyId: "DUB-048",
+    slug: "serenia-living",
+    image: "/images/buildings/serenia-living.webp",
+    name: "Serenia Living",
+    heightMeters: 70,
+    heightFeet: 230,
+    floors: 15,
+    yearBuilt: 2025,
+    architect: "Hazel Wong (WSW Architects)",
+    architectFirm: "WSW Architects",
+    developer: "Palma Holding",
+    district: "Palm Jumeirah",
+    districtSlug: "palm-jumeirah",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "6.5% - 8.2%",
+    startingPriceAed: "7,500,000 AED",
+    startingPriceUsd: "$2,040,000",
+    description:
+      "Positioned at the prime gateway of Palm Jumeirah's West Crescent, Serenia Living is a completed four-tower ultra-prime beachfront cluster developed by Palma Holding and designed by acclaimed architect Hazel Wong. Rising 15 storeys (~70 m) across a stepped waterfront masterplan, the development houses a curated collection of 226 residences—spanning 2-to-4-bedroom oceanfront apartments, half-floor and full-floor penthouses, and crowning duplex Sky Mansions. Celebrated for its panoramic vistas of the iconic Burj Al Arab, Atlantis, and Dubai Marina skyline, Serenia Living pairs expansive floor-to-ceiling glass and cantilevered terraces with an 88-meter beachfront infinity pool, private white-sand beach, wellness spa, and one of the largest private residential gyms on the Palm.",
+    architecturalHighlights: [
+      "Four stepped beachfront residential towers designed by Hazel Wong (WSW Architects) for Palma Holding",
+      "Completed 226-residence ultra-prime cluster featuring Sky Mansions and full-floor penthouses",
+      "Direct panoramic sightlines toward Burj Al Arab, the Arabian Gulf, and Dubai Marina skyline",
+      "88-meter infinity pool, private sandy beach, private cinema, and luxury beachfront wellness club"
+    ],
+    historicalNote: "Completed and handed over in late 2025 as Palma Holding's flagship ultra-luxury sister development to Serenia Residences on Palm Jumeirah.",
+    structuralSystem: "Reinforced concrete shear-core frames with post-tensioned cantilevered terrace slabs and marine-grade curtain walling",
+    mainContractor: "Khansaheb Civil Engineering",
+    structuralEngineer: "WSW Architects / UAE Marine Structural Consultants",
+    mepEngineer: "Buro Happold / UAE MEP Consultants",
+    urbanIntegration: "Situated at the West Crescent gateway of Palm Jumeirah with direct private beach access and rapid sub-sea tunnel connection to the Palm Trunk",
+    foundation: {
+      pilesCount: 260,
+      pileDepthMeters: 42,
+      pileDiameterMeters: "1.2 m - 1.5 m",
+      raftThicknessMeters: "2.2 m waterproofed marine reinforced concrete mat with cathodic protection",
+      bedrockType: "Vibro-compacted marine carbonate sand over coastal calcarenite bedrock with cathodic protection",
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete shear cores integrated with post-tensioned floor diaphragms",
+      dampingMechanism: "Stepped four-tower massing and horizontal slab overhangs reducing Gulf wind uplift",
+      maxApexSwayMeters: "± 0.025 m",
+      concreteStrengthGrade: "C50 / C60 Marine Durability Concrete",
+    },
+    facade: {
+      glazingType: "Floor-to-ceiling double-glazed Low-E acoustic curtain wall with champagne-bronze aluminum mullions",
+      shgcSolarCoefficient: "SHGC 0.21",
+      uValueWPerM2K: "1.28 W/m²K",
+      bmuCleaningSystem: "Roof-mounted articulated track BMU cradles servicing stepped glass facades",
+      cleaningCycleDays: "21 days",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler / Otis High-Speed Luxury Series",
+      totalElevators: 12,
+      maxSpeedMs: 3.5,
+      doubleDeckCars: false,
+      zoningStrategy: "Dedicated residential lift cores per tower with private-foyer access for Sky Mansions and penthouses",
+      peakWaitingSeconds: "< 18 seconds",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Palm Crescent Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 26.0,
+      acousticRatingDb: "STC 56 dB (Double-laminated marine Low-E glazing dampening coastal wind and surf)",
+      slabToSlabHeightMeters: 3.9,
+      clearCeilingHeightMeters: 3.25,
+    },
+    layoutEfficiency: {
+      columnImpact: "Minimal (Open Spans)",
+      netToGrossRatio: "86% - 90%",
+      balconyUsability: "Expansive cantilevered beachfront terraces designed for outdoor dining and Burj Al Arab viewing",
+    },
+    auditReview: {
+      honestVerdict: "Serenia Living stands out on Palm Jumeirah as a completed, ultra-prime residential sanctuary offering immediate handover and commanding panoramic views of Burj Al Arab without the 35+ AED/sq.ft hotel-branded service charges. Palma Holding's proven track record from neighboring Serenia Residences translates into strong build quality, an 88-meter beachfront infinity pool, and high corporate/family tenant demand. Buyers should weigh the 7.5M+ AED entry price and the 15-minute drive via the Crescent tunnel to reach Sheikh Zayed Road.",
+      strengths: [
+        "Completed ready asset (late 2025 handover) eliminating off-plan construction risk.",
+        "Panoramic sightlines toward Burj Al Arab, Jumeirah coastline, and Dubai Marina.",
+        "88-meter infinity pool, private sandy beach, wellness spa, and 10,000+ sq.ft fitness club.",
+        "Leaner ~26 AED/sq.ft service charges compared to hotel-managed Crescent neighbours."
+      ],
+      pitfallsAndWeaknesses: [
+        "High entry ticket (~7.5M+ AED) for 2-bedroom layouts, scaling above 30M AED for Sky Mansions.",
+        "Weekend congestion at the Palm Trunk gateway and sub-sea tunnel.",
+        "Car-dependent Crescent location with limited walkable external retail."
+      ],
+      airbnbHolidayHomesPolicy: "Strictly regulated under HOA residential guidelines; primarily oriented toward long-term luxury leases and owner-occupiers.",
+      guestParkingReality: "Subterranean podium parking with dedicated resident bays, EV chargers, and 24/7 valet.",
+      soundproofingRating: "STC 56 dB (Marine-grade double-laminated acoustic curtain wall).",
+      elevatorPeakWaitReality: "< 18 seconds across 4 dedicated tower cores.",
+      hiddenOperatingCosts: "Empower district cooling consumption charges plus ~26 AED/sq.ft service charges maintaining the 88m pool and private beach."
+    },
+  },
 ];
 
 /**

@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (47 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (48 TOWERS)
 ================================================================================
 
 ---
@@ -769,6 +769,22 @@ Service Charge (Mollak): 24.5 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Positioned along the serene East Crescent of Palm Jumeirah, Ellington Beach House (EBH) is a completed boutique coastal sanctuary crafted by design-led developer Ellington Properties and RSP Architects. Drawing inspiration from superyacht architecture, the 8-storey waterfront residence pairs crisp white architectural lines, travertine stone facades, and champagne-bronze louvers with expansive floor-to-ceiling glass. Comprising ~123 curated 1-to-4-bedroom residences and private-pool penthouses, the building is celebrated across Dubai's prime rental market for Ellington's tactile craftsmanship—Italian marble countertops, bespoke joinery, integrated Gaggenau/Miele-tier appliances—alongside a resort-grade 40-meter beachfront infinity pool, private beach access, padel court, and hydrotherapy spa.
 
+---
+Tower: Serenia Living
+Slug: serenia-living
+URL: https://dubai-architecture.info/buildings/serenia-living/
+Architectural Height: 70 m (230 ft)
+Floors: 15
+Completion Year: 2025
+District: Palm Jumeirah
+Architect: Hazel Wong (WSW Architects)
+Developer: Palma Holding
+Structural System: Reinforced concrete shear-core frames with post-tensioned cantilevered terrace slabs and marine-grade curtain walling
+Estimated Gross Yield: 6.5% - 8.2%
+Service Charge (Mollak): 26 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Positioned at the prime gateway of Palm Jumeirah's West Crescent, Serenia Living is a completed four-tower ultra-prime beachfront cluster developed by Palma Holding and designed by acclaimed architect Hazel Wong. Rising 15 storeys (~70 m) across a stepped waterfront masterplan, the development houses a curated collection of 226 residences—spanning 2-to-4-bedroom oceanfront apartments, half-floor and full-floor penthouses, and crowning duplex Sky Mansions. Celebrated for its panoramic vistas of the iconic Burj Al Arab, Atlantis, and Dubai Marina skyline, Serenia Living pairs expansive floor-to-ceiling glass and cantilevered terraces with an 88-meter beachfront infinity pool, private white-sand beach, wellness spa, and one of the largest private residential gyms on the Palm.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
 ================================================================================
@@ -806,7 +822,7 @@ Slug: palm-jumeirah
 URL: https://dubai-architecture.info/districts/palm-jumeirah/
 Master Developer: Nakheel
 Average Net ROI: 7.8% - 10.2%
-Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Orla by Omniyat (Dorchester Collection / Foster + Partners), Ellington Beach House (Boutique Beachfront by Ellington / RSP), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
+Key Landmarks: Como Residences (300 m water droplet supertall by Shaun Killa), Armani Beach Residences (Coastal concrete masterpiece by Tadao Ando), The Alba by Omniyat (Zaha Hadid Architects / Dorchester Collection), Palm Flower (11-Penthouse Boutique Tower by Foster + Partners), Orla by Omniyat (Dorchester Collection / Foster + Partners), Ellington Beach House (Boutique Beachfront by Ellington / RSP), Serenia Living (4-Tower Beachfront Cluster by Palma Holding), Atlantis The Royal (KPF / WET Design), Burj Al Arab (adjacent Jumeirah coastline), The Palm Tower & AURA Skypool (240 m), Atlantis, The Palm, One Palm by Omniyat (SOMA Architects)
 Overview: The world-renowned palm tree-shaped archipelago extending 5 kilometers into the Arabian Gulf. A global synonym for beachfront villas, private marinas, and landmark resort supertowers.
 
 ---

@@ -251,6 +251,7 @@ export const DISTRICTS: District[] = [
       "Palm Flower (11-Penthouse Boutique Tower by Foster + Partners)",
       "Orla by Omniyat (Dorchester Collection / Foster + Partners)",
       "Ellington Beach House (Boutique Beachfront by Ellington / RSP)",
+      "Serenia Living (4-Tower Beachfront Cluster by Palma Holding)",
       "Atlantis The Royal (KPF / WET Design)",
       "Burj Al Arab (adjacent Jumeirah coastline)",
       "The Palm Tower & AURA Skypool (240 m)",
