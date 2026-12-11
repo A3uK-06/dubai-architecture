@@ -82,7 +82,7 @@ export default function LeadModal({
       budget,
       language: lang,
       agency: result.agency,
-      telegram_delivered: result.telegramDelivered,
+      lead_delivered: result.delivered,
     });
 
     setIsSubmitting(false);
