@@ -5,9 +5,9 @@ import SchemaOrg from "@/components/SchemaOrg";
 import { getSeoAlternates } from "@/lib/seoAlternates";
 
 export const metadata: Metadata = {
-  title: "Skyscrapers Directory — All Towers",
+  title: "Dubai Skyscrapers Directory — Tallest Buildings, Architecture & Prices",
   description:
-    "Complete directory of Dubai skyscrapers, supertalls, architectural engineering specifications, and prime real estate investment allocations.",
+    "Complete directory of Dubai skyscrapers, supertalls, architectural engineering specifications, floor plans, and prime real estate investment allocations.",
   alternates: getSeoAlternates("/buildings/"),
   openGraph: {
     title: "Skyscrapers Directory — All Towers | Dubai Architecture",

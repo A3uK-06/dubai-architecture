@@ -248,6 +248,37 @@ export default function Home() {
             </Link>
           </div>
 
+          {/* Strategic Internal Links for High-Demand Projects & Districts */}
+          <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B]">
+            <span className="font-semibold text-[#0F172A]">
+              {lang === "ru" ? "Популярные запросы:" : "Trending:"}
+            </span>
+            <Link
+              href={`${langPrefix}/districts/creek-harbour/`}
+              className="px-2.5 py-1 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-[#0F172A] hover:text-[#8C6A48] transition-colors"
+            >
+              Dubai Creek Harbour Projects
+            </Link>
+            <Link
+              href={`${langPrefix}/buildings/bulgari-lighthouse/`}
+              className="px-2.5 py-1 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-[#0F172A] hover:text-[#8C6A48] transition-colors"
+            >
+              Bulgari Lighthouse Dubai
+            </Link>
+            <Link
+              href={`${langPrefix}/buildings/bugatti-residences/`}
+              className="px-2.5 py-1 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-[#0F172A] hover:text-[#8C6A48] transition-colors"
+            >
+              Bugatti Residences
+            </Link>
+            <Link
+              href={`${langPrefix}/developers/omniyat/`}
+              className="px-2.5 py-1 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-[#0F172A] hover:text-[#8C6A48] transition-colors"
+            >
+              Omniyat Developments
+            </Link>
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {featuredBuildings.map((building) => {
               if (!building) return null;

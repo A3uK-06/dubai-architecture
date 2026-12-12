@@ -27,8 +27,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const title = `${building.name} (${building.heightMeters}m) — Architectural Profile & Investment`;
-  const description = `Complete structural architecture profile, engineering specifications, developer info, and luxury investment allocations for ${building.name} in ${building.district}, Dubai.`;
+  const title = `${building.name} Dubai (${building.heightMeters}m) — Architecture, Floor Plans & Prices`;
+  const description = `${building.name} in ${building.district}, Dubai (${building.heightMeters}m). Complete architectural profile, engineering specifications, developer info, floor plans, and luxury investment prices.`;
   const imageUrl = building.image.startsWith("http")
     ? building.image
     : `https://dubai-architecture.info${building.image}`;
