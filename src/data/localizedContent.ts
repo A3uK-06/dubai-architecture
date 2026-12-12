@@ -6936,6 +6936,18 @@ export const DISTRICT_LOCALIZED_NAMES: Record<string, Partial<Record<LanguageCod
     "ur": "جمیرا بے آئی لینڈ",
     "it": "Jumeirah Bay Island",
     "tr": "Jumeirah Bay Island"
+  },
+  "bluewaters-island": {
+    "en": "Bluewaters Island",
+    "ru": "Блувотерс Айленд",
+    "ar": "جزيرة بلوواترز",
+    "zh": "蓝水岛 (Bluewaters Island)",
+    "de": "Bluewaters Island",
+    "fr": "Bluewaters Island",
+    "hi": "ब्लूवॉटर्स आइलैंड",
+    "ur": "بلیو واٹرز آئی لینڈ",
+    "it": "Bluewaters Island",
+    "tr": "Bluewaters Island"
   }
 };
 

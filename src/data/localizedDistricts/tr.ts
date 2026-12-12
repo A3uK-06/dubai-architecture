@@ -798,5 +798,61 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "Son derece yüksek sermaye giriş eşiği (15 - 100+ milyon USD) alıcı kitlesini dünya çapındaki seçkinlerle sınırlar.",
       "Tuzlu deniz havası cephe ve metalik aksamların düzenli sertifikalı koruyucu bakımını gerektirir."
     ]
+  },
+  "bluewaters-island": {
+    "name": "Bluewaters Island",
+    "developer": "Meraas",
+    "overview": "Meraas tarafından JBR açıklarında geliştirilen, dünyanın en yüksek dönme dolabı Ain Dubai (250 m) ve 265 metrelik JBR yaya köprüsüne sahip yaya odaklı yaşam adası.",
+    "description": "150'den fazla restoranı, plaj erişimi ve yüksek kış doluluğuyla Dubai'nin en verimli sahil konut pazarlarından biridir.",
+    "urbanConcept": "Konutlar, The Wharf alışveriş caddesi, Banyan Tree Dubai ve Sheikh Zayed Road'a doğrudan köprü bağlantısından oluşan ada planı.",
+    "keyLandmarks": [
+      "Ain Dubai (250 m)",
+      "The Wharf (150+ Restoran)",
+      "265 m JBR Yaya Köprüsü",
+      "Banyan Tree Dubai",
+      "Bluewaters Residences"
+    ],
+    "subZones": [
+      {
+        "name": "Bluewaters Residences (1–10)",
+        "character": "Ain Dubai ve Marina manzaralı modern daireler.",
+        "pricePerSqFtAed": "3.400 - 5.200 AED/sq.ft",
+        "bestFor": "Yüksek getirili tatil kiralaması."
+      },
+      {
+        "name": "The Wharf",
+        "character": "Açık hava restoran ve alışveriş bulvarı.",
+        "pricePerSqFtAed": "Ticari Kiralama",
+        "bestFor": "Yeme-içme ve eğlence."
+      },
+      {
+        "name": "Banyan Tree Dubai",
+        "character": "500 m sahilli 5 yıldızlı resort.",
+        "pricePerSqFtAed": "4.500 - 7.000+ AED/sq.ft",
+        "bestFor": "Otel yönetimli lüks konut."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Sheikh Zayed Road'a (E11) doğrudan viyadük bağlantısı.",
+      "rushHourBottleneck": "Hafta sonu akşamları ada çıkışında yoğunluk.",
+      "publicTransit": "265 m JBR yaya köprüsü, Dubai Tram ve DMCC Metro.",
+      "walkabilityScore": "Yüksek (Yaya Bulvarları)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Empower merkezi soğutma.",
+      "stormwaterResilience": "Yüksek: Körfeze doğrudan drenaj.",
+      "serviceChargeRangeAed": "22 - 30 AED / sq.ft",
+      "occupancyRate": "93% - 97%",
+      "targetTenantProfile": "Yöneticiler, lüks turistler ve aileler."
+    },
+    "investmentPros": [
+      "Sınırlı ada arzı.",
+      "JBR trafiğini aşan doğrudan E11 köprüsü.",
+      "Ain Dubai sayesinde rekor doluluk."
+    ],
+    "investmentRisks": [
+      "The Wharf çevresinde akşam gürültüsü.",
+      "Yüksek giriş maliyeti."
+    ]
   }
 };

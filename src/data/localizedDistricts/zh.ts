@@ -743,5 +743,61 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
       "超高资金准入门槛（1500万至1亿美元以上）仅限全球财富金字塔顶端买家流通。",
       "高盐度海洋微气候对建筑外立面及金属构件提出严苛的定期预防性维护标准。"
     ]
+  },
+  "bluewaters-island": {
+    "name": "蓝水岛 (Bluewaters Island)",
+    "developer": "Meraas",
+    "overview": "Meraas 在 JBR 海岸打造的活力步行海岛社区，拥有世界最高观景摩天轮迪拜眼 (Ain Dubai, 250米) 及直通 JBR 的265米跨海步行桥。",
+    "description": "蓝水岛是迪拜回报率最高的滨海住宅与度假短租板块之一，汇聚150余家餐饮零售，冬季入住率接近满租。",
+    "urbanConcept": "由 Meraas 规划为低至中密度综合海岛，融合住宅、The Wharf 商业街、悦榕庄度假酒店与摩天轮娱乐区，并设有直连谢赫扎耶德路的高架桥。",
+    "keyLandmarks": [
+      "迪拜眼 Ain Dubai（250米世界最高摩天轮）",
+      "The Wharf 滨海商业街（150+ 餐厅与精品店）",
+      "265米跨海步行桥（直通 JBR 沙滩）",
+      "迪拜悦榕庄酒店 (Banyan Tree Dubai)",
+      "Bluewaters Residences（10栋海景公寓楼）"
+    ],
+    "subZones": [
+      {
+        "name": "Bluewaters Residences (1–10号楼)",
+        "character": "俯瞰迪拜眼与码头天际线的现代玻璃幕墙公寓与顶层复式。",
+        "pricePerSqFtAed": "3,400 - 5,200 迪拉姆/平方英尺",
+        "bestFor": "高收益度假短租与滨海家庭自住。"
+      },
+      {
+        "name": "The Wharf 滨海大道",
+        "character": "汇集名厨餐厅与海滩俱乐部的露天步行商业区。",
+        "pricePerSqFtAed": "商业租赁",
+        "bestFor": "休闲餐饮与游客消费。"
+      },
+      {
+        "name": "Banyan Tree Dubai 海滨区",
+        "character": "坐拥500米私属海岸线的五星级度假套房与服务式住宅。",
+        "pricePerSqFtAed": "4,500 - 7,000+ 迪拉姆/平方英尺",
+        "bestFor": "酒店托管型顶级资产配置。"
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "专属高架桥直连谢赫扎耶德路 (E11)，绕行 JBR 地面拥堵。",
+      "rushHourBottleneck": "周末晚间餐饮高峰期岛屿出口匝道略有缓行。",
+      "publicTransit": "265米步行桥直达 JBR 沙滩、迪拜有轨电车及 DMCC 地铁站。",
+      "walkabilityScore": "高（全岛步行街区）"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Empower 区域集中供冷。",
+      "stormwaterResilience": "高：抬高填海岛基配合防波堤与重力排海系统。",
+      "serviceChargeRangeAed": "22 - 30 迪拉姆/平方英尺",
+      "occupancyRate": "93% - 97%",
+      "targetTenantProfile": "欧洲高管、高端度假客、科技创始人及富裕家庭。"
+    },
+    "investmentPros": [
+      "海岛土地完全封顶，零新增住宅用地，长期保值力极强。",
+      "专属高架桥直通 E11，避开 JBR 地面交通拥堵。",
+      "迪拜眼与步行桥联动带来全市最高水平的租金入住率。"
+    ],
+    "investmentRisks": [
+      "The Wharf 周边低区住宅晚间可能受游客人流氛围声影响。",
+      "单价门槛较高（3,400+ AED/平方英尺），需精细化租赁运营。"
+    ]
   }
 };

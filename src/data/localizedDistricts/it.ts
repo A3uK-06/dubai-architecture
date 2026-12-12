@@ -798,5 +798,61 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
       "Elevatissima soglia d'investimento ($15M - $100M+) riservata unicamente all'élite patrimoniale mondiale.",
       "Salinità dell'aria marina che richiede costante manutenzione preventiva certificata delle facciate."
     ]
+  },
+  "bluewaters-island": {
+    "name": "Bluewaters Island",
+    "developer": "Meraas",
+    "overview": "Isola pedonale firmata Meraas al largo di JBR, dominata da Ain Dubai (250 m) e collegata a JBR da un ponte pedonale di 265 metri.",
+    "description": "Uno dei mercati fronte mare più redditizi di Dubai grazie a oltre 150 ristoranti, spiaggia privata e altissima occupazione turistica.",
+    "urbanConcept": "Masterplan insulare con residenze, The Wharf, Banyan Tree Dubai e viadotto diretto verso Sheikh Zayed Road.",
+    "keyLandmarks": [
+      "Ain Dubai (250 m)",
+      "The Wharf (150+ ristoranti)",
+      "Ponte pedonale per JBR (265 m)",
+      "Banyan Tree Dubai",
+      "Bluewaters Residences"
+    ],
+    "subZones": [
+      {
+        "name": "Bluewaters Residences (1–10)",
+        "character": "Appartamenti vetrati e attici vista Ain Dubai.",
+        "pricePerSqFtAed": "3.400 - 5.200 AED/sq.ft",
+        "bestFor": "Affitti brevi ad alto rendimento."
+      },
+      {
+        "name": "The Wharf",
+        "character": "Boulevard commerciale e gastronomico all'aperto.",
+        "pricePerSqFtAed": "Locazione commerciale",
+        "bestFor": "Ristorazione e lifestyle."
+      },
+      {
+        "name": "Banyan Tree Dubai",
+        "character": "Resort 5 stelle fronte mare.",
+        "pricePerSqFtAed": "4.500 - 7.000+ AED/sq.ft",
+        "bestFor": "Residenze servite di lusso."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Viadotto diretto su Sheikh Zayed Road (E11).",
+      "rushHourBottleneck": "Traffico serale nei weekend in uscita.",
+      "publicTransit": "Ponte pedonale di 265 m per JBR, Tram e Metro DMCC.",
+      "walkabilityScore": "Alta (Viali pedonali)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Raffrescamento Empower.",
+      "stormwaterResilience": "Alta: scarico diretto nel Golfo.",
+      "serviceChargeRangeAed": "22 - 30 AED / sq.ft",
+      "occupancyRate": "93% - 97%",
+      "targetTenantProfile": "Dirigenti, turisti di lusso e famiglie."
+    },
+    "investmentPros": [
+      "Offerta insulare finita.",
+      "Accesso diretto E11 senza traffico JBR.",
+      "Occupazione locativa ai vertici."
+    ],
+    "investmentRisks": [
+      "Rumore serale vicino a The Wharf.",
+      "Prezzo al mq elevato."
+    ]
   }
 };

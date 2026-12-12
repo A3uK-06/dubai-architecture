@@ -743,5 +743,61 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
       "Extrem hohe Einstiegspreise (15 Mio. bis 100+ Mio. USD) begrenzen Käuferkreis auf das oberste globale Vermögenssegment.",
       "Maritimes Salzklima erfordert kontinuierlichen Schutz und zertifizierte Wartung metallischer Fassadenteile."
     ]
+  },
+  "bluewaters-island": {
+    "name": "Bluewaters Island",
+    "developer": "Meraas",
+    "overview": "Meraas' fußgängerfreundliche Lifestyle-Insel vor JBR mit dem größten Riesenrad der Welt (Ain Dubai, 250 m) und einer 265 m langen Fußgängerbrücke nach JBR.",
+    "description": "Bluewaters Island zählt zu Dubais ertragreichsten Waterfront-Mikromärkten mit über 150 Restaurants und extrem hoher Winterauslastung.",
+    "urbanConcept": "Mittelhohe Inselplanung mit Wohngebäuden, The Wharf Promenade, Banyan Tree Dubai und direkter Autobahnbrücke zur Sheikh Zayed Road.",
+    "keyLandmarks": [
+      "Ain Dubai (250 m)",
+      "The Wharf (150+ Restaurants)",
+      "265 m Fußgängerbrücke nach JBR",
+      "Banyan Tree Dubai",
+      "Bluewaters Residences"
+    ],
+    "subZones": [
+      {
+        "name": "Bluewaters Residences (1–10)",
+        "character": "Moderne Glasapartments und Penthouses mit Ain-Dubai-Blick.",
+        "pricePerSqFtAed": "3.400 - 5.200 AED/sq.ft",
+        "bestFor": "Renditestarke Ferienvermietung und Familien."
+      },
+      {
+        "name": "The Wharf Promenade",
+        "character": "Belebter Open-Air-Boulevard mit Spitzenrestaurants.",
+        "pricePerSqFtAed": "Gewerbemiete",
+        "bestFor": "Gastronomie und Lifestyle."
+      },
+      {
+        "name": "Banyan Tree Dubai",
+        "character": "5-Sterne-Strandresort mit 500 m Privatküste.",
+        "pricePerSqFtAed": "4.500 - 7.000+ AED/sq.ft",
+        "bestFor": "Luxus-Serviced-Residenzen."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Direkte Hochbrücke zur Sheikh Zayed Road (E11).",
+      "rushHourBottleneck": "Wochenendverkehr an der Inselausfahrt.",
+      "publicTransit": "265-m-Fußgängerbrücke zu JBR, Dubai Tram und DMCC Metro.",
+      "walkabilityScore": "Hoch (Fußgängerboulevards)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Empower-Fernkälte.",
+      "stormwaterResilience": "Hoch: Erhöhte Inselaufschüttung mit direkter Ableitung.",
+      "serviceChargeRangeAed": "22 - 30 AED / sq.ft",
+      "occupancyRate": "93% - 97%",
+      "targetTenantProfile": "Führungskräfte, Luxustouristen und Familien."
+    },
+    "investmentPros": [
+      "Begrenztes Inselangebot ohne Neubauflächen.",
+      "Direkte E11-Brücke umgeht JBR-Stau.",
+      "Spitzenauslastung durch Ain Dubai."
+    ],
+    "investmentRisks": [
+      "Abendlicher Trubel rund um The Wharf.",
+      "Hoher Einstiegspreis erfordert professionelles Vermietungsmanagement."
+    ]
   }
 };

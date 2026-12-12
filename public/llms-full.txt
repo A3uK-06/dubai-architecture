@@ -786,7 +786,7 @@ District Cooling: Consumption-Billed (Empower)
 Description: Positioned at the prime gateway of Palm Jumeirah's West Crescent, Serenia Living is a completed four-tower ultra-prime beachfront cluster developed by Palma Holding and designed by acclaimed architect Hazel Wong. Rising 15 storeys (~70 m) across a stepped waterfront masterplan, the development houses a curated collection of 226 residences—spanning 2-to-4-bedroom oceanfront apartments, half-floor and full-floor penthouses, and crowning duplex Sky Mansions. Celebrated for its panoramic vistas of the iconic Burj Al Arab, Atlantis, and Dubai Marina skyline, Serenia Living pairs expansive floor-to-ceiling glass and cantilevered terraces with an 88-meter beachfront infinity pool, private white-sand beach, wellness spa, and one of the largest private residential gyms on the Palm.
 
 ================================================================================
-3. DUBAI DISTRICTS & MASTER COMMUNITIES (15 DISTRICTS)
+3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
 
 ---
@@ -923,6 +923,15 @@ Master Developer: Meraas
 Average Net ROI: 5.2% - 6.8%
 Key Landmarks: Bulgari Lighthouse (110 m / 27-storey Coral Beacon by ACPV Architects), Bulgari Resort & Residences Dubai (Antonio Citterio Patricia Viel), Bulgari Marina & Yacht Club (46-berth superyacht harbor), Villa Amalfi (Boutique luxury parkside villas), Private Seafront Custom Mansions (Billionaires' Row)
 Overview: Dubai's ultra-exclusive 'Billionaires' Island' sculpted in the shape of a seahorse off the coast of Jumeirah 2. A 6-million-sq.ft private maritime sanctuary home to Bulgari Resort & Residences, bespoke waterfront mansions, and elite superyacht moorings.
+
+---
+District: Bluewaters Island
+Slug: bluewaters-island
+URL: https://dubai-architecture.info/districts/bluewaters-island/
+Master Developer: Meraas
+Average Net ROI: 7.2% - 8.8%
+Key Landmarks: Ain Dubai (250 m — World's Tallest Observation Wheel), The Wharf (150+ Waterfront Restaurants, Cafes & Retail), Bluewaters Pedestrian Bridge (265 m Link to JBR), Banyan Tree Dubai (Formerly Caesars Palace Bluewaters), Bluewaters Residences (10 Mid-Rise Waterfront Apartment Buildings)
+Overview: Meraas's vibrant, pedestrian-first man-made lifestyle island off the coast of JBR, anchored by Ain Dubai—the world's tallest observation wheel (250 m)—and connected to Jumeirah Beach Residence via an iconic 265-meter waterfront pedestrian bridge.
 
 ================================================================================
 4. MASTER DEVELOPERS REGISTRY (12 DEVELOPERS)

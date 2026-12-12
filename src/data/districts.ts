@@ -973,4 +973,68 @@ export const DISTRICTS: District[] = [
       "Saline maritime micro-climate demands continuous marine-grade maintenance for facade metallurgy and outdoor installations.",
     ],
   },
+  {
+    id: "bluewaters-island",
+    slug: "bluewaters-island",
+    image: "/images/districts/bluewaters-island.webp",
+    name: "Bluewaters Island",
+    developer: "Meraas",
+    overview:
+      "Meraas's vibrant, pedestrian-first man-made lifestyle island off the coast of JBR, anchored by Ain Dubai—the world's tallest observation wheel (250 m)—and connected to Jumeirah Beach Residence via an iconic 265-meter waterfront pedestrian bridge.",
+    urbanConcept:
+      "Master-planned by Meraas as a self-contained, low-to-mid-rise maritime island destination divided into distinct residential, retail (The Wharf), hospitality (Banyan Tree Dubai), and entertainment zones. Designed around shaded waterfront promenades, over 150 fine-dining restaurants and boutiques, and seamless pedestrian connectivity to JBR across a dedicated 265-meter footbridge, while keeping vehicular traffic routed to a dedicated direct flyover from Sheikh Zayed Road.",
+    keyLandmarks: [
+      "Ain Dubai (250 m — World's Tallest Observation Wheel)",
+      "The Wharf (150+ Waterfront Restaurants, Cafes & Retail)",
+      "Bluewaters Pedestrian Bridge (265 m Link to JBR)",
+      "Banyan Tree Dubai (Formerly Caesars Palace Bluewaters)",
+      "Bluewaters Residences (10 Mid-Rise Waterfront Apartment Buildings)",
+    ],
+    averageRoi: "7.2% - 8.8%",
+    iconicTowersCount: 10,
+    description:
+      "Bluewaters Island is one of Dubai's highest-performing waterfront residential and holiday-let micro-markets. Combining walkable resort energy, direct beach access, Michelin-caliber dining, and instant footbridge access to JBR, its 10 low-rise residential buildings command near-full winter occupancy and strong capital appreciation due to strictly capped island supply.",
+    subZones: [
+      {
+        name: "Bluewaters Residences (Buildings 1–10)",
+        character: "Contemporary glass-fronted mid-rise apartments, penthouses, and podium townhouses overlooking Ain Dubai and the Marina skyline.",
+        pricePerSqFtAed: "3,400 - 5,200 AED/sq.ft",
+        bestFor: "High-yield luxury holiday lets and walkable waterfront family living.",
+      },
+      {
+        name: "The Wharf & Waterfront Promenade",
+        character: "Bustling open-air retail and dining boulevard lined with celebrity-chef restaurants, beach clubs, and cafes.",
+        pricePerSqFtAed: "Commercial / Retail Leasehold",
+        bestFor: "Lifestyle footfall, tourist entertainment, and F&B destination dining.",
+      },
+      {
+        name: "Banyan Tree Dubai & Beachfront Enclave",
+        character: "Five-star beachfront resort suites and private serviced residences with 500 m of private shoreline.",
+        pricePerSqFtAed: "4,500 - 7,000+ AED/sq.ft",
+        bestFor: "Ultra-prime serviced resort ownership and turnkey hospitality yields.",
+      },
+    ],
+    transitAnalysis: {
+      highwayAccess: "Dedicated elevated vehicular bridge connecting directly to Sheikh Zayed Road (E11), bypassing JBR surface traffic.",
+      rushHourBottleneck: "Weekend evening dining and tourist influx can slow the single island exit ramp onto E11.",
+      publicTransit: "265-meter pedestrian footbridge directly to JBR The Beach, Dubai Tram (JBR 2), and DMCC / Sobha Realty Metro.",
+      walkabilityScore: "High (Pedestrian Boulevards)",
+    },
+    infrastructureAudit: {
+      chillerType: "Empower District Cooling serving all residential buildings and The Wharf retail.",
+      stormwaterResilience: "High: Elevated island reclamation with perimeter rock revetment and direct Gulf gravity discharge.",
+      serviceChargeRangeAed: "22 - 30 AED / sq.ft (Reflecting landscaped podiums, pools, and 24/7 island security).",
+      occupancyRate: "93% - 97% (Exceptionally high year-round and winter holiday-home demand).",
+      targetTenantProfile: "European executives, luxury holidaymakers, digital founders, and affluent families seeking walkable beachfront living.",
+    },
+    investmentPros: [
+      "Finite island masterplan with zero new residential plots available, protecting long-term capital values.",
+      "Dedicated direct flyover to Sheikh Zayed Road avoids JBR's notorious ground-level traffic.",
+      "Iconic Ain Dubai & JBR footbridge synergy drives one of Dubai's highest short-term and long-term rental occupancies.",
+    ],
+    investmentRisks: [
+      "High tourist footfall around The Wharf can create evening ambient noise on lower podium-facing units.",
+      "Premium entry prices (3,400+ AED/sq.ft) require strong rental management to maximize net yields.",
+    ],
+  },
 ];

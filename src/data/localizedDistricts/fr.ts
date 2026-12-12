@@ -743,5 +743,61 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
       "Seuil d'entrée financier colossal (15M$ à 100M+$) limitant la liquidité au cercle fermé des super-milliardaires.",
       "Exposition à l'air marin salin nécessitant un entretien préventif certifié rigoureux des façades."
     ]
+  },
+  "bluewaters-island": {
+    "name": "Bluewaters Island",
+    "developer": "Meraas",
+    "overview": "Île piétonne dynamique développée par Meraas au large de JBR, dominée par Ain Dubai (250 m) et reliée à JBR par une passerelle de 265 mètres.",
+    "description": "Bluewaters Island figure parmi les micro-marchés balnéaires les plus performants de Dubaï avec plus de 150 restaurants et un taux d'occupation record.",
+    "urbanConcept": "Île autonome mêlant résidences, promenade The Wharf, Banyan Tree Dubai et viaduc direct vers Sheikh Zayed Road.",
+    "keyLandmarks": [
+      "Ain Dubai (250 m)",
+      "The Wharf (150+ restaurants)",
+      "Passerelle piétonne vers JBR (265 m)",
+      "Banyan Tree Dubai",
+      "Bluewaters Residences"
+    ],
+    "subZones": [
+      {
+        "name": "Bluewaters Residences (1–10)",
+        "character": "Appartements vitrés et penthouses face à Ain Dubai.",
+        "pricePerSqFtAed": "3 400 - 5 200 AED/sq.ft",
+        "bestFor": "Location saisonnière haut rendement."
+      },
+      {
+        "name": "The Wharf",
+        "character": "Boulevard commerçant et gastronomique en plein air.",
+        "pricePerSqFtAed": "Bail commercial",
+        "bestFor": "Restauration et loisirs."
+      },
+      {
+        "name": "Banyan Tree Dubai",
+        "character": "Suites balnéaires 5 étoiles sur 500 m de plage.",
+        "pricePerSqFtAed": "4 500 - 7 000+ AED/sq.ft",
+        "bestFor": "Investissement hôtelier géré."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Viaduc direct vers Sheikh Zayed Road (E11).",
+      "rushHourBottleneck": "Affluence le week-end en sortie d'île.",
+      "publicTransit": "Passerelle de 265 m vers JBR, Tramway et Métro DMCC.",
+      "walkabilityScore": "Élevée (Boulevards piétons)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Refroidissement urbain Empower.",
+      "stormwaterResilience": "Élevée : évacuation gravitaire vers le Golfe.",
+      "serviceChargeRangeAed": "22 - 30 AED / sq.ft",
+      "occupancyRate": "93% - 97%",
+      "targetTenantProfile": "Cadres internationaux, touristes et familles."
+    },
+    "investmentPros": [
+      "Offre insulaire strictement limitée.",
+      "Accès direct E11 évitant les bouchons de JBR.",
+      "Occupation locative record."
+    ],
+    "investmentRisks": [
+      "Animation nocturne près de The Wharf.",
+      "Prix d'entrée élevé."
+    ]
   }
 };
