@@ -4289,6 +4289,102 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling consumption charges plus ~26 AED/sq.ft service charges maintaining the 88m pool and private beach."
     },
   },
+  {
+    id: "jw-marriott-marquis",
+    legacyId: "DUB-049",
+    slug: "jw-marriott-marquis",
+    image: "/images/buildings/jw-marriott-marquis.webp",
+    name: "JW Marriott Marquis",
+    heightMeters: 355,
+    heightFeet: 1165,
+    floors: 82,
+    yearBuilt: 2012,
+    architect: "Archgroup Consultants",
+    architectFirm: "Archgroup Consultants",
+    developer: "Emirates Group",
+    district: "Business Bay",
+    districtSlug: "business-bay",
+    type: "Hotel",
+    status: "Completed",
+    rating: 4.8,
+    featured: true,
+    investmentYield: "6.8% - 8.2%",
+    startingPriceAed: "Institutional Asset (1,608 Keys)",
+    startingPriceUsd: "Institutional Hospitality",
+    description:
+      "Rising symmetrically to 355 meters (82 levels) above Business Bay and the Dubai Water Canal, the JW Marriott Marquis Hotel Dubai is one of the world's tallest five-star twin-tower hospitality landmarks. Commissioned by The Emirates Group and designed by Archgroup Consultants, the twin faceted glass spires take inspiration from the trunk and fronds of a date palm tree. Housing 1,608 luxury guestrooms and suites, over 12 acclaimed dining and nightlife venues (including Prime68 and Vault on Levels 68–72), and 8,000 sq.m of convention space, it held the Guinness World Record as the tallest hotel on Earth from 2012 until 2018 and remains a cornerstone of Business Bay's corporate hospitality skyline.",
+    architecturalHighlights: [
+      "Twin 355-meter (82-storey) faceted glass supertall spires inspired by the geometry of a date palm",
+      "Held the Guinness World Record as the world's tallest hotel from 2012 to 2018 (1,608 keys)",
+      "Signature 7-storey glass-atrium podium housing ballrooms, Saray Spa, and 12+ international restaurants",
+      "Elevated sky-dining and panoramic lounges on Levels 68–72 overlooking Burj Khalifa and Dubai Water Canal"
+    ],
+    historicalNote: "Developed by The Emirates Group and opened in 2012 (Tower 1) and 2013 (Tower 2), transforming Business Bay into Dubai's premier MICE and corporate hospitality hub.",
+    structuralSystem: "Twin reinforced concrete central shear-core supertall frames linked by a 7-storey structural steel-and-concrete podium",
+    mainContractor: "Brookfield Multiplex (Multiplex)",
+    structuralEngineer: "Archgroup Consultants / Hyder Consulting",
+    mepEngineer: "Archgroup Consultants / WSP",
+    urbanIntegration: "Direct frontage on Sheikh Zayed Road and the Dubai Water Canal in Business Bay, 5 minutes from Business Bay Metro Station and DIFC",
+    foundation: {
+      pilesCount: 416,
+      pileDepthMeters: 52,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m reinforced concrete mat foundation",
+      bedrockType: "Dense calcarenite along Dubai Water Canal",
+    },
+    windStructural: {
+      lateralSystem: "Twin reinforced concrete shear cores with perimeter diagrid-braced faceted facade columns",
+      dampingMechanism: "Aerodynamic chamfered palm-inspired corners mitigating twin-tower vortex interference",
+      maxApexSwayMeters: "± 0.35 m",
+      concreteStrengthGrade: "C80 High-Strength Structural Concrete",
+    },
+    facade: {
+      glazingType: "Unitized double-glazed Low-E solar-reflective curtain wall with diagonal aluminum mullion accents",
+      shgcSolarCoefficient: "SHGC 0.23",
+      uValueWPerM2K: "1.40 W/m²K",
+      bmuCleaningSystem: "Twin rooftop telescopic jib BMUs traversing faceted angled tower crowns",
+      cleaningCycleDays: "45 days",
+    },
+    verticalTransport: {
+      elevatorManufacturer: "Schindler High-Rise",
+      totalElevators: 32,
+      maxSpeedMs: 7.0,
+      doubleDeckCars: false,
+      zoningStrategy: "High-speed twin-tower express banks serving convention podium, mid-rise, and Level 68–72 sky venues",
+      peakWaitingSeconds: "< 28 seconds",
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Business Bay Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 28.0,
+      acousticRatingDb: "STC 54 dB (Double-glazed Low-E curtain wall isolating Sheikh Zayed Road traffic)",
+      slabToSlabHeightMeters: 3.8,
+      clearCeilingHeightMeters: 3.1,
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "82% - 85%",
+      balconyUsability: "Sealed curtain-wall hotel rooms with panoramic floor-to-ceiling city and canal views",
+    },
+    auditReview: {
+      honestVerdict: "JW Marriott Marquis is an institutional hospitality icon rather than a strata-titled residential investment. Its twin 355-meter spires anchor Business Bay's southern skyline and deliver consistently high corporate/MICE occupancy year-round thanks to 1,608 keys, 8,000 sq.m of event space, and proximity to DIFC and Downtown. Guests and visitors should note that ground-level Sheikh Zayed Road access experiences heavy evening rush-hour congestion.",
+      strengths: [
+        "Iconic 355m twin-tower silhouette—one of the tallest hotels on Earth.",
+        "Unmatched MICE and corporate hospitality scale (1,608 rooms, 12+ restaurants, Saray Spa).",
+        "Prime Business Bay location bridging Sheikh Zayed Road, Dubai Water Canal, and Downtown."
+      ],
+      pitfallsAndWeaknesses: [
+        "Institutional Emirates Group asset—not available for individual strata residential purchase.",
+        "Heavy evening traffic congestion on Business Bay feeder roads and Sheikh Zayed Road exits.",
+        "2012–2013 construction vintage requires ongoing interior/MEP refurbishment cycles."
+      ],
+      airbnbHolidayHomesPolicy: "Full-service five-star hotel operated by Marriott International (not strata residential).",
+      guestParkingReality: "Multi-level podium and subterranean parking with 1,000+ bays and 24/7 hotel valet.",
+      soundproofingRating: "STC 54 dB (Acoustic double-glazed curtain wall).",
+      elevatorPeakWaitReality: "< 28 seconds across 32 high-speed elevators.",
+      hiddenOperatingCosts: "Empower district cooling and institutional five-star hotel OPEX."
+    },
+  },
 ];
 
 /**

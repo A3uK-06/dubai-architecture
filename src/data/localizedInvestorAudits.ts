@@ -3582,6 +3582,298 @@ export const BESPOKE_INVESTOR_AUDITS_I18N: Record<string, Partial<Record<Languag
         "dailyEssentialsOnFoot": "کمپلیکس میں 88 میٹر پول، نجی ساحل، سپا، سنیما اور جم؛ نخیل مال سے 6 منٹ۔"
       }
     }
+  },
+  "jw-marriott-marquis": {
+    "en": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "High-Altitude Canal & Burj Khalifa Skyline Vistas",
+        "assessment": "Rising 355 meters above Business Bay and the Dubai Water Canal, upper floors (Levels 35–72) clear surrounding Business Bay towers with sweeping views toward Burj Khalifa and the Gulf.",
+        "protectedOrientations": [
+          "North / North-West (Burj Khalifa & Downtown Skyline)",
+          "South (Dubai Water Canal & Jumeirah Coastline)"
+        ],
+        "threatOrientations": [
+          "Lower levels facing adjacent Business Bay plots"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "North & East (Direct Burj Khalifa views with softer morning light)",
+        "harshAspect": "West (Afternoon sun off Sheikh Zayed Road, filtered by Low-E solar glazing)",
+        "coolingEnergyImpact": "Moderate (Empower District Cooling)",
+        "solarHeatGainRating": "High Performance (Double-glazed Low-E solar-reflective curtain wall, SHGC 0.23)",
+        "residentTip": "Upper suites above Level 45 offer dramatic sunset views over the Gulf and illuminated Burj Khalifa vistas."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Very Walkable",
+        "metroStation": "Business Bay Metro Station",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Open Street Walk",
+        "dailyEssentialsOnFoot": "12+ on-site dining venues, Saray Spa, and direct access to the Dubai Water Canal promenade; 6-minute walk to Business Bay Metro."
+      }
+    },
+    "ru": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "Высотная панорама на Водный канал и Бурдж-Халифу",
+        "assessment": "Благодаря высоте 355 м верхние этажи (35–72) возвышаются над застройкой Business Bay, открывая виды на Бурдж-Халифу и канал.",
+        "protectedOrientations": [
+          "Север / Северо-Запад (Бурдж-Халифа и Даунтаун)",
+          "Юг (Дубайский водный канал и побережье Джумейры)"
+        ],
+        "threatOrientations": [
+          "Нижние этажи со стороны соседних участков Business Bay"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Север и Восток (Вид на Бурдж-Халифу и мягкий утренний свет)",
+        "harshAspect": "Запад (Послеобеденное солнце со стороны Sheikh Zayed Road, отражаемое Low-E стеклом SHGC 0.23)",
+        "coolingEnergyImpact": "Умеренное (Районное охлаждение Empower)",
+        "solarHeatGainRating": "Высокий (Двойной солнцезащитный стеклопакет Low-E, SHGC 0.23)",
+        "residentTip": "Номера выше 45 этажа дарят лучшие закатные панорамы на залив и вечерний Бурдж-Халифа."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Высокая пешеходная доступность",
+        "metroStation": "Станция метро Business Bay",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Пешая прогулка по улице",
+        "dailyEssentialsOnFoot": "12+ ресторанов и Saray Spa на территории, прямой выход к набережной Дубайского канала и 6 минут пешком до метро."
+      }
+    },
+    "ar": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "إطلالات شاهقة على القناة وبرج خليفة",
+        "assessment": "بارتفاع 355 م، تتجاوز الطوابق العليا مباني الخليج التجاري بإطلالات على برج خليفة.",
+        "protectedOrientations": [
+          "الشمال (برج خليفة)",
+          "الجنوب (قناة دبي المائية)"
+        ],
+        "threatOrientations": [
+          "الطوابق المنخفضة المجاورة"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "الشمال والشرق",
+        "harshAspect": "الغرب",
+        "coolingEnergyImpact": "معتدل (إمباور)",
+        "solarHeatGainRating": "عالي الأداء (SHGC 0.23)",
+        "residentTip": "الطوابق فوق 45 توفر إطلالات رائعة على الغروب وبرج خليفة."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "مناسب جداً للمشي اليومي",
+        "metroStation": "محطة مترو الخليج التجاري",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "مشي في الشارع",
+        "dailyEssentialsOnFoot": "12+ مطعماً وممشى قناة دبي؛ 6 دقائق سيراً إلى المترو."
+      }
+    },
+    "zh": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "迪拜水运河与哈利法塔高空全景",
+        "assessment": "355米高度使35至72层跃过商务港建筑群，直望哈利法塔与水运河。",
+        "protectedOrientations": [
+          "北向（哈利法塔天际线）",
+          "南向（迪拜水运河）"
+        ],
+        "threatOrientations": [
+          "低区邻接商务港地块"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "北向与东向",
+        "harshAspect": "西向",
+        "coolingEnergyImpact": "中等（Empower集中供冷）",
+        "solarHeatGainRating": "高性能（SHGC 0.23）",
+        "residentTip": "45层以上套房兼顾海湾日落与哈利法塔夜景。"
+      },
+      "walkability": {
+        "score": 76,
+        "category": "非常适合步行",
+        "metroStation": "Business Bay 地铁站",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "露天街道步行",
+        "dailyEssentialsOnFoot": "酒店内12+餐厅、水疗及运河步道；步行6分钟达地铁站。"
+      }
+    },
+    "de": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "Hochhausblick auf Kanal und Burj Khalifa",
+        "assessment": "Mit 355 m überragen die oberen Etagen Business Bay.",
+        "protectedOrientations": [
+          "Nord (Burj Khalifa)",
+          "Süd (Dubai Water Canal)"
+        ],
+        "threatOrientations": [
+          "Untere Etagen zu Nachbargrundstücken"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord & Ost",
+        "harshAspect": "West",
+        "coolingEnergyImpact": "Moderat (Empower)",
+        "solarHeatGainRating": "Hochleistungs-Low-E (SHGC 0,23)",
+        "residentTip": "Suiten ab Etage 45 bieten spektakuläre Sonnenuntergänge."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Sehr fußläufig",
+        "metroStation": "Business Bay Metro Station",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Offener Straßenweg",
+        "dailyEssentialsOnFoot": "12+ Restaurants, Saray Spa, Kanalpromenade und 6 Min. zur Metro."
+      }
+    },
+    "fr": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "Vues aériennes sur le Canal et Burj Khalifa",
+        "assessment": "À 355 m, les étages supérieurs dominent Business Bay.",
+        "protectedOrientations": [
+          "Nord (Burj Khalifa)",
+          "Sud (Dubai Water Canal)"
+        ],
+        "threatOrientations": [
+          "Étages inférieurs"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord & Est",
+        "harshAspect": "Ouest",
+        "coolingEnergyImpact": "Modéré (Empower)",
+        "solarHeatGainRating": "Haute performance (SHGC 0,23)",
+        "residentTip": "Au-dessus du 45e étage, couchers de soleil sur le Golfe."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Très accessible à pied",
+        "metroStation": "Station Métro Business Bay",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Marche en rue ouverte",
+        "dailyEssentialsOnFoot": "12+ restaurants, spa, promenade du canal et 6 min du métro."
+      }
+    },
+    "it": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "Viste ad alta quota su Canale e Burj Khalifa",
+        "assessment": "Con 355 m i piani alti svettano su Business Bay.",
+        "protectedOrientations": [
+          "Nord (Burj Khalifa)",
+          "Sud (Dubai Water Canal)"
+        ],
+        "threatOrientations": [
+          "Piani bassi"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Nord & Est",
+        "harshAspect": "Ovest",
+        "coolingEnergyImpact": "Moderato (Empower)",
+        "solarHeatGainRating": "Alta efficienza (SHGC 0,23)",
+        "residentTip": "Sopra il 45° piano tramonti spettacolari sul Golfo."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Molto pedonale",
+        "metroStation": "Metro Business Bay",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Percorso pedonale",
+        "dailyEssentialsOnFoot": "12+ ristoranti, spa, lungocanale e 6 min dalla metro."
+      }
+    },
+    "tr": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "Yüksek İrtifa Kanal ve Burj Khalifa Manzarası",
+        "assessment": "355 m yükseklikle üst katlar Business Bay'i aşar.",
+        "protectedOrientations": [
+          "Kuzey (Burj Khalifa)",
+          "Güney (Dubai Su Kanalı)"
+        ],
+        "threatOrientations": [
+          "Alt katlar"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "Kuzey ve Doğu",
+        "harshAspect": "Batı",
+        "coolingEnergyImpact": "Orta (Empower)",
+        "solarHeatGainRating": "Yüksek Performans (SHGC 0,23)",
+        "residentTip": "45. kat üzeri gün batımı ve Burj Khalifa manzarası sunar."
+      },
+      "walkability": {
+        "score": 76,
+        "category": "Yürümeye Çok Uygun",
+        "metroStation": "Business Bay Metro İstasyonu",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "Açık Cadde Yürüyüşü",
+        "dailyEssentialsOnFoot": "12+ restoran, spa, kanal yürüyüş yolu ve metroya 6 dk."
+      }
+    },
+    "hi": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "ऊंचाई से कैनाल और बुर्ज खलीफा के दृश्य",
+        "assessment": "355 मी की ऊंचाई के साथ ऊपरी मंजिलें बिजनेस बे से ऊपर उठती हैं।",
+        "protectedOrientations": [
+          "उत्तर (बुर्ज खलीफा)",
+          "दक्षिण (दुबई वाटर कैनाल)"
+        ],
+        "threatOrientations": [
+          "निचली मंजिलें"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "उत्तर और पूर्व",
+        "harshAspect": "पश्चिम",
+        "coolingEnergyImpact": "मध्यम (Empower)",
+        "solarHeatGainRating": "उच्च प्रदर्शन (SHGC 0.23)",
+        "residentTip": "लेवल 45 से ऊपर सूर्यास्त और बुर्ज खलीफा के दृश्य दिखते हैं।"
+      },
+      "walkability": {
+        "score": 76,
+        "category": "चलने के लिए बहुत उपयुक्त",
+        "metroStation": "बिजनेस बे मेट्रो स्टेशन",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "खुली सड़क पर पैदल",
+        "dailyEssentialsOnFoot": "12+ रेस्तरां, स्पा, कैनाल प्रोमेनेड और मेट्रो से 6 मिनट।"
+      }
+    },
+    "ur": {
+      "viewRadar": {
+        "riskLevel": "low",
+        "status": "بلندی سے کینال اور برج خلیفہ کے نظارے",
+        "assessment": "355 میٹر بلندی کے ساتھ اوپری منزلیں بزنس بے سے بلند ہیں۔",
+        "protectedOrientations": [
+          "شمال (برج خلیفہ)",
+          "جنوب (دبئی واٹر کینال)"
+        ],
+        "threatOrientations": [
+          "نچلی منزلیں"
+        ]
+      },
+      "solarExposure": {
+        "optimalAspect": "شمال اور مشرق",
+        "harshAspect": "مغرب",
+        "coolingEnergyImpact": "معتدل (Empower)",
+        "solarHeatGainRating": "اعلیٰ کارکردگی (SHGC 0.23)",
+        "residentTip": "لیول 45 سے اوپر غروب آفتاب اور برج خلیفہ کے نظارے ملتے ہیں۔"
+      },
+      "walkability": {
+        "score": 76,
+        "category": "پیدل چلنے کے لیے بہترین",
+        "metroStation": "بزنس بے میٹرو اسٹیشن",
+        "metroDistanceMinutes": 6,
+        "metroAccessType": "کھلی سڑک پر پیدل",
+        "dailyEssentialsOnFoot": "12+ ریسٹورنٹس، سپا، کینال پرومینیڈ اور میٹرو سے 6 منٹ۔"
+      }
+    }
   }
 };
 

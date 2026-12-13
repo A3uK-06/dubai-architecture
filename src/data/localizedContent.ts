@@ -788,6 +788,22 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Завершён в конце 2025 года как флагманский ультра-люкс проект Palma Holding рядом с Serenia Residences на Пальме Джумейра.",
     "structuralSystem": "Железобетонные ядра жёсткости с преднапряжёнными консольными террасами и морским витражным остеклением"
+  },
+  "jw-marriott-marquis": {
+    "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "Бизнес Бэй (Business Bay)",
+    "type": "Пятизвёздочный отель-небоскрёб",
+    "description": "Симметричные 355-метровые башни-близнецы (82 уровня) над Дубайским водным каналом в Business Bay — один из самых высоких пятизвёздочных отелей мира. Построенный по заказу The Emirates Group и спроектированный бюро Archgroup Consultants, комплекс вдохновлён стволом и кроной финиковой пальмы. Включает 1 608 номеров и сьютов, более 12 ресторанов и лаунжей (включая Prime68 и Vault на 68–72 этажах) и 8 000 кв. м конгресс-пространств; с 2012 по 2018 год удерживал рекорд Гиннесса как самый высокий отель планеты.",
+    "architecturalHighlights": [
+      "Башни-близнецы высотой 355 м (82 этажа) с гранёным остеклением, вдохновлённым формой финиковой пальмы",
+      "Рекордсмен Книги Гиннесса (2012–2018) как самый высокий отель мира (1 608 номеров)",
+      "7-этажный стеклянный подиум-атриум с банкетными залами, Saray Spa и 12+ ресторанами",
+      "Панорамные рестораны и скай-лаунжи на 68–72 этажах с видом на Бурдж-Халифу и канал"
+    ],
+    "historicalNote": "Построен Emirates Group в 2012–2013 годах, превратив Business Bay в главный центр делового и MICE-туризма Дубая.",
+    "structuralSystem": "Два железобетонных центральных ядра жёсткости, объединённых 7-этажным сталежелезобетонным подиумом"
   }
 };
 
@@ -1486,6 +1502,22 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "اكتمل تسليمه في أواخر 2025 كأبرز مشاريع بالما القابضة الفاخرة على نخلة جميرا.",
     "structuralSystem": "إطارات خرسانية مسلحة مع تراسات كابولية لاحقة الشد وواجهات زجاجية بحرية"
+  },
+  "jw-marriott-marquis": {
+    "name": "جي دبليو ماريوت ماركيز (JW Marriott Marquis)",
+    "architect": "Archgroup Consultants",
+    "developer": "مجموعة الإمارات (Emirates Group)",
+    "district": "الخليج التجاري (Business Bay)",
+    "type": "فندق ناطحة سحاب 5 نجوم",
+    "description": "برجان توأمان متماثلان بارتفاع 355 متراً (82 طابقاً) فوق قناة دبي المائية في الخليج التجاري، وأحد أطول الفنادق الفاخرة في العالم. طوّرته مجموعة الإمارات وصممته Archgroup Consultants مستلهماً من جذع وسعف النخيل، ويضم 1,608 غرف وأجنحة وأكثر من 12 مطعماً (بينها Prime68 وVault في الطوابق 68–72)، وقد حمل لقب أطول فندق في العالم من 2012 إلى 2018.",
+    "architecturalHighlights": [
+      "برجان توأمان بارتفاع 355 م (82 طابقاً) بواجهة زجاجية مستوحاة من شجرة النخيل",
+      "حامل الرقم القياسي العالمي لأطول فندق في العالم (2012–2018) بسعة 1,608 غرف",
+      "بوديوم زجاجي من 7 طوابق يضم قاعات مؤتمرات وسبا Saray و12+ مطعماً عالمياً",
+      "مطاعم ولاونجات بانورامية في الطوابق 68–72 مطلة على برج خليفة وقناة دبي"
+    ],
+    "historicalNote": "طورته مجموعة الإمارات وافتُتح في 2012–2013 ليرسخ مكانة الخليج التجاري كمركز لسياحة الأعمال والمؤتمرات.",
+    "structuralSystem": "نواتان خرسانيتان مركزيتان للقص مرتبطتان ببوديوم هيكلي من الفولاذ والخرسانة من 7 طوابق"
   }
 };
 
@@ -2235,6 +2267,22 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "于2025年末竣工交付，是 Palma Holding 在棕榈岛打造的旗舰级超奢海滨社区。",
     "structuralSystem": "钢筋混凝土剪力核心筒配后张预应力悬挑露台与海洋级玻璃幕墙"
+  },
+  "jw-marriott-marquis": {
+    "name": "JW万豪侯爵酒店 (JW Marriott Marquis)",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "商务港 (Business Bay)",
+    "type": "五星级超豪华双子塔酒店",
+    "description": "矗立于商务港迪拜水运河畔的355米（82层）对称双子塔，是全球最高的五星级酒店之一。由阿联酋航空集团投资、Archgroup Consultants 设计，造型灵感源自椰枣树干与棕榈叶。酒店拥有1,608间客房、12余家知名餐厅（含68–72层高空餐厅 Prime68 与 Vault）及8,000平方米会议空间，曾于2012至2018年保持吉尼斯“世界最高酒店”纪录。",
+    "architecturalHighlights": [
+      "355米（82层）对称切面玻璃双子塔，建筑灵感源自椰枣树轮廓",
+      "2012–2018年吉尼斯世界纪录“全球最高酒店”（1,608间客房）",
+      "7层通透玻璃中庭裙楼，汇聚宴会厅、Saray 水疗及12+国际餐厅",
+      "68–72层高空全景餐厅与酒廊，俯瞰哈利法塔与迪拜水运河"
+    ],
+    "historicalNote": "由阿联酋航空集团开发并于2012–2013年开业，奠定了商务港作为迪拜核心会展与商务酒店枢纽的地位。",
+    "structuralSystem": "双钢筋混凝土中央剪力核心筒结构，底部通过7层钢-混凝土组合裙楼相连"
   }
 };
 
@@ -2984,6 +3032,22 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Ende 2025 als Flaggschiff-Strandprojekt von Palma Holding auf Palm Jumeirah fertiggestellt.",
     "structuralSystem": "Stahlbeton-Schubkerne mit vorgespannten Kragterrassen und Marine-Vorhangfassade"
+  },
+  "jw-marriott-marquis": {
+    "name": "JW Marriott Marquis",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "Business Bay",
+    "type": "5-Sterne-Luxushotel",
+    "description": "Die symmetrischen 355-Meter-Zwillingstürme (82 Etagen) am Dubai Water Canal in Business Bay gehören zu den höchsten Fünf-Sterne-Hotels der Welt. Mit 1.608 Zimmern, über 12 Restaurants (inklusive Prime68 und Vault auf den Etagen 68–72) hielt es von 2012 bis 2018 den Guinness-Weltrekord.",
+    "architecturalHighlights": [
+      "355 m hohe Zwillingstürme (82 Etagen) inspiriert von der Dattelpalme",
+      "Guinness-Weltrekordhalter (2012–2018) als höchstes Hotel der Welt (1.608 Zimmer)",
+      "7-stöckiges Glasatrium-Podium mit Ballsälen, Saray Spa und 12+ Restaurants",
+      "Sky-Dining auf den Etagen 68–72 mit Blick auf Burj Khalifa und Kanal"
+    ],
+    "historicalNote": "Von der Emirates Group 2012–2013 eröffnet als Herzstück des Business Bay MICE-Tourismus.",
+    "structuralSystem": "Zwei Stahlbeton-Schubkerne verbunden über ein 7-stöckiges Stahl-Beton-Podium"
   }
 };
 
@@ -3733,6 +3797,22 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Livré fin 2025 comme projet phare ultra-prime de Palma Holding sur Palm Jumeirah.",
     "structuralSystem": "Noyaux de contreventement en béton armé avec terrasses précontraintes en porte-à-faux"
+  },
+  "jw-marriott-marquis": {
+    "name": "JW Marriott Marquis",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "Business Bay",
+    "type": "Hôtel Gratte-Ciel 5 Étoiles",
+    "description": "Les tours jumelles symétriques de 355 mètres (82 étages) surplombant le canal de Dubaï à Business Bay comptent parmi les plus hauts hôtels cinq étoiles du monde. Doté de 1 608 chambres et 12+ restaurants, l'édifice a détenu le record Guinness de 2012 à 2018.",
+    "architecturalHighlights": [
+      "Tours jumelles de 355 m (82 étages) inspirées du palmier-dattier",
+      "Record Guinness du plus haut hôtel du monde de 2012 à 2018 (1 608 clés)",
+      "Podium vitré de 7 étages abritant salles de bal, Saray Spa et 12+ restaurants",
+      "Restaurants panoramiques aux étages 68–72 face au Burj Khalifa"
+    ],
+    "historicalNote": "Développé par Emirates Group et inauguré en 2012–2013 au cœur de Business Bay.",
+    "structuralSystem": "Deux noyaux en béton armé reliés par un podium mixte acier-béton de 7 étages"
   }
 };
 
@@ -4482,6 +4562,22 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Completato a fine 2025 come progetto di punta di Palma Holding su Palm Jumeirah.",
     "structuralSystem": "Nuclei di taglio in cemento armato con terrazze post-tese a sbalzo e facciata continua marina"
+  },
+  "jw-marriott-marquis": {
+    "name": "JW Marriott Marquis",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "Business Bay",
+    "type": "Hotel Grattacielo 5 Stelle",
+    "description": "Le torri gemelle simmetriche da 355 metri (82 piani) sul Dubai Water Canal a Business Bay sono tra gli hotel cinque stelle più alti del mondo, con 1.608 camere e oltre 12 ristoranti (Guinness World Record 2012–2018).",
+    "architecturalHighlights": [
+      "Torri gemelle da 355 m (82 piani) ispirate alla geometria della palma da dattero",
+      "Guinness World Record (2012–2018) come hotel più alto del mondo (1.608 camere)",
+      "Podio vetrato di 7 piani con sale congressi, Saray Spa e 12+ ristoranti",
+      "Ristoranti panoramici ai piani 68–72 con vista su Burj Khalifa e canale"
+    ],
+    "historicalNote": "Sviluppato da Emirates Group e inaugurato nel 2012–2013 nel cuore di Business Bay.",
+    "structuralSystem": "Due nuclei centrali in cemento armato collegati da un podio in acciaio e cemento di 7 piani"
   }
 };
 
@@ -5231,6 +5327,22 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2025 sonunda Palma Holding'in Palm Jumeirah amiral gemisi olarak teslim edildi.",
     "structuralSystem": "Art germeli konsol teras döşemelerine ve marine cam cepheye sahip betonarme perde çekirdekler"
+  },
+  "jw-marriott-marquis": {
+    "name": "JW Marriott Marquis",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "Business Bay",
+    "type": "5 Yıldızlı Gökdelen Otel",
+    "description": "Business Bay ve Dubai Su Kanalı üzerinde 355 metre (82 kat) yükselen simetrik ikiz kuleler, dünyanın en yüksek beş yıldızlı otellerinden biridir. 1.608 odası ve 12+ restoranıyla 2012–2018 arası Guinness Dünya Rekoru'nu elinde tutmuştur.",
+    "architecturalHighlights": [
+      "Hurma ağacından ilham alan 355 m (82 kat) fasetli cam ikiz kuleler",
+      "2012–2018 arası dünyanın en yüksek oteli Guinness Rekoru (1.608 oda)",
+      "Balo salonları, Saray Spa ve 12+ restoran barındıran 7 katlı cam podyum",
+      "68–72. katlarda Burj Khalifa ve kanal manzaralı sky-dining mekanları"
+    ],
+    "historicalNote": "Emirates Group tarafından 2012–2013 yıllarında Business Bay'in iş oteli merkezi olarak açıldı.",
+    "structuralSystem": "7 katlı çelik-betonarme podyumla bağlanan ikiz betonarme merkezi perde çekirdekler"
   }
 };
 
@@ -5980,6 +6092,22 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2025 के अंत में पाम जुमेराह पर Palma Holding के प्रमुख प्रोजेक्ट के रूप में पूर्ण।",
     "structuralSystem": "पोस्ट-टेंशन कैंटिलीवर टेरेस स्लैब और मरीन कर्टेन वॉलिंग के साथ प्रबलित कंक्रीट शीयर-कोर फ्रेम"
+  },
+  "jw-marriott-marquis": {
+    "name": "जेडब्ल्यू मैरियट मार्क्विस (JW Marriott Marquis)",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "बिजनेस बे (Business Bay)",
+    "type": "5-स्टार गगनचुंबी होटल",
+    "description": "बिजनेस बे में दुबई वाटर कैनाल के ऊपर 355 मीटर (82 मंजिल) ऊंचे जुड़वां टावर दुनिया के सबसे ऊंचे पांच-सितारा होटलों में से एक हैं। 1,608 कमरों और 12+ रेस्तरां के साथ इसने 2012–2018 तक गिनीज वर्ल्ड रिकॉर्ड अपने नाम रखा।",
+    "architecturalHighlights": [
+      "खजूर के पेड़ से प्रेरित 355 मीटर (82-मंजिला) जुड़वां कांच के टावर",
+      "2012 से 2018 तक दुनिया के सबसे ऊंचे होटल का गिनीज वर्ल्ड रिकॉर्ड (1,608 कमरे)",
+      "बॉलरूम, सराय स्पा और 12+ अंतरराष्ट्रीय रेस्तरां वाला 7-मंजिला ग्लास पोडियम",
+      "बुर्ज खलीफा के नज़ारों के साथ लेवल 68–72 पर स्काई-डाइनिंग लाउंज"
+    ],
+    "historicalNote": "Emirates Group द्वारा 2012–2013 में बिजनेस बे के प्रमुख कॉर्पोरेट होटल हब के रूप में खोला गया।",
+    "structuralSystem": "7-मंजिला स्टील-और-कंक्रीट पोडियम से जुड़े जुड़वां प्रबलित कंक्रीट शीयर-कोर फ्रेम"
   }
 };
 
@@ -6729,6 +6857,22 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "2025 کے آخر میں پام جمیرہ پر Palma Holding کے فلیگ شپ پراجیکٹ کے طور پر مکمل ہوا۔",
     "structuralSystem": "پوسٹ ٹینشنڈ کینٹی لیور ٹیرس سلیبز اور میرین کرٹن والنگ کے ساتھ مضبوط کنکریٹ شیئر کور فریم"
+  },
+  "jw-marriott-marquis": {
+    "name": "جے ڈبلیو میریٹ مارکوئس (JW Marriott Marquis)",
+    "architect": "Archgroup Consultants",
+    "developer": "Emirates Group",
+    "district": "بزنس بے (Business Bay)",
+    "type": "5 اسٹار فلک بوس ہوٹل",
+    "description": "بزنس بے میں دبئی واٹر کینال کے اوپر 355 میٹر (82 منزلیں) بلند جڑواں ٹاورز دنیا کے بلند ترین فائیو اسٹار ہوٹلوں میں سے ایک ہیں۔ 1,608 کمروں اور 12+ ریسٹورنٹس کے ساتھ اس نے 2012 سے 2018 تک گنیز ورلڈ ریکارڈ اپنے نام رکھا۔",
+    "architecturalHighlights": [
+      "کھجور کے درخت سے متاثر 355 میٹر (82 منزلہ) شیشے کے جڑواں ٹاورز",
+      "2012 سے 2018 تک دنیا کے بلند ترین ہوٹل کا گنیز ورلڈ ریکارڈ (1,608 کمرے)",
+      "بال رومز، سرائے سپا اور 12+ عالمی ریسٹورنٹس پر مشتمل 7 منزلہ گلاس پوڈیم",
+      "برج خلیفہ کے نظاروں کے ساتھ لیول 68–72 پر اسکائی ڈائننگ لاؤنجز"
+    ],
+    "historicalNote": "Emirates Group کی جانب سے 2012–2013 میں بزنس بے کے مرکزی کارپوریٹ ہوٹل کے طور پر کھولا گیا۔",
+    "structuralSystem": "7 منزلہ اسٹیل اور کنکریٹ پوڈیم سے جڑے جڑواں مضبوط کنکریٹ شیئر کور فریم"
   }
 };
 

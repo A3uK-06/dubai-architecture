@@ -576,5 +576,17 @@ export const ZONING_I18N: Record<string, Record<string, string>> = {
     "tr": "Her kulede Sky Mansion ve penthouse'lar için özel fuayeli ayrılmış konut asansör çekirdekleri",
     "hi": "स्काई मेंशन और पेंटहाउस के लिए निजी-फ़ोयर एक्सेस के साथ प्रत्येक टावर में समर्पित लिफ्ट कोर",
     "ur": "اسکائی مینشنز اور پینٹ ہاؤسز کے لیے نجی فویئر رسائی کے ساتھ ہر ٹاور میں مخصوص لفٹ کورز"
+  },
+  "High-speed twin-tower express banks serving convention podium, mid-rise, and Level 68–72 sky venues": {
+    "en": "High-speed twin-tower express banks serving convention podium, mid-rise, and Level 68–72 sky venues",
+    "ru": "Скоростные лифтовые группы двух башен для конгресс-подиума, номерного фонда и скай-ресторанов 68–72 этажей",
+    "ar": "مجموعات مصاعد سريعة للبرجين تخدم البوديوم والمستويات العليا 68–72",
+    "zh": "双塔高速分组电梯服务会展裙楼、客房区及68–72层高空餐厅",
+    "de": "Hochgeschwindigkeits-Aufzugsgruppen für Kongresspodium, Zimmer und Etagen 68–72",
+    "fr": "Batteries d'ascenseurs express desservant podium, étages et niveaux 68–72",
+    "it": "Batterie di ascensori express per podio congressi, camere e piani 68–72",
+    "tr": "Kongre podyumu, odalar ve 68–72. katlara hizmet veren yüksek hızlı asansörler",
+    "hi": "कन्वेंशन पोडियम, मिड-राइज़ और लेवल 68–72 के लिए हाई-स्पीड एक्सप्रेस लिफ्ट",
+    "ur": "کنونشن پوڈیم، کمروں اور لیول 68–72 کے لیے تیز رفتار ایکسپریس لفٹس"
   }
 };

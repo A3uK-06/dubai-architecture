@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (48 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (49 TOWERS)
 ================================================================================
 
 ---
@@ -785,6 +785,22 @@ Service Charge (Mollak): 26 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Positioned at the prime gateway of Palm Jumeirah's West Crescent, Serenia Living is a completed four-tower ultra-prime beachfront cluster developed by Palma Holding and designed by acclaimed architect Hazel Wong. Rising 15 storeys (~70 m) across a stepped waterfront masterplan, the development houses a curated collection of 226 residences—spanning 2-to-4-bedroom oceanfront apartments, half-floor and full-floor penthouses, and crowning duplex Sky Mansions. Celebrated for its panoramic vistas of the iconic Burj Al Arab, Atlantis, and Dubai Marina skyline, Serenia Living pairs expansive floor-to-ceiling glass and cantilevered terraces with an 88-meter beachfront infinity pool, private white-sand beach, wellness spa, and one of the largest private residential gyms on the Palm.
 
+---
+Tower: JW Marriott Marquis
+Slug: jw-marriott-marquis
+URL: https://dubai-architecture.info/buildings/jw-marriott-marquis/
+Architectural Height: 355 m (1165 ft)
+Floors: 82
+Completion Year: 2012
+District: Business Bay
+Architect: Archgroup Consultants
+Developer: Emirates Group
+Structural System: Twin reinforced concrete central shear-core supertall frames linked by a 7-storey structural steel-and-concrete podium
+Estimated Gross Yield: 6.8% - 8.2%
+Service Charge (Mollak): 28 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Rising symmetrically to 355 meters (82 levels) above Business Bay and the Dubai Water Canal, the JW Marriott Marquis Hotel Dubai is one of the world's tallest five-star twin-tower hospitality landmarks. Commissioned by The Emirates Group and designed by Archgroup Consultants, the twin faceted glass spires take inspiration from the trunk and fronds of a date palm tree. Housing 1,608 luxury guestrooms and suites, over 12 acclaimed dining and nightlife venues (including Prime68 and Vault on Levels 68–72), and 8,000 sq.m of convention space, it held the Guinness World Record as the tallest hotel on Earth from 2012 until 2018 and remains a cornerstone of Business Bay's corporate hospitality skyline.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
@@ -831,7 +847,7 @@ Slug: business-bay
 URL: https://dubai-architecture.info/districts/business-bay/
 Master Developer: Dubai Properties / Multiple Independent Developers
 Average Net ROI: 8.2% - 9.8%
-Key Landmarks: The Opus by Zaha Hadid (Sculpted void cube), Burj Binghatti Jacob & Co Residences (557 m), The Lana by Omniyat (Foster + Partners), Canal Crown by DAMAC & de GRISOGONO, Executive Towers & Bay Avenue
+Key Landmarks: JW Marriott Marquis (355 m Twin-Tower Hotel), The Opus by Zaha Hadid (Sculpted void cube), Burj Binghatti Jacob & Co Residences (557 m), The Lana by Omniyat (Foster + Partners), Canal Crown by DAMAC & de GRISOGONO, Executive Towers & Bay Avenue
 Overview: Dubai's rapid-growth central commercial and residential corridor flanking the Dubai Water Canal. An architectural testing ground for avant-garde designs by Zaha Hadid, Foster + Partners, and de GRISOGONO.
 
 ---

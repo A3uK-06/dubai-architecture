@@ -468,6 +468,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
     "tr": "Şampanya-bronz alüminyum kayıtlı, tavandan tabana çift camlı Low-E akustik giydirme cephe",
     "hi": "शैंपेन-ब्रॉन्ज़ एल्युमीनियम मुलियन्स के साथ फ्लोर-टू-सीलिंग डबल-ग्लेज़्ड लो-ई एकॉस्टिक कर्टेन वॉल",
     "ur": "شیمپین برونز ایلومینیم فریم کے ساتھ فرش تا چھت ڈبل گلیزڈ لو-ای اکوسٹک کرٹن وال"
+  },
+  "Unitized double-glazed Low-E solar-reflective curtain wall with diagonal aluminum mullion accents": {
+    "en": "Unitized double-glazed Low-E solar-reflective curtain wall with diagonal aluminum mullion accents",
+    "ru": "Модульный двойной солнцеотражающий Low-E витраж с диагональными алюминиевыми импостами",
+    "ar": "واجهة زجاجية مزدوجة عاكسة للشمس Low-E مع عوارض ألمنيوم قطرية",
+    "zh": "单元式双层Low-E太阳反射玻璃幕墙配斜向铝框装饰",
+    "de": "Elementierte Zweifach-Low-E-Sonnenschutzfassade mit diagonalen Aluprofilen",
+    "fr": "Mur-rideau modulaire double vitrage réfléchissant Low-E à meneaux diagonaux",
+    "it": "Facciata continua modulare doppio vetro riflettente Low-E",
+    "tr": "Çapraz alüminyum kayıtlı modüler çift camlı Low-E güneş yansıtıcı cephe",
+    "hi": "विकर्ण एल्युमीनियम मुलियन के साथ यूनिटाइज्ड डबल-ग्लेज़्ड लो-ई कर्टेन वॉल",
+    "ur": "ڈائیگنل ایلومینیم فریم کے ساتھ یونٹائزڈ ڈبل گلیزڈ لو-ای کرٹن وال"
   }
 };
 
@@ -939,5 +951,17 @@ export const BMU_I18N: Record<string, Record<string, string>> = {
     "tr": "Kademeli cam cephelere hizmet veren çatı raylı mafsallı BMU sepetleri",
     "hi": "स्टेप्ड ग्लास फसाड के लिए रूफ-माउंटेड आर्टिकुलेटेड ट्रैक BMU क्रैडल",
     "ur": "اسٹیپڈ گلاس فساڈ کے لیے روف ماؤنٹڈ آرٹیکولیٹڈ ٹریک BMU کریڈلز"
+  },
+  "Twin rooftop telescopic jib BMUs traversing faceted angled tower crowns": {
+    "en": "Twin rooftop telescopic jib BMUs traversing faceted angled tower crowns",
+    "ru": "Две кровельные телескопические стрелы BMU для обслуживания гранёных вершин башен",
+    "ar": "رافعتا صيانة تلسكوبيتان على السطح لخدمة قمم البرجين",
+    "zh": "双屋顶伸缩臂擦窗机系统覆盖切面塔冠",
+    "de": "Zwei Dach-Teleskop-BMUs für die facettierten Turmkronen",
+    "fr": "Deux nacelles télescopiques en toiture pour les couronnes facettées",
+    "it": "Due bracci telescopici BMU in copertura per le sommità sfaccettate",
+    "tr": "Fasetli kule taçlarına erişen ikiz çatı teleskopik BMU vinçleri",
+    "hi": "फैसेटेड टावर क्राउन के लिए जुड़वां रूफटॉप टेलीस्कोपिक जिब BMU",
+    "ur": "ٹاورز کی چوٹیوں کے لیے جڑواں روف ٹاپ ٹیلی اسکوپک BMU"
   }
 };

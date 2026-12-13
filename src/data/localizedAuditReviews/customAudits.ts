@@ -2815,5 +2815,187 @@ export const CUSTOM_TOWER_AUDITS: TowerCustomAuditTranslations = {
       "elevatorPeakWaitReality": "4 مخصوص لفٹ کورز میں < 18 سیکنڈ۔",
       "hiddenOperatingCosts": "Empower کولنگ اور 88 میٹر پول و ساحل کے لیے ~26 درہم/مربع فٹ فیس۔"
     }
+  },
+  "jw-marriott-marquis": {
+    "en": {
+      "honestVerdict": "JW Marriott Marquis is an institutional hospitality icon rather than a strata-titled residential investment. Its twin 355-meter spires anchor Business Bay's southern skyline and deliver consistently high corporate/MICE occupancy year-round thanks to 1,608 keys, 8,000 sq.m of event space, and proximity to DIFC and Downtown. Guests and visitors should note that ground-level Sheikh Zayed Road access experiences heavy evening rush-hour congestion.",
+      "strengths": [
+        "Iconic 355m twin-tower silhouette—one of the tallest hotels on Earth.",
+        "Unmatched MICE and corporate hospitality scale (1,608 rooms, 12+ restaurants, Saray Spa).",
+        "Prime Business Bay location bridging Sheikh Zayed Road, Dubai Water Canal, and Downtown."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Institutional Emirates Group asset—not available for individual strata residential purchase.",
+        "Heavy evening traffic congestion on Business Bay feeder roads and Sheikh Zayed Road exits.",
+        "2012–2013 construction vintage requires ongoing interior/MEP refurbishment cycles."
+      ],
+      "airbnbHolidayHomesPolicy": "Full-service five-star hotel operated by Marriott International (not strata residential).",
+      "guestParkingReality": "Multi-level podium and subterranean parking with 1,000+ bays and 24/7 hotel valet.",
+      "soundproofingRating": "STC 54 dB (Acoustic double-glazed curtain wall).",
+      "elevatorPeakWaitReality": "< 28 seconds across 32 high-speed elevators.",
+      "hiddenOperatingCosts": "Empower district cooling and institutional five-star hotel OPEX."
+    },
+    "ru": {
+      "honestVerdict": "JW Marriott Marquis — институциональный гостиничный гигант, а не объект для поштучной покупки квартир. Башни-близнецы 355 м доминируют на южном горизонте Business Bay и держат стабильно высокую загрузку за счёт 1 608 номеров, конгресс-центра на 8 000 кв. м и близости к DIFC. Из минусов — плотные вечерние пробки на съездах с Sheikh Zayed Road.",
+      "strengths": [
+        "Знаковый силуэт башен-близнецов высотой 355 м — один из самых высоких отелей мира.",
+        "Колоссальный масштаб MICE и делового туризма (1 608 номеров, 12+ ресторанов, Saray Spa).",
+        "Ключевая локация в Business Bay между Sheikh Zayed Road, каналом и Даунтауном."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Единый актив Emirates Group — апартаменты не продаются в частную собственность (strata).",
+        "Серьёзные вечерние пробки на подъездных дорогах Business Bay и развязках E11.",
+        "Постройка 2012–2013 годов требует регулярного обновления номеров и инженерных систем."
+      ],
+      "airbnbHolidayHomesPolicy": "Полносервисный 5★ отель под управлением Marriott International (не жилой фонд).",
+      "guestParkingReality": "Многоуровневый подиум и подземный паркинг на 1 000+ мест с круглосуточным валетом.",
+      "soundproofingRating": "STC 54 дБ (Акустический двойной витражный стеклопакет).",
+      "elevatorPeakWaitReality": "Менее 28 секунд на 32 скоростных лифтах.",
+      "hiddenOperatingCosts": "Охлаждение Empower и институциональные расходы 5★ отеля."
+    },
+    "ar": {
+      "honestVerdict": "يعد JW Marriott Marquis أيقونة فندقية مؤسسية وليس مشروعاً سكنياً للتملك الفردي، ويحقق إشغالاً قوياً بفضل 1,608 غرف وموقع Business Bay، مع ازدحام مروري مسائي عند مخارج شارع الشيخ زايد.",
+      "strengths": [
+        "برجان توأمان بارتفاع 355 م.",
+        "سعة ضخمة للمؤتمرات (1,608 غرف و12+ مطعماً).",
+        "موقع محوري على قناة دبي وشارع الشيخ زايد."
+      ],
+      "pitfallsAndWeaknesses": [
+        "أصل مملوك لمجموعة الإمارات (غير متاح للتملك السكني الفردي).",
+        "ازدحام مروري مسائي على مداخل الخليج التجاري.",
+        "تاريخ بناء 2012–2013 يتطلب تحديثاً دورياً."
+      ],
+      "airbnbHolidayHomesPolicy": "فندق 5 نجوم تديره ماريوت الدولية.",
+      "guestParkingReality": "مواقف متعددة الطوابق تتسع لأكثر من 1,000 سيارة مع خدمة صف 24/7.",
+      "soundproofingRating": "STC 54 ديسيبل",
+      "elevatorPeakWaitReality": "أقل من 28 ثانية عبر 32 مصعداً سريعاً.",
+      "hiddenOperatingCosts": "تبريد إمباور وتكاليف تشغيل فندق 5 نجوم."
+    },
+    "zh": {
+      "honestVerdict": "JW万豪侯爵酒店为阿联酋航空集团持有的机构级地标酒店资产，非散售住宅。355米双子塔凭借1,608间客房与大型会议空间保持极高入住率，晚高峰周边道路较为拥堵。",
+      "strengths": [
+        "355米标志性双子塔轮廓。",
+        "1,608间客房与12+餐厅的顶级会展规模。",
+        "紧邻谢赫扎耶德路、水运河与DIFC的商务港核心位置。"
+      ],
+      "pitfallsAndWeaknesses": [
+        "机构整体持有资产，不对外散售住宅产权。",
+        "晚高峰商务港出口与E11主干道车流密集。",
+        "2012–2013年建成需定期进行机电与室内翻新。"
+      ],
+      "airbnbHolidayHomesPolicy": "万豪国际运营的全服务五星级酒店。",
+      "guestParkingReality": "1,000+车位多层地下与裙楼车库配24小时代客泊车。",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "32部高速电梯候梯少于28秒。",
+      "hiddenOperatingCosts": "Empower集中供冷及五星级酒店运营成本。"
+    },
+    "de": {
+      "honestVerdict": "Das JW Marriott Marquis ist eine institutionelle Hotel-Ikone der Emirates Group mit 1.608 Zimmern und starker MICE-Auslastung in Business Bay; kein Einzelwohnungsverkauf.",
+      "strengths": [
+        "Ikonische 355-m-Zwillingstürme.",
+        "1.608 Zimmer, 12+ Restaurants und 8.000 m² Eventfläche.",
+        "Top-Lage an Sheikh Zayed Road und Dubai Water Canal."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Kein Strata-Wohneigentum verfügbar.",
+        "Abendstau an den Business-Bay-Ausfahrten.",
+        "Baujahr 2012–2013 erfordert laufende Modernisierung."
+      ],
+      "airbnbHolidayHomesPolicy": "Vollservice-5-Sterne-Hotel unter Marriott-Leitung.",
+      "guestParkingReality": "1.000+ Stellplätze mit 24/7 Valet.",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "< 28 Sekunden über 32 Aufzüge.",
+      "hiddenOperatingCosts": "Empower-Fernkälte und Hotel-OPEX."
+    },
+    "fr": {
+      "honestVerdict": "Le JW Marriott Marquis est une icône hôtelière institutionnelle (1 608 clés) au cœur de Business Bay, non destinée à la vente résidentielle par lots.",
+      "strengths": [
+        "Tours jumelles emblématiques de 355 m.",
+        "Capacité MICE exceptionnelle et 12+ restaurants.",
+        "Emplacement stratégique sur Sheikh Zayed Road et le canal."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Actif institutionnel Emirates Group non vendu en lots.",
+        "Embouteillages aux heures de pointe sur Business Bay.",
+        "Rénovations périodiques nécessaires (2012–2013)."
+      ],
+      "airbnbHolidayHomesPolicy": "Hôtel 5 étoiles géré par Marriott International.",
+      "guestParkingReality": "Plus de 1 000 places avec voiturier 24h/24.",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "< 28 secondes via 32 ascenseurs.",
+      "hiddenOperatingCosts": "Refroidissement Empower et OPEX hôtelier."
+    },
+    "it": {
+      "honestVerdict": "Il JW Marriott Marquis è un'icona alberghiera istituzionale da 1.608 camere a Business Bay con forte domanda corporate, non disponibile per acquisto residenziale singolo.",
+      "strengths": [
+        "Torri gemelle iconiche da 355 m.",
+        "1.608 camere, 12+ ristoranti e ampi spazi MICE.",
+        "Posizione strategica su Sheikh Zayed Road e canale."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Asset istituzionale non frazionato.",
+        "Traffico serale intenso a Business Bay.",
+        "Richiede cicli di ammodernamento (2012–2013)."
+      ],
+      "airbnbHolidayHomesPolicy": "Hotel 5 stelle gestito da Marriott International.",
+      "guestParkingReality": "Oltre 1.000 posti auto con valet h24.",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "< 28 secondi su 32 ascensori.",
+      "hiddenOperatingCosts": "Empower e costi operativi hotel 5 stelle."
+    },
+    "tr": {
+      "honestVerdict": "JW Marriott Marquis, Business Bay'de 1.608 odalı kurumsal bir otel simgesidir; bireysel konut satışına açık değildir.",
+      "strengths": [
+        "355 m ikonik ikiz kuleler.",
+        "1.608 oda ve 12+ restoran ile dev MICE kapasitesi.",
+        "Sheikh Zayed Road ve Kanal üzerinde merkezi konum."
+      ],
+      "pitfallsAndWeaknesses": [
+        "Kurumsal Emirates Group varlığı (bireysel tapulu konut değil).",
+        "Akşam saatlerinde Business Bay trafik yoğunluğu.",
+        "2012–2013 yapısı periyodik yenileme gerektirir."
+      ],
+      "airbnbHolidayHomesPolicy": "Marriott International tarafından işletilen 5 yıldızlı otel.",
+      "guestParkingReality": "1.000+ araçlık otopark ve 7/24 vale.",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "32 asansörde < 28 saniye.",
+      "hiddenOperatingCosts": "Empower ve 5 yıldızlı otel işletme giderleri."
+    },
+    "hi": {
+      "honestVerdict": "JW Marriott Marquis बिजनेस बे में 1,608 कमरों वाला एक संस्थागत 5-स्टार होटल आइकन है (व्यक्तिगत आवासीय बिक्री के लिए नहीं)।",
+      "strengths": [
+        "355 मी के प्रतिष्ठित जुड़वां टावर।",
+        "1,608 कमरे, 12+ रेस्तरां और विशाल MICE सुविधा।",
+        "शेख जायद रोड और दुबई कैनाल पर प्रमुख स्थान।"
+      ],
+      "pitfallsAndWeaknesses": [
+        "व्यक्तिगत आवासीय खरीद के लिए उपलब्ध नहीं।",
+        "शाम के व्यस्त समय में बिजनेस बे में भारी ट्रैफिक।",
+        "2012–2013 निर्माण के कारण समय-समय पर नवीनीकरण।"
+      ],
+      "airbnbHolidayHomesPolicy": "Marriott International द्वारा संचालित पूर्ण-सेवा 5-स्टार होटल।",
+      "guestParkingReality": "1,000+ पार्किंग बे और 24/7 होटल वैले।",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "32 हाई-स्पीड लिफ्ट में < 28 सेकंड।",
+      "hiddenOperatingCosts": "Empower कूलिंग और 5-स्टार होटल OPEX।"
+    },
+    "ur": {
+      "honestVerdict": "جے ڈبلیو میریٹ مارکوئس بزنس بے میں 1,608 کمروں پر مشتمل ایک ادارہ جاتی 5 اسٹار ہوٹل آئیکن ہے (انفرادی رہائشی خریداری کے لیے نہیں)۔",
+      "strengths": [
+        "355 میٹر بلند جڑواں ٹاورز۔",
+        "1,608 کمرے، 12+ ریسٹورنٹس اور وسیع MICE سہولیات۔",
+        "شیخ زاید روڈ اور دبئی کینال پر مرکزی مقام۔"
+      ],
+      "pitfallsAndWeaknesses": [
+        "انفرادی رہائشی ملکیت کے لیے دستیاب نہیں۔",
+        "شام کے رش کے اوقات میں بزنس بے میں شدید ٹریفک۔",
+        "2012–2013 کی تعمیر کو وقتاً فوقتاً تجدید کی ضرورت۔"
+      ],
+      "airbnbHolidayHomesPolicy": "Marriott International کے زیر انتظام 5 اسٹار ہوٹل۔",
+      "guestParkingReality": "1,000+ پارکنگ بے اور 24/7 ہوٹل ویلے۔",
+      "soundproofingRating": "STC 54 dB",
+      "elevatorPeakWaitReality": "32 تیز رفتار لفٹس میں < 28 سیکنڈ۔",
+      "hiddenOperatingCosts": "Empower کولنگ اور 5 اسٹار ہوٹل آپریشنل اخراجات۔"
+    }
   }
 };

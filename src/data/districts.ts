@@ -316,6 +316,7 @@ export const DISTRICTS: District[] = [
     urbanConcept:
       "Conceived as Dubai's secondary central business district, Business Bay underwent a profound transformation in 2016 when the Dubai Water Canal was carved through its center, connecting Business Bay Creek to the Arabian Gulf. It now functions as a vibrant mixed-use waterfront district characterized by high-density vertical living, luxury canal-front promenades, and boutique commercial headquarters.",
     keyLandmarks: [
+      "JW Marriott Marquis (355 m Twin-Tower Hotel)",
       "The Opus by Zaha Hadid (Sculpted void cube)",
       "Burj Binghatti Jacob & Co Residences (557 m)",
       "The Lana by Omniyat (Foster + Partners)",

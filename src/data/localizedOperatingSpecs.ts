@@ -1,6 +1,18 @@
 // Operating Economics, Acoustics, Layout Efficiency and Urban Integration Localization across all 10 site languages
 
 export const COOLING_I18N: Record<string, Record<string, string>> = {
+  "Empower District Cooling (Business Bay Network)": {
+    en: "Empower District Cooling (Business Bay Network)",
+    ru: "Центральное районное охлаждение Empower (сеть Business Bay)",
+    ar: "تبريد المناطق المركزي من إمباور (شبكة الخليج التجاري)",
+    zh: "Empower 区域集中供冷系统（商业湾管网）",
+    de: "Empower Fernkälte (Business Bay Netz)",
+    fr: "Refroidissement urbain Empower (réseau Business Bay)",
+    it: "Teleriscaldamento e raffrescamento urbano Empower (rete Business Bay)",
+    tr: "Empower Bölgesel Soğutma Sistemi (Business Bay Ağı)",
+    hi: "एम्पॉवर जिला शीतलन (बिजनेस बे नेटवर्क)",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ (بزنس بے نیٹ ورک)"
+  },
   "Empower District Cooling": {
     en: "Empower District Cooling",
     ru: "Центральное районное охлаждение Empower",
@@ -402,6 +414,18 @@ export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
     "tr": "STC 56 dB (Kıyı rüzgarını ve dalga sesini azaltan çift lamine marine Low-E cam)",
     "hi": "STC 56 dB (तटीय हवा और लहरों को शांत करने वाला डबल-लैमिनेटेड मरीन लो-ई ग्लास)",
     "ur": "STC 56 dB (ساحلی ہوا اور لہروں کو دبانے والا ڈبل لیمینیٹڈ میرین لو-ای گلاس)"
+  },
+  "STC 54 dB (Double-glazed Low-E curtain wall isolating Sheikh Zayed Road traffic)": {
+    "en": "STC 54 dB (Double-glazed Low-E curtain wall isolating Sheikh Zayed Road traffic)",
+    "ru": "STC 54 дБ (Двойной стеклопакет Low-E, изолирующий шум трассы Sheikh Zayed Road)",
+    "ar": "STC 54 ديسيبل (زجاج مزدوج Low-E يعزل ضجيج شارع الشيخ زايد)",
+    "zh": "STC 54 dB（双层Low-E玻璃幕墙隔绝谢赫扎耶德路车流噪音）",
+    "de": "STC 54 dB (Zweifach-Low-E-Fassade gegen Verkehrslärm der Sheikh Zayed Road)",
+    "fr": "STC 54 dB (Double vitrage Low-E isolant du trafic de Sheikh Zayed Road)",
+    "it": "STC 54 dB (Doppio vetro Low-E contro il traffico di Sheikh Zayed Road)",
+    "tr": "STC 54 dB (Sheikh Zayed Road trafiğini izole eden çift camlı Low-E cephe)",
+    "hi": "STC 54 dB (शेख जायद रोड के ट्रैफिक को रोकने वाला डबल-ग्लेज़्ड लो-ई ग्लास)",
+    "ur": "STC 54 dB (شیخ زاید روڈ کے شور کو روکنے والا ڈبل گلیزڈ لو-ای گلاس)"
   }
 };
 
@@ -888,6 +912,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
     "tr": "Açık havada yemek ve Burj Al Arab manzarası için tasarlanmış geniş konsol sahil terasları",
     "hi": "आउटडोर डाइनिंग और बुर्ज अल अरब के नज़ारों के लिए विशाल कैंटिलीवर बीचफ्रंट टेरेस",
     "ur": "آؤٹ ڈور ڈائننگ اور برج العرب کے نظاروں کے لیے کشادہ کینٹی لیور ساحلی ٹیرسز"
+  },
+  "Sealed curtain-wall hotel rooms with panoramic floor-to-ceiling city and canal views": {
+    "en": "Sealed curtain-wall hotel rooms with panoramic floor-to-ceiling city and canal views",
+    "ru": "Герметичный витражный фасад гостиничных номеров с панорамным остеклением в пол на город и канал",
+    "ar": "غرف فندقية بواجهة زجاجية محكمة وإطلالات بانورامية على المدينة والقناة",
+    "zh": "封闭式玻璃幕墙酒店客房，享有落地全景城市与运河视野",
+    "de": "Geschlossene Vorhangfassade mit raumhohem Stadt- und Kanalblick",
+    "fr": "Chambres à façade vitrée scellée avec vue panoramique sur la ville et le canal",
+    "it": "Camere a facciata continua sigillata con vista panoramica su città e canale",
+    "tr": "Şehir ve kanal manzaralı tavandan tabana kapalı cam cepheli otel odaları",
+    "hi": "शहर और कैनाल के पैनोरमिक दृश्यों वाले सील्ड कर्टेन-वॉल होटल कमरे",
+    "ur": "شہر اور کینال کے نظاروں والے سیلڈ کرٹن وال ہوٹل کے کمرے"
   }
 };
 
@@ -1335,6 +1371,18 @@ export const URBAN_I18N: Record<string, Record<string, string>> = {
     "tr": "Palm Jumeirah Batı Hilali girişinde özel plaj erişimi ve Palm gövdesine hızlı sualtı tüneli bağlantısıyla konumlu",
     "hi": "पाम जुमेराह के वेस्ट क्रिसेंट प्रवेश पर निजी समुद्र तट और पाम ट्रंक तक तेज़ सब-सी टनल कनेक्शन के साथ स्थित",
     "ur": "پام جمیرہ کے ویسٹ کریسنٹ کے داخلی راستے پر نجی ساحل اور پام ٹرنک تک تیز زیر آب سرنگ کی رسائی کے ساتھ واقع"
+  },
+  "Direct frontage on Sheikh Zayed Road and the Dubai Water Canal in Business Bay, 5 minutes from Business Bay Metro Station and DIFC": {
+    "en": "Direct frontage on Sheikh Zayed Road and the Dubai Water Canal in Business Bay, 5 minutes from Business Bay Metro Station and DIFC",
+    "ru": "Первая линия Sheikh Zayed Road и Дубайского водного канала в Business Bay, 5 минут до метро Business Bay и DIFC",
+    "ar": "واجهة مباشرة على شارع الشيخ زايد وقناة دبي المائية في الخليج التجاري، 5 دقائق إلى المترو وDIFC",
+    "zh": "直面商务港谢赫扎耶德路与迪拜水运河，距商务港地铁站和DIFC仅5分钟",
+    "de": "Direkte Lage an der Sheikh Zayed Road und dem Dubai Water Canal, 5 Min. zur Metro und DIFC",
+    "fr": "Façade directe sur Sheikh Zayed Road et le canal à Business Bay, à 5 min du métro et du DIFC",
+    "it": "Affaccio diretto su Sheikh Zayed Road e Dubai Water Canal, a 5 min da Metro e DIFC",
+    "tr": "Business Bay'de Sheikh Zayed Road ve Su Kanalı cepheli, Metro ve DIFC'ye 5 dk",
+    "hi": "बिजनेस बे में शेख जायद रोड और दुबई वाटर कैनाल पर सीधा फ्रंटेज, मेट्रो व DIFC से 5 मिनट",
+    "ur": "بزنس بے میں شیخ زاید روڈ اور دبئی واٹر کینال پر براہ راست واقع، میٹرو اور DIFC سے 5 منٹ"
   }
 };
 

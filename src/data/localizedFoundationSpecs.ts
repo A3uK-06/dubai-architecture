@@ -809,5 +809,17 @@ export const RAFT_I18N: Record<string, Record<string, string>> = {
     "tr": "Katodik korumalı 2,2 m su yalıtımlı deniz tipi betonarme radye temel",
     "hi": "कैथोडिक सुरक्षा के साथ 2.2 मीटर वॉटरप्रूफ मरीन प्रबलित कंक्रीट मैट",
     "ur": "کیتھوڈک تحفظ کے ساتھ 2.2 میٹر واٹر پروف میرین مضبوط کنکریٹ رافٹ"
+  },
+  "3.2 m reinforced concrete mat foundation": {
+    "en": "3.2 m reinforced concrete mat foundation",
+    "ru": "3.2 м железобетонная фундаментная плита",
+    "ar": "حصيرة خرسانية مسلحة بسماكة 3.2 م",
+    "zh": "3.2米厚钢筋混凝土整板基础",
+    "de": "3,2 m Stahlbeton-Bodenplatte",
+    "fr": "Radier en béton armé de 3,2 m",
+    "it": "Platea in cemento armato da 3,2 m",
+    "tr": "3,2 m betonarme radye temel",
+    "hi": "3.2 मीटर प्रबलित कंक्रीट मैट नींव",
+    "ur": "3.2 میٹر مضبوط کنکریٹ رافٹ"
   }
 };

@@ -456,6 +456,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
     "tr": "Rüzgar kaldırma etkisini azaltan kademeli dört kule formu ve yatay çıkmalar",
     "hi": "हवा के दबाव को कम करने वाले स्टेप्ड चार-टावर डिज़ाइन और क्षैतिज ओवरहैंग",
     "ur": "ہوا کے دباؤ کو کم کرنے والا چار ٹاورز کا اسٹیپڈ ڈیزائن اور افقی شیڈز"
+  },
+  "Aerodynamic chamfered palm-inspired corners mitigating twin-tower vortex interference": {
+    "en": "Aerodynamic chamfered palm-inspired corners mitigating twin-tower vortex interference",
+    "ru": "Аэродинамические скошенные углы в форме пальмы, снижающие вихревую интерференцию башен-близнецов",
+    "ar": "زوايا مشطوفة ديناميكية هوائية تقلل تداخل الدوامات بين البرجين",
+    "zh": "空气动力学切角轮廓，削减双子塔风涡干扰",
+    "de": "Aerodynamisch abgeschrägte Ecken gegen Wirbelinterferenz",
+    "fr": "Angles chanfreinés aérodynamiques réduisant les interférences tourbillonnaires",
+    "it": "Spigoli smussati aerodinamici contro l'interferenza dei vortici",
+    "tr": "İkiz kule rüzgar girişimini azaltan aerodinamik pahlı köşeler",
+    "hi": "जुड़वां टावर भंवर हस्तक्षेप को कम करने वाले एयरोडायनामिक कोने",
+    "ur": "جڑواں ٹاورز کے ہوائی دباؤ کو کم کرنے والے ایروڈائنامک کونے"
   }
 };
 
@@ -783,6 +795,18 @@ export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
     "tr": "C50 / C60 Deniz Dayanımlı Beton",
     "hi": "C50 / C60 मरीन ड्यूरेबिलिटी कंक्रीट",
     "ur": "C50 / C60 میرین ڈیوریبلٹی کنکریٹ"
+  },
+  "C80 High-Strength Structural Concrete": {
+    "en": "C80 High-Strength Structural Concrete",
+    "ru": "Высокопрочный конструкционный бетон класса C80",
+    "ar": "خرسانة إنشائية عالية المقاومة C80",
+    "zh": "C80 高强结构混凝土",
+    "de": "C80 Hochfester Konstruktionsbeton",
+    "fr": "Béton structurel haute résistance C80",
+    "it": "Calcestruzzo strutturale ad alta resistenza C80",
+    "tr": "C80 Yüksek Dayanımlı Yapısal Beton",
+    "hi": "C80 उच्च-शक्ति संरचनात्मक कंक्रीट",
+    "ur": "C80 اعلیٰ طاقت کا تعمیراتی کنکریٹ"
   }
 };
 
@@ -846,5 +870,17 @@ export const LATERAL_EXTRA_I18N: Record<string, Record<string, string>> = {
     "tr": "Art germeli döşeme diyaframlarıyla bütünleşik betonarme perde çekirdekler",
     "hi": "पोस्ट-टेंशन फ्लोर डायाफ्राम के साथ एकीकृत प्रबलित कंक्रीट शीयर कोर",
     "ur": "پوسٹ ٹینشنڈ فلور ڈایافرامز کے ساتھ مربوط مضبوط کنکریٹ شیئر کورز"
+  },
+  "Twin reinforced concrete shear cores with perimeter diagrid-braced faceted facade columns": {
+    "en": "Twin reinforced concrete shear cores with perimeter diagrid-braced faceted facade columns",
+    "ru": "Два железобетонных ядра жёсткости с фасадными колоннами и диагональными связями",
+    "ar": "نواتان خرسانيتان للقص مع أعمدة واجهة قطرية",
+    "zh": "双钢筋混凝土剪力核心筒配外围斜交网格切面立柱",
+    "de": "Zwei Stahlbeton-Schubkerne mit diagonal ausgesteiften Fassadenstützen",
+    "fr": "Deux noyaux en béton armé avec poteaux de façade contreventés",
+    "it": "Due nuclei di taglio in cemento armato con colonne perimetrali controventate",
+    "tr": "Çapraz destekli cephe kolonlu ikiz betonarme perde çekirdekler",
+    "hi": "परिधि डायग्रिड-ब्रेस्ड कॉलम के साथ जुड़वां कंक्रीट शीयर कोर",
+    "ur": "فریم کالمز کے ساتھ جڑواں مضبوط کنکریٹ شیئر کورز"
   }
 };
