@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness reinforced concrete core with tuned structural steel crown": {
+    en: "High-stiffness reinforced concrete core with tuned structural steel crown",
+    ru: "Высокожёсткое железобетонное ядро с настроенной стальной конструкцией короны",
+    ar: "نواة خرسانية مسلحة عالية الصلابة مع تاج فولاذي إنشائي مضبوط",
+    zh: "高刚度钢筋混凝土核心筒配调谐钢结构皇冠",
+    de: "Hochsteifer Stahlbetonkern mit abgestimmter Stahlkrone",
+    fr: "Noyau en béton armé haute rigidité avec couronne en acier accordée",
+    it: "Nucleo in cemento armato ad alta rigidezza con corona in acciaio sintonizzata",
+    tr: "Ayarlanmış yapısal çelik taçlı yüksek rijitlikli betonarme çekirdek",
+    hi: "ट्यून किए गए स्ट्रक्चरल स्टील क्राउन के साथ उच्च-कठोरता प्रबलित कंक्रीट कोर",
+    ur: "ٹیونڈ اسٹرکچرل اسٹیل کراؤن کے ساتھ ہائی اسٹیفنس کنکریٹ کور",
+  },
   "Aerodynamic stepping (26 spiral setbacks) disrupts vortex shedding; zero mechanical TMD required": {
     en: "Aerodynamic stepping (26 spiral setbacks) disrupts vortex shedding; zero mechanical TMD required",
     ru: "Ступенчатая форма (26 спиральных уступов) дезорганизует вихревые потоки; механический демпфер TMD не требуется",
@@ -472,6 +484,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
+  "C70 - C80 High-Strength Self-Compacting Concrete": {
+    en: "C70 - C80 High-Strength Self-Compacting Concrete",
+    ru: "Высокопрочный самоуплотняющийся бетон C70 - C80",
+    ar: "خرسانة ذاتية الدمك عالية المقاومة فئة C70 - C80",
+    zh: "C70 - C80 高强自密实混凝土",
+    de: "Hochfester selbstverdichtender Beton C70 - C80",
+    fr: "Béton autoplaçant haute résistance C70 - C80",
+    it: "Calcestruzzo autocompattante ad alta resistenza C70 - C80",
+    tr: "C70 - C80 Yüksek Dayanımlı Kendiliğinden Yerleşen Beton",
+    hi: "C70 - C80 उच्च-शक्ति सेल्फ-कंपैक्टिंग कंक्रीट",
+    ur: "C70 - C80 ہائی اسٹرینتھ سیلف کمپیکٹنگ کنکریٹ"
+  },
   "C80 Self-Compacting Concrete (up to floor 127), C60 up to floor 156": {
     en: "C80 Self-Compacting Concrete (up to floor 127), C60 up to floor 156",
     ru: "Самоуплотняющийся бетон C80 (до 127 этажа), C60 до 156 этажа",

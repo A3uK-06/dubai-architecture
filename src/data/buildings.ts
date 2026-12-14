@@ -4385,6 +4385,79 @@ export const BUILDINGS: Building[] = [
       hiddenOperatingCosts: "Empower district cooling and institutional five-star hotel OPEX."
     },
   },
+  {
+    id: "gevora-hotel",
+    legacyId: "DUB-050",
+    slug: "gevora-hotel",
+    image: "/images/buildings/gevora-hotel.webp",
+    name: "Gevora Hotel",
+    heightMeters: 356,
+    heightFeet: 1168,
+    floors: 75,
+    yearBuilt: 2018,
+    developer: "Al Attar Group",
+    architect: "Gulf Engineering & Consultants",
+    architectFirm: "Gulf Engineering & Consultants",
+    district: "DIFC & Sheikh Zayed Road",
+    districtSlug: "difc",
+    rating: 4.5,
+    featured: true,
+    investmentYield: "7.5% - 9.0%",
+    startingPriceAed: "Institutional Asset (528 Keys)",
+    startingPriceUsd: "Institutional Hospitality",
+    type: "Hotel",
+    status: "Completed",
+    structuralSystem: "Reinforced concrete central core with perimeter moment-resisting frames and steel crown spire",
+    description: "Holding the official Guinness World Record as the tallest hotel in the world at 356 meters, Gevora Hotel is a 75-story gold-topped landmark on Sheikh Zayed Road featuring 528 rooms and suites.",
+    architecturalHighlights: [
+      "Official Guinness World Record (2018) as the world's tallest hotel at 356.3 meters",
+      "71-meter golden lattice crown spire dominating the Sheikh Zayed Road skyline",
+      "75 stories housing 528 rooms and suites with panoramic glazing"
+    ],
+    historicalNote: "Surpassed JW Marriott Marquis by 1 meter in 2018 to claim the Guinness World Record title as the tallest hotel on Earth.",
+    urbanIntegration: "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station",
+    foundation: {
+      pilesCount: 280,
+      pileDepthMeters: 52,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "High-stiffness reinforced concrete core with tuned structural steel crown",
+      maxApexSwayMeters: "± 0.34 m",
+      concreteStrengthGrade: "C70 - C80 High-Strength Self-Compacting Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control green-tinted low-E curtain wall",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.45 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 12,
+      maxSpeedMs: 7.0,
+      elevatorManufacturer: "KONE",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 32 seconds",
+      zoningStrategy: "High-speed express shuttle banks serving 75 hotel levels"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (DIFC & SZR Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 28,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 82%",
+      balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
+    },
+  },
 ];
 
 /**

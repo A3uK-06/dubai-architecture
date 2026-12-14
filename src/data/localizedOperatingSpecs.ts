@@ -1,6 +1,18 @@
 // Operating Economics, Acoustics, Layout Efficiency and Urban Integration Localization across all 10 site languages
 
 export const COOLING_I18N: Record<string, Record<string, string>> = {
+  "Empower District Cooling (DIFC & SZR Network)": {
+    en: "Empower District Cooling (DIFC & SZR Network)",
+    ru: "Центральное районное охлаждение Empower (сеть DIFC и SZR)",
+    ar: "تبريد المناطق المركزي من إمباور (شبكة مركز دبي المالي وشارع الشيخ زايد)",
+    zh: "Empower 区域集中供冷系统（DIFC 与谢赫扎耶德路管网）",
+    de: "Empower Fernkälte (DIFC & SZR Netz)",
+    fr: "Refroidissement urbain Empower (réseau DIFC & SZR)",
+    it: "Teleriscaldamento urbano Empower (rete DIFC & SZR)",
+    tr: "Empower Bölgesel Soğutma Sistemi (DIFC & SZR Ağı)",
+    hi: "एम्पॉवर जिला शीतलन (DIFC और SZR नेटवर्क)",
+    ur: "ایم پاور ڈسٹرکٹ کولنگ (DIFC اور SZR نیٹ ورک)",
+  },
   "Empower District Cooling (Business Bay Network)": {
     en: "Empower District Cooling (Business Bay Network)",
     ru: "Центральное районное охлаждение Empower (сеть Business Bay)",
@@ -223,6 +235,18 @@ export const BILLING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
+  "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)": {
+    en: "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)",
+    ru: "STC 52 дБ (Двухкамерный стеклопакет навесного фасада против шума шоссе Шейха Зайда)",
+    ar: "STC 52 ديسيبل (واجهة زجاجية مزدوجة عازلة لضوضاء شارع الشيخ زايد)",
+    zh: "STC 52 dB（双层中空幕墙有效隔绝谢赫扎耶德路车流噪音）",
+    de: "STC 52 dB (Doppelverglaste Vorhangfassade gegen Verkehrslärm der Sheikh Zayed Road)",
+    fr: "STC 52 dB (Mur-rideau double vitrage contre le bruit de Sheikh Zayed Road)",
+    it: "STC 52 dB (Facciata continua a doppio vetro contro il traffico di Sheikh Zayed Road)",
+    tr: "STC 52 dB (Şeyh Zayed Yolu trafiğine karşı çift camlı giydirme cephe)",
+    hi: "STC 52 dB (शेख जायद रोड यातायात के विरुद्ध डबल-ग्लेज़्ड कर्टेन वॉल)",
+    ur: "STC 52 dB (شیخ زاید روڈ ٹریفک کے خلاف ڈبل گلیزڈ کرٹین وال)",
+  },
   "STC 54 dB (dual decoupled acoustic walls between residences)": {
     en: "STC 54 dB (dual decoupled acoustic walls between residences)",
     ru: "STC 54 дБ (двойные акустически развязанные перегородки между квартирами)",
@@ -469,6 +493,18 @@ export const COLUMN_I18N: Record<string, Record<string, string>> = {
 };
 
 export const BALCONY_I18N: Record<string, Record<string, string>> = {
+  "Enclosed curtain-wall envelope (no external balconies)": {
+    en: "Enclosed curtain-wall envelope (no external balconies)",
+    ru: "Герметичная навесная фасадная оболочка (без внешних балконов)",
+    ar: "غلاف واجهة زجاجية مغلقة بالكامل (بدون شرفات خارجية)",
+    zh: "全封闭玻璃幕墙围护结构（无外部阳台）",
+    de: "Geschlossene Vorhangfassaden-Hülle (keine Außenbalkone)",
+    fr: "Enveloppe mur-rideau fermée (sans balcons extérieurs)",
+    it: "Involucro a facciata continua chiusa (senza balconi esterni)",
+    tr: "Kapalı giydirme cephe kabuğu (dış balkon yok)",
+    hi: "संलग्न कर्टेन-वॉल आवरण (कोई बाहरी बालकनी नहीं)",
+    ur: "بند کرٹین وال غلاف (کوئی بیرونی بالکونی نہیں)",
+  },
   "Enclosed sunroom loggias on mid-floors; high-altitude observation decks": {
     en: "Enclosed sunroom loggias on mid-floors; high-altitude observation decks",
     ru: "Остекленные теплые лоджии на средних этажах; смотровые террасы на высотных ярусах",
@@ -928,6 +964,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station": {
+    en: "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station",
+    ru: "Прямой выход на шоссе Шейха Зайда, 2 минуты пешком до станции метро Financial Centre",
+    ar: "واجهة مباشرة على شارع الشيخ زايد، على بُعد دقيقتين سيراً من محطة مترو المركز المالي",
+    zh: "紧邻谢赫扎耶德路主干道，步行2分钟可达 Financial Centre 地铁站",
+    de: "Direkte Lage an der Sheikh Zayed Road, 2 Gehminuten zur Metro Financial Centre",
+    fr: "Façade directe sur Sheikh Zayed Road, à 2 minutes à pied du métro Financial Centre",
+    it: "Affaccio diretto su Sheikh Zayed Road, a 2 minuti a piedi dalla metro Financial Centre",
+    tr: "Şeyh Zayed Yolu'na doğrudan cephe, Financial Centre Metro İstasyonu'na 2 dakika yürüme mesafesi",
+    hi: "शेख जायद रोड पर सीधा फ्रंटेज, फाइनेंशियल सेंटर मेट्रो स्टेशन से 2 मिनट की पैदल दूरी",
+    ur: "شیخ زاید روڈ پر براہ راست فرنٹیج، فنانشل سینٹر میٹرو اسٹیشن سے 2 منٹ کی پیدل مسافت",
+  },
   "Connected via climatized metro link to Dubai Mall & Burj Khalifa/Dubai Mall Metro Station": {
     en: "Connected via climatized metro link to Dubai Mall & Burj Khalifa/Dubai Mall Metro Station",
     ru: "Прямой кондиционированный траволаторный переход в Dubai Mall и на станцию метро Burj Khalifa/Dubai Mall",

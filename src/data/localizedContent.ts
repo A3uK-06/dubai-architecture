@@ -789,6 +789,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     "historicalNote": "Завершён в конце 2025 года как флагманский ультра-люкс проект Palma Holding рядом с Serenia Residences на Пальме Джумейра.",
     "structuralSystem": "Железобетонные ядра жёсткости с преднапряжёнными консольными террасами и морским витражным остеклением"
   },
+  "gevora-hotel": {
+    "name": "Гевора Отель (Gevora Hotel)",
+    "architect": "Gulf Engineering & Consultants",
+    "developer": "Al Attar Group",
+    "district": "DIFC и шоссе Шейха Зайда",
+    "type": "Отель-небоскрёб",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями и стальным шпилем",
+    "description": "Обладатель официального мирового рекорда Книги Гиннесса как самый высокий отель в мире (356 м) — 75-этажная башня с золотой короной на шоссе Шейха Зайда на 528 номеров и люксов.",
+    "architecturalHighlights": [
+      "Официальный мировой рекорд Книги Гиннесса (2018) как самый высокий отель планеты (356,3 м)",
+      "71-метровая золотая решётчатая корона-шпиль, доминирующая в панораме шоссе Шейха Зайда",
+      "75 этажей и 528 номеров и люксов с панорамным остеклением"
+    ],
+    "historicalNote": "В 2018 году обогнал JW Marriott Marquis на 1 метр, закрепив за собой титул самого высокого отеля мира."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -823,6 +838,14 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     "historicalNote": "وُثّق بشكل بارز في أرشيف dubai-architecture.info منذ مراحل بنائه الأولى حين كان يُعرف باسم «برج دبي».",
     "structuralSystem": "نواة خرسانية مسلحة مدعمة بثلاثة أجنحة مع دعامات عرضية عالية الأداء"
   },
+    "gevora-hotel": {
+      name: "Гевора Отель (Gevora Hotel)",
+      type: "Отель",
+      structuralSystem: "Железобетонное центральное ядро с периметральными рамными конструкциями и стальным шпилем",
+      description: "Обладатель официального мирового рекорда Книги Гиннесса как самый высокий отель в мире (356 м) — 75-этажная башня с золотой короной на шоссе Шейха Зайда на 528 номеров и люксов.",
+      district: "مركز دبي المالي وشارع الشيخ زايد",
+      architecturalHighlights: ["الرقم القياسي العالمي في موسوعة غينيس (أطول فندق في العالم - 356 م)","تاج شبكي ذهبي بارتفاع 71 متراً","75 طابقاً و528 غرفة وجناحاً"],
+    },
   "emirates-towers": {
     "name": "أبراج الإمارات",
     "architect": "هيزل وونغ",
@@ -1538,6 +1561,14 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     "historicalNote": "自2006年以'迪拜塔'之名动工以来，一直是dubai-architecture.info档案的核心研究对象。",
     "structuralSystem": "高强混凝土核心筒配周边扶壁与伸臂桁架系统"
   },
+    "gevora-hotel": {
+      name: "فندق جيفورا (Gevora Hotel)",
+      type: "فندق",
+      structuralSystem: "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية مقاومة للعزوم وبرج تاج فولاذي",
+      description: "حامل الرقم القياسي العالمي الرسمي في موسوعة غينيس كأطول فندق في العالم بارتفاع 356 متراً، وهو معلم بارز من 75 طابقاً بتاج ذهبي على شارع الشيخ زايد يضم 528 غرفة وجناحاً.",
+      district: "DIFC 与谢赫扎耶德路",
+      architecturalHighlights: ["吉尼斯世界纪录认证（全球最高酒店 356 米）","71 米标志性金色网格皇冠","75 层 528 间客房与套房"],
+    },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
     "architect": "黑兹尔·黄 (Hazel Wong)",
@@ -2303,6 +2334,14 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     "historicalNote": "Zentrales Forschungsobjekt des Archivs dubai-architecture.info seit Baubeginn 2006 unter dem Projektnamen 'Burj Dubai'.",
     "structuralSystem": "Hochfester Stahlbeton-Zentralkern mit Umfangs-Strebepfeilern und Ausleger-Fachwerken"
   },
+    "gevora-hotel": {
+      name: "吉沃拉酒店 (Gevora Hotel)",
+      type: "酒店",
+      structuralSystem: "钢筋混凝土核心筒配外围抗弯框架与钢结构皇冠塔尖",
+      description: "吉尼斯世界纪录官方认证的全球最高酒店（356米），位于谢赫扎耶德路，拥有75层金色顶冠及528间客房与套房。",
+      district: "DIFC & Sheikh Zayed Road",
+      architecturalHighlights: ["Offizieller Guinness-Weltrekord (Höchstes Hotel der Welt - 356 m)","71 Meter hohe goldene Gitterkrone","75 Etagen und 528 Zimmer & Suiten"],
+    },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3068,6 +3107,14 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     "historicalNote": "Objet central de recherche des archives dubai-architecture.info depuis le début du chantier en 2006 sous le nom de 'Burj Dubai'.",
     "structuralSystem": "Noyau monolithique en béton haute performance avec contreforts et stabilisateurs"
   },
+    "gevora-hotel": {
+      name: "Gevora Hotel",
+      type: "Hotel",
+      structuralSystem: "Stahlbetonkern mit umlaufenden Momentenrahmen und Stahlkronenspitze",
+      description: "Offizieller Guinness-Weltrekordhalter als höchstes Hotel der Welt (356 m): Ein 75-stöckiges Wahrzeichen mit goldener Krone an der Sheikh Zayed Road und 528 Zimmern und Suiten.",
+      district: "DIFC & Sheikh Zayed Road",
+      architecturalHighlights: ["Record du monde Guinness officiel (Plus haut hôtel du monde - 356 m)","Couronne dorée en treillis de 71 mètres","75 étages et 528 chambres et suites"],
+    },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3833,6 +3880,14 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     "historicalNote": "Oggetto cardine degli archivi di dubai-architecture.info fin dall'avvio dei lavori nel 2006 con il nome 'Burj Dubai'.",
     "structuralSystem": "Nucleo monolitico in calcestruzzo ad alta resistenza con contrafforti perimetrali e stabilizzatori"
   },
+    "gevora-hotel": {
+      name: "Gevora Hotel",
+      type: "Hôtel",
+      structuralSystem: "Noyau central en béton armé avec cadres périmétriques et flèche couronne en acier",
+      description: "Détenteur du record du monde Guinness officiel du plus haut hôtel du monde (356 m), le Gevora Hotel est un monument de 75 étages coiffé d'or sur Sheikh Zayed Road avec 528 chambres et suites.",
+      district: "DIFC & Sheikh Zayed Road",
+      architecturalHighlights: ["Guinness World Record ufficiale (Hotel più alto del mondo - 356 m)","Corona reticolare dorata alta 71 metri","75 piani e 528 camere e suite"],
+    },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -4598,6 +4653,14 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     "historicalNote": "2006 yılında 'Burj Dubai' adıyla inşaatına başlandığı günden bu yana dubai-architecture.info arşivinin temel araştırma nesnesidir.",
     "structuralSystem": "Çevresel payandalar ve dış desteklerle güçlendirilmiş yüksek dayanımlı betonarme çekirdek"
   },
+    "gevora-hotel": {
+      name: "Gevora Hotel",
+      type: "Hotel",
+      structuralSystem: "Nucleo centrale in cemento armato con telai perimetrali e guglia a corona in acciaio",
+      description: "Detentore ufficiale del Guinness World Record come hotel più alto del mondo (356 m), il Gevora Hotel è un landmark di 75 piani con corona dorata su Sheikh Zayed Road dotato di 528 camere e suite.",
+      district: "DIFC & Şeyh Zayed Yolu",
+      architecturalHighlights: ["Resmi Guinness Dünya Rekoru (Dünyanın En Yüksek Oteli - 356 m)","71 metrelik altın kafes taç","75 kat ve 528 oda ve süit"],
+    },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5363,6 +5426,14 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     "historicalNote": "2006 में 'बुर्ज दुबई' के नाम से निर्माण शुरू होने के बाद से dubai-architecture.info का प्रमुख अभिलेखीय केंद्र।",
     "structuralSystem": "उच्च-शक्ति प्रबलित कंक्रीट कोर, परिधीय बट्रेस और आउटरिगर प्रणाली"
   },
+    "gevora-hotel": {
+      name: "Gevora Hotel",
+      type: "Otel",
+      structuralSystem: "Çevresel moment çerçeveli betonarme çekirdek ve çelik taç kule",
+      description: "356 metre yüksekliğiyle dünyanın en yüksek oteli olarak resmi Guinness Dünya Rekoru'na sahip Gevora Hotel, Şeyh Zayed Yolu üzerinde 75 katlı ve 528 odalı altın taçlı bir simge yapıdır.",
+      district: "DIFC और शेख जायद रोड",
+      architecturalHighlights: ["आधिकारिक गिनीज वर्ल्ड रिकॉर्ड (विश्व का सबसे ऊंचा होटल - 356 मी)","71 मीटर ऊंचा सुनहरा जालीदार मुकुट","75 मंजिलें और 528 कमरे व सुइट्स"],
+    },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6128,6 +6199,14 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     "historicalNote": "2006 میں 'برج دبئی' کے نام سے تعمیر کے آغاز سے ہی dubai-architecture.info کے آرکائیو کا بنیادی مرکز۔",
     "structuralSystem": "انتہائی مضبوط کنکریٹ کور بمع پیریمیٹر بٹرس اور آؤٹ ٹریگرز"
   },
+    "gevora-hotel": {
+      name: "गेवोरा होटल (Gevora Hotel)",
+      type: "होटल",
+      structuralSystem: "परिधीय मोमेंट-रेसिस्टिंग फ्रेम और स्टील क्राउन स्पायर के साथ प्रबलित कंक्रीट कोर",
+      description: "356 मीटर पर दुनिया के सबसे ऊंचे होटल के रूप में आधिकारिक गिनीज वर्ल्ड रिकॉर्ड धारक, गेवोरा होटल शेख जायद रोड पर 528 कमरों और सुइट्स वाला 75 मंजिला स्वर्ण-शिखर लैंडमार्क है।",
+      district: "DIFC اور شیخ زاید روڈ",
+      architecturalHighlights: ["باضابطہ گنیز ورلڈ ریکارڈ (دنیا کا بلند ترین ہوٹل - 356 میٹر)","71 میٹر بلند سنہری جالی دار تاج","75 منزلیں اور 528 کمرے و سوئٹس"],
+    },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",
     "architect": "ہیزل وونگ (Hazel Wong)",

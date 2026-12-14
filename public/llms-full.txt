@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (49 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (50 TOWERS)
 ================================================================================
 
 ---
@@ -801,6 +801,22 @@ Service Charge (Mollak): 28 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Rising symmetrically to 355 meters (82 levels) above Business Bay and the Dubai Water Canal, the JW Marriott Marquis Hotel Dubai is one of the world's tallest five-star twin-tower hospitality landmarks. Commissioned by The Emirates Group and designed by Archgroup Consultants, the twin faceted glass spires take inspiration from the trunk and fronds of a date palm tree. Housing 1,608 luxury guestrooms and suites, over 12 acclaimed dining and nightlife venues (including Prime68 and Vault on Levels 68–72), and 8,000 sq.m of convention space, it held the Guinness World Record as the tallest hotel on Earth from 2012 until 2018 and remains a cornerstone of Business Bay's corporate hospitality skyline.
 
+---
+Tower: Gevora Hotel
+Slug: gevora-hotel
+URL: https://dubai-architecture.info/buildings/gevora-hotel/
+Architectural Height: 356 m (1168 ft)
+Floors: 75
+Completion Year: 2018
+District: DIFC & Sheikh Zayed Road
+Architect: Gulf Engineering & Consultants
+Developer: Al Attar Group
+Structural System: Reinforced concrete central core with perimeter moment-resisting frames and steel crown spire
+Estimated Gross Yield: 7.5% - 9.0%
+Service Charge (Mollak): 28 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Holding the official Guinness World Record as the tallest hotel in the world at 356 meters, Gevora Hotel is a 75-story gold-topped landmark on Sheikh Zayed Road featuring 528 rooms and suites.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
@@ -829,7 +845,7 @@ Slug: difc
 URL: https://dubai-architecture.info/districts/difc/
 Master Developer: DIFC Authority / Dubai Holding
 Average Net ROI: 7.0% - 8.6%
-Key Landmarks: Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
+Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
 Overview: The Middle East's premier global financial center and historic architectural spine. An independent common-law financial free zone home to over 40,000 corporate professionals.
 
 ---
