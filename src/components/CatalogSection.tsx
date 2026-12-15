@@ -72,16 +72,19 @@ export default function CatalogSection() {
 
   const filteredBuildings = useMemo(() => {
     return localizedBuildings.filter((b) => {
-      // Search text
-      if (search) {
-        const query = search.toLowerCase();
-        const matchesName = b.name.toLowerCase().includes(query);
-        const matchesArch =
-          b.architect.toLowerCase().includes(query) ||
-          b.architectFirm.toLowerCase().includes(query);
-        const matchesDev = b.developer.toLowerCase().includes(query);
-        const matchesDist = b.district.toLowerCase().includes(query);
-        if (!matchesName && !matchesArch && !matchesDev && !matchesDist) {
+      const origBuilding = BUILDINGS.find((orig) => orig.id === b.id) || b;
+
+      // Search text (match both localized and original English fields)
+      if (search.trim()) {
+        const query = search.trim().toLowerCase();
+        const matchesFields = (item: typeof b) =>
+          item.name.toLowerCase().includes(query) ||
+          item.architect.toLowerCase().includes(query) ||
+          item.architectFirm.toLowerCase().includes(query) ||
+          item.developer.toLowerCase().includes(query) ||
+          item.district.toLowerCase().includes(query);
+
+        if (!matchesFields(b) && !matchesFields(origBuilding)) {
           return false;
         }
       }
@@ -101,7 +104,6 @@ export default function CatalogSection() {
       if (selectedHeight === "highrise" && b.heightMeters >= 300) return false;
 
       // Type
-      const origBuilding = BUILDINGS.find((orig) => orig.id === b.id) || b;
       if (selectedType !== "all" && origBuilding.type !== selectedType) {
         return false;
       }
