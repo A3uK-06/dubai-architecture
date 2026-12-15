@@ -140,6 +140,7 @@ function computeUrlPriorityScore(url) {
   const iconicTowers = [
     "burj-khalifa",
     "gevora-hotel",
+    "rose-rayhaan-by-rotana",
     "jw-marriott-marquis",
     "serenia-living",
     "ellington-beach-house",

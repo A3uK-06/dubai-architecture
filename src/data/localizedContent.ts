@@ -804,6 +804,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "В 2018 году обогнал JW Marriott Marquis на 1 метр, закрепив за собой титул самого высокого отеля мира."
   },
+  "rose-rayhaan-by-rotana": {
+    "name": "Роуз Райхан (Rose Rayhaan by Rotana)",
+    "architect": "Khatib & Alami",
+    "developer": "Bando Housing",
+    "district": "DIFC и шоссе Шейха Зайда",
+    "type": "Отель-небоскрёб",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями и пересекающейся стальной короной-розой",
+    "description": "333-метровая 72-этажная классика дубайского скайлайна на шоссе Шейха Зайда. С 2009 по 2012 год удерживала рекорд Гиннесса как самый высокий отель мира; включает 462 номера и люкса под знаковой короной в виде лепестков розы.",
+    "architecturalHighlights": [
+      "Знаковый силуэт высотой 333 м (72 этажа), увенчанный двумя пересекающимися серебристо-белыми арками-лепестками",
+      "Рекордсмен Книги рекордов Гиннесса (2009–2012) как самый высокий отель мира",
+      "462 номера и люкса с панорамными видами на DIFC и шоссе Шейха Зайда"
+    ],
+    "historicalNote": "Построен Bando Housing по проекту Khatib & Alami; открыт в 2009 году как один из символов ранней высотной застройки Дубая."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -846,6 +861,18 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       district: "مركز دبي المالي وشارع الشيخ زايد",
       architecturalHighlights: ["الرقم القياسي العالمي في موسوعة غينيس (أطول فندق في العالم - 356 م)","تاج شبكي ذهبي بارتفاع 71 متراً","75 طابقاً و528 غرفة وجناحاً"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "روز ريحان من روتانا (Rose Rayhaan by Rotana)",
+    "type": "فندق",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية وتاج فولاذي متقاطع على شكل بتلات الورد",
+    "description": "معلم كلاسيكي بارتفاع 333 متراً و72 طابقاً في أفق شارع الشيخ زايد، حمل الرقم القياسي في موسوعة غينيس كأطول فندق في العالم من 2009 إلى 2012، ويضم 462 غرفة وجناحاً.",
+    "district": "مركز دبي المالي وشارع الشيخ زايد",
+    "architecturalHighlights": [
+      "تصميم أيقوني بارتفاع 333 متراً (72 طابقاً) يتوجه قوسان متقاطعان على شكل بتلات الورد",
+      "حامل الرقم القياسي العالمي في موسوعة غينيس (2009–2012) كأطول فندق في العالم",
+      "462 غرفة وجناحاً بإطلالات بانورامية على مركز دبي المالي وشارع الشيخ زايد"
+    ]
+  },
   "emirates-towers": {
     "name": "أبراج الإمارات",
     "architect": "هيزل وونغ",
@@ -1569,6 +1596,18 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       district: "DIFC 与谢赫扎耶德路",
       architecturalHighlights: ["吉尼斯世界纪录认证（全球最高酒店 356 米）","71 米标志性金色网格皇冠","75 层 528 间客房与套房"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "罗즈雷汉罗塔纳酒店 (Rose Rayhaan by Rotana)",
+    "type": "酒店",
+    "structuralSystem": "钢筋混凝土核心筒配外围抗弯框架与交叉钢结构玫瑰花瓣顶冠",
+    "description": "谢赫扎耶德路天际线的经典之作，高333米、共72层，2009至2012年间曾获吉尼斯世界最高酒店纪录，拥有462间客房与套房。",
+    "district": "DIFC 与谢赫扎耶德路",
+    "architecturalHighlights": [
+      "333米（72层）标志性轮廓，顶部由两道交叉的银白色玫瑰花瓣拱冠加冕",
+      "2009至2012年吉尼斯世界纪录认证的全球最高酒店",
+      "462间客房与套房，尽览DIFC与谢赫扎耶德路全景"
+    ]
+  },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
     "architect": "黑兹尔·黄 (Hazel Wong)",
@@ -2342,6 +2381,18 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Offizieller Guinness-Weltrekord (Höchstes Hotel der Welt - 356 m)","71 Meter hohe goldene Gitterkrone","75 Etagen und 528 Zimmer & Suiten"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "Rose Rayhaan by Rotana",
+    "type": "Hotel",
+    "structuralSystem": "Stahlbetonkern mit umlaufenden Momentenrahmen und gekreuzter Stahl-Rosenblütenkrone",
+    "description": "Ein 333 Meter hoher, 72-stöckiger Klassiker der Skyline an der Sheikh Zayed Road. Von 2009 bis 2012 Guinness-Weltrekordhalter als höchstes Hotel der Welt mit 462 Zimmern und Suiten.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "architecturalHighlights": [
+      "Ikonische 333-Meter-Silhouette (72 Etagen) mit zwei gekreuzten silberweißen Rosenblütenbögen",
+      "Guinness-Weltrekordhalter (2009–2012) als höchstes Hotel der Welt",
+      "462 Zimmer und Suiten mit Panoramablick über DIFC und Sheikh Zayed Road"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3115,6 +3166,18 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Record du monde Guinness officiel (Plus haut hôtel du monde - 356 m)","Couronne dorée en treillis de 71 mètres","75 étages et 528 chambres et suites"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "Rose Rayhaan by Rotana",
+    "type": "Hôtel",
+    "structuralSystem": "Noyau central en béton armé avec cadres périmétriques et couronne en acier en pétales de rose",
+    "description": "Classique de 333 mètres et 72 étages de la skyline de Sheikh Zayed Road, détenteur du record Guinness du plus haut hôtel du monde de 2009 à 2012 avec 462 chambres et suites.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "architecturalHighlights": [
+      "Silhouette emblématique de 333 m (72 étages) couronnée par deux arches en pétales de rose entrecroisées",
+      "Détenteur du Guinness World Record (2009–2012) du plus haut hôtel du monde",
+      "462 chambres et suites avec vue panoramique sur le DIFC et Sheikh Zayed Road"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3888,6 +3951,18 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Guinness World Record ufficiale (Hotel più alto del mondo - 356 m)","Corona reticolare dorata alta 71 metri","75 piani e 528 camere e suite"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "Rose Rayhaan by Rotana",
+    "type": "Hotel",
+    "structuralSystem": "Nucleo centrale in cemento armato con telai perimetrali e corona in acciaio a petali di rosa",
+    "description": "Un classico da 333 metri e 72 piani dello skyline di Sheikh Zayed Road, detentore del Guinness World Record come hotel più alto del mondo dal 2009 al 2012 con 462 camere e suite.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "architecturalHighlights": [
+      "Iconica silhouette di 333 metri (72 piani) coronata da due archi a petali di rosa intrecciati",
+      "Detentore del Guinness World Record (2009–2012) come hotel più alto del mondo",
+      "462 camere e suite con vista panoramica su DIFC e Sheikh Zayed Road"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -4661,6 +4736,18 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       district: "DIFC & Şeyh Zayed Yolu",
       architecturalHighlights: ["Resmi Guinness Dünya Rekoru (Dünyanın En Yüksek Oteli - 356 m)","71 metrelik altın kafes taç","75 kat ve 528 oda ve süit"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "Rose Rayhaan by Rotana",
+    "type": "Otel",
+    "structuralSystem": "Çevresel moment çerçeveli betonarme çekirdek ve kesişen çelik gül yaprağı taç",
+    "description": "Şeyh Zayed Yolu silüetinin 333 metre ve 72 katlı klasiği; 2009–2012 yılları arasında dünyanın en yüksek oteli Guinness Dünya Rekoru'nu elinde tutmuş 462 odalı simge yapı.",
+    "district": "DIFC & Şeyh Zayed Yolu",
+    "architecturalHighlights": [
+      "333 metre (72 kat) yüksekliğinde kesişen gümüş-beyaz gül yaprağı kemerleriyle taçlanan ikonik silüet",
+      "2009–2012 yılları arasında Guinness Dünya Rekoru sahibi (Dünyanın En Yüksek Oteli)",
+      "DIFC ve Şeyh Zayed Yolu manzaralı 462 oda ve süit"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5434,6 +5521,18 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       district: "DIFC और शेख जायद रोड",
       architecturalHighlights: ["आधिकारिक गिनीज वर्ल्ड रिकॉर्ड (विश्व का सबसे ऊंचा होटल - 356 मी)","71 मीटर ऊंचा सुनहरा जालीदार मुकुट","75 मंजिलें और 528 कमरे व सुइट्स"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "रोज़ रेहान बाय रोटाना (Rose Rayhaan by Rotana)",
+    "type": "होटल",
+    "structuralSystem": "परिधीय मोमेंट-रेसिस्टिंग फ्रेम और इंटरसेक्टिंग स्टील रोज़-पेटल क्राउन के साथ प्रबलित कंक्रीट कोर",
+    "description": "शेख जायद रोड स्काईलाइन का 333 मीटर, 72 मंजिला क्लासिक लैंडमार्क। 2009 से 2012 तक दुनिया के सबसे ऊंचे होटल का गिनीज वर्ल्ड रिकॉर्ड धारक, जिसमें 462 कमरे और सुइट्स हैं।",
+    "district": "DIFC और शेख जायद रोड",
+    "architecturalHighlights": [
+      "दो इंटरसेक्टिंग सिल्वर-व्हाइट गुलाब की पंखुड़ियों के मेहराबों से सजी 333 मीटर (72 मंजिल) की प्रतिष्ठित आकृति",
+      "2009 से 2012 तक दुनिया के सबसे ऊंचे होटल के रूप में गिनीज वर्ल्ड रिकॉर्ड धारक",
+      "DIFC और शेख जायद रोड के मनोरम दृश्यों वाले 462 कमरे और सुइट्स"
+    ]
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6207,6 +6306,18 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       district: "DIFC اور شیخ زاید روڈ",
       architecturalHighlights: ["باضابطہ گنیز ورلڈ ریکارڈ (دنیا کا بلند ترین ہوٹل - 356 میٹر)","71 میٹر بلند سنہری جالی دار تاج","75 منزلیں اور 528 کمرے و سوئٹس"],
     },
+  "rose-rayhaan-by-rotana": {
+    "name": "روز ریحان بائی روٹانا (Rose Rayhaan by Rotana)",
+    "type": "ہوٹل",
+    "structuralSystem": "مضبوط کنکریٹ سنٹرل کور، پیری میٹر مومنٹ فریمز اور اسٹیل روز پیٹل کراؤن",
+    "description": "شیخ زاید روڈ اسکائی لائن کا 333 میٹر بلند اور 72 منزلہ کلاسک لینڈ مارک۔ 2009 سے 2012 تک دنیا کے بلند ترین ہوٹل کا گنیز ورلڈ ریکارڈ رکھنے والا 462 کمروں کا ہوٹل۔",
+    "district": "DIFC اور شیخ زاید روڈ",
+    "architecturalHighlights": [
+      "333 میٹر (72 منزلیں) بلند منفرد ڈیزائن جس کے اوپر گلاب کی پتیوں جیسے دو اسٹیل محراب ہیں",
+      "2009 سے 2012 تک دنیا کے بلند ترین ہوٹل کا گنیز ورلڈ ریکارڈ یافتہ",
+      "DIFC اور شیخ زاید روڈ کے دلکش نظاروں کے ساتھ 462 کمرے اور سوئٹس"
+    ]
+  },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",
     "architect": "ہیزل وونگ (Hazel Wong)",

@@ -182,6 +182,7 @@ export const DISTRICTS: District[] = [
       "Structured along an urban pedestrian spine called 'Gate Avenue', connecting the iconic Gate Building (Gensler) through Foster + Partners' The Index Tower to Central Park Towers. DIFC functions under an independent English common-law judiciary with its own courts and regulatory authority (DFSA), creating unique legal security for property and corporate assets.",
     keyLandmarks: [
       "Gevora Hotel (356 m, Guinness World Record Tallest Hotel)",
+      "Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown)",
       "Emirates Towers (354 m, Hazel Wong)",
       "The Index Tower (328 m, Foster + Partners)",
       "Museum of the Future (77 m, Killa Design)",

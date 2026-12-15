@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (50 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (51 TOWERS)
 ================================================================================
 
 ---
@@ -817,6 +817,22 @@ Service Charge (Mollak): 28 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Holding the official Guinness World Record as the tallest hotel in the world at 356 meters, Gevora Hotel is a 75-story gold-topped landmark on Sheikh Zayed Road featuring 528 rooms and suites.
 
+---
+Tower: Rose Rayhaan by Rotana
+Slug: rose-rayhaan-by-rotana
+URL: https://dubai-architecture.info/buildings/rose-rayhaan-by-rotana/
+Architectural Height: 333 m (1093 ft)
+Floors: 72
+Completion Year: 2007
+District: DIFC & Sheikh Zayed Road
+Architect: Khatib & Alami
+Developer: Bando Housing
+Structural System: Reinforced concrete central core with perimeter moment-resisting frames and intersecting steel petal crown
+Estimated Gross Yield: 7.2% - 8.6%
+Service Charge (Mollak): 28 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: A 333-meter, 72-story classic of the Sheikh Zayed Road skyline, Rose Rayhaan by Rotana held the Guinness World Record as the world's tallest hotel from 2009 to 2012, featuring 462 rooms and suites crowned by intersecting rose-petal arches.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
@@ -845,7 +861,7 @@ Slug: difc
 URL: https://dubai-architecture.info/districts/difc/
 Master Developer: DIFC Authority / Dubai Holding
 Average Net ROI: 7.0% - 8.6%
-Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
+Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
 Overview: The Middle East's premier global financial center and historic architectural spine. An independent common-law financial free zone home to over 40,000 corporate professionals.
 
 ---

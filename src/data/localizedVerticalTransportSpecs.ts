@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed express shuttle banks serving 72 hotel levels": {
+    en: "High-speed express shuttle banks serving 72 hotel levels",
+    ru: "Скоростные экспресс-группы лифтов, обслуживающие 72 этажа отеля",
+    ar: "مجموعات مصاعد سريعة تخدم 72 طابقاً فندقياً",
+    zh: "服务72层酒店楼层的高速直达电梯组",
+    de: "Hochgeschwindigkeits-Express-Aufzugsgruppen für 72 Hotelebenen",
+    fr: "Batteries d'ascenseurs express à grande vitesse desservant 72 niveaux hôteliers",
+    it: "Gruppi di ascensori express ad alta velocità per 72 piani alberghieri",
+    tr: "72 otel katına hizmet veren yüksek hızlı ekspres asansör grupları",
+    hi: "72 होटल स्तरों की सेवा करने वाले हाई-स्पीड एक्सप्रेस शटल बैंक",
+    ur: "72 ہوٹل منزلوں کو سروس دینے والے تیز رفتار ایکسپریس لفٹ بینکس",
+  },
   "High-speed express shuttle banks serving 75 hotel levels": {
     en: "High-speed express shuttle banks serving 75 hotel levels",
     ru: "Скоростные экспресс-группы лифтов, обслуживающие 75 этажей отеля",

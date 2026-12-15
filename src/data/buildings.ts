@@ -4458,6 +4458,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
     },
   },
+  {
+    id: "rose-rayhaan-by-rotana",
+    legacyId: "DUB-051",
+    slug: "rose-rayhaan-by-rotana",
+    image: "/images/buildings/rose-rayhaan-by-rotana.webp",
+    name: "Rose Rayhaan by Rotana",
+    heightMeters: 333,
+    heightFeet: 1093,
+    floors: 72,
+    yearBuilt: 2007,
+    developer: "Bando Housing",
+    architect: "Khatib & Alami",
+    architectFirm: "Khatib & Alami",
+    district: "DIFC & Sheikh Zayed Road",
+    districtSlug: "difc",
+    type: "Hotel",
+    status: "Completed",
+    rating: 4.5,
+    featured: true,
+    investmentYield: "7.2% - 8.6%",
+    startingPriceAed: "Institutional Asset (462 Keys)",
+    startingPriceUsd: "Institutional Hospitality",
+    structuralSystem: "Reinforced concrete central core with perimeter moment-resisting frames and intersecting steel petal crown",
+    description: "A 333-meter, 72-story classic of the Sheikh Zayed Road skyline, Rose Rayhaan by Rotana held the Guinness World Record as the world's tallest hotel from 2009 to 2012, featuring 462 rooms and suites crowned by intersecting rose-petal arches.",
+    architecturalHighlights: [
+      "Iconic 333-meter (72-storey) silhouette crowned by two intersecting silver-white rose-petal arches",
+      "Held the Guinness World Record as the world's tallest hotel from 2009 to 2012",
+      "462 rooms and suites with panoramic views over DIFC and Sheikh Zayed Road"
+    ],
+    historicalNote: "Developed by Bando Housing and designed by Khatib & Alami, opening in 2009 as a defining landmark of Dubai's early supertall hospitality boom.",
+    urbanIntegration: "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station",
+    foundation: {
+      pilesCount: 240,
+      pileDepthMeters: 48,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "High-stiffness reinforced concrete core with tuned structural steel crown",
+      maxApexSwayMeters: "± 0.32 m",
+      concreteStrengthGrade: "C70 - C80 High-Strength Self-Compacting Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control blue-silver low-E curtain wall",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.45 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 7.0,
+      elevatorManufacturer: "KONE",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 32 seconds",
+      zoningStrategy: "High-speed express shuttle banks serving 72 hotel levels"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (DIFC & SZR Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 28,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 82%",
+      balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
+    },
+  },
 ];
 
 /**
