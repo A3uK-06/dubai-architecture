@@ -863,6 +863,7 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "روز ريحان من روتانا (Rose Rayhaan by Rotana)",
+    "historicalNote": "طُوّر من قِبل باندو هاوسينغ وصممه مكتب خطيب وعلمي، وافتُتح عام 2009 كمعلم بارز في طفرة الضيافة شاهقة الارتفاع في دبي.",
     "type": "فندق",
     "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية وتاج فولاذي متقاطع على شكل بتلات الورد",
     "description": "معلم كلاسيكي بارتفاع 333 متراً و72 طابقاً في أفق شارع الشيخ زايد، حمل الرقم القياسي في موسوعة غينيس كأطول فندق في العالم من 2009 إلى 2012، ويضم 462 غرفة وجناحاً.",
@@ -1599,6 +1600,7 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "罗즈雷汉罗塔纳酒店 (Rose Rayhaan by Rotana)",
+    "historicalNote": "由 Bando Housing 开发、Khatib & Alami 设计，于2009年开业，成为迪拜早期超高层酒店热潮的标志性地标。",
     "type": "酒店",
     "structuralSystem": "钢筋混凝土核心筒配外围抗弯框架与交叉钢结构玫瑰花瓣顶冠",
     "description": "谢赫扎耶德路天际线的经典之作，高333米、共72层，2009至2012年间曾获吉尼斯世界最高酒店纪录，拥有462间客房与套房。",
@@ -2385,6 +2387,7 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
+    "historicalNote": "Entwickelt von Bando Housing und entworfen von Khatib & Alami; 2009 als prägendes Wahrzeichen des frühen Superhochhaus-Hotelbooms in Dubai eröffnet.",
     "type": "Hotel",
     "structuralSystem": "Stahlbetonkern mit umlaufenden Momentenrahmen und gekreuzter Stahl-Rosenblütenkrone",
     "description": "Ein 333 Meter hoher, 72-stöckiger Klassiker der Skyline an der Sheikh Zayed Road. Von 2009 bis 2012 Guinness-Weltrekordhalter als höchstes Hotel der Welt mit 462 Zimmern und Suiten.",
@@ -3171,6 +3174,7 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
+    "historicalNote": "Développé par Bando Housing et conçu par Khatib & Alami, inauguré en 2009 comme un repère majeur de l'essor hôtelier de grande hauteur à Dubaï.",
     "type": "Hôtel",
     "structuralSystem": "Noyau central en béton armé avec cadres périmétriques et couronne en acier en pétales de rose",
     "description": "Classique de 333 mètres et 72 étages de la skyline de Sheikh Zayed Road, détenteur du record Guinness du plus haut hôtel du monde de 2009 à 2012 avec 462 chambres et suites.",
@@ -3957,6 +3961,7 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
+    "historicalNote": "Sviluppato da Bando Housing e progettato da Khatib & Alami, inaugurato nel 2009 come punto di riferimento del boom alberghiero supertall di Dubai.",
     "type": "Hotel",
     "structuralSystem": "Nucleo centrale in cemento armato con telai perimetrali e corona in acciaio a petali di rosa",
     "description": "Un classico da 333 metri e 72 piani dello skyline di Sheikh Zayed Road, detentore del Guinness World Record come hotel più alto del mondo dal 2009 al 2012 con 462 camere e suite.",
@@ -4743,6 +4748,7 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
+    "historicalNote": "Bando Housing tarafından geliştirilen ve Khatib & Alami tarafından tasarlanan yapı, 2009 yılında Dubai'nin yüksek katlı otelcilik döneminin simgesi olarak açıldı.",
     "type": "Otel",
     "structuralSystem": "Çevresel moment çerçeveli betonarme çekirdek ve kesişen çelik gül yaprağı taç",
     "description": "Şeyh Zayed Yolu silüetinin 333 metre ve 72 katlı klasiği; 2009–2012 yılları arasında dünyanın en yüksek oteli Guinness Dünya Rekoru'nu elinde tutmuş 462 odalı simge yapı.",
@@ -5529,6 +5535,7 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "रोज़ रेहान बाय रोटाना (Rose Rayhaan by Rotana)",
+    "historicalNote": "बैंडो हाउसिंग द्वारा विकसित और खतीब एंड अलमी द्वारा डिज़ाइन किया गया, यह 2009 में दुबई के शुरुआती सुपरटॉल आतिथ्य उछाल के एक प्रमुख लैंडमार्क के रूप में खुला।",
     "type": "होटल",
     "structuralSystem": "परिधीय मोमेंट-रेसिस्टिंग फ्रेम और इंटरसेक्टिंग स्टील रोज़-पेटल क्राउन के साथ प्रबलित कंक्रीट कोर",
     "description": "शेख जायद रोड स्काईलाइन का 333 मीटर, 72 मंजिला क्लासिक लैंडमार्क। 2009 से 2012 तक दुनिया के सबसे ऊंचे होटल का गिनीज वर्ल्ड रिकॉर्ड धारक, जिसमें 462 कमरे और सुइट्स हैं।",
@@ -6315,6 +6322,7 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
     },
   "rose-rayhaan-by-rotana": {
     "name": "روز ریحان بائی روٹانا (Rose Rayhaan by Rotana)",
+    "historicalNote": "بینڈو ہاؤسنگ کے زیرِ اہتمام تیار اور خطیب اینڈ علمی کی جانب سے ڈیزائن کیا گیا، جو 2009 میں دبئی کے ابتدائی بلند و بالا ہوٹل دور کے ایک نمایاں لینڈ مارک کے طور پر کھلا۔",
     "type": "ہوٹل",
     "structuralSystem": "مضبوط کنکریٹ سنٹرل کور، پیری میٹر مومنٹ فریمز اور اسٹیل روز پیٹل کراؤن",
     "description": "شیخ زاید روڈ اسکائی لائن کا 333 میٹر بلند اور 72 منزلہ کلاسک لینڈ مارک۔ 2009 سے 2012 تک دنیا کے بلند ترین ہوٹل کا گنیز ورلڈ ریکارڈ رکھنے والا 462 کمروں کا ہوٹل۔",
