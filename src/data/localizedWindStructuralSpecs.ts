@@ -835,6 +835,18 @@ export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
 };
 
 export const LATERAL_EXTRA_I18N: Record<string, Record<string, string>> = {
+  "Reinforced concrete central core with perimeter moment-resisting frames": {
+    en: "Reinforced concrete central core with perimeter moment-resisting frames",
+    ru: "Железобетонное центральное ядро с периметральными рамными конструкциями",
+    ar: "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية مقاومة للعزوم",
+    zh: "钢筋混凝土核心筒配外围抗弯框架",
+    de: "Stahlbetonkern mit umlaufenden Momentenrahmen",
+    fr: "Noyau central en béton armé avec cadres périmétriques",
+    it: "Nucleo centrale in cemento armato con telai perimetrali",
+    tr: "Çevresel moment çerçeveli betonarme çekirdek",
+    hi: "परिधीय मोमेंट-रेसिस्टिंग फ्रेम के साथ प्रबलित कंक्रीट कोर",
+    ur: "پیری میٹر مومنٹ فریمز کے ساتھ مضبوط کنکریٹ سنٹرل کور"
+  },
   "Coupled shear walls around elevator cores and stair shafts": {
     en: "Coupled shear walls around elevator cores and stair shafts",
     ru: "Спаренные диафрагмы жесткости вокруг лифтовых ядер и лестничных узлов",

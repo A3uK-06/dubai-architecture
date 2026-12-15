@@ -1595,6 +1595,7 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       description: "حامل الرقم القياسي العالمي الرسمي في موسوعة غينيس كأطول فندق في العالم بارتفاع 356 متراً، وهو معلم بارز من 75 طابقاً بتاج ذهبي على شارع الشيخ زايد يضم 528 غرفة وجناحاً.",
       district: "DIFC 与谢赫扎耶德路",
       architecturalHighlights: ["吉尼斯世界纪录认证（全球最高酒店 356 米）","71 米标志性金色网格皇冠","75 层 528 间客房与套房"],
+      "historicalNote": "طُوّر من قِبل باندو هاوسينغ وصممه مكتب خطيب وعلمي، وافتُتح عام 2009 كمعلم بارز في طفرة الضيافة شاهقة الارتفاع في دبي.",
     },
   "rose-rayhaan-by-rotana": {
     "name": "罗즈雷汉罗塔纳酒店 (Rose Rayhaan by Rotana)",
@@ -2380,6 +2381,7 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       description: "吉尼斯世界纪录官方认证的全球最高酒店（356米），位于谢赫扎耶德路，拥有75层金色顶冠及528间客房与套房。",
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Offizieller Guinness-Weltrekord (Höchstes Hotel der Welt - 356 m)","71 Meter hohe goldene Gitterkrone","75 Etagen und 528 Zimmer & Suiten"],
+      "historicalNote": "由 Bando Housing 开发、Khatib & Alami 设计，于2009年开业，成为迪拜早期超高层酒店热潮的标志性地标。",
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
@@ -3165,6 +3167,7 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       description: "Offizieller Guinness-Weltrekordhalter als höchstes Hotel der Welt (356 m): Ein 75-stöckiges Wahrzeichen mit goldener Krone an der Sheikh Zayed Road und 528 Zimmern und Suiten.",
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Record du monde Guinness officiel (Plus haut hôtel du monde - 356 m)","Couronne dorée en treillis de 71 mètres","75 étages et 528 chambres et suites"],
+      "historicalNote": "Entwickelt von Bando Housing und entworfen von Khatib & Alami; 2009 als prägendes Wahrzeichen des frühen Superhochhaus-Hotelbooms in Dubai eröffnet.",
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
@@ -3950,6 +3953,7 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       description: "Détenteur du record du monde Guinness officiel du plus haut hôtel du monde (356 m), le Gevora Hotel est un monument de 75 étages coiffé d'or sur Sheikh Zayed Road avec 528 chambres et suites.",
       district: "DIFC & Sheikh Zayed Road",
       architecturalHighlights: ["Guinness World Record ufficiale (Hotel più alto del mondo - 356 m)","Corona reticolare dorata alta 71 metri","75 piani e 528 camere e suite"],
+      "historicalNote": "Développé par Bando Housing et conçu par Khatib & Alami, inauguré en 2009 comme un repère majeur de l'essor hôtelier de grande hauteur à Dubaï.",
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
@@ -4735,6 +4739,7 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       description: "Detentore ufficiale del Guinness World Record come hotel più alto del mondo (356 m), il Gevora Hotel è un landmark di 75 piani con corona dorata su Sheikh Zayed Road dotato di 528 camere e suite.",
       district: "DIFC & Şeyh Zayed Yolu",
       architecturalHighlights: ["Resmi Guinness Dünya Rekoru (Dünyanın En Yüksek Oteli - 356 m)","71 metrelik altın kafes taç","75 kat ve 528 oda ve süit"],
+      "historicalNote": "Sviluppato da Bando Housing e progettato da Khatib & Alami, inaugurato nel 2009 come punto di riferimento del boom alberghiero supertall di Dubai.",
     },
   "rose-rayhaan-by-rotana": {
     "name": "Rose Rayhaan by Rotana",
@@ -5520,6 +5525,7 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       description: "356 metre yüksekliğiyle dünyanın en yüksek oteli olarak resmi Guinness Dünya Rekoru'na sahip Gevora Hotel, Şeyh Zayed Yolu üzerinde 75 katlı ve 528 odalı altın taçlı bir simge yapıdır.",
       district: "DIFC और शेख जायद रोड",
       architecturalHighlights: ["आधिकारिक गिनीज वर्ल्ड रिकॉर्ड (विश्व का सबसे ऊंचा होटल - 356 मी)","71 मीटर ऊंचा सुनहरा जालीदार मुकुट","75 मंजिलें और 528 कमरे व सुइट्स"],
+      "historicalNote": "Bando Housing tarafından geliştirilen ve Khatib & Alami tarafından tasarlanan yapı, 2009 yılında Dubai'nin yüksek katlı otelcilik döneminin simgesi olarak açıldı.",
     },
   "rose-rayhaan-by-rotana": {
     "name": "रोज़ रेहान बाय रोटाना (Rose Rayhaan by Rotana)",
@@ -6305,6 +6311,7 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       description: "356 मीटर पर दुनिया के सबसे ऊंचे होटल के रूप में आधिकारिक गिनीज वर्ल्ड रिकॉर्ड धारक, गेवोरा होटल शेख जायद रोड पर 528 कमरों और सुइट्स वाला 75 मंजिला स्वर्ण-शिखर लैंडमार्क है।",
       district: "DIFC اور شیخ زاید روڈ",
       architecturalHighlights: ["باضابطہ گنیز ورلڈ ریکارڈ (دنیا کا بلند ترین ہوٹل - 356 میٹر)","71 میٹر بلند سنہری جالی دار تاج","75 منزلیں اور 528 کمرے و سوئٹس"],
+      "historicalNote": "बैंडो हाउसिंग द्वारा विकसित और खतीब एंड अलमी द्वारा डिज़ाइन किया गया, यह 2009 में दुबई के शुरुआती सुपरटॉल आतिथ्य उछाल के एक प्रमुख लैंडमार्क के रूप में खुला।",
     },
   "rose-rayhaan-by-rotana": {
     "name": "روز ریحان بائی روٹانا (Rose Rayhaan by Rotana)",
