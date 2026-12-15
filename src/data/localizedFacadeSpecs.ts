@@ -508,6 +508,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const BMU_I18N: Record<string, Record<string, string>> = {
+  "Rooftop telescopic BMU cradling system": {
+    en: "Rooftop telescopic BMU cradling system",
+    ru: "Телескопическая крышная система BMU с люльками",
+    ar: "نظام صيانة واجهات تلسكوبي علوي (BMU)",
+    zh: "屋顶伸缩式擦窗机（BMU）吊篮系统",
+    de: "Teleskopisches Dach-BMU-Fassadenbefahrsystem",
+    fr: "Système BMU télescopique en toiture avec nacelles",
+    it: "Sistema BMU telescopico da tetto con navicelle",
+    tr: "Çatı üstü teleskopik BMU cephe temizlik sistemi",
+    hi: "रूफटॉप टेलीस्कोपिक BMU क्रैडलिंग सिस्टम",
+    ur: "چھت پر نصب ٹیلی اسکوپک BMU کریڈلنگ سسٹم",
+  },
   "18 track-mounted Building Maintenance Units (BMUs) housed in concealed wall recesses": {
     en: "18 track-mounted Building Maintenance Units (BMUs) housed in concealed wall recesses",
     ru: "18 рельсовых фасадных люлек (BMU) в скрытых настенных нишах",
