@@ -28,4 +28,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Communication & Links
 
-- **Always Provide Direct/Final Links**: When giving instructions or referencing web pages (GitHub commits/actions, hosting dashboards, settings, etc.), always provide the exact final URL to the specific page rather than a root or generic URL.
+- **Always Provide Direct, Clickable Links**: When giving instructions or referencing web pages (GitHub commits/actions, hosting dashboards, settings, etc.), always provide the exact final URL to the specific page rather than a root or generic URL. Never wrap URLs in backticks — always format them as clickable links (bare URL or `[label](url)`).
