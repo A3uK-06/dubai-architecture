@@ -25,3 +25,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Git Workflow
 
 - **Auto-Commit & Push**: After making any changes to the repository, automatically stage the modified files, create a commit with a clear, descriptive message, and **execute `git push origin main` yourself** before finishing your turn. NEVER leave unpushed commits or tell the user to run `git push`. Never stage or commit secrets/credentials (e.g., `.env*`, `4me/Контент план.xlsx` unless explicitly requested).
+
+## Communication & Links
+
+- **Always Provide Direct/Final Links**: When giving instructions or referencing web pages (GitHub commits/actions, hosting dashboards, settings, etc.), always provide the exact final URL to the specific page rather than a root or generic URL.
