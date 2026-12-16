@@ -141,6 +141,7 @@ function computeUrlPriorityScore(url) {
     "burj-khalifa",
     "gevora-hotel",
     "rose-rayhaan-by-rotana",
+    "rolex-tower",
     "jw-marriott-marquis",
     "serenia-living",
     "ellington-beach-house",

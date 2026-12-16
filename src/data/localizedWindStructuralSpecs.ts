@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Three-tiered stepped massing reducing vortex-induced crosswind excitation": {
+    en: "Three-tiered stepped massing reducing vortex-induced crosswind excitation",
+    ru: "Трёхъярусная ступенчатая геометрия, снижающая вихревые ветровые колебания",
+    ar: "كتلة متدرجة من ثلاثة مستويات تقلل من اهتزازات الرياح الجانبية الدوامية",
+    zh: "三段式阶梯退台体型，有效削弱涡激横风振动",
+    de: "Dreistufige abgestufte Kubatur zur Reduzierung wirbelinduzierter Querwindschwingungen",
+    fr: "Volumétrie étagée à trois niveaux réduisant les vibrations dues aux tourbillons de vent",
+    it: "Volumetria a gradoni a tre livelli per ridurre le vibrazioni indotte dai vortici del vento",
+    tr: "Girdap kaynaklı yan rüzgar salınımlarını azaltan üç kademeli basamaklı kütle",
+    hi: "वॉर्टेक्स-प्रेरित क्रॉसविंड कंपन को कम करने वाला तीन-स्तरीय स्टेप्ड मासिंग",
+    ur: "ہوا کے بھنور سے پیدا ہونے والی لرزش کو کم کرنے والا تین درجوں والا اسٹیپڈ ڈیزائن",
+  },
   "High-stiffness reinforced concrete core with tuned structural steel crown": {
     en: "High-stiffness reinforced concrete core with tuned structural steel crown",
     ru: "Высокожёсткое железобетонное ядро с настроенной стальной конструкцией короны",

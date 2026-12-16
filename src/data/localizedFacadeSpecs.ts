@@ -1,6 +1,18 @@
 // Facade and Glazing Specifications Localization across all 10 site languages
 
 export const GLAZING_I18N: Record<string, Record<string, string>> = {
+  "Custom patterned green-glass low-E curtain wall with solar-gradient fritting": {
+    en: "Custom patterned green-glass low-E curtain wall with solar-gradient fritting",
+    ru: "Фирменный зелёный низкоэмиссионный фасад с градиентным солнцезащитным фриттованием",
+    ar: "واجهة زجاجية خضراء مخصصة منخفضة الانبعاثية بتدرج شمسي",
+    zh: "定制绿色低辐射（Low-E）渐变彩釉遮阳玻璃幕墙",
+    de: "Maßgeschneiderte grüne Low-E-Vorhangfassade mit Solar-Gradient-Fritting",
+    fr: "Mur-rideau en verre vert Low-E sur mesure avec sérigraphie solaire progressive",
+    it: "Facciata continua in vetro verde Low-E su misura con serigrafia solare progressiva",
+    tr: "Güneş gradyanlı özel desenli yeşil Low-E cam giydirme cephe",
+    hi: "सोलर-ग्रेडिएंट फ्रिटिंग के साथ कस्टम पैटर्न वाला हरा ग्लास लो-ई कर्टेन वॉल",
+    ur: "سولر گریڈینٹ فرٹنگ کے ساتھ خاص سبز شیشے کی لو-ای کرٹین وال",
+  },
   "Double-glazed solar-control blue-silver low-E curtain wall": {
     en: "Double-glazed solar-control blue-silver low-E curtain wall",
     ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад с сине-серебристым тонированием",

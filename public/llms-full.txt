@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (51 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (52 TOWERS)
 ================================================================================
 
 ---
@@ -833,6 +833,22 @@ Service Charge (Mollak): 28 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: A 333-meter, 72-story classic of the Sheikh Zayed Road skyline, Rose Rayhaan by Rotana held the Guinness World Record as the world's tallest hotel from 2009 to 2012, featuring 462 rooms and suites crowned by intersecting rose-petal arches.
 
+---
+Tower: Rolex Tower
+Slug: rolex-tower
+URL: https://dubai-architecture.info/buildings/rolex-tower/
+Architectural Height: 235 m (771 ft)
+Floors: 59
+Completion Year: 2010
+District: DIFC & Sheikh Zayed Road
+Architect: SOM (Skidmore, Owings & Merrill)
+Developer: Ahmed Seddiqi & Sons
+Structural System: Reinforced concrete central core with perimeter moment-resisting frames and three-tiered setbacks
+Estimated Gross Yield: 6.8% - 8.0%
+Service Charge (Mollak): 26 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Designed by SOM (Skidmore, Owings & Merrill), the architects of Burj Khalifa, Rolex Tower is a 235-meter, 59-story minimalist masterpiece on Sheikh Zayed Road featuring a patterned green-glass curtain wall that transitions from opaque at the base to translucent at the crown.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
@@ -861,7 +877,7 @@ Slug: difc
 URL: https://dubai-architecture.info/districts/difc/
 Master Developer: DIFC Authority / Dubai Holding
 Average Net ROI: 7.0% - 8.6%
-Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
+Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown), Rolex Tower (235 m, SOM Minimalist Masterpiece), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
 Overview: The Middle East's premier global financial center and historic architectural spine. An independent common-law financial free zone home to over 40,000 corporate professionals.
 
 ---

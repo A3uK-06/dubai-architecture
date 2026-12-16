@@ -819,6 +819,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен Bando Housing по проекту Khatib & Alami; открыт в 2009 году как один из символов ранней высотной застройки Дубая."
   },
+  "rolex-tower": {
+    "name": "Ролекс Тауэр (Rolex Tower)",
+    "architect": "SOM (Skidmore, Owings & Merrill)",
+    "developer": "Ahmed Seddiqi & Sons",
+    "district": "DIFC и шоссе Шейха Зайда",
+    "type": "Многофункциональный комплекс",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями и трёхъярусными уступами",
+    "description": "Архитектурный шедевр минимализма от авторов Бурдж-Халифы — бюро SOM (Skidmore, Owings & Merrill). 235-метровая 59-этажная башня на шоссе Шейха Зайда с уникальным зелёным стеклянным фасадом, переходящим от матового у основания к полупрозрачному на вершине.",
+    "architecturalHighlights": [
+      "Минималистичный трёхъярусный силуэт от SOM с видовыми террасами на уступах",
+      "Фирменный фасад из зелёного стекла с градиентным фриттованием от солнца",
+      "31 этаж офисов класса A, 25 жилых этажей и два пентхауса с частными бассейнами"
+    ],
+    "historicalNote": "Построен по заказу Ahmed Seddiqi & Sons в 2010 году как эталон сдержанного модернизма на фоне яркой застройки шоссе Шейха Зайда."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -872,6 +887,19 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "تصميم أيقوني بارتفاع 333 متراً (72 طابقاً) يتوجه قوسان متقاطعان على شكل بتلات الورد",
       "حامل الرقم القياسي العالمي في موسوعة غينيس (2009–2012) كأطول فندق في العالم",
       "462 غرفة وجناحاً بإطلالات بانورامية على مركز دبي المالي وشارع الشيخ زايد"
+    ]
+  },
+  "rolex-tower": {
+    "name": "برج رولكس (Rolex Tower)",
+    "type": "متعدد الاستخدامات",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية وتدرجات معمارية من ثلاثة مستويات",
+    "description": "تحفة معمارية في البساطة من تصميم مكتب SOM (مصممي برج خليفة)، يرتفع برج رولكس 235 متراً بـ 59 طابقاً على شارع الشيخ زايد بواجهة زجاجية خضراء متدرجة الشفافية.",
+    "district": "مركز دبي المالي وشارع الشيخ زايد",
+    "historicalNote": "شُيّد لصالح مجموعة أحمد صديقي وأولاده واكتمل عام 2010 ليصبح رمزاً للأناقة المعمارية الهادئة على شارع الشيخ زايد.",
+    "architecturalHighlights": [
+      "تصميم متدرج من ثلاثة مستويات من SOM يخلق شرفات سماوية وظيفية",
+      "واجهة زجاجية خضراء مخصصة بتدرج من التظليل المعتم إلى الشفافية الكاملة",
+      "يضم 31 طابقاً للمكاتب الفاخرة و25 طابقاً سكنياً وبنتهاوسين بمسبحين خاصين"
     ]
   },
   "emirates-towers": {
@@ -1609,6 +1637,19 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "333米（72层）标志性轮廓，顶部由两道交叉的银白色玫瑰花瓣拱冠加冕",
       "2009至2012年吉尼斯世界纪录认证的全球最高酒店",
       "462间客房与套房，尽览DIFC与谢赫扎耶德路全景"
+    ]
+  },
+  "rolex-tower": {
+    "name": "劳力士大厦 (Rolex Tower)",
+    "type": "综合体",
+    "structuralSystem": "钢筋混凝土核心筒配外围抗弯框架及三段式退台结构",
+    "description": "由哈利法塔设计团队 SOM（Skidmore, Owings & Merrill）操刀的极简主义建筑杰作。235米、59层高的塔楼矗立于谢赫扎耶德路，采用由底部不透明向顶部半透明渐变的绿色玻璃幕墙。",
+    "district": "DIFC 与谢赫扎耶德路",
+    "historicalNote": "受 Ahmed Seddiqi & Sons 委托建造并于2010年竣工，以克制优雅的现代主义风格成为谢赫扎耶德路上的建筑典范。",
+    "architecturalHighlights": [
+      "SOM 极简三段式退台造型，在每一处退台形成空中露台",
+      "定制绿色渐变彩釉玻璃幕墙，兼顾沙漠遮阳与高层通透视野",
+      "包含31层甲级写字楼、25层豪华公寓及两套带私人泳池的顶层复式"
     ]
   },
   "emirates-towers": {
@@ -2398,6 +2439,19 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       "462 Zimmer und Suiten mit Panoramablick über DIFC und Sheikh Zayed Road"
     ]
   },
+  "rolex-tower": {
+    "name": "Rolex Tower",
+    "type": "Mischnutzung",
+    "structuralSystem": "Stahlbetonkern mit umlaufenden Momentenrahmen und dreistufigen Rücksprüngen",
+    "description": "Ein minimalistisches Meisterwerk von SOM (den Architekten des Burj Khalifa): Der 235 Meter hohe, 59-stöckige Turm an der Sheikh Zayed Road besticht durch seine grüne Glasfassade mit fließendem Transparenzverlauf.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Im Auftrag von Ahmed Seddiqi & Sons errichtet und 2010 fertiggestellt – ein elegantes, zurückhaltendes Gegenstück zur übrigen Skyline der Sheikh Zayed Road.",
+    "architecturalHighlights": [
+      "Minimalistische dreistufige Kubatur von SOM mit Sky-Terrassen",
+      "Maßgeschneiderte grüne Glasfassade mit Solar-Gradient-Fritting",
+      "31 Büroetagen der Klasse A, 25 Wohnetagen und zwei Penthäuser mit Privatpools"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3183,6 +3237,19 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "Silhouette emblématique de 333 m (72 étages) couronnée par deux arches en pétales de rose entrecroisées",
       "Détenteur du Guinness World Record (2009–2012) du plus haut hôtel du monde",
       "462 chambres et suites avec vue panoramique sur le DIFC et Sheikh Zayed Road"
+    ]
+  },
+  "rolex-tower": {
+    "name": "Rolex Tower",
+    "type": "Mixte",
+    "structuralSystem": "Noyau central en béton armé avec cadres périmétriques et retraits à trois niveaux",
+    "description": "Chef-d'œuvre minimaliste signé SOM (les architectes du Burj Khalifa), la Rolex Tower culmine à 235 mètres (59 étages) sur Sheikh Zayed Road avec un mur-rideau en verre vert à transparence progressive.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Commandée par Ahmed Seddiqi & Sons et achevée en 2010, elle incarne une élégance sobre et intemporelle sur Sheikh Zayed Road.",
+    "architecturalHighlights": [
+      "Volumétrie minimaliste à trois niveaux signée SOM avec terrasses panoramiques",
+      "Façade en verre vert sérigraphié passant de l'opaque au translucide",
+      "31 étages de bureaux Grade A, 25 étages résidentiels et deux penthouses avec piscines"
     ]
   },
   "emirates-towers": {
@@ -3972,6 +4039,19 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       "462 camere e suite con vista panoramica su DIFC e Sheikh Zayed Road"
     ]
   },
+  "rolex-tower": {
+    "name": "Rolex Tower",
+    "type": "Uso misto",
+    "structuralSystem": "Nucleo centrale in cemento armato con telai perimetrali e arretramenti a tre livelli",
+    "description": "Capolavoro minimalista firmato SOM (gli architetti del Burj Khalifa), la Rolex Tower raggiunge i 235 metri (59 piani) su Sheikh Zayed Road con una facciata continua in vetro verde a trasparenza graduale.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Commissionata da Ahmed Seddiqi & Sons e completata nel 2010, rappresenta un esempio di eleganza sobria lungo Sheikh Zayed Road.",
+    "architecturalHighlights": [
+      "Volumetria minimalista a tre livelli firmata SOM con terrazze panoramiche",
+      "Facciata in vetro verde con serigrafia solare progressiva",
+      "31 piani di uffici Grade A, 25 piani residenziali e due attici con piscine private"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -4757,6 +4837,19 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "333 metre (72 kat) yüksekliğinde kesişen gümüş-beyaz gül yaprağı kemerleriyle taçlanan ikonik silüet",
       "2009–2012 yılları arasında Guinness Dünya Rekoru sahibi (Dünyanın En Yüksek Oteli)",
       "DIFC ve Şeyh Zayed Yolu manzaralı 462 oda ve süit"
+    ]
+  },
+  "rolex-tower": {
+    "name": "Rolex Tower",
+    "type": "Karma Kullanım",
+    "structuralSystem": "Çevresel moment çerçeveli betonarme çekirdek ve üç kademeli geri çekilmeler",
+    "description": "Burj Khalifa'nın mimarları SOM tarafından tasarlanan minimalist başyapıt Rolex Tower, Şeyh Zayed Yolu üzerinde 235 metre yüksekliği (59 kat) ve tabandan zirveye şeffaflaşan yeşil cam cephesiyle öne çıkar.",
+    "district": "DIFC & Şeyh Zayed Yolu",
+    "historicalNote": "Ahmed Seddiqi & Sons tarafından yaptırılan ve 2010'da tamamlanan kule, Şeyh Zayed Yolu'nun sade ve zamansız mimari simgesidir.",
+    "architecturalHighlights": [
+      "SOM imzalı üç kademeli minimalist kütle ve gökyüzü terasları",
+      "Güneş kontrollü kademeli yeşil cam giydirme cephe",
+      "31 kat A sınıfı ofis, 25 kat lüks konut ve özel havuzlu iki çatı dubleksi"
     ]
   },
   "emirates-towers": {
@@ -5546,6 +5639,19 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       "DIFC और शेख जायद रोड के मनोरम दृश्यों वाले 462 कमरे और सुइट्स"
     ]
   },
+  "rolex-tower": {
+    "name": "रोलेक्स टॉवर (Rolex Tower)",
+    "type": "मिश्रित उपयोग",
+    "structuralSystem": "परिधीय मोमेंट-रेसिस्टिंग फ्रेम और तीन-स्तरीय सेटबैक के साथ प्रबलित कंक्रीट कोर",
+    "description": "बुर्ज खलीफा के आर्किटेक्ट SOM द्वारा डिज़ाइन की गई मिनिमलिस्ट वास्तुकला की उत्कृष्ट कृति। शेख जायद रोड पर 235 मीटर ऊंचा, 59 मंजिला यह टॉवर हरे रंग के ग्रेडिएंट ग्लास फसाद के लिए प्रसिद्ध है।",
+    "district": "DIFC और शेख जायद रोड",
+    "historicalNote": "अहमद सिद्दीकी एंड संस द्वारा निर्मित और 2010 में पूर्ण, यह शेख जायद रोड पर शांत आधुनिकतावाद का प्रतीक है।",
+    "architecturalHighlights": [
+      "SOM द्वारा तीन-स्तरीय मिनिमलिस्ट डिज़ाइन और स्काई टेरेस",
+      "सौर-ग्रेडिएंट फ्रिटिंग के साथ कस्टम हरा ग्लास कर्टेन वॉल",
+      "31 मंजिल ग्रेड-ए ऑफिस, 25 आवासीय मंजिलें और निजी पूल वाले दो पेंटहाउस"
+    ]
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6331,6 +6437,19 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "333 میٹر (72 منزلیں) بلند منفرد ڈیزائن جس کے اوپر گلاب کی پتیوں جیسے دو اسٹیل محراب ہیں",
       "2009 سے 2012 تک دنیا کے بلند ترین ہوٹل کا گنیز ورلڈ ریکارڈ یافتہ",
       "DIFC اور شیخ زاید روڈ کے دلکش نظاروں کے ساتھ 462 کمرے اور سوئٹس"
+    ]
+  },
+  "rolex-tower": {
+    "name": "رولیکس ٹاور (Rolex Tower)",
+    "type": "مخلوط استعمال",
+    "structuralSystem": "پیری میٹر مومنٹ فریمز اور تین درجوں والے سیٹ بیک کے ساتھ مضبوط کنکریٹ کور",
+    "description": "برج خلیفہ کے معمار SOM کا تیار کردہ منیملسٹ فنِ تعمیر کا شاہکار۔ شیخ زاید روڈ پر 235 میٹر بلند 59 منزلہ ٹاور، جو نیچے سے اوپر شفاف ہوتے سبز شیشے کے فساڈ کے لیے مشہور ہے۔",
+    "district": "DIFC اور شیخ زاید روڈ",
+    "historicalNote": "احمد صدیقی اینڈ سنز کے زیرِ اہتمام 2010 میں مکمل ہونے والا یہ ٹاور شیخ زاید روڈ پر سادہ و پروقار جدیدیت کی علامت ہے۔",
+    "architecturalHighlights": [
+      "SOM کا تین درجوں والا منیملسٹ ڈیزائن اور اسکائی ٹیرسز",
+      "شمسی تحفظ کے لیے خاص سبز شیشے کی کرٹین وال",
+      "31 منزلیں گریڈ-A دفاتر، 25 رہائشی منزلیں اور نجی پولز والے دو پینٹ ہاؤسز"
     ]
   },
   "emirates-towers": {

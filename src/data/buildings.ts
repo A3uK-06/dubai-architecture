@@ -4531,6 +4531,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
     },
   },
+  {
+    id: "rolex-tower",
+    legacyId: "DUB-052",
+    slug: "rolex-tower",
+    image: "/images/buildings/rolex-tower.webp",
+    name: "Rolex Tower",
+    heightMeters: 235,
+    heightFeet: 771,
+    floors: 59,
+    yearBuilt: 2010,
+    developer: "Ahmed Seddiqi & Sons",
+    architect: "SOM (Skidmore, Owings & Merrill)",
+    architectFirm: "SOM (Skidmore, Owings & Merrill)",
+    district: "DIFC & Sheikh Zayed Road",
+    districtSlug: "difc",
+    type: "Mixed-Use",
+    status: "Completed",
+    rating: 4.8,
+    featured: true,
+    investmentYield: "6.8% - 8.0%",
+    startingPriceAed: "Institutional & Ultra-Prime Leasing",
+    startingPriceUsd: "Institutional Trophy Asset",
+    structuralSystem: "Reinforced concrete central core with perimeter moment-resisting frames and three-tiered setbacks",
+    description: "Designed by SOM (Skidmore, Owings & Merrill), the architects of Burj Khalifa, Rolex Tower is a 235-meter, 59-story minimalist masterpiece on Sheikh Zayed Road featuring a patterned green-glass curtain wall that transitions from opaque at the base to translucent at the crown.",
+    architecturalHighlights: [
+      "Minimalist three-tiered massing by SOM, creating functional sky terraces at each setback",
+      "Custom patterned green-glass curtain wall with a gradient from opaque desert shading to translucent upper levels",
+      "Houses 31 floors of Grade-A offices, 25 floors of luxury residences, and two pinnacle penthouses with private pools"
+    ],
+    historicalNote: "Commissioned by Ahmed Seddiqi & Sons and completed in 2010, Rolex Tower stands as a sleek, understated counterpoint to Sheikh Zayed Road's more exuberant skyscrapers.",
+    urbanIntegration: "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station",
+    foundation: {
+      pilesCount: 196,
+      pileDepthMeters: 45,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.0 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "Three-tiered stepped massing reducing vortex-induced crosswind excitation",
+      maxApexSwayMeters: "± 0.22 m",
+      concreteStrengthGrade: "C70 - C80 High-Strength Self-Compacting Concrete"
+    },
+    facade: {
+      glazingType: "Custom patterned green-glass low-E curtain wall with solar-gradient fritting",
+      shgcSolarCoefficient: "SHGC 0.22",
+      uValueWPerM2K: "1.35 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Otis",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 28 seconds",
+      zoningStrategy: "Separated commercial office and private residential express elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (DIFC & SZR Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 26,
+      slabToSlabHeightMeters: 3.8,
+      clearCeilingHeightMeters: 3.0,
+      acousticRatingDb: "STC 54 dB (Double-glazed Low-E curtain wall isolating Sheikh Zayed Road traffic)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "82% - 86%",
+      balconyUsability: "Enclosed curtain-wall envelope with private setback sky terraces"
+    },
+  },
 ];
 
 /**

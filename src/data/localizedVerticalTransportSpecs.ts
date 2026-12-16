@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Separated commercial office and private residential express elevator banks": {
+    en: "Separated commercial office and private residential express elevator banks",
+    ru: "Раздельные скоростные лифтовые группы для офисов и жилых резиденций",
+    ar: "مجموعات مصاعد سريعة منفصلة للمكاتب التجارية والوحدات السكنية الخاصة",
+    zh: "写字楼与私人住宅完全独立的双区高速电梯组",
+    de: "Getrennte Express-Aufzugsgruppen für Büros und Privatresidenzen",
+    fr: "Batteries d'ascenseurs express séparées pour bureaux et résidences privées",
+    it: "Gruppi di ascenseurs express separati per uffici e residenze private",
+    tr: "Ticari ofisler ve özel konutlar için ayrılmış ekspres asansör grupları",
+    hi: "वाणिज्यिक कार्यालय और निजी आवासीय के लिए अलग-अलग एक्सप्रेस लिफ्ट बैंक",
+    ur: "تجارتی دفاتر اور نجی رہائش گاہوں کے لیے الگ الگ ایکسپریس لفٹ بینکس",
+  },
   "High-speed express shuttle banks serving 72 hotel levels": {
     en: "High-speed express shuttle banks serving 72 hotel levels",
     ru: "Скоростные экспресс-группы лифтов, обслуживающие 72 этажа отеля",

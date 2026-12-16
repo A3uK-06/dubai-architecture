@@ -493,6 +493,18 @@ export const COLUMN_I18N: Record<string, Record<string, string>> = {
 };
 
 export const BALCONY_I18N: Record<string, Record<string, string>> = {
+  "Enclosed curtain-wall envelope with private setback sky terraces": {
+    en: "Enclosed curtain-wall envelope with private setback sky terraces",
+    ru: "Герметичный фасад с частными террасами на архитектурных уступах",
+    ar: "غلاف واجهة زجاجية مغلقة مع شرفات سماوية خاصة على التدرجات",
+    zh: "全封闭玻璃幕墙配退台私人空中露台",
+    de: "Geschlossene Vorhangfassade mit privaten Sky-Terrassen auf den Rücksprüngen",
+    fr: "Enveloppe mur-rideau fermée avec terrasses panoramiques privées en retrait",
+    it: "Involucro a facciata continua chiusa con terrazze panoramiche private",
+    tr: "Geri çekilme katlarında özel gökyüzü teraslı kapalı giydirme cephe",
+    hi: "निजी सेटबैक स्काई टेरेस के साथ संलग्न कर्टेन-वॉल आवरण",
+    ur: "نجی سیٹ بیک اسکائی ٹیرسز کے ساتھ بند کرٹین وال غلاف",
+  },
   "Enclosed curtain-wall envelope (no external balconies)": {
     en: "Enclosed curtain-wall envelope (no external balconies)",
     ru: "Герметичная навесная фасадная оболочка (без внешних балконов)",
