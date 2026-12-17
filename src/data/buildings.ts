@@ -4604,6 +4604,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Enclosed curtain-wall envelope with private setback sky terraces"
     },
   },
+  {
+    id: "al-yaqoub-tower",
+    legacyId: "DUB-053",
+    slug: "al-yaqoub-tower",
+    image: "/images/buildings/al-yaqoub-tower.webp",
+    name: "Al Yaqoub Tower",
+    heightMeters: 328,
+    heightFeet: 1076,
+    floors: 69,
+    yearBuilt: 2013,
+    developer: "Al Yaqoub Group",
+    architect: "Adnan Saffarini",
+    architectFirm: "Adnan Saffarini",
+    district: "DIFC & Sheikh Zayed Road",
+    districtSlug: "difc",
+    type: "Mixed-Use",
+    status: "Completed",
+    rating: 4.4,
+    featured: true,
+    investmentYield: "7.0% - 8.4%",
+    startingPriceAed: "Institutional & Corporate Leasing",
+    startingPriceUsd: "Institutional Landmark",
+    structuralSystem: "Reinforced concrete central core with perimeter moment-resisting frames and clock-tower spire",
+    description: "Known colloquially as Dubai's 'Big Ben', Al Yaqoub Tower is a 328-meter, 69-story skyscraper on Sheikh Zayed Road designed by Adnan Saffarini. Inspired by London's Elizabeth Tower, it features a signature pyramidal spire and decorative clock-face motifs.",
+    architecturalHighlights: [
+      "Iconic 328-meter (69-storey) silhouette inspired by London's Big Ben on Sheikh Zayed Road",
+      "Distinctive terracotta-and-gold masonry-toned cladding with decorative clock-face gables",
+      "Houses commercial offices and serviced hospitality suites in the heart of the DIFC corridor"
+    ],
+    historicalNote: "Developed by Al Yaqoub Group and designed by Adnan Saffarini, completed in 2013 as one of Sheikh Zayed Road's most recognizable postmodern landmarks.",
+    urbanIntegration: "Direct Sheikh Zayed Road frontage, 3-minute walk to Emirates Towers Metro Station",
+    foundation: {
+      pilesCount: 220,
+      pileDepthMeters: 50,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "High-stiffness reinforced concrete core with stepped pyramidal crown",
+      maxApexSwayMeters: "± 0.31 m",
+      concreteStrengthGrade: "C70 - C80 High-Strength Self-Compacting Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control bronze-tinted low-E curtain wall",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.45 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 6.5,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 30 seconds",
+      zoningStrategy: "High-speed express shuttle banks serving 69 mixed-use levels"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (DIFC & SZR Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 25,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 82%",
+      balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
+    },
+  },
 ];
 
 /**

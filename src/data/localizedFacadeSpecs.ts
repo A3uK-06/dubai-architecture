@@ -1,6 +1,18 @@
 // Facade and Glazing Specifications Localization across all 10 site languages
 
 export const GLAZING_I18N: Record<string, Record<string, string>> = {
+  "Double-glazed solar-control bronze-tinted low-E curtain wall": {
+    en: "Double-glazed solar-control bronze-tinted low-E curtain wall",
+    ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад с бронзовым тонированием",
+    ar: "واجهة زجاجية مزدوجة عازلة للحرارة ومنخفضة الانبعاثية بلون برونزي",
+    zh: "双层中空古铜色低辐射（Low-E）节能遮阳玻璃幕墙",
+    de: "Doppelverglaste bronzefarbene Low-E-Sonnenschutz-Vorhangfassade",
+    fr: "Mur-rideau double vitrage teinté bronze à contrôle solaire et faible émissivité",
+    it: "Facciata continua a doppio vetro basso-emissivo a controllo solare tonalità bronzo",
+    tr: "Çift camlı güneş kontrollü bronz tonlu Low-E giydirme cephe",
+    hi: "डबल-ग्लेज़्ड सोलर-कंट्रोल ब्रॉन्ज़-टिंटेड लो-ई कर्टेन वॉल",
+    ur: "ڈبل گلیزڈ سولر کنٹرول کانسی رنگ کی لو-ای کرٹین وال",
+  },
   "Custom patterned green-glass low-E curtain wall with solar-gradient fritting": {
     en: "Custom patterned green-glass low-E curtain wall with solar-gradient fritting",
     ru: "Фирменный зелёный низкоэмиссионный фасад с градиентным солнцезащитным фриттованием",

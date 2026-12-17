@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed express shuttle banks serving 69 mixed-use levels": {
+    en: "High-speed express shuttle banks serving 69 mixed-use levels",
+    ru: "Скоростные экспресс-группы лифтов, обслуживающие 69 этажей комплекса",
+    ar: "مجموعات مصاعد سريعة تخدم 69 طابقاً متعدد الاستخدامات",
+    zh: "服务69层综合体楼层的高速直达电梯组",
+    de: "Hochgeschwindigkeits-Express-Aufzugsgruppen für 69 Mischnutzungsebenen",
+    fr: "Batteries d'ascenseurs express à grande vitesse desservant 69 niveaux mixtes",
+    it: "Gruppi di ascensori express ad alta velocità per 69 piani a uso misto",
+    tr: "69 karma kullanımlı kata hizmet veren yüksek hızlı ekspres asansör grupları",
+    hi: "69 मिश्रित उपयोग स्तरों की सेवा करने वाले हाई-स्पीड एक्सप्रेस शटल बैंक",
+    ur: "69 مخلوط استعمال کی منزلوں کو سروس دینے والے تیز رفتار ایکسپریس لفٹ بینکس",
+  },
   "Separated commercial office and private residential express elevator banks": {
     en: "Separated commercial office and private residential express elevator banks",
     ru: "Раздельные скоростные лифтовые группы для офисов и жилых резиденций",

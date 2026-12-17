@@ -142,6 +142,7 @@ function computeUrlPriorityScore(url) {
     "gevora-hotel",
     "rose-rayhaan-by-rotana",
     "rolex-tower",
+    "al-yaqoub-tower",
     "jw-marriott-marquis",
     "serenia-living",
     "ellington-beach-house",

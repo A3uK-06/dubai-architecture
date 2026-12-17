@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (52 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (53 TOWERS)
 ================================================================================
 
 ---
@@ -849,6 +849,22 @@ Service Charge (Mollak): 26 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Designed by SOM (Skidmore, Owings & Merrill), the architects of Burj Khalifa, Rolex Tower is a 235-meter, 59-story minimalist masterpiece on Sheikh Zayed Road featuring a patterned green-glass curtain wall that transitions from opaque at the base to translucent at the crown.
 
+---
+Tower: Al Yaqoub Tower
+Slug: al-yaqoub-tower
+URL: https://dubai-architecture.info/buildings/al-yaqoub-tower/
+Architectural Height: 328 m (1076 ft)
+Floors: 69
+Completion Year: 2013
+District: DIFC & Sheikh Zayed Road
+Architect: Adnan Saffarini
+Developer: Al Yaqoub Group
+Structural System: Reinforced concrete central core with perimeter moment-resisting frames and clock-tower spire
+Estimated Gross Yield: 7.0% - 8.4%
+Service Charge (Mollak): 25 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Known colloquially as Dubai's 'Big Ben', Al Yaqoub Tower is a 328-meter, 69-story skyscraper on Sheikh Zayed Road designed by Adnan Saffarini. Inspired by London's Elizabeth Tower, it features a signature pyramidal spire and decorative clock-face motifs.
+
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
 ================================================================================
@@ -877,7 +893,7 @@ Slug: difc
 URL: https://dubai-architecture.info/districts/difc/
 Master Developer: DIFC Authority / Dubai Holding
 Average Net ROI: 7.0% - 8.6%
-Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown), Rolex Tower (235 m, SOM Minimalist Masterpiece), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
+Key Landmarks: Gevora Hotel (356 m, Guinness World Record Tallest Hotel), Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown), Rolex Tower (235 m, SOM Minimalist Masterpiece), Al Yaqoub Tower (328 m, Dubai's Big Ben), Emirates Towers (354 m, Hazel Wong), The Index Tower (328 m, Foster + Partners), Museum of the Future (77 m, Killa Design), One Za'abeel & The Link (Nikken Sekkei), The Gate Building (Gensler)
 Overview: The Middle East's premier global financial center and historic architectural spine. An independent common-law financial free zone home to over 40,000 corporate professionals.
 
 ---

@@ -976,6 +976,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct Sheikh Zayed Road frontage, 3-minute walk to Emirates Towers Metro Station": {
+    en: "Direct Sheikh Zayed Road frontage, 3-minute walk to Emirates Towers Metro Station",
+    ru: "Прямой выход на шоссе Шейха Зайда, 3 минуты пешком до станции метро Emirates Towers",
+    ar: "واجهة مباشرة على شارع الشيخ زايد، على بُعد 3 دقائق سيراً من محطة مترو أبراج الإمارات",
+    zh: "紧邻谢赫扎耶德路主干道，步行3分钟可达 Emirates Towers 地铁站",
+    de: "Direkte Lage an der Sheikh Zayed Road, 3 Gehminuten zur Metro Emirates Towers",
+    fr: "Façade directe sur Sheikh Zayed Road, à 3 minutes à pied du métro Emirates Towers",
+    it: "Affaccio diretto su Sheikh Zayed Road, a 3 minuti a piedi dalla metro Emirates Towers",
+    tr: "Şeyh Zayed Yolu'na doğrudan cephe, Emirates Towers Metro İstasyonu'na 3 dakika yürüme mesafesi",
+    hi: "शेख जायद रोड पर सीधा फ्रंटेज, अमीरात टावर्स मेट्रो स्टेशन से 3 मिनट की पैदल दूरी",
+    ur: "شیخ زاید روڈ پر براہ راست فرنٹیج، ایمریٹس ٹاورز میٹرو اسٹیشن سے 3 منٹ کی پیدل مسافت"
+  },
   "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station": {
     en: "Direct Sheikh Zayed Road frontage, 2-minute walk to Financial Centre Metro Station",
     ru: "Прямой выход на шоссе Шейха Зайда, 2 минуты пешком до станции метро Financial Centre",

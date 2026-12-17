@@ -834,6 +834,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен по заказу Ahmed Seddiqi & Sons в 2010 году как эталон сдержанного модернизма на фоне яркой застройки шоссе Шейха Зайда."
   },
+  "al-yaqoub-tower": {
+    "name": "Аль Якуб Тауэр (Al Yaqoub Tower)",
+    "architect": "Adnan Saffarini",
+    "developer": "Al Yaqoub Group",
+    "district": "DIFC и шоссе Шейха Зайда",
+    "type": "Многофункциональный комплекс",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями и пирамидальным шпилем",
+    "description": "Знаменитый дубайский «Биг-Бен» высотой 328 метров (69 этажей) на шоссе Шейха Зайда, спроектированный Аднаном Саффарини. Вдохновлён лондонской башней Елизаветы и украшен декоративными циферблатами на фронтонах.",
+    "architecturalHighlights": [
+      "Знаковый 328-метровый силуэт (69 этажей), вдохновлённый лондонским Биг-Беном",
+      "Характерная терракотово-золотистая облицовка с декоративными циферблатами",
+      "Офисы и сервисные апартаменты в самом сердце делового коридора DIFC"
+    ],
+    "historicalNote": "Построен Al Yaqoub Group по проекту Аднана Саффарини в 2013 году как один из самых узнаваемых постмодернистских ориентиров шоссе Шейха Зайда."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -900,6 +915,19 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "تصميم متدرج من ثلاثة مستويات من SOM يخلق شرفات سماوية وظيفية",
       "واجهة زجاجية خضراء مخصصة بتدرج من التظليل المعتم إلى الشفافية الكاملة",
       "يضم 31 طابقاً للمكاتب الفاخرة و25 طابقاً سكنياً وبنتهاوسين بمسبحين خاصين"
+    ]
+  },
+  "al-yaqoub-tower": {
+    "name": "برج اليعقوب (Al Yaqoub Tower)",
+    "type": "متعدد الاستخدامات",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية وبرج تاج هرمي",
+    "description": "يُعرف بـ «بيغ بن دبي»، ويرتفع برج اليعقوب 328 متراً بـ 69 طابقاً على شارع الشيخ زايد من تصميم عدنان سفاريني، مستوحى من برج إليزابيث في لندن مع واجهات ساعات زخرفية.",
+    "district": "مركز دبي المالي وشارع الشيخ زايد",
+    "historicalNote": "طورته مجموعة اليعقوب وصممه عدنان سفاريني واكتمل عام 2013 كأحد أبرز المعالم المعمارية على شارع الشيخ زايد.",
+    "architecturalHighlights": [
+      "تصميم أيقوني بارتفاع 328 متراً (69 طابقاً) مستوحى من ساعة بيغ بن في لندن",
+      "كسوة مميزة بألوان التيراكوتا والذهبي مع واجهات ساعات زخرفية",
+      "يضم مكاتب تجارية وأجنحة فندقية مخدومة في قلب ممر مركز دبي المالي"
     ]
   },
   "emirates-towers": {
@@ -1650,6 +1678,19 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "SOM 极简三段式退台造型，在每一处退台形成空中露台",
       "定制绿色渐变彩釉玻璃幕墙，兼顾沙漠遮阳与高层通透视野",
       "包含31层甲级写字楼、25层豪华公寓及两套带私人泳池的顶层复式"
+    ]
+  },
+  "al-yaqoub-tower": {
+    "name": "雅各布塔 (Al Yaqoub Tower)",
+    "type": "综合体",
+    "structuralSystem": "钢筋混凝土核心筒配外围抗弯框架与金字塔形塔尖",
+    "description": "素有“迪拜大本钟”之称的雅各布塔高328米、共69层，由 Adnan Saffarini 设计，矗立于谢赫扎耶德路，灵感源自伦敦伊丽莎白塔，顶部设有装饰性钟面山墙。",
+    "district": "DIFC 与谢赫扎耶德路",
+    "historicalNote": "由 Al Yaqoub Group 开发、Adnan Saffarini 设计，于2013年竣工，成为谢赫扎耶德路最具辨识度的后现代地标之一。",
+    "architecturalHighlights": [
+      "328米（69层）标志性轮廓，灵感源自伦敦大本钟",
+      "独特的赤陶与金色外立面配装饰性钟面造型",
+      "位于 DIFC 核心走廊，提供商业办公与服务式套房"
     ]
   },
   "emirates-towers": {
@@ -2452,6 +2493,19 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       "31 Büroetagen der Klasse A, 25 Wohnetagen und zwei Penthäuser mit Privatpools"
     ]
   },
+  "al-yaqoub-tower": {
+    "name": "Al Yaqoub Tower",
+    "type": "Mischnutzung",
+    "structuralSystem": "Stahlbetonkern mit umlaufenden Momentenrahmen und Pyramidenspitze",
+    "description": "Bekannt als Dubais „Big Ben“, ist der 328 Meter hohe, 69-stöckige Al Yaqoub Tower an der Sheikh Zayed Road ein Entwurf von Adnan Saffarini, inspiriert vom Londoner Elizabeth Tower.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Von der Al Yaqoub Group entwickelt und von Adnan Saffarini entworfen; 2013 als eines der markantesten postmodernen Wahrzeichen der Sheikh Zayed Road fertiggestellt.",
+    "architecturalHighlights": [
+      "Ikonische 328-Meter-Silhouette (69 Etagen), inspiriert vom Londoner Big Ben",
+      "Charakteristische Terrakotta- und Goldverkleidung mit dekorativen Zifferblättern",
+      "Büros und Serviced Suites im Herzen des DIFC-Korridors"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3250,6 +3304,19 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "Volumétrie minimaliste à trois niveaux signée SOM avec terrasses panoramiques",
       "Façade en verre vert sérigraphié passant de l'opaque au translucide",
       "31 étages de bureaux Grade A, 25 étages résidentiels et deux penthouses avec piscines"
+    ]
+  },
+  "al-yaqoub-tower": {
+    "name": "Al Yaqoub Tower",
+    "type": "Mixte",
+    "structuralSystem": "Noyau central en béton armé avec cadres périmétriques et flèche pyramidale",
+    "description": "Surnommée le « Big Ben de Dubaï », la Al Yaqoub Tower culmine à 328 mètres (69 étages) sur Sheikh Zayed Road. Conçue par Adnan Saffarini, elle s'inspire de la tour Elizabeth de Londres.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Développée par Al Yaqoub Group et conçue par Adnan Saffarini, achevée en 2013 comme l'un des repères postmodernes les plus reconnaissables de Sheikh Zayed Road.",
+    "architecturalHighlights": [
+      "Silhouette emblématique de 328 m (69 étages) inspirée du Big Ben londonien",
+      "Revêtement distinctif terre cuite et or avec cadrans décoratifs",
+      "Bureaux et suites hôtelières au cœur du corridor du DIFC"
     ]
   },
   "emirates-towers": {
@@ -4052,6 +4119,19 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       "31 piani di uffici Grade A, 25 piani residenziali e due attici con piscine private"
     ]
   },
+  "al-yaqoub-tower": {
+    "name": "Al Yaqoub Tower",
+    "type": "Uso misto",
+    "structuralSystem": "Nucleo centrale in cemento armato con telai perimetrali e guglia piramidale",
+    "description": "Nota come il «Big Ben di Dubai», la Al Yaqoub Tower raggiunge i 328 metri (69 piani) su Sheikh Zayed Road su progetto di Adnan Saffarini, ispirata alla Elizabeth Tower di Londra.",
+    "district": "DIFC & Sheikh Zayed Road",
+    "historicalNote": "Sviluppata da Al Yaqoub Group e progettata da Adnan Saffarini, completata nel 2013 come uno dei landmark postmoderni più riconoscibili di Sheikh Zayed Road.",
+    "architecturalHighlights": [
+      "Iconica silhouette di 328 metri (69 piani) ispirata al Big Ben di Londra",
+      "Rivestimento in terracotta e oro con quadranti decorativi",
+      "Uffici commerciali e suite servite nel cuore del corridoio DIFC"
+    ]
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -4850,6 +4930,19 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "SOM imzalı üç kademeli minimalist kütle ve gökyüzü terasları",
       "Güneş kontrollü kademeli yeşil cam giydirme cephe",
       "31 kat A sınıfı ofis, 25 kat lüks konut ve özel havuzlu iki çatı dubleksi"
+    ]
+  },
+  "al-yaqoub-tower": {
+    "name": "Al Yaqoub Tower",
+    "type": "Karma Kullanım",
+    "structuralSystem": "Çevresel moment çerçeveli betonarme çekirdek ve piramidal kule tepesi",
+    "description": "Dubai'nin 'Big Ben'i olarak bilinen 328 metre yüksekliğinde ve 69 katlı Al Yaqoub Tower, Adnan Saffarini tarafından Londra'daki Elizabeth Kulesi'nden esinlenerek Şeyh Zayed Yolu üzerinde tasarlanmıştır.",
+    "district": "DIFC & Şeyh Zayed Yolu",
+    "historicalNote": "Al Yaqoub Group tarafından geliştirilen ve Adnan Saffarini tarafından tasarlanan kule, 2013 yılında Şeyh Zayed Yolu'nun en tanınmış postmodern simgelerinden biri olarak tamamlandı.",
+    "architecturalHighlights": [
+      "Londra Big Ben'den esinlenen 328 metrelik (69 kat) ikonik silüet",
+      "Dekoratif saat kadranlı terakota ve altın tonlu dış cephe kaplaması",
+      "DIFC koridorunun kalbinde ticari ofisler ve servisli süitler"
     ]
   },
   "emirates-towers": {
@@ -5652,6 +5745,19 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       "31 मंजिल ग्रेड-ए ऑफिस, 25 आवासीय मंजिलें और निजी पूल वाले दो पेंटहाउस"
     ]
   },
+  "al-yaqoub-tower": {
+    "name": "अल याकूब टॉवर (Al Yaqoub Tower)",
+    "type": "मिश्रित उपयोग",
+    "structuralSystem": "परिधीय मोमेंट-रेसिस्टिंग फ्रेम और पिरामिडल स्पायर के साथ प्रबलित कंक्रीट कोर",
+    "description": "दुबई के 'बिग बेन' के रूप में प्रसिद्ध, अल याकूब टॉवर शेख जायद रोड पर अदनान सफारीनी द्वारा डिज़ाइन की गई 328 मीटर ऊंची, 69 मंजिला गगनचुंबी इमारत है।",
+    "district": "DIFC और शेख जायद रोड",
+    "historicalNote": "अल याकूब ग्रुप द्वारा विकसित और अदनान सफारीनी द्वारा डिज़ाइन किया गया, यह 2013 में शेख जायद रोड के सबसे पहचानने योग्य लैंडमार्क के रूप में पूरा हुआ।",
+    "architecturalHighlights": [
+      "लंदन के बिग बेन से प्रेरित 328 मीटर (69 मंजिल) की प्रतिष्ठित आकृति",
+      "सजावटी घड़ी के चेहरों के साथ टेराकोटा और सुनहरे रंग की क्लैडिंग",
+      "DIFC कॉरिडोर के केंद्र में वाणिज्यिक कार्यालय और सर्विस्ड सुइट्स"
+    ]
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6450,6 +6556,19 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "SOM کا تین درجوں والا منیملسٹ ڈیزائن اور اسکائی ٹیرسز",
       "شمسی تحفظ کے لیے خاص سبز شیشے کی کرٹین وال",
       "31 منزلیں گریڈ-A دفاتر، 25 رہائشی منزلیں اور نجی پولز والے دو پینٹ ہاؤسز"
+    ]
+  },
+  "al-yaqoub-tower": {
+    "name": "الیعقوب ٹاور (Al Yaqoub Tower)",
+    "type": "مخلوط استعمال",
+    "structuralSystem": "پیری میٹر مومنٹ فریمز اور مخروطی چوٹی کے ساتھ مضبوط کنکریٹ کور",
+    "description": "دبئی کا مشہور 'بگ بین' کہلانے والا 328 میٹر بلند اور 69 منزلہ الیعقوب ٹاور شیخ زاید روڈ پر عدنان سفارینی کا ڈیزائن کردہ شاہکار ہے جو لندن کے الزبتھ ٹاور سے متاثر ہے۔",
+    "district": "DIFC اور شیخ زاید روڈ",
+    "historicalNote": "الیعقوب گروپ کے زیرِ اہتمام عدنان سفارینی کی ڈیزائن کردہ یہ عمارت 2013 میں شیخ زاید روڈ کے نمایاں ترین لینڈ مارک کے طور پر مکمل ہوئی۔",
+    "architecturalHighlights": [
+      "لندن کے بگ بین سے متاثر 328 میٹر (69 منزلیں) بلند منفرد ڈیزائن",
+      "آرائشی گھڑیال اور سنہری و ٹیراکوٹا رنگ کی بیرونی کلڈنگ",
+      "DIFC کوریڈور کے مرکز میں تجارتی دفاتر اور سروسڈ سوئٹس"
     ]
   },
   "emirates-towers": {

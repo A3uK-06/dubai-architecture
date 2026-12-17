@@ -184,6 +184,7 @@ export const DISTRICTS: District[] = [
       "Gevora Hotel (356 m, Guinness World Record Tallest Hotel)",
       "Rose Rayhaan by Rotana (333 m, Iconic Rose-Petal Crown)",
       "Rolex Tower (235 m, SOM Minimalist Masterpiece)",
+      "Al Yaqoub Tower (328 m, Dubai's Big Ben)",
       "Emirates Towers (354 m, Hazel Wong)",
       "The Index Tower (328 m, Foster + Partners)",
       "Museum of the Future (77 m, Killa Design)",

@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness reinforced concrete core with stepped pyramidal crown": {
+    en: "High-stiffness reinforced concrete core with stepped pyramidal crown",
+    ru: "Высокожёсткое железобетонное ядро со ступенчатой пирамидальной короной",
+    ar: "نواة خرسانية مسلحة عالية الصلابة مع تاج هرمي متدرج",
+    zh: "高刚度钢筋混凝土核心筒配阶梯金字塔形塔冠",
+    de: "Hochsteifer Stahlbetonkern mit abgestufter Pyramidenkrone",
+    fr: "Noyau en béton armé haute rigidité avec couronne pyramidale étagée",
+    it: "Nucleo in cemento armato ad alta rigidezza con corona piramidale a gradoni",
+    tr: "Basamaklı piramidal taçlı yüksek rijitlikli betonarme çekirdek",
+    hi: "स्टेप्ड पिरामिडल क्राउन के साथ उच्च-कठोरता प्रबलित कंक्रीट कोर",
+    ur: "اسٹیپڈ پرامڈ کراؤن کے ساتھ ہائی اسٹیفنس کنکریٹ کور",
+  },
   "Three-tiered stepped massing reducing vortex-induced crosswind excitation": {
     en: "Three-tiered stepped massing reducing vortex-induced crosswind excitation",
     ru: "Трёхъярусная ступенчатая геометрия, снижающая вихревые ветровые колебания",
