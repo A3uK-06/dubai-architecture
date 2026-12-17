@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Separated commercial office and residential elevator banks with mid-level garden transfer": {
+    "en": "Separated commercial office and residential elevator banks with mid-level garden transfer",
+    "ru": "Раздельные лифтовые группы для офисов и жилых этажей с пересадкой на уровне среднего сада",
+    "ar": "مجموعات مصاعد منفصلة للمكاتب التجارية والطوابق السكنية مع نقطة تحويل عند الحديقة الوسطى",
+    "fr": "Batteries d'ascenseurs séparées pour bureaux et résidences avec transfert au jardin intermédiaire",
+    "de": "Getrennte Aufzugsgruppen für Büros und Wohnungen mit Umstieg am Zwischengarten",
+    "es": "Bancos de ascensores separados para oficinas y residencias con trasbordo en el jardín intermedio",
+    "zh": "办公与住宅独立电梯分区，设中层空中花园转换层",
+    "ja": "オフィスとレジデンスを分離したエレベーターバンク（中間階ガーデン乗換）",
+    "ko": "오피스 및 주거용 분리 엘리베이터 뱅크 및 중간층 정원 환승",
+    "pt": "Bancos de elevadores separados para escritórios e residências com baldeação no jardim intermediário"
+  },
   "High-speed express shuttle banks serving 69 mixed-use levels": {
     en: "High-speed express shuttle banks serving 69 mixed-use levels",
     ru: "Скоростные экспресс-группы лифтов, обслуживающие 69 этажей комплекса",

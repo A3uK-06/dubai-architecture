@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (53 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (54 TOWERS)
 ================================================================================
 
 ---
@@ -864,6 +864,22 @@ Estimated Gross Yield: 7.0% - 8.4%
 Service Charge (Mollak): 25 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Known colloquially as Dubai's 'Big Ben', Al Yaqoub Tower is a 328-meter, 69-story skyscraper on Sheikh Zayed Road designed by Adnan Saffarini. Inspired by London's Elizabeth Tower, it features a signature pyramidal spire and decorative clock-face motifs.
+
+---
+Tower: Maze Tower
+Slug: maze-tower
+URL: https://dubai-architecture.info/buildings/maze-tower/
+Architectural Height: 210 m (689 ft)
+Floors: 55
+Completion Year: 2011
+District: DIFC & Sheikh Zayed Road
+Architect: Planquadrat
+Developer: Al Rostamani Group
+Structural System: Reinforced concrete core with perimeter moment-resisting frames and cantilevered maze balcony grid
+Estimated Gross Yield: 6.8% - 8.2%
+Service Charge (Mollak): 24 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Recognized by Guinness World Records as the largest permanent vertical maze on a building, the 210-meter, 55-story Maze Tower on Sheikh Zayed Road was developed by Al Rostamani Group and designed by German firm Planquadrat. Its front and rear facades form a functional, solvable 3,947 m² labyrinth crafted from interconnected balconies and natural stone lines.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)

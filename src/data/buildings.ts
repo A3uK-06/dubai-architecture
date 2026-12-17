@@ -4677,6 +4677,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Enclosed curtain-wall envelope (no external balconies)"
     },
   },
+  {
+    id: "maze-tower",
+    legacyId: "DUB-054",
+    slug: "maze-tower",
+    image: "/images/buildings/maze-tower.webp",
+    name: "Maze Tower",
+    heightMeters: 210,
+    heightFeet: 689,
+    floors: 55,
+    yearBuilt: 2011,
+    developer: "Al Rostamani Group",
+    architect: "Planquadrat",
+    architectFirm: "Planquadrat",
+    district: "DIFC & Sheikh Zayed Road",
+    districtSlug: "difc",
+    type: "Mixed-Use",
+    status: "Completed",
+    rating: 4.5,
+    featured: true,
+    investmentYield: "6.8% - 8.2%",
+    startingPriceAed: "Institutional & Corporate Leasing",
+    startingPriceUsd: "Institutional Landmark",
+    structuralSystem: "Reinforced concrete core with perimeter moment-resisting frames and cantilevered maze balcony grid",
+    description: "Recognized by Guinness World Records as the largest permanent vertical maze on a building, the 210-meter, 55-story Maze Tower on Sheikh Zayed Road was developed by Al Rostamani Group and designed by German firm Planquadrat. Its front and rear facades form a functional, solvable 3,947 m² labyrinth crafted from interconnected balconies and natural stone lines.",
+    architecturalHighlights: [
+      "Holds the Guinness World Record for the largest permanent vertical maze (3,947.22 m²)",
+      "Functional labyrinthine facade composed of cantilevered balconies and Brazilian granite / Swedish green marble lines",
+      "55-story mixed-use program: 25 office floors, a mid-building garden floor, 24 residential floors, and a rooftop pool"
+    ],
+    historicalNote: "Developed by Al Rostamani Group and designed by Planquadrat, completed in 2011 and officially opened in January 2012 as one of Sheikh Zayed Road's most distinctive architectural landmarks.",
+    urbanIntegration: "Direct Sheikh Zayed Road frontage, 2-minute walk to Emirates Towers Metro Station",
+    foundation: {
+      pilesCount: 165,
+      pileDepthMeters: 45,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "2.8 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "High-stiffness reinforced concrete core with recessed balcony pockets",
+      maxApexSwayMeters: "± 0.22 m",
+      concreteStrengthGrade: "C65 - C75 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall framed by natural stone maze bands",
+      shgcSolarCoefficient: "SHGC 0.25",
+      uValueWPerM2K: "1.50 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 30 seconds",
+      zoningStrategy: "Separated commercial office and residential elevator banks with mid-level garden transfer"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (DIFC & SZR Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 24,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.85,
+      acousticRatingDb: "STC 52 dB (Double-glazed facade against Sheikh Zayed Road traffic)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "76% - 81%",
+      balconyUsability: "Integrated maze balconies on residential levels"
+    },
+  },
 ];
 
 /**

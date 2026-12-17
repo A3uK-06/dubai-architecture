@@ -849,6 +849,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен Al Yaqoub Group по проекту Аднана Саффарини в 2013 году как один из самых узнаваемых постмодернистских ориентиров шоссе Шейха Зайда."
   },
+  "maze-tower": {
+    "name": "Мейз Тауэр (Maze Tower)",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC и шоссе Шейха Зайда",
+    "type": "Многофункциональный комплекс",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями и консольной сеткой балконов-лабиринта",
+    "description": "Башня Maze Tower высотой 210 метров (55 этажей) на шоссе Шейха Зайда занесена в Книгу рекордов Гиннесса за самый большой в мире постоянный вертикальный лабиринт на фасаде. Проект разработан немецким бюро Planquadrat для Al Rostamani Group: передний и задний фасады образуют настоящий решаемый лабиринт площадью 3 947 м² из балконов и линий натурального камня.",
+    "architecturalHighlights": [
+      "Рекордсмен Книги рекордов Гиннесса за самый большой постоянный вертикальный лабиринт (3 947,22 м²)",
+      "Функциональный фасад-лабиринт из консольных балконов, бразильского гранита и шведского зелёного мрамора",
+      "55-этажная структура: 25 офисных этажей, сад на среднем уровне, 24 жилых этажа и бассейн на крыше"
+    ],
+    "historicalNote": "Построена Al Rostamani Group по проекту Planquadrat в 2011 году (официальное открытие в январе 2012 года) как один из самых необычных архитектурных ориентиров шоссе Шейха Зайда."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -929,6 +944,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "كسوة مميزة بألوان التيراكوتا والذهبي مع واجهات ساعات زخرفية",
       "يضم مكاتب تجارية وأجنحة فندقية مخدومة في قلب ممر مركز دبي المالي"
     ]
+  },
+  "maze-tower": {
+    "name": "برج المتاهة (Maze Tower)",
+    "architect": "Planquadrat",
+    "developer": "مجموعة الرستماني",
+    "district": "مركز دبي المالي وشارع الشيخ زايد",
+    "type": "متعدد الاستخدامات",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية وشبكة شرفات متاهة كابولية",
+    "description": "يُعد برج المتاهة بارتفاع 210 أمتار (55 طابقاً) على شارع الشيخ زايد حاملاً للرقم القياسي العالمي في غينيس لأكبر متاهة عمودية دائمة في العالم. طورته مجموعة الرستماني وصممته شركة Planquadrat الألمانية، حيث تشكل واجهتاه الأمامية والخلفية متاهة حقيقية قابلة للحل بمساحة 3,947 متراً مربعاً.",
+    "architecturalHighlights": [
+      "حامل الرقم القياسي في موسوعة غينيس لأكبر متاهة عمودية دائمة (3,947.22 م²)",
+      "واجهة متاهة وظيفية مكونة من شرفات كابولية وخطوط من الجرانيت البرازيلي والرخام الأخضر السويدي",
+      "برنامج متعدد الاستخدامات من 55 طابقاً: 25 طابقاً للمكاتب، حديقة وسطى، 24 طابقاً سكنياً ومسبح على السطح"
+    ],
+    "historicalNote": "طورته مجموعة الرستماني وصممته Planquadrat واكتمل عام 2011 (افتتح رسمياً في يناير 2012) كأحد أبرز المعالم المعمارية الفريدة على شارع الشيخ زايد."
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -1692,6 +1722,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "独特的赤陶与金色外立面配装饰性钟面造型",
       "位于 DIFC 核心走廊，提供商业办公与服务式套房"
     ]
+  },
+  "maze-tower": {
+    "name": "Maze Tower",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC & Sheikh Zayed Road",
+    "type": "Usage mixte",
+    "structuralSystem": "Noyau central en béton armé avec cadres périmétriques et grille de balcons en porte-à-faux",
+    "description": "Reconnue par le Guinness World Records comme le plus grand labyrinthe vertical permanent au monde, la Maze Tower (210 m, 55 étages) sur Sheikh Zayed Road a été développée par Al Rostamani Group et conçue par Planquadrat. Ses façades forment un véritable labyrinthe de 3 947 m².",
+    "architecturalHighlights": [
+      "Record du monde Guinness du plus grand labyrinthe vertical permanent (3 947,22 m²)",
+      "Façade labyrinthique fonctionnelle en balcons en porte-à-faux et pierre naturelle",
+      "Programme mixte de 55 étages : 25 étages de bureaux, jardin intermédiaire, 24 étages résidentiels et piscine sur le toit"
+    ],
+    "historicalNote": "Développée par Al Rostamani Group et conçue par Planquadrat, achevée en 2011 et inaugurée en janvier 2012 sur Sheikh Zayed Road."
   },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
@@ -2506,6 +2551,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
       "Büros und Serviced Suites im Herzen des DIFC-Korridors"
     ]
   },
+  "maze-tower": {
+    "name": "Maze Tower",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC & Sheikh Zayed Road",
+    "type": "Mischnutzung",
+    "structuralSystem": "Stahlbetonkern mit umlaufenden Rahmenkonstruktionen und auskragendem Labyrinth-Balkonraster",
+    "description": "Der 210 Meter hohe, 55-stöckige Maze Tower an der Sheikh Zayed Road hält den Guinness-Weltrekord für das größte permanente vertikale Labyrinth der Welt. Entwickelt von der Al Rostamani Group und entworfen vom deutschen Büro Planquadrat, bilden seine Fassaden ein echtes 3.947 m² großes Labyrinth.",
+    "architecturalHighlights": [
+      "Guinness-Weltrekord für das größte permanente vertikale Labyrinth (3.947,22 m²)",
+      "Funktionale Labyrinth-Fassade aus auskragenden Balkonen, brasilianischem Granit und schwedischem grünem Marmor",
+      "55-stöckiges Mischnutzungskonzept: 25 Büroetagen, Zwischengarten, 24 Wohnetagen und Dachpool"
+    ],
+    "historicalNote": "Entwickelt von der Al Rostamani Group und entworfen von Planquadrat, fertiggestellt 2011 (offizielle Eröffnung im Januar 2012)."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3318,6 +3378,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "Revêtement distinctif terre cuite et or avec cadrans décoratifs",
       "Bureaux et suites hôtelières au cœur du corridor du DIFC"
     ]
+  },
+  "maze-tower": {
+    "name": "Maze Tower",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC y Sheikh Zayed Road",
+    "type": "Uso mixto",
+    "structuralSystem": "Núcleo central de hormigón armado con pórticos perimetrales y retícula de balcones en voladizo",
+    "description": "Reconocida por el Guinness World Records como el laberinto vertical permanente más grande del mundo, la Maze Tower de 210 metros y 55 pisos en Sheikh Zayed Road fue desarrollada por Al Rostamani Group y diseñada por Planquadrat. Sus fachadas forman un laberinto funcional de 3.947 m².",
+    "architecturalHighlights": [
+      "Récord Guinness al laberinto vertical permanente más grande del mundo (3.947,22 m²)",
+      "Fachada laberíntica funcional de balcones en voladizo y líneas de piedra natural",
+      "Programa mixto de 55 pisos: 25 plantas de oficinas, jardín intermedio, 24 plantas residenciales y piscina en la azotea"
+    ],
+    "historicalNote": "Desarrollada por Al Rostamani Group y diseñada por Planquadrat, completada en 2011 e inaugurada en enero de 2012 en Sheikh Zayed Road."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -4132,6 +4207,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
       "Uffici commerciali e suite servite nel cuore del corridoio DIFC"
     ]
   },
+  "maze-tower": {
+    "name": "迷宫大厦 (Maze Tower)",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC 与谢赫扎耶德路",
+    "type": "综合体",
+    "structuralSystem": "钢筋混凝土核心筒配周边框架结构及悬挑迷宫阳台网格",
+    "description": "位于谢赫扎耶德路的迷宫大厦高210米（55层），由Al Rostamani集团开发、德国Planquadrat事务所设计，凭借3,947平方米的立体迷宫立面创下“世界最大永久性垂直迷宫”吉尼斯世界纪录。",
+    "architecturalHighlights": [
+      "创下“世界最大永久性垂直迷宫”吉尼斯世界纪录（3,947.22平方米）",
+      "由悬挑阳台与巴西花岗岩、瑞典绿大理石线条构成的功能性迷宫立面",
+      "55层综合体布局：25层办公楼层、中层空中花园、24层住宅及屋顶泳池"
+    ],
+    "historicalNote": "由Al Rostamani集团开发、Planquadrat设计，于2011年竣工并于2012年1月正式启用。"
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -4944,6 +5034,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "Dekoratif saat kadranlı terakota ve altın tonlu dış cephe kaplaması",
       "DIFC koridorunun kalbinde ticari ofisler ve servisli süitler"
     ]
+  },
+  "maze-tower": {
+    "name": "メイズ・タワー (Maze Tower)",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC & シェイク・ザイード・ロード",
+    "type": "複合施設",
+    "structuralSystem": "鉄筋コンクリート造コアと外周ラーメン架構、片持ち迷路バルコニーグリッド",
+    "description": "シェイク・ザイード・ロードに建つ高さ210m（55階建て）のメイズ・タワーは、Al Rostamani Groupが開発しドイツのPlanquadratが設計しました。ファサードのバルコニーと天然石のラインが3,947m²の本物の迷路を形成し、世界最大の常設垂直迷路としてギネス世界記録に認定されています。",
+    "architecturalHighlights": [
+      "世界最大の常設垂直迷路（3,947.22 m²）としてギネス世界記録を保持",
+      "片持ちバルコニーとブラジル産花崗岩・スウェーデン産緑大理石による機能的な迷路ファサード",
+      "55階建ての複合構成：オフィス25層、中間階ガーデン、レジデンス24層、屋上プール"
+    ],
+    "historicalNote": "Al Rostamani Groupにより開発、Planquadratにより設計され、2011年に竣工（2012年1月公式開業）。"
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -5758,6 +5863,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
       "DIFC कॉरिडोर के केंद्र में वाणिज्यिक कार्यालय और सर्विस्ड सुइट्स"
     ]
   },
+  "maze-tower": {
+    "name": "메이즈 타워 (Maze Tower)",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC & 셰이크 자이드 로드",
+    "type": "주상복합",
+    "structuralSystem": "철근 콘크리트 코어 및 외주부 모멘트 골조, 캔틸레버 미로 발코니 그리드",
+    "description": "셰이크 자이드 로드에 위치한 210m, 55층 규모의 메이즈 타워는 Al Rostamani Group이 개발하고 독일 Planquadrat이 설계했습니다. 발코니와 천연석 라인으로 구성된 3,947m² 규모의 실제 미로 파사드로 세계 최대 영구 수직 미로 기네스 세계 기록을 보유하고 있습니다.",
+    "architecturalHighlights": [
+      "세계 최대 영구 수직 미로(3,947.22 m²) 기네스 세계 기록 보유",
+      "캔틸레버 발코니와 브라질 화강암·스웨덴 그린 대리석 라인으로 구성된 기능적 미로 파사드",
+      "55층 복합 구성: 오피스 25개 층, 중간층 정원, 레지던스 24개 층 및 루프탑 수영장"
+    ],
+    "historicalNote": "Al Rostamani Group이 개발하고 Planquadrat이 설계하여 2011년 완공(2012년 1월 공식 개장)되었습니다."
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6570,6 +6690,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "آرائشی گھڑیال اور سنہری و ٹیراکوٹا رنگ کی بیرونی کلڈنگ",
       "DIFC کوریڈور کے مرکز میں تجارتی دفاتر اور سروسڈ سوئٹس"
     ]
+  },
+  "maze-tower": {
+    "name": "Maze Tower",
+    "architect": "Planquadrat",
+    "developer": "Al Rostamani Group",
+    "district": "DIFC & Sheikh Zayed Road",
+    "type": "Uso Misto",
+    "structuralSystem": "Núcleo central de concreto armado com pórticos perimetrais e grelha de varandas em balanço",
+    "description": "Reconhecida pelo Guinness World Records como o maior labirinto vertical permanente do mundo, a Maze Tower de 210 metros e 55 andares na Sheikh Zayed Road foi desenvolvida pelo Al Rostamani Group e projetada pela Planquadrat. Suas fachadas formam um labirinto funcional de 3.947 m².",
+    "architecturalHighlights": [
+      "Recorde Mundial do Guinness para o maior labirinto vertical permanente (3.947,22 m²)",
+      "Fachada labiríntica funcional com varandas em balanço e linhas de pedra natural",
+      "Programa misto de 55 andares: 25 andares de escritórios, jardim intermediário, 24 andares residenciais e piscina na cobertura"
+    ],
+    "historicalNote": "Desenvolvida pelo Al Rostamani Group e projetada pela Planquadrat, concluída em 2011 e inaugurada oficialmente em janeiro de 2012."
   },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",
