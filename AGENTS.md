@@ -29,3 +29,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Communication & Links
 
 - **Always Provide Direct, Clickable Links**: When giving instructions or referencing web pages (GitHub commits/actions, hosting dashboards, settings, etc.), always provide the exact final URL to the specific page rather than a root or generic URL. Never wrap URLs in backticks — always format them as clickable links (bare URL or `[label](url)`).
+- **Direct Page Links After Adding Objects**: Whenever you add a new building or district to the site, always include the direct clickable URLs to the live pages (e.g., https://dubai-architecture.info/buildings/<slug>/ and https://dubai-architecture.info/ru/buildings/<slug>/) in your final summary so the user can immediately open and verify them.
