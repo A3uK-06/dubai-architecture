@@ -84,7 +84,7 @@ export default function AiQuickFactsAndCitations({
             <span className="text-[#78716C] block font-medium">
               {tFacts.masterArchitect}
             </span>
-            <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block truncate" title={building.architect}>
+            <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block leading-snug break-words">
               {building.architect}
             </strong>
           </div>
@@ -98,13 +98,13 @@ export default function AiQuickFactsAndCitations({
               return dev ? (
                 <Link
                   href={localeHref(`/developers/${dev.slug}/`, lang)}
-                  className="text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] underline mt-0.5 block truncate"
+                  className="text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] underline mt-0.5 block leading-snug break-words"
                   title={building.developer}
                 >
                   {building.developer} ↗
                 </Link>
               ) : (
-                <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block truncate" title={building.developer}>
+                <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block leading-snug break-words">
                   {building.developer}
                 </strong>
               );
@@ -124,7 +124,7 @@ export default function AiQuickFactsAndCitations({
             <span className="text-[#78716C] block font-medium">
               {tFacts.urbanDistrict}
             </span>
-            <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block truncate">
+            <strong className="text-xs font-bold text-[#1C1917] mt-0.5 block leading-snug break-words">
               {building.district}
             </strong>
           </div>
