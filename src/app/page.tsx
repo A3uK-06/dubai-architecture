@@ -784,9 +784,7 @@ export default function Home() {
                   {(HOME_I18N[lang] || HOME_I18N.en).roiTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                  {lang === "ru"
-                    ? "Точный расчет чистой арендной доходности, эксплуатационных сборов (Service Charges) и 5-летнего прироста капитала в 6 валютах."
-                    : "Calculate net rental yields, DEWA/cooling service charges, and 5-year capital appreciation across Dubai towers in 6 currencies."}
+                  {(HOME_I18N[lang] || HOME_I18N.en).roiDesc}
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
@@ -808,9 +806,7 @@ export default function Home() {
                   {(HOME_I18N[lang] || HOME_I18N.en).goldenVisaTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                  {lang === "ru"
-                    ? "Требования к инвестициям от 2,000,000 AED для получения 10-летнего ВНЖ ОАЭ для инвестора и всей семьи."
-                    : "Official criteria and required equity benchmarks for obtaining a 10-year UAE Investor Golden Visa with family sponsorship."}
+                  {(HOME_I18N[lang] || HOME_I18N.en).goldenVisaDesc}
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
@@ -832,9 +828,7 @@ export default function Home() {
                   {(HOME_I18N[lang] || HOME_I18N.en).developersTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                  {lang === "ru"
-                    ? "Анализ надежности Emaar, Sobha, Nakheel, Meraas, Damac: статистика сдачи проектов, эскроу-счета DLD и пулы квот."
-                    : "Track records of tier-1 Dubai master builders: Emaar, Sobha, Nakheel, and Meraas with DLD escrow guarantees."}
+                  {(HOME_I18N[lang] || HOME_I18N.en).developersDesc}
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
