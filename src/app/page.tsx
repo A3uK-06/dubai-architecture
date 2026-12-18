@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { useLang } from "@/context/LangContext";
 import { BUILDINGS } from "@/data/buildings";
 import { DISTRICTS } from "@/data/districts";
+import { getLocalizedBuilding, getLocalizedDistrict } from "@/data/localizedContent";
 import PropertyQuizModal from "@/components/PropertyQuizModal";
 import { trackEvent } from "@/lib/analytics";
 
@@ -626,8 +627,9 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredBuildings.map((building) => {
-              if (!building) return null;
+            {featuredBuildings.map((rawBuilding) => {
+              if (!rawBuilding) return null;
+              const building = getLocalizedBuilding(rawBuilding, lang);
               return (
                 <div
                   key={building.slug}
@@ -716,8 +718,9 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {featuredDistricts.map((district) => {
-              if (!district) return null;
+            {featuredDistricts.map((rawDistrict) => {
+              if (!rawDistrict) return null;
+              const district = getLocalizedDistrict(rawDistrict, lang);
               return (
                 <Link
                   key={district.slug}
