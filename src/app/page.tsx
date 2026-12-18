@@ -29,6 +29,27 @@ const FEATURED_DISTRICT_SLUGS = [
 ];
 
 const HOME_I18N: Record<string, {
+  startAdvisoryQuiz: string;
+  viewAllTowers: string;
+  trending: string;
+  requestUnitDossier: string;
+  readProfile: string;
+  exploreFullCatalog: string;
+  primeHubs: string;
+  keyDistricts: string;
+  viewAllDistricts: string;
+  districtGuide: string;
+  investorToolkit: string;
+  financialResidency: string;
+  roiTitle: string;
+  roiDesc: string;
+  openCalculator: string;
+  goldenVisaTitle: string;
+  goldenVisaDesc: string;
+  checkEligibility: string;
+  developersTitle: string;
+  developersDesc: string;
+  viewDevelopers: string;
   heritageTitle: string;
   heritageDesc: string;
   aboutArchive: string;
@@ -40,6 +61,27 @@ const HOME_I18N: Record<string, {
   landmarksTitle: string;
 }> = {
   en: {
+    startAdvisoryQuiz: "Start Property Advisory Quiz",
+    viewAllTowers: "View All 37 Towers in Catalog",
+    trending: "Trending:",
+    requestUnitDossier: "Request Unit Dossier",
+    readProfile: "Read Profile →",
+    exploreFullCatalog: "Explore Full Skyscrapers Catalog (37 Towers)",
+    primeHubs: "Prime Investment Hubs",
+    keyDistricts: "Key Districts of Dubai",
+    viewAllDistricts: "View All 14 Districts",
+    districtGuide: "District Guide →",
+    investorToolkit: "Investor Toolkit",
+    financialResidency: "Financial & Residency Analytics",
+    roiTitle: "Rental Yield & ROI Calculator",
+    roiDesc: "Model net rental yield, DLD 4% fees, service charges, and 10-year capital appreciation.",
+    openCalculator: "Open Calculator",
+    goldenVisaTitle: "UAE Golden Visa Eligibility",
+    goldenVisaDesc: "Verify 10-year residency qualification for 2M AED+ off-plan and completed properties.",
+    checkEligibility: "Check Eligibility",
+    developersTitle: "Master Developers Registry",
+    developersDesc: "Track handover records, construction quality, and escrow reliability of top builders.",
+    viewDevelopers: "View Developers",
     heritageTitle: "Institutional Heritage & Global Citations",
     heritageDesc: "Over 3,000 research citations in Springer Nature, Lund University, and Wikipedia",
     aboutArchive: "About Archive →",
@@ -51,6 +93,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Iconic Dubai Skyscrapers",
   },
   ru: {
+    startAdvisoryQuiz: "Пройти квиз подбора недвижимости",
+    viewAllTowers: "Смотреть все 37 башен в каталоге",
+    trending: "Популярные запросы:",
+    requestUnitDossier: "Запросить досье лотов",
+    readProfile: "Подробнее →",
+    exploreFullCatalog: "Открыть полный каталог небоскрёбов (37 башен)",
+    primeHubs: "Флагманские локации",
+    keyDistricts: "Ключевые районы Дубая",
+    viewAllDistricts: "Все 14 районов в каталоге",
+    districtGuide: "Гид по району →",
+    investorToolkit: "Инструменты для инвестора",
+    financialResidency: "Финансовые и визовые калькуляторы",
+    roiTitle: "Калькулятор окупаемости (ROI)",
+    roiDesc: "Расчёт чистой доходности, сбора DLD 4%, сервисных платежей и роста капитала за 10 лет.",
+    openCalculator: "Открыть калькулятор",
+    goldenVisaTitle: "Проверка прав на Golden Visa",
+    goldenVisaDesc: "Проверка права на 10-летнюю резидентскую визу при покупке от 2 млн AED.",
+    checkEligibility: "Проверить статус",
+    developersTitle: "Реестр мастер-девелоперов",
+    developersDesc: "Анализ сроков сдачи, качества строительства и надёжности эскроу-счетов.",
+    viewDevelopers: "Смотреть застройщиков",
     heritageTitle: "Институциональный авторитет и цитирования",
     heritageDesc: "Около 3 000 внешних ссылок • Цитируется в трудах исследователей Springer Nature, Lund University и Википедии",
     aboutArchive: "Об архиве →",
@@ -62,6 +125,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Культовые небоскрёбы Дубая",
   },
   ar: {
+    startAdvisoryQuiz: "ابدأ استبيان اختيار العقار",
+    viewAllTowers: "عرض جميع الـ 37 برجاً في الكتالوج",
+    trending: "الأكثر بحثاً:",
+    requestUnitDossier: "طلب ملف الوحدات",
+    readProfile: "اقرأ الملف ←",
+    exploreFullCatalog: "استكشف كتالوج ناطحات السحاب الكامل (37 برجاً)",
+    primeHubs: "مراكز الاستثمار الرئيسية",
+    keyDistricts: "المناطق الرئيسية في دبي",
+    viewAllDistricts: "عرض جميع الـ 14 منطقة",
+    districtGuide: "دليل المنطقة ←",
+    investorToolkit: "أدوات المستثمر",
+    financialResidency: "التحليلات المالية والإقامة",
+    roiTitle: "حاسبة عائد الإيجار و ROI",
+    roiDesc: "احسب صافي عائد الإيجار، رسوم دائرة الأراضي 4%، رسوم الخدمات، ونمو رأس المال لـ 10 سنوات.",
+    openCalculator: "افتح الحاسبة",
+    goldenVisaTitle: "أهلية الإقامة الذهبية الإماراتية",
+    goldenVisaDesc: "تحقق من أهلية الإقامة لمدة 10 سنوات للعقارات بقيمة 2 مليون درهم فأكثر.",
+    checkEligibility: "تحقق من الأهلية",
+    developersTitle: "سجل المطورين الرئيسيين",
+    developersDesc: "تتبع سجلات التسليم، جودة البناء، وموثوقية حسابات الضمان لأبرز المطورين.",
+    viewDevelopers: "عرض المطورين",
     heritageTitle: "الإرث المؤسسي والاستشهادات العالمية",
     heritageDesc: "أكثر من 3,000 استشهاد بحثي في Springer Nature وجامعة لوند وويكيبيديا",
     aboutArchive: "عن الأرشيف ←",
@@ -73,6 +157,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "ناطحات سحاب دبي الأيقونية",
   },
   zh: {
+    startAdvisoryQuiz: "开始房产咨询测试",
+    viewAllTowers: "查看目录中全部 37 座大厦",
+    trending: "热门搜索：",
+    requestUnitDossier: "索取房源档案",
+    readProfile: "查看详情 →",
+    exploreFullCatalog: "浏览完整摩天大楼目录（37 座）",
+    primeHubs: "核心投资枢纽",
+    keyDistricts: "迪拜核心区域",
+    viewAllDistricts: "查看全部 14 个区域",
+    districtGuide: "区域指南 →",
+    investorToolkit: "投资者工具箱",
+    financialResidency: "财务与居留分析",
+    roiTitle: "租金收益与 ROI 计算器",
+    roiDesc: "测算净租金收益率、4% DLD 费用、物业费及 10 年资本增值。",
+    openCalculator: "打开计算器",
+    goldenVisaTitle: "阿联酋黄金签证资格",
+    goldenVisaDesc: "核实 200 万迪拉姆以上期房及现房的 10 年居留签证资格。",
+    checkEligibility: "检查资格",
+    developersTitle: "主开发商名录",
+    developersDesc: "追踪头部开发商的交付记录、建筑质量与托管账户可靠性。",
+    viewDevelopers: "查看开发商",
     heritageTitle: "机构传承与全球引用",
     heritageDesc: "在 Springer Nature、隆德大学及维基百科中获得超过 3,000 次研究引用",
     aboutArchive: "关于档案馆 →",
@@ -84,6 +189,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "迪拜标志性摩天大楼",
   },
   de: {
+    startAdvisoryQuiz: "Immobilien-Beratungsquiz starten",
+    viewAllTowers: "Alle 37 Türme im Katalog ansehen",
+    trending: "Beliebt:",
+    requestUnitDossier: "Einheiten-Dossier anfordern",
+    readProfile: "Profil lesen →",
+    exploreFullCatalog: "Vollständigen Wolkenkratzer-Katalog erkunden (37 Türme)",
+    primeHubs: "Top-Investitionsstandorte",
+    keyDistricts: "Schlüsselbezirke von Dubai",
+    viewAllDistricts: "Alle 14 Bezirke ansehen",
+    districtGuide: "Bezirksführer →",
+    investorToolkit: "Investoren-Toolkit",
+    financialResidency: "Finanz- & Aufenthaltsanalysen",
+    roiTitle: "Mietrendite- & ROI-Rechner",
+    roiDesc: "Modellieren Sie Nettomietrendite, 4 % DLD-Gebühren, Nebenkosten und 10-Jahres-Wertzuwachs.",
+    openCalculator: "Rechner öffnen",
+    goldenVisaTitle: "VAE Golden Visa Berechtigung",
+    goldenVisaDesc: "Prüfen Sie die 10-jährige Aufenthaltsberechtigung für Immobilien ab 2 Mio. AED.",
+    checkEligibility: "Berechtigung prüfen",
+    developersTitle: "Register der Master-Entwickler",
+    developersDesc: "Verfolgen Sie Übergabebilanzen, Bauqualität und Treuhandzuverlässigkeit.",
+    viewDevelopers: "Entwickler ansehen",
     heritageTitle: "Institutionelles Erbe & Globale Zitationen",
     heritageDesc: "Über 3.000 Forschungszitationen in Springer Nature, Universität Lund und Wikipedia",
     aboutArchive: "Über das Archiv →",
@@ -95,6 +221,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Ikonische Wolkenkratzer Dubais",
   },
   fr: {
+    startAdvisoryQuiz: "Démarrer le quiz conseil immobilier",
+    viewAllTowers: "Voir les 37 tours du catalogue",
+    trending: "Tendances :",
+    requestUnitDossier: "Demander le dossier des lots",
+    readProfile: "Voir le profil →",
+    exploreFullCatalog: "Explorer le catalogue complet des gratte-ciel (37 tours)",
+    primeHubs: "Pôles d'investissement clés",
+    keyDistricts: "Quartiers clés de Dubaï",
+    viewAllDistricts: "Voir les 14 quartiers",
+    districtGuide: "Guide du quartier →",
+    investorToolkit: "Boîte à outils investisseur",
+    financialResidency: "Analyses financières et résidence",
+    roiTitle: "Calculateur de rendement locatif & ROI",
+    roiDesc: "Modélisez le rendement net, les frais DLD de 4 %, les charges et la plus-value sur 10 ans.",
+    openCalculator: "Ouvrir le calculateur",
+    goldenVisaTitle: "Éligibilité au Golden Visa EAU",
+    goldenVisaDesc: "Vérifiez l'éligibilité à la résidence de 10 ans pour les biens de 2 M AED et plus.",
+    checkEligibility: "Vérifier l'éligibilité",
+    developersTitle: "Registre des promoteurs principaux",
+    developersDesc: "Suivez les historiques de livraison, la qualité de construction et la fiabilité des comptes séquestres.",
+    viewDevelopers: "Voir les promoteurs",
     heritageTitle: "Patrimoine Institutionnel & Citations Mondiales",
     heritageDesc: "Plus de 3 000 citations de recherche dans Springer Nature, l'Université de Lund et Wikipédia",
     aboutArchive: "À propos de l'archive →",
@@ -106,6 +253,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Gratte-ciel Emblématiques de Dubaï",
   },
   it: {
+    startAdvisoryQuiz: "Avvia il quiz di consulenza immobiliare",
+    viewAllTowers: "Vedi tutte le 37 torri nel catalogo",
+    trending: "Di tendenza:",
+    requestUnitDossier: "Richiedi dossier unità",
+    readProfile: "Leggi profilo →",
+    exploreFullCatalog: "Esplora il catalogo completo dei grattacieli (37 torri)",
+    primeHubs: "Principali poli di investimento",
+    keyDistricts: "Quartieri chiave di Dubai",
+    viewAllDistricts: "Vedi tutti i 14 quartieri",
+    districtGuide: "Guida al quartiere →",
+    investorToolkit: "Strumenti per l'investitore",
+    financialResidency: "Analisi finanziarie e residenza",
+    roiTitle: "Calcolatore rendimento da locazione e ROI",
+    roiDesc: "Calcola il rendimento netto, le tasse DLD del 4%, le spese condominiali e la rivalutazione a 10 anni.",
+    openCalculator: "Apri calcolatore",
+    goldenVisaTitle: "Idoneità Golden Visa EAU",
+    goldenVisaDesc: "Verifica l'idoneità alla residenza decennale per immobili da 2M AED+.",
+    checkEligibility: "Verifica idoneità",
+    developersTitle: "Registro dei Master Developer",
+    developersDesc: "Monitora puntualità nelle consegne, qualità costruttiva e affidabilità dei conti di garanzia.",
+    viewDevelopers: "Vedi costruttori",
     heritageTitle: "Patrimonio Istituzionale e Citazioni Globali",
     heritageDesc: "Oltre 3.000 citazioni di ricerca su Springer Nature, Università di Lund e Wikipedia",
     aboutArchive: "Informazioni sull'archivio →",
@@ -117,6 +285,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Grattacieli Iconici di Dubai",
   },
   tr: {
+    startAdvisoryQuiz: "Emlak Danışmanlık Testini Başlat",
+    viewAllTowers: "Katalogdaki Tüm 37 Kuleyi Gör",
+    trending: "Popüler:",
+    requestUnitDossier: "Ünite Dosyası Talep Et",
+    readProfile: "Profili İncele →",
+    exploreFullCatalog: "Tam Gökdelen Kataloğunu Keşfet (37 Kule)",
+    primeHubs: "Önde Gelen Yatırım Merkezleri",
+    keyDistricts: "Dubai'nin Önemli Bölgeleri",
+    viewAllDistricts: "Tüm 14 Bölgeyi Gör",
+    districtGuide: "Bölge Rehberi →",
+    investorToolkit: "Yatırımcı Araç Seti",
+    financialResidency: "Finansal ve Oturum Analitiği",
+    roiTitle: "Kira Getirisi ve ROI Hesaplayıcı",
+    roiDesc: "Net kira getirisini, %4 DLD ücretlerini, aidatları ve 10 yıllık değer artışını modelleyin.",
+    openCalculator: "Hesaplayıcıyı Aç",
+    goldenVisaTitle: "BAE Golden Visa Uygunluğu",
+    goldenVisaDesc: "2 Milyon AED+ projeler için 10 yıllık oturum izni uygunluğunu doğrulayın.",
+    checkEligibility: "Uygunluğu Kontrol Et",
+    developersTitle: "Ana Geliştirici Kayıtları",
+    developersDesc: "Önde gelen geliştiricilerin teslimat geçmişini, inşaat kalitesini ve emanet güvenilirliğini izleyin.",
+    viewDevelopers: "Geliştiricileri Gör",
     heritageTitle: "Kurumsal Miras ve Küresel Atıflar",
     heritageDesc: "Springer Nature, Lund Üniversitesi ve Wikipedia'da 3.000'den fazla araştırma atfı",
     aboutArchive: "Arşiv Hakkında →",
@@ -128,6 +317,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "Dubai'nin İkonik Gökdelenleri",
   },
   hi: {
+    startAdvisoryQuiz: "प्रॉपर्टी सलाहकार क्विज़ शुरू करें",
+    viewAllTowers: "कैटलॉग में सभी 37 टावर देखें",
+    trending: "ट्रेंडिंग:",
+    requestUnitDossier: "यूनिट डोज़ियर मांगें",
+    readProfile: "प्रोफ़ाइल पढ़ें →",
+    exploreFullCatalog: "पूर्ण गगनचुंबी इमारत कैटलॉग देखें (37 टावर)",
+    primeHubs: "प्रमुख निवेश केंद्र",
+    keyDistricts: "दुबई के प्रमुख जिले",
+    viewAllDistricts: "सभी 14 जिले देखें",
+    districtGuide: "जिला गाइड →",
+    investorToolkit: "निवेशक टूलकिट",
+    financialResidency: "वित्तीय और रेजीडेंसी विश्लेषण",
+    roiTitle: "रेंटल यील्ड और ROI कैलकुलेटर",
+    roiDesc: "शुद्ध किराया उपज, 4% DLD शुल्क, सर्विस चार्ज और 10-वर्षीय पूंजी वृद्धि की गणना करें।",
+    openCalculator: "कैलकुलेटर खोलें",
+    goldenVisaTitle: "UAE गोल्डन वीज़ा पात्रता",
+    goldenVisaDesc: "2M AED+ ऑफ-प्लान और तैयार संपत्तियों के लिए 10-वर्षीय रेजीडेंसी पात्रता जांचें।",
+    checkEligibility: "पात्रता जांचें",
+    developersTitle: "मास्टर डेवलपर्स रजिस्ट्री",
+    developersDesc: "शीर्ष बिल्डरों के हैंडओवर रिकॉर्ड, निर्माण गुणवत्ता और एस्क्रो विश्वसनीयता ट्रैक करें।",
+    viewDevelopers: "डेवलपर्स देखें",
     heritageTitle: "संस्थागत विरासत और वैश्विक उद्धरण",
     heritageDesc: "Springer Nature, लुंड विश्वविद्यालय और विकिपीडिया में 3,000 से अधिक शोध उद्धरण",
     aboutArchive: "संग्रह के बारे में →",
@@ -139,6 +349,27 @@ const HOME_I18N: Record<string, {
     landmarksTitle: "दुबई की प्रतिष्ठित गगनचुंबी इमारतें",
   },
   ur: {
+    startAdvisoryQuiz: "پراپرٹی ایڈوائزری کوئز شروع کریں",
+    viewAllTowers: "کیٹلاگ میں تمام 37 ٹاورز دیکھیں",
+    trending: "مقبول:",
+    requestUnitDossier: "یونٹ ڈوزیئر طلب کریں",
+    readProfile: "پروفائل پڑھیں ←",
+    exploreFullCatalog: "مکمل فلک بوس عمارتوں کا کیٹلاگ دیکھیں (37 ٹاورز)",
+    primeHubs: "اہم سرمایہ کاری مراکز",
+    keyDistricts: "دبئی کے اہم اضلاع",
+    viewAllDistricts: "تمام 14 اضلاع دیکھیں",
+    districtGuide: "ضلع گائیڈ ←",
+    investorToolkit: "انویسٹر ٹول کٹ",
+    financialResidency: "مالیاتی اور رہائشی تجزیات",
+    roiTitle: "رینٹل ییلڈ اور ROI کیلکولیٹر",
+    roiDesc: "خالص کرایہ آمدنی، 4% DLD فیس، سروس چارجز اور 10 سالہ سرمایہ اضافے کا حساب لگائیں۔",
+    openCalculator: "کیلکولیٹر کھولیں",
+    goldenVisaTitle: "یو اے ای گولڈن ویزا اہلیت",
+    goldenVisaDesc: "2 ملین درہم+ پراپرٹیز کے لیے 10 سالہ رہائشی ویزا کی اہلیت کی تصدیق کریں۔",
+    checkEligibility: "اہلیت چیک کریں",
+    developersTitle: "ماسٹر ڈویلپرز رجسٹری",
+    developersDesc: "نمایاں بلڈرز کے ہینڈ اوور ریکارڈ، تعمیراتی معیار اور ایسکرو اعتماد کو ٹریک کریں۔",
+    viewDevelopers: "ڈویلپرز دیکھیں",
     heritageTitle: "ادارہ جاتی ورثہ اور عالمی حوالہ جات",
     heritageDesc: "Springer Nature، لنڈ یونیورسٹی اور ویکیپیڈیا میں 3,000 سے زائد تحقیقی حوالہ جات",
     aboutArchive: "آرکائیو کے بارے میں ←",
@@ -262,7 +493,7 @@ export default function Home() {
                 className="px-7 py-4 rounded-xl font-bold text-sm sm:text-base bg-[#8C6A48] hover:bg-[#78593A] text-white transition-all shadow-lg transform hover:scale-[1.02] active:scale-95 flex items-center gap-2 cursor-pointer"
               >
                 <span>🏛️</span>
-                <span>{lang === "ru" ? "Пройти квиз подбора недвижимости" : "Start Property Advisory Quiz"}</span>
+                <span>{(HOME_I18N[lang] || HOME_I18N.en).startAdvisoryQuiz}</span>
                 <span className="text-xs bg-white/20 px-2 py-0.5 rounded-full font-mono font-normal">1 мин</span>
               </button>
 
@@ -358,7 +589,7 @@ export default function Home() {
               href={`${langPrefix}/buildings/`}
               className="text-sm font-bold text-[#8C6A48] hover:text-[#78593A] underline decoration-dotted underline-offset-4 flex items-center gap-1.5 self-start sm:self-end"
             >
-              <span>{lang === "ru" ? "Смотреть все 37 башен в каталоге" : "View All 37 Towers in Catalog"}</span>
+              <span>{(HOME_I18N[lang] || HOME_I18N.en).viewAllTowers}</span>
               <span>→</span>
             </Link>
           </div>
@@ -366,7 +597,7 @@ export default function Home() {
           {/* Strategic Internal Links for High-Demand Projects & Districts */}
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748B]">
             <span className="font-semibold text-[#0F172A]">
-              {lang === "ru" ? "Популярные запросы:" : "Trending:"}
+              {(HOME_I18N[lang] || HOME_I18N.en).trending}
             </span>
             <Link
               href={`${langPrefix}/districts/creek-harbour/`}
@@ -436,13 +667,13 @@ export default function Home() {
                         onClick={() => openQuiz(building.name)}
                         className="text-xs font-bold text-[#0F172A] hover:text-[#8C6A48] underline cursor-pointer"
                       >
-                        {lang === "ru" ? "Запросить досье лотов" : "Request Unit Dossier"}
+                        {(HOME_I18N[lang] || HOME_I18N.en).requestUnitDossier}
                       </button>
                       <Link
                         href={`${langPrefix}/buildings/${building.slug}/`}
                         className="text-xs font-bold text-[#8C6A48] hover:underline"
                       >
-                        {lang === "ru" ? "Подробнее →" : "Read Profile →"}
+                        {(HOME_I18N[lang] || HOME_I18N.en).readProfile}
                       </Link>
                     </div>
                   </div>
@@ -456,7 +687,7 @@ export default function Home() {
               href={`${langPrefix}/buildings/`}
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#CBD5E1] text-[#0F172A] font-bold text-sm transition-all"
             >
-              <span>{lang === "ru" ? "Открыть полный каталог небоскрёбов (37 башен)" : "Explore Full Skyscrapers Catalog (37 Towers)"}</span>
+              <span>{(HOME_I18N[lang] || HOME_I18N.en).exploreFullCatalog}</span>
               <span>→</span>
             </Link>
           </div>
@@ -469,17 +700,17 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <span className="text-xs font-bold text-[#8C6A48] tracking-wider uppercase block">
-                {lang === "ru" ? "Флагманские локации" : "Prime Investment Hubs"}
+                {(HOME_I18N[lang] || HOME_I18N.en).primeHubs}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] font-heading mt-1">
-                {lang === "ru" ? "Ключевые районы Дубая" : "Key Districts of Dubai"}
+                {(HOME_I18N[lang] || HOME_I18N.en).keyDistricts}
               </h2>
             </div>
             <Link
               href={`${langPrefix}/districts/`}
               className="text-sm font-bold text-[#8C6A48] hover:text-[#78593A] underline decoration-dotted underline-offset-4 flex items-center gap-1.5 self-start sm:self-end"
             >
-              <span>{lang === "ru" ? "Все 14 районов в каталоге" : "View All 14 Districts"}</span>
+              <span>{(HOME_I18N[lang] || HOME_I18N.en).viewAllDistricts}</span>
               <span>→</span>
             </Link>
           </div>
@@ -514,7 +745,7 @@ export default function Home() {
                       {district.overview}
                     </p>
                     <span className="text-xs font-bold text-[#8C6A48] group-hover:underline pt-1 block">
-                      {lang === "ru" ? "Гид по району →" : "District Guide →"}
+                      {(HOME_I18N[lang] || HOME_I18N.en).districtGuide}
                     </span>
                   </div>
                 </Link>
@@ -529,10 +760,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold text-[#8C6A48] tracking-wider uppercase">
-              {lang === "ru" ? "Инструменты для инвестора" : "Investor Toolkit"}
+              {(HOME_I18N[lang] || HOME_I18N.en).investorToolkit}
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] font-heading">
-              {lang === "ru" ? "Финансовые и визовые калькуляторы" : "Financial & Residency Analytics"}
+              {(HOME_I18N[lang] || HOME_I18N.en).financialResidency}
             </h2>
           </div>
 
@@ -547,7 +778,7 @@ export default function Home() {
                   🧮
                 </div>
                 <h3 className="text-xl font-bold text-[#0F172A] group-hover:text-[#8C6A48] transition-colors">
-                  {lang === "ru" ? "Калькулятор окупаемости (ROI)" : "Rental Yield & ROI Calculator"}
+                  {(HOME_I18N[lang] || HOME_I18N.en).roiTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                   {lang === "ru"
@@ -556,7 +787,7 @@ export default function Home() {
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                <span>{lang === "ru" ? "Открыть калькулятор" : "Open Calculator"}</span>
+                <span>{(HOME_I18N[lang] || HOME_I18N.en).openCalculator}</span>
                 <span>→</span>
               </span>
             </Link>
@@ -571,7 +802,7 @@ export default function Home() {
                   🛂
                 </div>
                 <h3 className="text-xl font-bold text-[#0F172A] group-hover:text-[#8C6A48] transition-colors">
-                  {lang === "ru" ? "Проверка прав на Golden Visa" : "UAE Golden Visa Eligibility"}
+                  {(HOME_I18N[lang] || HOME_I18N.en).goldenVisaTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                   {lang === "ru"
@@ -580,7 +811,7 @@ export default function Home() {
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                <span>{lang === "ru" ? "Проверить статус" : "Check Eligibility"}</span>
+                <span>{(HOME_I18N[lang] || HOME_I18N.en).checkEligibility}</span>
                 <span>→</span>
               </span>
             </Link>
@@ -595,7 +826,7 @@ export default function Home() {
                   🏗️
                 </div>
                 <h3 className="text-xl font-bold text-[#0F172A] group-hover:text-[#8C6A48] transition-colors">
-                  {lang === "ru" ? "Реестр мастер-девелоперов" : "Master Developers Registry"}
+                  {(HOME_I18N[lang] || HOME_I18N.en).developersTitle}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                   {lang === "ru"
@@ -604,7 +835,7 @@ export default function Home() {
                 </p>
               </div>
               <span className="text-xs font-bold text-[#8C6A48] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                <span>{lang === "ru" ? "Смотреть застройщиков" : "View Developers"}</span>
+                <span>{(HOME_I18N[lang] || HOME_I18N.en).viewDevelopers}</span>
                 <span>→</span>
               </span>
             </Link>
