@@ -934,7 +934,7 @@ export default function BuildingDetailClient({
 
               {/* Direct WhatsApp Concierge */}
               <a
-                href={`https://wa.me/971500000000?text=${whatsappMessage}`}
+                href={`https://wa.me/79184263387?text=${whatsappMessage}`}
                 onClick={() => { trackEvent("consult_architect_click", { building: building.id, building_name: building.name }); }}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -226,7 +226,7 @@ export default function DeveloperDetailClient({
               </div>
 
               <a
-                href={`https://wa.me/971500000000?text=${encodeURIComponent(
+                href={`https://wa.me/79184263387?text=${encodeURIComponent(
                   tD.getWhatsAppMessage(developer.name)
                 )}`}
                 target="_blank"

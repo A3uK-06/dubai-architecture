@@ -96,7 +96,7 @@ export default function ContactClient() {
 
             <div className="space-y-3 pt-2">
               <a
-                href={`https://wa.me/971500000000?text=${encodeURIComponent(tC.getWhatsAppMessage())}`}
+                href={`https://wa.me/79184263387?text=${encodeURIComponent(tC.getWhatsAppMessage())}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-[#2D6A4F] hover:bg-[#1E4D38] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md cursor-pointer"

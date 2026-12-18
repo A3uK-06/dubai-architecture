@@ -250,7 +250,7 @@ export default function LeadModal({
 
             <div className="pt-4 flex flex-col gap-2.5">
               <a
-                href={`https://wa.me/971500000000?text=${whatsappMessage}`}
+                href={`https://wa.me/79184263387?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() =>

@@ -520,7 +520,7 @@ export default function RoiCalculator({
           {/* Action Buttons */}
           <div className="space-y-3 pt-2">
             <a
-              href={`https://wa.me/971500000000?text=${whatsappMessage}`}
+              href={`https://wa.me/79184263387?text=${whatsappMessage}`}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() =>
