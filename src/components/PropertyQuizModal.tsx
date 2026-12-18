@@ -245,7 +245,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
   const handleMessengerClick = (channel: "whatsapp" | "telegram") => {
     trackEvent("quiz_messenger_click", { channel });
     const envWhatsApp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387";
-    const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME;
+    const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA";
 
     const summaryText = encodeURIComponent(
       siteLang === "ru"
@@ -256,7 +256,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
     if (channel === "whatsapp" && envWhatsApp && envWhatsApp !== "971500000000") {
       window.open(`https://wa.me/${envWhatsApp}?text=${summaryText}`, "_blank");
     } else if (channel === "telegram" && envTelegram && envTelegram !== "sample") {
-      window.open(`https://t.me/${envTelegram}`, "_blank");
+      window.open(`https://t.me/${envTelegram}?text=${summaryText}`, "_blank");
     } else {
       setMessengerStatusMsg(
         channel === "whatsapp"
