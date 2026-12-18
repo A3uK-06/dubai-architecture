@@ -977,28 +977,40 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   {/* WhatsApp Primary */}
-                  <button
-                    type="button"
-                    onClick={() => handleMessengerClick("whatsapp")}
+                  <a
+                    href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${encodeURIComponent(
+                      siteLang === "ru"
+                        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nОбъект: ${targetTower || "Персональный подбор"}\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+                        : `Hello! I submitted a property inquiry on Dubai Architecture.\nTower: ${targetTower || "Custom selection"}\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent("quiz_messenger_click", { channel: "whatsapp" })}
                     className="w-full sm:flex-1 py-4 px-6 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm shadow-md flex items-center justify-center gap-3 transition-all transform hover:scale-[1.02] active:scale-95 cursor-pointer"
                   >
                     <svg className="w-6 h-6 fill-white" viewBox="0 0 24 24">
                       <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.49 0-2.95-.4-4.22-1.16l-.3-.18-3.13.82.84-3.05-.2-.31a8.17 8.17 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.24zm4.49-6.15c-.25-.12-1.46-.72-1.68-.81-.23-.08-.39-.12-.56.12-.17.25-.65.81-.8 1-.15.19-.3.21-.55.08-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44s-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.98.68.46-.05 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.18-.48-.3z" />
                     </svg>
                     <span>{tq.whatsappBtn}</span>
-                  </button>
+                  </a>
 
                   {/* Telegram Secondary (Smaller) */}
-                  <button
-                    type="button"
-                    onClick={() => handleMessengerClick("telegram")}
+                  <a
+                    href={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA"}?text=${encodeURIComponent(
+                      siteLang === "ru"
+                        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nОбъект: ${targetTower || "Персональный подбор"}\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+                        : `Hello! I submitted a property inquiry on Dubai Architecture.\nTower: ${targetTower || "Custom selection"}\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent("quiz_messenger_click", { channel: "telegram" })}
                     className="w-full sm:w-auto py-3.5 px-5 rounded-2xl bg-[#229ED9] hover:bg-[#1e8ec3] text-white font-semibold text-xs shadow-sm flex items-center justify-center gap-2.5 transition-all transform hover:scale-[1.02] active:scale-95 cursor-pointer"
                   >
                     <svg className="w-5 h-5 fill-white -ml-0.5" viewBox="0 0 24 24">
                       <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701v.001l-.316 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.432z" />
                     </svg>
                     <span>{tq.telegramBtn}</span>
-                  </button>
+                  </a>
                 </div>
 
                 {/* Desktop-only QR Code for WhatsApp */}
