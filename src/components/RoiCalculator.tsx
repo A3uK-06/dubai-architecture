@@ -329,16 +329,16 @@ export default function RoiCalculator({
           {/* Financial Metrics Breakdown - Guaranteed Zero Text Overlap */}
           <div className="space-y-3 py-3 border-y border-[#F1F5F9] text-xs sm:text-sm">
             <div className="flex items-center justify-between gap-3 py-1.5 border-b border-[#F1F5F9]/80">
-              <span className="text-[#64748B] font-medium min-w-0 flex-1 truncate">{t.calculator.estimatedGross}</span>
+              <span className="text-[#64748B] font-medium min-w-0 flex-1 leading-snug">{t.calculator.estimatedGross}</span>
               <span className="font-mono font-bold text-[#0F172A] shrink-0 text-right whitespace-nowrap pl-2">
                 +{calculations.grossIncomeConverted} {curr.symbol}
               </span>
             </div>
 
             <div className="flex items-center justify-between gap-3 py-1.5 border-b border-[#F1F5F9]/80 text-rose-700">
-              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1 truncate">
+              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1">
                 <span className="shrink-0">🏢</span>
-                <span className="truncate">{t.calculator.maintenanceCharges}</span>
+                <span className="leading-snug">{t.calculator.maintenanceCharges}</span>
               </span>
               <span className="font-mono font-bold text-[#9E4732] shrink-0 text-right whitespace-nowrap pl-2">
                 -{calculations.serviceChargesConverted} {curr.symbol}
@@ -346,9 +346,9 @@ export default function RoiCalculator({
             </div>
 
             <div className="flex items-center justify-between gap-3 py-1.5 border-b border-[#F1F5F9]/80 text-rose-700">
-              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1 truncate">
+              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1">
                 <span className="shrink-0">❄️</span>
-                <span className="truncate">{({
+                <span className="leading-snug">{({
                   ru: "Охлаждение Empower / Резерв",
                   ar: "تبريد إمباور / احتياطي السعة",
                   de: "Empower-Kühlung / Reserve",
@@ -366,9 +366,9 @@ export default function RoiCalculator({
             </div>
 
             <div className="flex items-center justify-between gap-3 py-1.5 text-rose-700">
-              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1 truncate">
+              <span className="text-[#64748B] flex items-center gap-1.5 min-w-0 flex-1">
                 <span className="shrink-0">🔑</span>
-                <span className="truncate">{({
+                <span className="leading-snug">{({
                   ru: "Управление и сдача (8%)",
                   ar: "إدارة العقار والتأجير (8%)",
                   de: "Mietverwaltung & Service (8%)",
@@ -387,8 +387,8 @@ export default function RoiCalculator({
 
             <div className="flex items-center justify-between gap-3 pt-3 border-t border-[#F1F5F9] bg-[#F8FAFC] -mx-3 p-3 rounded-xl">
               <div className="min-w-0 flex-1">
-                <span className="font-extrabold text-[#0F172A] block truncate">{t.calculator.annualNetProfit}</span>
-                <span className="text-xs text-[#64748B] font-sans block truncate">
+                <span className="font-extrabold text-[#0F172A] block leading-snug">{t.calculator.annualNetProfit}</span>
+                <span className="text-xs text-[#64748B] font-sans block leading-snug">
                   {({
                     ru: "Реальный Net Cash Flow",
                     ar: "صافي التدفق النقدي الفعلي",
@@ -408,7 +408,7 @@ export default function RoiCalculator({
             </div>
 
             <div className="flex items-center justify-between gap-3 pt-1">
-              <span className="text-[#64748B] min-w-0 flex-1 truncate">{t.calculator.fiveYearReturn}</span>
+              <span className="text-[#64748B] min-w-0 flex-1 leading-snug">{t.calculator.fiveYearReturn}</span>
               <span className="font-mono font-bold text-[#0F172A] shrink-0 text-right whitespace-nowrap pl-2">
                 {calculations.fiveYearTotalReturnConverted} {curr.symbol}
               </span>

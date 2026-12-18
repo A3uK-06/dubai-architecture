@@ -80,7 +80,7 @@ export default function DistrictsSection() {
                   <div className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#64748B] mb-1.5">
                     {t.districts.keyLandmarks}
                   </div>
-                  <div className="text-xs sm:text-sm text-[#475569] truncate font-medium">
+                  <div className="text-xs sm:text-sm text-[#475569] leading-snug font-medium">
                     {district.keyLandmarks.slice(0, 3).join(" • ")}
                   </div>
                 </div>

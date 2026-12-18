@@ -542,19 +542,19 @@ export default function CatalogSection() {
 
                   {/* Architectural Metadata: Architect & Developer (Compact row) */}
                   <div className="mt-4 pt-3.5 border-t border-[#F1F5F9] grid grid-cols-2 gap-3">
-                    <div className="truncate">
+                    <div>
                       <span className="block text-xs font-semibold text-[#64748B] uppercase tracking-wider">
                         {t.buildingCard.architect}
                       </span>
-                      <span className="text-xs sm:text-sm font-semibold text-[#0F172A] truncate block mt-0.5" title={building.architect}>
+                      <span className="text-xs sm:text-sm font-semibold text-[#0F172A] block mt-0.5 leading-snug break-words">
                         {building.architect}
                       </span>
                     </div>
-                    <div className="truncate">
+                    <div>
                       <span className="block text-xs font-semibold text-[#64748B] uppercase tracking-wider">
                         {t.buildingCard.developer}
                       </span>
-                      <span className="text-xs sm:text-sm font-semibold text-[#0F172A] truncate block mt-0.5" title={building.developer}>
+                      <span className="text-xs sm:text-sm font-semibold text-[#0F172A] block mt-0.5 leading-snug break-words">
                         {building.developer}
                       </span>
                     </div>
@@ -566,7 +566,7 @@ export default function CatalogSection() {
                       <div className="text-lg sm:text-xl font-extrabold text-[#059669] font-mono leading-none">
                         {building.investmentYield}
                       </div>
-                      <div className="text-xs font-semibold text-[#64748B] uppercase tracking-wider mt-1.5 truncate">
+                      <div className="text-xs font-semibold text-[#64748B] uppercase tracking-wider mt-1.5 leading-tight">
                         {t.catalog.estRentalYield}
                       </div>
                     </div>
@@ -574,7 +574,7 @@ export default function CatalogSection() {
                       <div className="text-sm sm:text-base font-bold text-[#0F172A] font-mono leading-none tracking-tight" title={building.startingPriceAed}>
                         {formatPriceString(building.startingPriceAed)}
                       </div>
-                      <div className="text-[10px] sm:text-xs font-semibold text-[#64748B] uppercase tracking-wider mt-1.5 truncate">
+                      <div className="text-[10px] sm:text-xs font-semibold text-[#64748B] uppercase tracking-wider mt-1.5 leading-tight">
                         {t.catalog.startingPriceLabel} ({currency})
                       </div>
                     </div>
@@ -622,14 +622,14 @@ export default function CatalogSection() {
                       href={localeHref(`/buildings/${building.slug}/`, lang)}
                       className="flex items-center justify-center gap-1.5 py-3 px-3.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs sm:text-sm font-bold transition-all shadow-sm group/btn text-center"
                     >
-                      <span className="truncate">{t.buildingCard.viewDetails}</span>
+                      <span className="leading-tight">{t.buildingCard.viewDetails}</span>
                       <span className="group-hover/btn:translate-x-1 transition-transform">&rarr;</span>
                     </Link>
                     <Link
                       href={localeHref(`/districts/${building.districtSlug}/`, lang)}
                       className="flex items-center justify-center gap-1 py-3 px-3.5 rounded-xl bg-[#F8F9FA] hover:bg-[#F1F5F9] text-[#475569] hover:text-[#0F172A] border border-[#E2E8F0] text-xs sm:text-sm font-semibold transition-all group/btn text-center"
                     >
-                      <span className="truncate">{t.buildingCard.exploreDistrict}</span>
+                      <span className="leading-tight">{t.buildingCard.exploreDistrict}</span>
                       <span className="group-hover/btn:translate-x-0.5 transition-transform">&rarr;</span>
                     </Link>
                   </div>

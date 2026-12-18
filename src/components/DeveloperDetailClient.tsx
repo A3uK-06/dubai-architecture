@@ -111,7 +111,7 @@ export default function DeveloperDetailClient({
                   <span className="text-[#78716C] block text-[11px]">
                     {tD.headquarters}
                   </span>
-                  <strong className="text-xs font-bold text-[#1C1917] mt-1 block truncate" title={developer.headquarters}>
+                  <strong className="text-xs font-bold text-[#1C1917] mt-1 block leading-snug break-words">
                     {developer.headquarters}
                   </strong>
                 </div>
