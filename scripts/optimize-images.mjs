@@ -33,8 +33,33 @@ async function optimizeImages() {
       const baseName = path.basename(entry.name, ext);
       const webpPath = path.join(dir, `${baseName}.webp`);
 
-      const srcStat = fs.statSync(fullPath);
+      let srcStat = fs.statSync(fullPath);
       totalOriginalBytes += srcStat.size;
+
+      // Ensure the JPEG is reasonable size (< 250 KB) for social/og:image scrapers
+      // Run BEFORE WebP conversion and require >= 5% savings to avoid endless re-encoding loops.
+      if (srcStat.size > 250 * 1024) {
+        try {
+          const tempJpg = path.join(dir, `${baseName}.tmp.jpg`);
+          await sharp(fullPath)
+            .rotate()
+            .resize(1600, 1600, { fit: 'inside', withoutEnlargement: true })
+            .jpeg({ quality: 82, mozjpeg: true })
+            .toFile(tempJpg);
+
+          const tempStat = fs.statSync(tempJpg);
+          if (tempStat.size < srcStat.size * 0.95) {
+            fs.renameSync(tempJpg, fullPath);
+            srcStat = fs.statSync(fullPath);
+            optimizedJpgCount++;
+            console.log(`  [Optimized JPG] ${entry.name}: ${(srcStat.size / 1024).toFixed(0)} KB -> ${(tempStat.size / 1024).toFixed(0)} KB`);
+          } else {
+            fs.unlinkSync(tempJpg);
+          }
+        } catch (err) {
+          console.error(`  ❌ Error optimizing JPG ${fullPath}:`, err.message);
+        }
+      }
 
       let needWebp = false;
       if (!fs.existsSync(webpPath)) {
@@ -64,29 +89,6 @@ async function optimizeImages() {
       } else {
         const webpStat = fs.statSync(webpPath);
         totalWebpBytes += webpStat.size;
-      }
-
-      // Also ensure the JPEG is reasonable size (< 250 KB) for social/og:image scrapers
-      if (srcStat.size > 250 * 1024) {
-        try {
-          const tempJpg = path.join(dir, `${baseName}.tmp.jpg`);
-          await sharp(fullPath)
-            .rotate()
-            .resize(1600, 1600, { fit: 'inside', withoutEnlargement: true })
-            .jpeg({ quality: 82, mozjpeg: true })
-            .toFile(tempJpg);
-
-          const tempStat = fs.statSync(tempJpg);
-          if (tempStat.size < srcStat.size) {
-            fs.renameSync(tempJpg, fullPath);
-            optimizedJpgCount++;
-            console.log(`  [Optimized JPG] ${entry.name}: ${(srcStat.size / 1024).toFixed(0)} KB -> ${(tempStat.size / 1024).toFixed(0)} KB`);
-          } else {
-            fs.unlinkSync(tempJpg);
-          }
-        } catch (err) {
-          console.error(`  ❌ Error optimizing JPG ${fullPath}:`, err.message);
-        }
       }
     }
   }
