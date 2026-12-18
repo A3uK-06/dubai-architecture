@@ -235,6 +235,18 @@ export const BILLING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
+  "STC 52 dB (Double-glazed facade against Sheikh Zayed Road traffic)": {
+    en: "STC 52 dB (Double-glazed facade against Sheikh Zayed Road traffic)",
+    ru: "STC 52 дБ (Двухкамерный фасад от шума шоссе Шейха Зайда)",
+    ar: "STC 52 ديسيبل (واجهة زجاجية مزدوجة عازلة لضوضاء شارع الشيخ زايد)",
+    zh: "STC 52 分贝（双层中空幕墙隔绝谢赫扎耶德路交通噪音）",
+    de: "STC 52 dB (Doppelverglaste Fassade gegen Lärm der Sheikh Zayed Road)",
+    fr: "STC 52 dB (Façade double vitrage isolant du trafic de Sheikh Zayed Road)",
+    it: "STC 52 dB (Facciata a doppio vetro isolata dal traffico di Sheikh Zayed Road)",
+    tr: "STC 52 dB (Şeyh Zayed Yolu trafiğine karşı çift camlı yalıtımlı cephe)",
+    hi: "STC 52 dB (शेख जायद रोड ट्रैफिक से बचाव के लिए डबल-ग्लेज़्ड फसाड)",
+    ur: "STC 52 dB (شیخ زاید روڈ کی ٹریفک کے شور سے بچاؤ کے لیے ڈبل گلیزڈ فساڈ)"
+  },
   "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)": {
     en: "STC 52 dB (Double-glazed curtain wall against Sheikh Zayed Road traffic)",
     ru: "STC 52 дБ (Двухкамерный стеклопакет навесного фасада против шума шоссе Шейха Зайда)",

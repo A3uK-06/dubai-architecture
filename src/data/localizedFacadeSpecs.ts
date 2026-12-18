@@ -1,6 +1,18 @@
 // Facade and Glazing Specifications Localization across all 10 site languages
 
 export const GLAZING_I18N: Record<string, Record<string, string>> = {
+  "Double-glazed solar-control low-E curtain wall framed by natural stone maze bands": {
+    en: "Double-glazed solar-control low-E curtain wall framed by natural stone maze bands",
+    ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад в обрамлении полос лабиринта из натурального камня",
+    ar: "واجهة زجاجية مزدوجة عازلة للحرارة ومنخفضة الانبعاثية مؤطرة بخطوط متاهة من الحجر الطبيعي",
+    zh: "双层中空Low-E节能遮阳玻璃幕墙，配天然石材迷宫饰带边框",
+    de: "Doppelverglaste Low-E-Sonnenschutz-Vorhangfassade mit Naturstein-Labyrinthbändern",
+    fr: "Mur-rideau double vitrage à contrôle solaire et faible émissivité encadré de bandes de pierre naturelle en labyrinthe",
+    it: "Facciata continua a doppio vetro basso-emissivo a controllo solare incorniciata da fasce a labirinto in pietra naturale",
+    tr: "Doğal taş labirent şeritleriyle çerçevelenmiş çift camlı güneş kontrollü Low-E giydirme cephe",
+    hi: "प्राकृतिक पत्थर की भूलभुलैया पट्टियों से घिरी डबल-ग्लेज़्ड सोलर-कंट्रोल लो-ई कर्टेन वॉल",
+    ur: "قدرتی پتھر کی بھولبلییا پٹیوں سے مزین ڈبل گلیزڈ سولر کنٹرول لو-ای کرٹین وال"
+  },
   "Double-glazed solar-control bronze-tinted low-E curtain wall": {
     en: "Double-glazed solar-control bronze-tinted low-E curtain wall",
     ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад с бронзовым тонированием",

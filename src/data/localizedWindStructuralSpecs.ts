@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness reinforced concrete core with recessed balcony pockets": {
+    en: "High-stiffness reinforced concrete core with recessed balcony pockets",
+    ru: "Высокожёсткое железобетонное ядро с утопленными нишами балконов",
+    ar: "نواة من الخرسانة المسلحة عالية الصلابة مع تجاويف شرفات غائرة",
+    zh: "高刚度钢筋混凝土核心筒配凹进式阳台腔体",
+    de: "Hochsteifer Stahlbetonkern mit zurückgesetzten Balkonaussparungen",
+    fr: "Noyau en béton armé haute rigidité avec niches de balcons en retrait",
+    it: "Nucleo in calcestruzzo armato ad alta rigidezza con nicchie per balconi arretrati",
+    tr: "Gömme balkon ceplerine sahip yüksek rijitlikli betonarme çekirdek",
+    hi: "अंदर धंसी बालकनी पॉकेट्स के साथ उच्च-कठोरता प्रबलित कंक्रीट कोर",
+    ur: "اندر دھنسی ہوئی بالکونی پاکٹس کے ساتھ اعلیٰ سختی والا مضبوط کنکریٹ کور"
+  },
   "High-stiffness reinforced concrete core with stepped pyramidal crown": {
     en: "High-stiffness reinforced concrete core with stepped pyramidal crown",
     ru: "Высокожёсткое железобетонное ядро со ступенчатой пирамидальной короной",
@@ -508,6 +520,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
+  "C65 - C75 High-Strength Concrete": {
+    en: "C65 - C75 High-Strength Concrete",
+    ru: "Высокопрочный бетон C65 - C75",
+    ar: "خرسانة عالية المقاومة فئة C65 - C75",
+    zh: "C65 - C75 高强混凝土",
+    de: "Hochfester Beton C65 - C75",
+    fr: "Béton haute résistance C65 - C75",
+    it: "Calcestruzzo ad alta resistenza C65 - C75",
+    tr: "C65 - C75 Yüksek Dayanımlı Beton",
+    hi: "C65 - C75 उच्च-शक्ति कंक्रीट",
+    ur: "C65 - C75 ہائی اسٹرینتھ کنکریٹ"
+  },
   "C70 - C80 High-Strength Self-Compacting Concrete": {
     en: "C70 - C80 High-Strength Self-Compacting Concrete",
     ru: "Высокопрочный самоуплотняющийся бетон C70 - C80",
