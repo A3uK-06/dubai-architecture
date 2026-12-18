@@ -31,3 +31,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - **Always Provide Direct, Clickable Links**: When giving instructions or referencing web pages (GitHub commits/actions, hosting dashboards, settings, etc.), always provide the exact final URL to the specific page rather than a root or generic URL. Never wrap URLs in backticks — always format them as clickable links (bare URL or `[label](url)`).
 - **Direct Page Links After Adding Objects**: Whenever you add a new building or district to the site, always include the direct clickable URLs to the live pages (e.g., https://dubai-architecture.info/buildings/<slug>/ and https://dubai-architecture.info/ru/buildings/<slug>/) in your final summary so the user can immediately open and verify them.
+
+## Full Localization & SEO/LLM Integration Rules
+
+1. **100% 10-Language Translation**:
+   - Every new building or district must be fully translated into all 10 site languages (`en`, `ru`, `ar`, `zh`, `de`, `fr`, `it`, `tr`, `hi`, `ur`) across `src/data/localizedContent.ts` and all technical spec dictionaries (`localizedFacadeSpecs.ts`, `localizedOperatingSpecs.ts`, `localizedVerticalTransportSpecs.ts`, `localizedWindStructuralSpecs.ts`, `localizedFoundationSpecs.ts`, etc.).
+   - Only proper nouns (e.g., official building/developer/architect names) may remain untranslated when appropriate; all common nouns, descriptions, highlights, and technical specifications must be translated.
+2. **Complete SEO, LLM & Indexing Integration**:
+   - Ensure the new slug is registered in `scripts/push-indexing-api.mjs` and included in `public/sitemap*.xml`, `public/llms.txt`, and `public/llms-full.txt` (regenerated via `npm run build`).
