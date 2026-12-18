@@ -28,6 +28,129 @@ const FEATURED_DISTRICT_SLUGS = [
   "difc",
 ];
 
+const HOME_I18N: Record<string, {
+  heritageTitle: string;
+  heritageDesc: string;
+  aboutArchive: string;
+  quizBadge: string;
+  quizTitle: string;
+  quizDesc: string;
+  startQuizBtn: string;
+  landmarksBadge: string;
+  landmarksTitle: string;
+}> = {
+  en: {
+    heritageTitle: "Institutional Heritage & Global Citations",
+    heritageDesc: "Over 3,000 research citations in Springer Nature, Lund University, and Wikipedia",
+    aboutArchive: "About Archive →",
+    quizBadge: "Smart Property Matcher",
+    quizTitle: "Find Your Ideal Dubai Property by Budget & Timeline",
+    quizDesc: "Specify property type, preferred currency budget, and layout requirements to receive a verified developer dossier directly.",
+    startQuizBtn: "Start Quiz (1 min)",
+    landmarksBadge: "Architectural Landmarks",
+    landmarksTitle: "Iconic Dubai Skyscrapers",
+  },
+  ru: {
+    heritageTitle: "Институциональный авторитет и цитирования",
+    heritageDesc: "Около 3 000 внешних ссылок • Цитируется в трудах исследователей Springer Nature, Lund University и Википедии",
+    aboutArchive: "Об архиве →",
+    quizBadge: "Интерактивный подбор объекта",
+    quizTitle: "Подберите недвижимость в Дубае под ваш бюджет и цели",
+    quizDesc: "Укажите тип недвижимости, бюджет в удобной валюте, интересующую площадь и получите персональный реестр свободных лотов от аккредитованных RERA-брокеров.",
+    startQuizBtn: "Начать квиз (1 мин)",
+    landmarksBadge: "Архитектурные символы",
+    landmarksTitle: "Культовые небоскрёбы Дубая",
+  },
+  ar: {
+    heritageTitle: "الإرث المؤسسي والاستشهادات العالمية",
+    heritageDesc: "أكثر من 3,000 استشهاد بحثي في Springer Nature وجامعة لوند وويكيبيديا",
+    aboutArchive: "عن الأرشيف ←",
+    quizBadge: "مطابق العقارات الذكي",
+    quizTitle: "اعثر على عقارك المثالي في دبي حسب الميزانية والجدول الزمني",
+    quizDesc: "حدد نوع العقار والميزانية بالعملة المفضلة ومتطلبات التصميم للحصول على ملف مطور موثق مباشرة.",
+    startQuizBtn: "ابدأ الاختبار (دقيقة واحدة)",
+    landmarksBadge: "معالم معمارية",
+    landmarksTitle: "ناطحات سحاب دبي الأيقونية",
+  },
+  zh: {
+    heritageTitle: "机构传承与全球引用",
+    heritageDesc: "在 Springer Nature、隆德大学及维基百科中获得超过 3,000 次研究引用",
+    aboutArchive: "关于档案馆 →",
+    quizBadge: "智能房产匹配",
+    quizTitle: "根据预算与时间表寻找理想的迪拜房产",
+    quizDesc: "指定房产类型、首选货币预算和户型要求，直接获取经核实的开发商档案。",
+    startQuizBtn: "开始测试（1 分钟）",
+    landmarksBadge: "建筑地标",
+    landmarksTitle: "迪拜标志性摩天大楼",
+  },
+  de: {
+    heritageTitle: "Institutionelles Erbe & Globale Zitationen",
+    heritageDesc: "Über 3.000 Forschungszitationen in Springer Nature, Universität Lund und Wikipedia",
+    aboutArchive: "Über das Archiv →",
+    quizBadge: "Intelligenter Immobilien-Matcher",
+    quizTitle: "Finden Sie Ihre ideale Immobilie in Dubai nach Budget & Zeitplan",
+    quizDesc: "Geben Sie Immobilientyp, gewünschtes Währungsbudget und Grundrissanforderungen an, um direkt ein verifiziertes Entwickler-Dossier zu erhalten.",
+    startQuizBtn: "Quiz starten (1 Min.)",
+    landmarksBadge: "Architektonische Wahrzeichen",
+    landmarksTitle: "Ikonische Wolkenkratzer Dubais",
+  },
+  fr: {
+    heritageTitle: "Patrimoine Institutionnel & Citations Mondiales",
+    heritageDesc: "Plus de 3 000 citations de recherche dans Springer Nature, l'Université de Lund et Wikipédia",
+    aboutArchive: "À propos de l'archive →",
+    quizBadge: "Sélecteur Immobilier Intelligent",
+    quizTitle: "Trouvez votre bien idéal à Dubaï selon votre budget et vos délais",
+    quizDesc: "Précisez le type de bien, le budget dans votre devise et vos critères d'agencement pour recevoir directement un dossier promoteur vérifié.",
+    startQuizBtn: "Démarrer le quiz (1 min)",
+    landmarksBadge: "Monuments Architecturaux",
+    landmarksTitle: "Gratte-ciel Emblématiques de Dubaï",
+  },
+  it: {
+    heritageTitle: "Patrimonio Istituzionale e Citazioni Globali",
+    heritageDesc: "Oltre 3.000 citazioni di ricerca su Springer Nature, Università di Lund e Wikipedia",
+    aboutArchive: "Informazioni sull'archivio →",
+    quizBadge: "Selettore Immobiliare Intelligente",
+    quizTitle: "Trova il tuo immobile ideale a Dubai per budget e tempistiche",
+    quizDesc: "Specifica tipologia, budget nella valuta preferita e requisiti di layout per ricevere direttamente un dossier verificato del costruttore.",
+    startQuizBtn: "Inizia il quiz (1 min)",
+    landmarksBadge: "Monumenti Architettonici",
+    landmarksTitle: "Grattacieli Iconici di Dubai",
+  },
+  tr: {
+    heritageTitle: "Kurumsal Miras ve Küresel Atıflar",
+    heritageDesc: "Springer Nature, Lund Üniversitesi ve Wikipedia'da 3.000'den fazla araştırma atfı",
+    aboutArchive: "Arşiv Hakkında →",
+    quizBadge: "Akıllı Emlak Eşleştirici",
+    quizTitle: "Bütçenize ve Zaman Çizelgenize Göre İdeal Dubai Mülkünüzü Bulun",
+    quizDesc: "Doğrulanmış geliştirici dosyasını doğrudan almak için mülk türünü, tercih edilen para birimi bütçesini ve plan gereksinimlerini belirtin.",
+    startQuizBtn: "Testi Başlat (1 dk)",
+    landmarksBadge: "Mimari Simgeler",
+    landmarksTitle: "Dubai'nin İkonik Gökdelenleri",
+  },
+  hi: {
+    heritageTitle: "संस्थागत विरासत और वैश्विक उद्धरण",
+    heritageDesc: "Springer Nature, लुंड विश्वविद्यालय और विकिपीडिया में 3,000 से अधिक शोध उद्धरण",
+    aboutArchive: "संग्रह के बारे में →",
+    quizBadge: "स्मार्ट प्रॉपर्टी मैचर",
+    quizTitle: "बजट और समयसीमा के अनुसार दुबई में अपनी आदर्श संपत्ति खोजें",
+    quizDesc: "सीधे सत्यापित डेवलपर डोज़ियर प्राप्त करने के लिए संपत्ति का प्रकार, पसंदीदा मुद्रा बजट और लेआउट आवश्यकताएं निर्दिष्ट करें।",
+    startQuizBtn: "क्विज़ शुरू करें (1 मिनट)",
+    landmarksBadge: "वास्तुकला के प्रतीक",
+    landmarksTitle: "दुबई की प्रतिष्ठित गगनचुंबी इमारतें",
+  },
+  ur: {
+    heritageTitle: "ادارہ جاتی ورثہ اور عالمی حوالہ جات",
+    heritageDesc: "Springer Nature، لنڈ یونیورسٹی اور ویکیپیڈیا میں 3,000 سے زائد تحقیقی حوالہ جات",
+    aboutArchive: "آرکائیو کے بارے میں ←",
+    quizBadge: "اسمارٹ پراپرٹی میچر",
+    quizTitle: "بجٹ اور ٹائم لائن کے مطابق دبئی میں اپنی مثالی پراپرٹی تلاش کریں",
+    quizDesc: "تصدیق شدہ ڈویلپر ڈوزیئر براہ راست حاصل کرنے کے لیے پراپرٹی کی قسم، ترجیحی کرنسی بجٹ اور لے آؤٹ کی ضروریات بتائیں۔",
+    startQuizBtn: "کوئز شروع کریں (1 منٹ)",
+    landmarksBadge: "تعمیراتی شاہکار",
+    landmarksTitle: "دبئی کی مشہور فلک بوس عمارتیں",
+  },
+};
+
 export default function Home() {
   const router = useRouter();
   const { t, lang, langInfo, isRtl } = useLang();
@@ -167,18 +290,14 @@ export default function Home() {
                 <div>
                   <div className="text-xs font-bold text-[#0F172A] flex items-center gap-2">
                     <span>
-                      {lang === "ru"
-                        ? "Институциональный авторитет и цитирования"
-                        : "Institutional Heritage & Global Citations"}
+                      {(HOME_I18N[lang] || HOME_I18N.en).heritageTitle}
                     </span>
                     <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#F1F5F9] text-[#475569] border border-[#CBD5E1]">
                       EST. 2006
                     </span>
                   </div>
                   <div className="text-[11px] text-[#64748B] mt-0.5">
-                    {lang === "ru"
-                      ? "Около 3 000 внешних ссылок • Цитируется в трудах исследователей Springer Nature, Lund University и Википедии"
-                      : "Over 3,000 research citations in Springer Nature, Lund University, and Wikipedia"}
+                    {(HOME_I18N[lang] || HOME_I18N.en).heritageDesc}
                   </div>
                 </div>
               </div>
@@ -186,7 +305,7 @@ export default function Home() {
                 href={`${langPrefix}/about/`}
                 className="shrink-0 text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] underline decoration-dotted underline-offset-4 whitespace-nowrap self-end sm:self-center"
               >
-                {lang === "ru" ? "Об архиве →" : "About Archive →"}
+                {(HOME_I18N[lang] || HOME_I18N.en).aboutArchive}
               </Link>
             </div>
           </div>
@@ -199,17 +318,13 @@ export default function Home() {
           <div className="p-6 sm:p-8 rounded-3xl bg-white border border-[#E2E8F0] shadow-sm flex flex-col lg:flex-row items-center justify-between gap-6">
             <div className="space-y-2 text-center lg:text-left">
               <div className="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-[#8C6A48]/15 text-[#8C6A48] border border-[#8C6A48]/30 uppercase tracking-wider">
-                {lang === "ru" ? "Интерактивный подбор объекта" : "Smart Property Matcher"}
+                {(HOME_I18N[lang] || HOME_I18N.en).quizBadge}
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] font-heading">
-                {lang === "ru"
-                  ? "Подберите недвижимость в Дубае под ваш бюджет и цели"
-                  : "Find Your Ideal Dubai Property by Budget & Timeline"}
+                {(HOME_I18N[lang] || HOME_I18N.en).quizTitle}
               </h2>
               <p className="text-sm text-[#64748B] max-w-xl">
-                {lang === "ru"
-                  ? "Укажите тип недвижимости, бюджет в удобной валюте, интересующую площадь и получите персональный реестр свободных лотов от аккредитованных RERA-брокеров."
-                  : "Specify property type, preferred currency budget, and layout requirements to receive a verified developer dossier directly."}
+                {(HOME_I18N[lang] || HOME_I18N.en).quizDesc}
               </p>
             </div>
 
@@ -219,7 +334,7 @@ export default function Home() {
                 onClick={() => openQuiz()}
                 className="px-8 py-4 rounded-2xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-sm sm:text-base shadow-md transition-all transform hover:scale-105 active:scale-95 flex items-center gap-3 cursor-pointer"
               >
-                <span>Начать квиз (1 мин)</span>
+                <span>{(HOME_I18N[lang] || HOME_I18N.en).startQuizBtn}</span>
                 <span>➡️</span>
               </button>
             </div>
@@ -233,10 +348,10 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <span className="text-xs font-bold text-[#8C6A48] tracking-wider uppercase block">
-                {lang === "ru" ? "Архитектурные символы" : "Architectural Landmarks"}
+                {(HOME_I18N[lang] || HOME_I18N.en).landmarksBadge}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] font-heading mt-1">
-                {lang === "ru" ? "Культовые небоскрёбы Дубая" : "Iconic Dubai Skyscrapers"}
+                {(HOME_I18N[lang] || HOME_I18N.en).landmarksTitle}
               </h2>
             </div>
             <Link

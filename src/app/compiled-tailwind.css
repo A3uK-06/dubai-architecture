@@ -669,6 +669,12 @@
   .h-\[54px\] {
     height: 54px;
   }
+  .h-\[84px\] {
+    height: 84px;
+  }
+  .h-\[92px\] {
+    height: 92px;
+  }
   .h-auto {
     height: auto;
   }
@@ -743,6 +749,12 @@
   }
   .w-72 {
     width: calc(var(--spacing) * 72);
+  }
+  .w-\[84px\] {
+    width: 84px;
+  }
+  .w-\[92px\] {
+    width: 92px;
   }
   .w-auto {
     width: auto;
@@ -3392,6 +3404,9 @@
     }
     .sm\:col-span-4 {
       grid-column: span 4 / span 4;
+    }
+    .sm\:flex {
+      display: flex;
     }
     .sm\:inline {
       display: inline;
