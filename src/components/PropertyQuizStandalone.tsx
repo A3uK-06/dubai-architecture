@@ -933,6 +933,35 @@ export default function PropertyQuizStandalone() {
                   <span>{tq.telegramBtn}</span>
                 </button>
               </div>
+
+              {/* Desktop-only QR Code for WhatsApp */}
+              <div className="hidden sm:flex items-center gap-4 p-4 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] text-left">
+                <img
+                  src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=6&data=${encodeURIComponent(
+                    `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${encodeURIComponent(
+                      siteLang === "ru"
+                        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
+                        : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
+                    )}`
+                  )}`}
+                  alt="WhatsApp QR"
+                  width={92}
+                  height={92}
+                  className="w-[92px] h-[92px] rounded-lg bg-white border border-[#E2E8F0] shrink-0"
+                />
+                <div className="space-y-1">
+                  <div className="text-sm font-bold text-[#0F172A]">
+                    {siteLang === "ru"
+                      ? "Удобнее с телефона?"
+                      : "Prefer your phone?"}
+                  </div>
+                  <p className="text-xs leading-snug text-[#64748B]">
+                    {siteLang === "ru"
+                      ? "Отсканируйте QR-код камерой — сразу откроется чат в WhatsApp с готовым текстом вашей заявки."
+                      : "Scan the QR code with your camera to open WhatsApp with your inquiry pre-filled."}
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         )}
