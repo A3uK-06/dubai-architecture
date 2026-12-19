@@ -8,6 +8,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import Tracker from "@/components/Tracker";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import CookieConsent from "@/components/CookieConsent";
 import { getSeoAlternates } from "@/lib/seoAlternates";
 
 export const viewport: Viewport = {
@@ -122,8 +123,22 @@ export default function RootLayout({
                   }
                 } catch(e) {}
                 window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
                 window.gtag = function(){window.dataLayer.push(arguments);};
+                var consentState = 'denied';
+                try {
+                  var lsConsent = localStorage.getItem('da_cookie_consent');
+                  var ckConsent = /(?:^|;\\s*)da_cookie_consent=(accepted|declined)(?:;|$)/.exec(document.cookie || '');
+                  var val = lsConsent || (ckConsent ? ckConsent[1] : null);
+                  if (val === 'accepted') consentState = 'granted';
+                } catch(e) {}
+                window.gtag('consent', 'default', {
+                  analytics_storage: consentState,
+                  ad_storage: consentState,
+                  ad_user_data: consentState,
+                  ad_personalization: consentState,
+                  wait_for_update: 500
+                });
+                window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
                 var s = document.createElement('script');
                 s.async = true;
                 s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P5QVMKMB';
@@ -156,6 +171,7 @@ export default function RootLayout({
           {children}
           <Footer />
           <FloatingWhatsApp />
+          <CookieConsent />
         </Providers>
       </body>
     </html>

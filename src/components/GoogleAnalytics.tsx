@@ -5,6 +5,7 @@ import Script from "next/script";
 import { isOwnerExcluded, setOwnerExclusion } from "@/lib/ownerExclusion";
 import { useLang } from "@/context/LangContext";
 import { setClarityTag } from "@/lib/analytics";
+import { getCookieConsent } from "@/lib/cookieConsent";
 
 const RAW_GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
 const RAW_GTM_ID = process.env.NEXT_PUBLIC_GTM_ID?.trim();
@@ -79,8 +80,27 @@ export default function GoogleAnalytics() {
       console.info("🛡️ [Dubai Architecture] Ghost mode active: Analytics disabled.");
     } else {
       setClarityTag("lang", lang);
+      const consent = getCookieConsent();
+      const win = window as unknown as { clarity?: (...args: unknown[]) => void };
+      if (typeof win.clarity === "function" && consent) {
+        win.clarity("consent", consent === "accepted");
+      }
     }
   }, [excluded, lang]);
+
+  // Listen for user cookie consent updates
+  useEffect(() => {
+    if (typeof window === "undefined" || excluded) return;
+    const onConsentChange = (e: Event) => {
+      const detail = (e as CustomEvent<string>).detail;
+      const win = window as unknown as { clarity?: (...args: unknown[]) => void };
+      if (typeof win.clarity === "function") {
+        win.clarity("consent", detail === "accepted");
+      }
+    };
+    window.addEventListener("dubai-consent-change", onConsentChange);
+    return () => window.removeEventListener("dubai-consent-change", onConsentChange);
+  }, [excluded]);
 
   // If excluded, render nothing — complete blackout
   if (excluded) {
