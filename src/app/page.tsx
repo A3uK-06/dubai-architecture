@@ -492,7 +492,7 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => openQuiz()}
-                className="px-7 py-4 rounded-xl font-bold text-sm sm:text-base bg-[#8C6A48] hover:bg-[#78593A] text-white transition-all shadow-lg transform hover:scale-[1.02] active:scale-95 flex items-center gap-2 cursor-pointer"
+                className="px-7 py-4 rounded-xl font-bold text-sm sm:text-base bg-[#8C6A48] hover:bg-[#6D5135] text-white transition-all shadow-lg shadow-[#8C6A48]/20 transform hover:scale-[1.02] active:scale-95 flex items-center gap-2 cursor-pointer"
               >
                 <span>🏛️</span>
                 <span>{(HOME_I18N[lang] || HOME_I18N.en).startAdvisoryQuiz}</span>
@@ -501,14 +501,14 @@ export default function Home() {
 
               <Link
                 href={`${langPrefix}/buildings/`}
-                className="px-6 py-4 rounded-xl font-bold text-sm sm:text-base bg-[#0F172A] hover:bg-[#1E293B] text-white transition-all shadow-sm cursor-pointer"
+                className="px-6 py-4 rounded-xl font-semibold text-sm sm:text-base bg-white hover:bg-[#F8FAFC] text-[#0F172A] border border-[#CBD5E1] transition-all cursor-pointer"
               >
                 {t.hero.ctaCatalog}
               </Link>
 
               <Link
                 href={`${langPrefix}/districts/`}
-                className="px-5 py-4 rounded-xl font-semibold text-sm sm:text-base bg-white hover:bg-[#F8FAFC] text-[#0F172A] border border-[#CBD5E1] transition-all shadow-sm cursor-pointer"
+                className="px-3 py-4 font-semibold text-sm sm:text-base text-[#475569] hover:text-[#0F172A] underline underline-offset-4 decoration-[#CBD5E1] hover:decoration-[#0F172A] transition-colors cursor-pointer"
               >
                 {t.nav.districts}
               </Link>
@@ -565,7 +565,7 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => openQuiz()}
-                className="px-8 py-4 rounded-2xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-sm sm:text-base shadow-md transition-all transform hover:scale-105 active:scale-95 flex items-center gap-3 cursor-pointer"
+                className="px-8 py-4 rounded-2xl bg-[#8C6A48] hover:bg-[#6D5135] text-white font-bold text-sm sm:text-base shadow-md shadow-[#8C6A48]/20 transition-all transform hover:scale-105 active:scale-95 flex items-center gap-3 cursor-pointer"
               >
                 <span>{(HOME_I18N[lang] || HOME_I18N.en).startQuizBtn}</span>
                 <span>➡️</span>
