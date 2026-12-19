@@ -570,6 +570,7 @@ async function main() {
   const { BUILDINGS } = await import("../src/data/buildings.ts");
   const { DISTRICTS } = await import("../src/data/districts.ts");
   const { DEVELOPERS } = await import("../src/data/developers.ts");
+  const { DISTRICT_COMPARISONS } = await import("../src/data/comparisons.ts");
   const locContent = await import("../src/data/localizedContent.ts");
 
   const staticRoutes = [
@@ -577,6 +578,7 @@ async function main() {
     "buildings",
     "districts",
     "developers",
+    "compare",
     "calculator",
     "golden-visa",
     "methodology",
@@ -676,6 +678,22 @@ async function main() {
       });
 
       const destDir = path.join(outDir, langCode, "developers", dev.slug);
+      fs.mkdirSync(destDir, { recursive: true });
+      fs.writeFileSync(path.join(destDir, "index.html"), html, "utf-8");
+      generatedPagesCount++;
+    }
+
+    // 5. Process Comparisons
+    for (const cmp of DISTRICT_COMPARISONS) {
+      const srcHtmlPath = path.join(outDir, "compare", cmp.slug, "index.html");
+      if (!fs.existsSync(srcHtmlPath)) continue;
+
+      const html = applyLocalizedSeo(fs.readFileSync(srcHtmlPath, "utf-8"), {
+        lang,
+        routePath: `/compare/${cmp.slug}/`,
+      });
+
+      const destDir = path.join(outDir, langCode, "compare", cmp.slug);
       fs.mkdirSync(destDir, { recursive: true });
       fs.writeFileSync(path.join(destDir, "index.html"), html, "utf-8");
       generatedPagesCount++;
