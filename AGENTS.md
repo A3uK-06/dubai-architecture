@@ -21,8 +21,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
    - Always supply responsive `sizes` attribute.
    - **Image `alt` Text (SEO & Accessibility)**:
      - Always use the localized helpers in `src/lib/imageAlt.ts` (`getBuildingImageAlt(name, district, lang)`, `getDistrictImageAlt(name, lang)`, `getQrCodeAlt(lang)`).
+     - For any new image type, add a matching helper in `src/lib/imageAlt.ts` translated into all 10 site languages (`en`, `ru`, `ar`, `zh`, `de`, `fr`, `it`, `tr`, `hi`, `ur`).
      - Keep alts natural, specific, and concise (~50–90 chars, under 125 chars). Do not stuff height/metrics or repetitive keywords.
-     - For purely decorative background images or icons next to visible text, use `alt=""`.
+     - For purely decorative background images or icons next to visible text, use `alt=""` (no spaces).
 3. **Fonts & Scripts**:
    - Fonts are self-hosted via `next/font/google`.
    - Heavy client tracking scripts (Clarity) use `strategy="lazyOnload"`.
