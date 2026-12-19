@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { useLang } from "@/context/LangContext";
+import { getQrCodeAlt } from "@/lib/imageAlt";
 import { getAttributionData } from "@/lib/attribution";
 import { dispatchLead } from "@/lib/leadRouting";
 import { trackEvent } from "@/lib/analytics";
@@ -956,7 +957,7 @@ export default function PropertyQuizStandalone() {
                         : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
                     )}`
                   )}`}
-                  alt="WhatsApp QR"
+                  alt={getQrCodeAlt(siteLang)}
                   width={92}
                   height={92}
                   className="w-[92px] h-[92px] rounded-lg bg-white border border-[#E2E8F0] shrink-0"

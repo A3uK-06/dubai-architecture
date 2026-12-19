@@ -3,6 +3,7 @@
 import React, { useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { getBuildingImageAlt } from "@/lib/imageAlt";
 import { Developer, getLocalizedDeveloper } from "@/data/developers";
 import { Building } from "@/data/buildings";
 import { useLang } from "@/context/LangContext";
@@ -157,7 +158,7 @@ export default function DeveloperDetailClient({
                       <div className="relative h-48 w-full overflow-hidden bg-[#0F172A]">
                         <Image
                           src={building.image}
-                          alt={building.name}
+                          alt={getBuildingImageAlt(building.name, building.district, lang)}
                           fill
                           sizes="(max-width: 768px) 100vw, 50vw"
                           className="object-cover group-hover:scale-105 transition-transform duration-500"

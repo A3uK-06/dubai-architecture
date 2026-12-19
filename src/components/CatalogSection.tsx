@@ -3,6 +3,7 @@
 import React, { useState, useMemo, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { getBuildingImageAlt } from "@/lib/imageAlt";
 import { BUILDINGS } from "@/data/buildings";
 import { DISTRICTS } from "@/data/districts";
 import { useLang } from "@/context/LangContext";
@@ -482,7 +483,7 @@ export default function CatalogSection() {
                 <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-[#0F172A] photo-gold-sheen">
                   <Image
                     src={building.image}
-                    alt={building.name}
+                    alt={getBuildingImageAlt(building.name, building.district, lang)}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"

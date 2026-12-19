@@ -19,6 +19,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
    - `priority` is STRICTLY reserved for the single LCP Hero image of a page.
    - Cards, related listings, and modals must omit `priority` and use native lazy loading.
    - Always supply responsive `sizes` attribute.
+   - **Image `alt` Text (SEO & Accessibility)**:
+     - Always use the localized helpers in `src/lib/imageAlt.ts` (`getBuildingImageAlt(name, district, lang)`, `getDistrictImageAlt(name, lang)`, `getQrCodeAlt(lang)`).
+     - Keep alts natural, specific, and concise (~50–90 chars, under 125 chars). Do not stuff height/metrics or repetitive keywords.
+     - For purely decorative background images or icons next to visible text, use `alt=""`.
 3. **Fonts & Scripts**:
    - Fonts are self-hosted via `next/font/google`.
    - Heavy client tracking scripts (Clarity) use `strategy="lazyOnload"`.

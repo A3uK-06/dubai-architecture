@@ -3,6 +3,7 @@
 import React, { useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { getDistrictImageAlt } from "@/lib/imageAlt";
 import { DISTRICTS } from "@/data/districts";
 import { useLang } from "@/context/LangContext";
 import { localeHref } from "@/i18n/languages";
@@ -46,7 +47,7 @@ export default function DistrictsSection() {
               <div className="relative h-56 w-full overflow-hidden bg-[#0F172A] photo-gold-sheen">
                 <Image
                   src={district.image}
-                  alt={district.name}
+                  alt={getDistrictImageAlt(district.name, lang)}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

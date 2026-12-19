@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useCallback, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { useLang } from "@/context/LangContext";
+import { getQrCodeAlt } from "@/lib/imageAlt";
 import { getAttributionData } from "@/lib/attribution";
 import { dispatchLead } from "@/lib/leadRouting";
 import { trackEvent } from "@/lib/analytics";
@@ -1023,7 +1024,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                           : `Hello! I submitted a property inquiry on Dubai Architecture.\nTower: ${targetTower || "Custom selection"}\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
                       )}`
                     )}`}
-                    alt="WhatsApp QR"
+                    alt={getQrCodeAlt(siteLang)}
                     width={84}
                     height={84}
                     className="w-[84px] h-[84px] rounded-lg bg-white border border-[#E2E8F0] shrink-0"

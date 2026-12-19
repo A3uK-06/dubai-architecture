@@ -3,6 +3,7 @@
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { getBuildingImageAlt } from "@/lib/imageAlt";
 import { Building, BUILDINGS } from "@/data/buildings";
 import { getDeveloperForBuilding } from "@/data/developers";
 import { getLocalizedBuildingAuditReview, AUDIT_UI_LABELS } from "@/data/localizedAuditReview";
@@ -290,7 +291,7 @@ export default function BuildingDetailClient({
         >
           <Image
             src={building.image}
-            alt={building.name}
+            alt={getBuildingImageAlt(building.name, building.district, lang)}
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
@@ -967,7 +968,7 @@ export default function BuildingDetailClient({
                   <div className="relative h-44 w-full overflow-hidden bg-[#EFECE4] photo-gold-sheen">
                     <Image
                       src={rel.image}
-                      alt={rel.name}
+                      alt={getBuildingImageAlt(rel.name, rel.district, lang)}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import { getBuildingImageAlt, getDistrictImageAlt } from "@/lib/imageAlt";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useLang } from "@/context/LangContext";
@@ -426,7 +427,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image
             src="/images/hero-dubai-skyline.webp"
-            alt="Dubai Architectural Skyline"
+            alt=""
             fill
             priority
             sizes="100vw"
@@ -638,7 +639,7 @@ export default function Home() {
                   <Link href={`${langPrefix}/buildings/${building.slug}/`} className="relative h-56 w-full block overflow-hidden bg-stone-100">
                     <Image
                       src={building.image}
-                      alt={building.name}
+                      alt={getBuildingImageAlt(building.name, building.district, lang)}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
@@ -730,7 +731,7 @@ export default function Home() {
                   <div className="relative h-44 w-full bg-stone-100 overflow-hidden">
                     <Image
                       src={district.image}
-                      alt={district.name}
+                      alt={getDistrictImageAlt(district.name, lang)}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
