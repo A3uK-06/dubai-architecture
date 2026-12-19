@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { getBuildingImageAlt, getDistrictImageAlt } from "@/lib/imageAlt";
@@ -11,6 +11,8 @@ import { localeHref } from "@/i18n/languages";
 import { getLocalizedDistrict, getLocalizedBuilding } from "@/data/localizedContent";
 import SchemaOrg from "@/components/SchemaOrg";
 import InvestmentLivabilityMatrix from "@/components/InvestmentLivabilityMatrix";
+import PropertyQuizModal from "@/components/PropertyQuizModal";
+import { trackEvent } from "@/lib/analytics";
 
 interface DistrictDetailClientProps {
   initialDistrict: District;
@@ -20,6 +22,23 @@ export default function DistrictDetailClient({
   initialDistrict,
 }: DistrictDetailClientProps) {
   const { t, lang } = useLang();
+  const [isQuizOpen, setIsQuizOpen] = useState(false);
+
+  const quizBridge = useMemo(() => {
+    const map: Record<string, { text: string; cta: string }> = {
+      en: { text: "Looking for properties in this district matching your budget and goal?", cta: "Open 1-min selection quiz →" },
+      ru: { text: "Ищете объекты в этом районе под ваш бюджет и цель?", cta: "Заполнить анкету подбора →" },
+      ar: { text: "تبحث عن عقارات في هذه المنطقة تناسب ميزانيتك وهدفك؟", cta: "افتح استبيان الاختيار →" },
+      zh: { text: "正在寻找该区域符合您预算和目标的房产？", cta: "打开1分钟筛选问卷 →" },
+      de: { text: "Suchen Sie Immobilien in diesem Bezirk passend zu Budget und Ziel?", cta: "Kurz-Fragebogen öffnen →" },
+      fr: { text: "Vous cherchez des biens dans ce quartier adaptés à votre budget ?", cta: "Ouvrir le questionnaire (1 min) →" },
+      it: { text: "Cerchi immobili in questo quartiere adatti al tuo budget?", cta: "Apri il questionario (1 min) →" },
+      tr: { text: "Bu bölgede bütçenize ve hedefinize uygun mülk mü arıyorsunuz?", cta: "1 dk anketi aç →" },
+      hi: { text: "क्या आप इस जिले में अपने बजट के अनुसार प्रॉपर्टी खोज रहे हैं?", cta: "1-मिनट क्विज़ खोलें →" },
+      ur: { text: "کیا آپ اس علاقے میں اپنے بجٹ کے مطابق پراپرٹی تلاش کر رہے ہیں؟", cta: "1 منٹ کوئز کھولیں →" },
+    };
+    return map[lang] || map.en;
+  }, [lang]);
 
   const district = useMemo(() => {
     return getLocalizedDistrict(initialDistrict, lang);
@@ -416,7 +435,29 @@ export default function DistrictDetailClient({
             </div>
           )}
         </section>
+
+        {/* Contextual Quiz Bridge */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-5 px-6 rounded-2xl border border-[#E5DFD3] bg-[#FAF8F5]">
+          <span className="text-sm text-[#475569] font-medium">
+            {quizBridge.text}
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              trackEvent("open_quiz_from_district", { district: district.slug, district_name: district.name });
+              setIsQuizOpen(true);
+            }}
+            className="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-[#8C6A48] hover:bg-[#6D5135] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm cursor-pointer"
+          >
+            {quizBridge.cta}
+          </button>
+        </div>
       </div>
+      <PropertyQuizModal
+        isOpen={isQuizOpen}
+        onClose={() => setIsQuizOpen(false)}
+        targetTower={district.name}
+      />
     </article>
   );
 }

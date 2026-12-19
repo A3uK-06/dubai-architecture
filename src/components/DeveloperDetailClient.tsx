@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { getBuildingImageAlt } from "@/lib/imageAlt";
@@ -11,6 +11,8 @@ import { localeHref } from "@/i18n/languages";
 import { useCurrency } from "@/context/CurrencyContext";
 import { getLocalizedBuilding } from "@/data/localizedContent";
 import { DEVELOPERS_PAGE_I18N } from "@/data/localizedDevelopersPage";
+import PropertyQuizModal from "@/components/PropertyQuizModal";
+import { trackEvent } from "@/lib/analytics";
 
 interface DeveloperDetailClientProps {
   initialDeveloper: Developer;
@@ -23,6 +25,23 @@ export default function DeveloperDetailClient({
 }: DeveloperDetailClientProps) {
   const { lang } = useLang();
   const { formatPriceString } = useCurrency();
+  const [isQuizOpen, setIsQuizOpen] = useState(false);
+
+  const quizBridge = useMemo(() => {
+    const map: Record<string, { text: string; cta: string }> = {
+      en: { text: "Want a shortlist of projects from this developer for your budget?", cta: "Open 1-min selection quiz →" },
+      ru: { text: "Нужна подборка проектов этого застройщика под ваш бюджет?", cta: "Заполнить анкету подбора →" },
+      ar: { text: "هل تريد قائمة بمشاريع هذا المطور تناسب ميزانيتك؟", cta: "افتح استبيان الاختيار →" },
+      zh: { text: "想获取该开发商符合您预算的项目清单？", cta: "打开1分钟筛选问卷 →" },
+      de: { text: "Möchten Sie eine Auswahl von Projekten dieses Entwicklers?", cta: "Kurz-Fragebogen öffnen →" },
+      fr: { text: "Vous souhaitez une sélection de projets de ce promoteur ?", cta: "Ouvrir le questionnaire (1 min) →" },
+      it: { text: "Vuoi una selezione di progetti di questo sviluppatore?", cta: "Apri il questionario (1 min) →" },
+      tr: { text: "Bu geliştiricinin bütçenize uygun projelerini mi istiyorsunuz?", cta: "1 dk anketi aç →" },
+      hi: { text: "क्या आप अपने बजट के लिए इस डेवलपर की परियोजनाएं चाहते हैं?", cta: "1-मिनट क्विज़ खोलें →" },
+      ur: { text: "کیا آپ اپنے بجٹ کے لیے اس ڈویلپر کے منصوبے چاہتے ہیں؟", cta: "1 منٹ کوئز کھولیں →" },
+    };
+    return map[lang] || map.en;
+  }, [lang]);
   const tD = DEVELOPERS_PAGE_I18N[lang] || DEVELOPERS_PAGE_I18N.en;
 
   const homeUrl = localeHref("/", lang);
@@ -226,6 +245,17 @@ export default function DeveloperDetailClient({
                 </div>
               </div>
 
+              <button
+                type="button"
+                onClick={() => {
+                  trackEvent("open_quiz_from_developer", { developer: developer.slug, developer_name: developer.name });
+                  setIsQuizOpen(true);
+                }}
+                className="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#8C6A48] hover:bg-[#6D5135] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md shadow-[#8C6A48]/20 cursor-pointer"
+              >
+                {quizBridge.cta}
+              </button>
+
               <a
                 href={`https://wa.me/79184263387?text=${encodeURIComponent(
                   tD.getWhatsAppMessage(developer.name)
@@ -250,6 +280,11 @@ export default function DeveloperDetailClient({
           </div>
         </div>
       </div>
+      <PropertyQuizModal
+        isOpen={isQuizOpen}
+        onClose={() => setIsQuizOpen(false)}
+        targetTower={developer.name}
+      />
     </article>
   );
 }
