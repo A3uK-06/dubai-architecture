@@ -59,7 +59,7 @@ export default function Header() {
                   Dubai Architecture
                 </span>
                 <span className="hidden sm:inline-block px-2 py-0.5 text-xs font-semibold bg-[#F1F5F9] text-[#64748B] border border-[#E2E8F0] rounded-md font-mono">
-                  EST. 2008
+                  EST. 2006
                 </span>
               </div>
               <span className="text-xs sm:text-sm text-[#64748B] font-mono tracking-wider">

@@ -715,7 +715,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Regulatory & Compliance",
     "disclaimer": "Dubai-Architecture.info is an independent architectural encyclopedia and research archive established in 2006. Real estate brokerage services comply with Dubai Land Department (DLD) and Real Estate Regulatory Agency (RERA) regulations.",
     "rightsReserved": "All rights reserved. Historical architectural database since 2006.",
-    "historicalArchiveNote": "Preserving architectural heritage and vertical urbanism in Dubai for over 18 years."
+    "historicalArchiveNote": "Preserving architectural heritage and vertical urbanism in Dubai for over 20 years."
   }
 },
   ru: {
@@ -1073,7 +1073,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Регулирование и право",
     "disclaimer": "Dubai-Architecture.info — независимый архитектурный и исследовательский архив, основанный в 2006 году. Брокерские услуги соответствуют регуляторным стандартам DLD и RERA.",
     "rightsReserved": "Все права защищены. Историческая база данных архитектуры с 2006 года.",
-    "historicalArchiveNote": "Сохраняем архитектурное наследие и вертикальный урбанизм Дубая на протяжении более 18 лет."
+    "historicalArchiveNote": "Сохраняем архитектурное наследие и вертикальный урбанизм Дубая на протяжении более 20 лет."
   }
 },
   ar: {
@@ -1431,7 +1431,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "الأنظمة والامتثال القانوني",
     "disclaimer": "موقع Dubai-Architecture.info هو أرشيف وبحث معماري مستقل تأسس عام 2006. تخضع خدمات الوساطة العقارية لأنظمة دائرة الأراضي والأملاك ومؤسسة التنظيم العقاري في دبي (ريرا).",
     "rightsReserved": "جميع الحقوق محفوظة. قاعدة البيانات المعمارية التاريخية منذ 2006.",
-    "historicalArchiveNote": "حفظ التراث المعماري والعمران العمودي لمدينة دبي لأكثر من 18 عاماً."
+    "historicalArchiveNote": "حفظ التراث المعماري والعمران العمودي لمدينة دبي لأكثر من 20 عاماً."
   }
 },
   zh: {
@@ -1789,7 +1789,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "行业监管与合规声明",
     "disclaimer": "Dubai-Architecture.info 创立于2006年，为独立建筑学研究及历史数据库。所有房产经纪咨询均严格遵守迪拜土地局 (DLD) 和不动产监管局 (RERA) 现行法律法规。",
     "rightsReserved": "保留所有权利。始于2006年的历史建筑资料数据库。",
-    "historicalArchiveNote": "持续18年守护迪拜垂直建筑遗产与城市天际线演进历史。"
+    "historicalArchiveNote": "持续20年守护迪拜垂直建筑遗产与城市天际线演进历史。"
   }
 },
   de: {
@@ -2147,7 +2147,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Regulierung & Recht",
     "disclaimer": "Dubai-Architecture.info ist ein unabhängiges Architektur- und Forschungsarchiv, gegründet 2006. Maklerdienstleistungen unterliegen den Vorschriften des DLD und der RERA.",
     "rightsReserved": "Alle Rechte vorbehalten. Historische Architekturdatenbank seit 2006.",
-    "historicalArchiveNote": "Bewahrung des architektonischen Erbes und des vertikalen Urbanismus in Dubai seit über 18 Jahren."
+    "historicalArchiveNote": "Bewahrung des architektonischen Erbes und des vertikalen Urbanismus in Dubai seit über 20 Jahren."
   }
 },
   fr: {
@@ -2505,7 +2505,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Cadre légal & Réglementation",
     "disclaimer": "Dubai-Architecture.info est une base documentaire architecturale indépendante créée en 2006. Les prestations d'intermédiation respectent les lois du DLD et de la RERA.",
     "rightsReserved": "Tous droits réservés. Base de données architecturale historique depuis 2006.",
-    "historicalArchiveNote": "Plus de 18 ans au service de la préservation du patrimoine architectural vertical de Dubaï."
+    "historicalArchiveNote": "Plus de 20 ans au service de la préservation du patrimoine architectural vertical de Dubaï."
   }
 },
   hi: {
@@ -2863,7 +2863,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "नियामक और कानूनी अनुपालन",
     "disclaimer": "Dubai-Architecture.info 2006 में स्थापित एक स्वतंत्र वास्तुशिल्प विश्वकोश है। ब्रोकरेज सेवाएं दुबई भूमि विभाग (DLD) और रेरा (RERA) के नियमों का पालन करती हैं।",
     "rightsReserved": "सर्वाधिकार सुरक्षित। 2006 से ऐतिहासिक वास्तुशिल्प डेटाबेस।",
-    "historicalArchiveNote": "18 से अधिक वर्षों से दुबई की स्थापत्य विरासत और गगनचुंबी इमारतों का संरक्षण।"
+    "historicalArchiveNote": "20 से अधिक वर्षों से दुबई की स्थापत्य विरासत और गगनचुंबी इमारतों का संरक्षण।"
   }
 },
   ur: {
@@ -3221,7 +3221,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "قوانین اور قواعد و ضوابط",
     "disclaimer": "Dubai-Architecture.info 2006 میں قائم کیا گیا ایک آزاد تعمیراتی تحقیقی ڈیٹا بیس ہے۔ ریئل اسٹیٹ کی تمام خدمات DLD اور RERA کے قوانین کے مطابق ہیں۔",
     "rightsReserved": "جملہ حقوق محفوظ ہیں۔ 2006 سے تاریخی تعمیراتی ڈیٹا بیس۔",
-    "historicalArchiveNote": "18 سال سے زیادہ عرصے سے دبئی کے تعمیراتی ورثے اور عمودی شہروں کی حفاظت۔"
+    "historicalArchiveNote": "20 سال سے زیادہ عرصے سے دبئی کے تعمیراتی ورثے اور عمودی شہروں کی حفاظت۔"
   }
 },
   it: {
@@ -3579,7 +3579,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Regolamentazione & Aspetti Legali",
     "disclaimer": "Dubai-Architecture.info è un archivio di ricerca indipendente fondato nel 2006. I servizi di intermediazione immobiliare rispettano le normative ufficiali DLD e RERA.",
     "rightsReserved": "Tutti i diritti riservati. Database storico di architettura dal 2006.",
-    "historicalArchiveNote": "Custodiamo il patrimonio architettonico e l'urbanesimo verticale di Dubai da oltre 18 anni."
+    "historicalArchiveNote": "Custodiamo il patrimonio architettonico e l'urbanesimo verticale di Dubai da oltre 20 anni."
   }
 },
   tr: {
@@ -3937,7 +3937,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "legalTitle": "Mevzuat ve Yasal Uyum",
     "disclaimer": "Dubai-Architecture.info, 2006 yılında kurulmuş bağımsız bir mimari araştırma arşividir. Tüm aracılık hizmetleri DLD ve RERA yasal standartlarına tam uygundur.",
     "rightsReserved": "Tüm hakları saklıdır. 2006'dan beri tarihi mimari veritabanı.",
-    "historicalArchiveNote": "18 yılı aşkın süredir Dubai'nin dikey şehircilik ve mimari mirasını koruyoruz."
+    "historicalArchiveNote": "20 yılı aşkın süredir Dubai'nin dikey şehircilik ve mimari mirasını koruyoruz."
   }
 },
 };
