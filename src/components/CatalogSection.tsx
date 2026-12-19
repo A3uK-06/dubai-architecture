@@ -195,7 +195,7 @@ export default function CatalogSection() {
         </div>
 
         {/* Filter Controls Bar */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-white border border-[#E2E8F0] shadow-float-card mb-10 space-y-6">
+        <div className="p-5 sm:p-6 rounded-2xl bg-[#F8FAFC]/80 border border-[#E2E8F0] mb-10 space-y-5">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {/* Search Input - Architectural Visual Anchor */}
             <div>
@@ -385,7 +385,7 @@ export default function CatalogSection() {
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-bold tracking-wide transition-all border flex items-center gap-1.5 ${
                   filterProtectedView
                     ? "bg-emerald-700 text-white border-emerald-800 shadow-sm ring-2 ring-emerald-500/30"
-                    : "bg-white text-[#334155] border-[#CBD5E1] hover:border-emerald-500/60 shadow-2xs"
+                    : "bg-white text-[#475569] border-[#E2E8F0] hover:border-emerald-500/60"
                 }`}
               >
                 <span>{lifestyleI18n.protectedView}</span>
@@ -399,7 +399,7 @@ export default function CatalogSection() {
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-bold tracking-wide transition-all border flex items-center gap-1.5 ${
                   filterChillerFree
                     ? "bg-sky-700 text-white border-sky-800 shadow-sm ring-2 ring-sky-500/30"
-                    : "bg-white text-[#334155] border-[#CBD5E1] hover:border-sky-500/60 shadow-2xs"
+                    : "bg-white text-[#475569] border-[#E2E8F0] hover:border-sky-500/60"
                 }`}
               >
                 <span>{lifestyleI18n.chillerFree}</span>
@@ -413,7 +413,7 @@ export default function CatalogSection() {
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-bold tracking-wide transition-all border flex items-center gap-1.5 ${
                   filterWalkToMetro
                     ? "bg-amber-700 text-white border-amber-800 shadow-sm ring-2 ring-amber-500/30"
-                    : "bg-white text-[#334155] border-[#CBD5E1] hover:border-amber-500/60 shadow-2xs"
+                    : "bg-white text-[#475569] border-[#E2E8F0] hover:border-amber-500/60"
                 }`}
               >
                 <span>{lifestyleI18n.walkToMetro}</span>
@@ -427,7 +427,7 @@ export default function CatalogSection() {
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-bold tracking-wide transition-all border flex items-center gap-1.5 ${
                   filterGoldenVisa
                     ? "bg-purple-700 text-white border-purple-800 shadow-sm ring-2 ring-purple-500/30"
-                    : "bg-white text-[#334155] border-[#CBD5E1] hover:border-purple-500/60 shadow-2xs"
+                    : "bg-white text-[#475569] border-[#E2E8F0] hover:border-purple-500/60"
                 }`}
               >
                 <span>{lifestyleI18n.goldenVisa}</span>
@@ -477,7 +477,7 @@ export default function CatalogSection() {
               return (
               <div
                 key={building.id}
-                className="rounded-2xl border border-[#E2E8F0] bg-white overflow-hidden hover:border-[#0F172A]/40 transition-all duration-300 shadow-float-card hover:shadow-float-card-hover flex flex-col h-full group"
+                className="rounded-2xl border border-[#E2E8F0] bg-white overflow-hidden hover:border-[#8C6A48]/50 transition-all duration-300 shadow-sm hover:shadow-md flex flex-col h-full group"
               >
                 {/* 1. МЕДИА/ХЕДЕР с парящими бейджами и Overlapping-эффектом */}
                 <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-[#0F172A] photo-gold-sheen">
