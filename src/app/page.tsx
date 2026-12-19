@@ -475,7 +475,16 @@ export default function Home() {
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={t.hero.searchPlaceholder}
                   className={`w-full h-[54px] rounded-xl bg-white border border-[#CBD5E1] text-[#0F172A] placeholder-[#64748B] shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0F172A] transition-all text-sm sm:text-base ${
-                    isRtl ? "pr-14 pl-32" : "pl-14 pr-32"
+                    isRtl ? "pr-14 pl-40" : "pl-14 pr-40"
+                  }`}
+                />
+                {/* Soft fade-out mask before the submit button so long placeholders don't clip harshly */}
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute top-[1px] bottom-[1px] w-16 ${
+                    isRtl
+                      ? "left-[144px] bg-gradient-to-r from-white via-white/85 to-transparent"
+                      : "right-[144px] bg-gradient-to-l from-white via-white/85 to-transparent"
                   }`}
                 />
                 <button
