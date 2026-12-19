@@ -126,7 +126,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setIsQuizOpen(true)}
-              className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] transition-all shadow-soft-tint active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#0F172A] focus:ring-offset-2 cursor-pointer"
+              className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-[#8C6A48] hover:bg-[#6D5135] transition-all shadow-md shadow-[#8C6A48]/20 active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#8C6A48] focus:ring-offset-2 cursor-pointer"
             >
               {t.nav.contactBroker}
             </button>

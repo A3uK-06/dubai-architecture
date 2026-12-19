@@ -20,6 +20,7 @@ import ImageLightboxModal from "@/components/ImageLightboxModal";
 import AiQuickFactsAndCitations from "@/components/AiQuickFactsAndCitations";
 import InvestorRealityAudit from "@/components/InvestorRealityAudit";
 import ExplosiveInvestorAudit from "@/components/ExplosiveInvestorAudit";
+import PropertyQuizModal from "@/components/PropertyQuizModal";
 import { trackEvent } from "@/lib/analytics";
 import { useCurrency, CURRENCY_CODES } from "@/context/CurrencyContext";
 
@@ -35,6 +36,7 @@ export default function BuildingDetailClient({
   const [isLeadModalOpen, setIsLeadModalOpen] = useState(false);
   const [isDossierOpen, setIsDossierOpen] = useState(false);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
+  const [isQuizOpen, setIsQuizOpen] = useState(false);
   const [modalAction, setModalAction] = useState({ title: "", subtitle: "" });
 
   const building = useMemo(() => {
@@ -58,6 +60,114 @@ export default function BuildingDetailClient({
   }, [building, lang]);
 
   const bd = t.buildingDetail;
+
+  const navLabels = useMemo(() => {
+    const map: Record<LanguageCode, {
+      overview: string;
+      audit: string;
+      alternatives: string;
+      plans: string;
+      dld: string;
+      roi: string;
+      compareTitle: string;
+      compareSubtitle: string;
+      colBuilding: string;
+      colPrice: string;
+      colYield: string;
+      colService: string;
+      colYear: string;
+      colHeight: string;
+      currentBadge: string;
+      auditBridgeText: string;
+      auditBridgeCta: string;
+      compareBridgeText: string;
+      compareBridgeCta: string;
+      roiBridgeText: string;
+      roiBridgeCta: string;
+    }> = {
+      en: {
+        overview: "Overview", audit: "Audit", alternatives: "Alternatives", plans: "Plans", dld: "DLD", roi: "ROI",
+        compareTitle: "Compare with 3 alternatives in", compareSubtitle: "Side-by-side reference data from the same district — no form required.",
+        colBuilding: "Building", colPrice: "Starting Price", colYield: "Est. Yield", colService: "Service Charge", colYear: "Year", colHeight: "Height", currentBadge: "Current",
+        auditBridgeText: "Want to see how this compares to neighboring towers?", auditBridgeCta: "Compare 3 alternatives ↓",
+        compareBridgeText: "Need a curated shortlist tailored to your budget and goal?", compareBridgeCta: "Open 1-min selection quiz →",
+        roiBridgeText: "Want a custom calculation and options matching this budget?", roiBridgeCta: "Get tailored shortlist →",
+      },
+      ru: {
+        overview: "Обзор", audit: "Аудит", alternatives: "Альтернативы", plans: "Планировки", dld: "DLD", roi: "ROI",
+        compareTitle: "Сравнение с 3 альтернативами в", compareSubtitle: "Справочные данные по соседним зданиям района — без заявок и регистрации.",
+        colBuilding: "Здание", colPrice: "Цена от", colYield: "Доходность", colService: "Service Charge", colYear: "Год", colHeight: "Высота", currentBadge: "Текущий",
+        auditBridgeText: "Хотите увидеть, как этот объект смотрится на фоне соседей?", auditBridgeCta: "Сравнить 3 альтернативы ↓",
+        compareBridgeText: "Нужна подборка под ваш бюджет и цель (доход / жизнь / виза)?", compareBridgeCta: "Заполнить короткую анкету →",
+        roiBridgeText: "Нужен персональный расчёт и варианты под этот бюджет?", roiBridgeCta: "Перейти к подбору →",
+      },
+      ar: {
+        overview: "نظرة عامة", audit: "التدقيق", alternatives: "البدائل", plans: "المخططات", dld: "DLD", roi: "العائد",
+        compareTitle: "مقارنة مع 3 بدائل في", compareSubtitle: "بيانات مرجعية جنباً إلى جنب من نفس المنطقة — بدون نموذج.",
+        colBuilding: "المبنى", colPrice: "السعر من", colYield: "العائد", colService: "رسوم الخدمة", colYear: "السنة", colHeight: "الارتفاع", currentBadge: "الحالي",
+        auditBridgeText: "هل تريد معرفة كيف يقارن بالأبراج المجاورة؟", auditBridgeCta: "قارن 3 بدائل ↓",
+        compareBridgeText: "هل تحتاج إلى قائمة مخصصة لميزانيتك وهدفك؟", compareBridgeCta: "افتح استبيان الاختيار →",
+        roiBridgeText: "هل تريد حساباً مخصصاً وخيارات تناسب هذه الميزانية؟", roiBridgeCta: "احصل على ترشيحات مخصصة →",
+      },
+      zh: {
+        overview: "概览", audit: "审计", alternatives: "替代方案", plans: "户型", dld: "DLD", roi: "回报率",
+        compareTitle: "与同区域3个替代项目对比：", compareSubtitle: "同区参考数据对比——无需填写表单。",
+        colBuilding: "建筑", colPrice: "起价", colYield: "预估收益", colService: "物业费", colYear: "年份", colHeight: "高度", currentBadge: "当前",
+        auditBridgeText: "想了解它与周边建筑的对比吗？", auditBridgeCta: "对比3个替代方案 ↓",
+        compareBridgeText: "需要根据您的预算和目标定制清单吗？", compareBridgeCta: "打开1分钟筛选问卷 →",
+        roiBridgeText: "需要针对该预算的定制测算和房源吗？", roiBridgeCta: "获取定制推荐 →",
+      },
+      de: {
+        overview: "Überblick", audit: "Audit", alternatives: "Alternativen", plans: "Grundrisse", dld: "DLD", roi: "ROI",
+        compareTitle: "Vergleich mit 3 Alternativen in", compareSubtitle: "Referenzdaten aus demselben Bezirk — ohne Formular.",
+        colBuilding: "Gebäude", colPrice: "Ab Preis", colYield: "Rendite", colService: "Nebenkosten", colYear: "Jahr", colHeight: "Höhe", currentBadge: "Aktuell",
+        auditBridgeText: "Möchten Sie sehen, wie dieses Objekt im Vergleich zu Nachbarn abschneidet?", auditBridgeCta: "3 Alternativen vergleichen ↓",
+        compareBridgeText: "Benötigen Sie eine Auswahl passend zu Budget und Ziel?", compareBridgeCta: "Kurz-Fragebogen öffnen →",
+        roiBridgeText: "Möchten Sie eine individuelle Berechnung für dieses Budget?", roiBridgeCta: "Passende Auswahl anfordern →",
+      },
+      fr: {
+        overview: "Aperçu", audit: "Audit", alternatives: "Alternatives", plans: "Plans", dld: "DLD", roi: "ROI",
+        compareTitle: "Comparer avec 3 alternatives à", compareSubtitle: "Données de référence du même quartier — sans formulaire.",
+        colBuilding: "Immeuble", colPrice: "Prix dès", colYield: "Rendement", colService: "Charges", colYear: "Année", colHeight: "Hauteur", currentBadge: "Actuel",
+        auditBridgeText: "Voulez-vous voir comment il se compare aux tours voisines ?", auditBridgeCta: "Comparer 3 alternatives ↓",
+        compareBridgeText: "Besoin d'une sélection adaptée à votre budget et objectif ?", compareBridgeCta: "Ouvrir le questionnaire (1 min) →",
+        roiBridgeText: "Souhaitez-vous un calcul personnalisé pour ce budget ?", roiBridgeCta: "Obtenir une sélection →",
+      },
+      it: {
+        overview: "Panoramica", audit: "Audit", alternatives: "Alternative", plans: "Planimetrie", dld: "DLD", roi: "ROI",
+        compareTitle: "Confronto con 3 alternative a", compareSubtitle: "Dati di riferimento dello stesso quartiere — senza modulo.",
+        colBuilding: "Edificio", colPrice: "Prezzo da", colYield: "Rendimento", colService: "Spese", colYear: "Anno", colHeight: "Altezza", currentBadge: "Attuale",
+        auditBridgeText: "Vuoi vedere come si confronta con gli edifici vicini?", auditBridgeCta: "Confronta 3 alternative ↓",
+        compareBridgeText: "Cerchi una selezione su misura per budget e obiettivo?", compareBridgeCta: "Apri il questionario (1 min) →",
+        roiBridgeText: "Vuoi un calcolo personalizzato per questo budget?", roiBridgeCta: "Richiedi una selezione →",
+      },
+      tr: {
+        overview: "Genel Bakış", audit: "Denetim", alternatives: "Alternatifler", plans: "Planlar", dld: "DLD", roi: "ROI",
+        compareTitle: "Aynı bölgedeki 3 alternatifle karşılaştır:", compareSubtitle: "Aynı bölgeden referans veriler — form gerekmez.",
+        colBuilding: "Bina", colPrice: "Başlangıç", colYield: "Getiri", colService: "Aidat", colYear: "Yıl", colHeight: "Yükseklik", currentBadge: "Mevcut",
+        auditBridgeText: "Komşu kulelerle nasıl karşılaştırıldığını görmek ister misiniz?", auditBridgeCta: "3 alternatifi karşılaştır ↓",
+        compareBridgeText: "Bütçenize ve hedefinize uygun özel liste ister misiniz?", compareBridgeCta: "1 dk anketi aç →",
+        roiBridgeText: "Bu bütçe için özel hesaplama ve seçenekler ister misiniz?", roiBridgeCta: "Özel liste al →",
+      },
+      hi: {
+        overview: "अवलोकन", audit: "ऑडिट", alternatives: "विकल्प", plans: "प्लान", dld: "DLD", roi: "ROI",
+        compareTitle: "उसी क्षेत्र के 3 विकल्पों से तुलना:", compareSubtitle: "उसी जिले का संदर्भ डेटा — बिना किसी फॉर्म के।",
+        colBuilding: "इमारत", colPrice: "शुरुआती मूल्य", colYield: "रिटर्न", colService: "सर्विस चार्ज", colYear: "वर्ष", colHeight: "ऊंचाई", currentBadge: "वर्तमान",
+        auditBridgeText: "देखना चाहते हैं कि यह पास के टावरों से कैसा है?", auditBridgeCta: "3 विकल्पों की तुलना करें ↓",
+        compareBridgeText: "क्या आपको अपने बजट और लक्ष्य के लिए सूची चाहिए?", compareBridgeCta: "1-मिनट क्विज़ खोलें →",
+        roiBridgeText: "क्या इस बजट के लिए कस्टम गणना और विकल्प चाहिए?", roiBridgeCta: "व्यक्तिगत सूची प्राप्त करें →",
+      },
+      ur: {
+        overview: "جائزہ", audit: "آڈٹ", alternatives: "متبادل", plans: "نقشے", dld: "DLD", roi: "ROI",
+        compareTitle: "اسی علاقے کے 3 متبادل سے موازنہ:", compareSubtitle: "اسی ضلع کا حوالہ ڈیٹا — کسی فارم کی ضرورت نہیں۔",
+        colBuilding: "عمارت", colPrice: "شروعاتی قیمت", colYield: "منافع", colService: "سروس چارج", colYear: "سال", colHeight: "اونچائی", currentBadge: "موجودہ",
+        auditBridgeText: "دیکھنا چاہتے ہیں کہ یہ قریبی ٹاورز سے کیسا ہے؟", auditBridgeCta: "3 متبادل کا موازنہ کریں ↓",
+        compareBridgeText: "کیا آپ کو اپنے بجٹ اور مقصد کے لیے فہرست چاہیے؟", compareBridgeCta: "1 منٹ کوئز کھولیں →",
+        roiBridgeText: "کیا اس بجٹ کے لیے ذاتی حساب اور اختیارات چاہیے؟", roiBridgeCta: "ذاتی فہرست حاصل کریں →",
+      },
+    };
+    return map[lang] || map.en;
+  }, [lang]);
 
   const initialPrice = useMemo(() => {
     if (!building.startingPriceAed) return 2000000;
@@ -342,12 +452,38 @@ export default function BuildingDetailClient({
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 print:block">
           {/* Left 2 Columns: Full Engineering Passport & Architectural Analysis */}
           <div className="lg:col-span-2 space-y-16 print:w-full print:space-y-8">
-            
+            {/* Compact Section Anchor Bar */}
+            <nav
+              aria-label="Page sections"
+              className="sticky top-20 z-20 -mx-2 px-2 py-2 bg-white/90 backdrop-blur-md border-b border-[#E5DFD3] flex items-center gap-2 overflow-x-auto no-scrollbar print:hidden"
+            >
+              <a href="#overview" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors">
+                {navLabels.overview}
+              </a>
+              <a href="#audit" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors">
+                {navLabels.audit}
+              </a>
+              {relatedBuildings.length > 0 && (
+                <a href="#alternatives" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors">
+                  {navLabels.alternatives}
+                </a>
+              )}
+              <a href="#plans" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors">
+                {navLabels.plans}
+              </a>
+              <a href="#dld" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors">
+                {navLabels.dld}
+              </a>
+              <a href="#roi" className="shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold text-[#8C6A48] hover:text-[#6D5135] hover:bg-[#FAF8F5] transition-colors">
+                {navLabels.roi}
+              </a>
+            </nav>
+
             {/* AI Overview & Quick Facts (GEO & Search Authority) */}
             <AiQuickFactsAndCitations building={building} />
 
             {/* Architectural Overview */}
-            <section className="space-y-4">
+            <section id="overview" className="space-y-4 scroll-mt-32">
               <div className="flex items-center justify-between border-b border-[#E5DFD3] pb-3">
                 <h2 className="text-2xl font-bold text-[#1C1917] tracking-tight">
                   {bd.historyTitle}
@@ -499,33 +635,150 @@ export default function BuildingDetailClient({
             )}
 
             {/* UNBIASED MICRO-CLIMATE, HORIZON & WALKABILITY REALITY AUDIT */}
-            <InvestorRealityAudit building={building} />
+            <div id="audit" className="scroll-mt-32">
+              <InvestorRealityAudit building={building} />
+            </div>
 
             {/* 5 DEEP CRITICAL REALITIES & TWO-TIER BUYER VERDICT */}
             <ExplosiveInvestorAudit building={building} />
 
+            {/* Context bridge after audit -> real 3-alternative comparison */}
+            {relatedBuildings.length > 0 && (
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-4 px-5 rounded-2xl border border-[#E5DFD3] bg-[#FAF8F5]/80">
+                <span className="text-sm text-[#475569] font-medium">
+                  {navLabels.auditBridgeText}
+                </span>
+                <a
+                  href="#alternatives"
+                  className="shrink-0 inline-flex items-center gap-1.5 text-sm font-bold text-[#8C6A48] hover:text-[#6D5135] transition-colors"
+                >
+                  {navLabels.auditBridgeCta}
+                </a>
+              </div>
+            )}
+
+            {/* Instant 3-Alternative Comparison (No Form Required) */}
+            {relatedBuildings.length > 0 && (
+              <section id="alternatives" className="space-y-4 scroll-mt-32">
+                <div className="border-b border-[#E5DFD3] pb-3">
+                  <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] tracking-tight">
+                    {navLabels.compareTitle} {building.district}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-[#64748B] mt-1">
+                    {navLabels.compareSubtitle}
+                  </p>
+                </div>
+
+                <div className="overflow-x-auto border border-[#E2E8F0] rounded-2xl bg-white">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[#64748B] font-mono uppercase tracking-wider text-[11px]">
+                        <th className="py-3 px-4 font-semibold">{navLabels.colBuilding}</th>
+                        <th className="py-3 px-4 font-semibold">{navLabels.colPrice}</th>
+                        <th className="py-3 px-4 font-semibold">{navLabels.colYield}</th>
+                        <th className="py-3 px-4 font-semibold">{navLabels.colService}</th>
+                        <th className="py-3 px-4 font-semibold">{navLabels.colYear}</th>
+                        <th className="py-3 px-4 font-semibold">{navLabels.colHeight}</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#F1F5F9]">
+                      <tr className="bg-[#FAF8F5]">
+                        <td className="py-3 px-4 font-bold text-[#0F172A] whitespace-nowrap">
+                          {building.name}{" "}
+                          <span className="ml-1.5 inline-block px-1.5 py-0.5 text-[10px] font-mono uppercase rounded bg-[#8C6A48]/15 text-[#8C6A48]">
+                            {navLabels.currentBadge}
+                          </span>
+                        </td>
+                        <td className="py-3 px-4 font-mono text-[#0F172A] whitespace-nowrap">{formattedPrice || "—"}</td>
+                        <td className="py-3 px-4 font-mono text-[#059669] font-semibold whitespace-nowrap">{building.investmentYield || "—"}</td>
+                        <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{formattedServiceCharge || (building.operatingSpecs?.annualServiceChargeAedSqFt ? `${building.operatingSpecs.annualServiceChargeAedSqFt} AED / sq.ft` : "—")}</td>
+                        <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{building.yearBuilt || "—"}</td>
+                        <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{building.heightMeters ? `${building.heightMeters}m` : "—"}</td>
+                      </tr>
+                      {relatedBuildings.map((alt) => (
+                        <tr key={alt.id} className="hover:bg-[#F8FAFC] transition-colors">
+                          <td className="py-3 px-4 font-semibold text-[#0F172A] whitespace-nowrap">
+                            <Link
+                              href={localeHref(`/buildings/${alt.id}/`, lang)}
+                              className="hover:text-[#8C6A48] underline underline-offset-2 decoration-[#E2E8F0] hover:decoration-[#8C6A48] transition-colors"
+                            >
+                              {alt.name}
+                            </Link>
+                          </td>
+                          <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{alt.startingPriceAed || "—"}</td>
+                          <td className="py-3 px-4 font-mono text-[#059669] font-semibold whitespace-nowrap">{alt.investmentYield || "—"}</td>
+                          <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{alt.operatingSpecs?.annualServiceChargeAedSqFt ? `${alt.operatingSpecs.annualServiceChargeAedSqFt} AED / sq.ft` : "—"}</td>
+                          <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{alt.yearBuilt || "—"}</td>
+                          <td className="py-3 px-4 font-mono text-[#475569] whitespace-nowrap">{alt.heightMeters ? `${alt.heightMeters}m` : "—"}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                {/* Honest bridge to lead quiz after delivering free comparison value */}
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+                  <span className="text-xs sm:text-sm text-[#64748B]">
+                    {navLabels.compareBridgeText}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      trackEvent("open_quiz_from_compare", { building: building.id, building_name: building.name });
+                      setIsQuizOpen(true);
+                    }}
+                    className="shrink-0 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#8C6A48] hover:text-[#6D5135] transition-colors cursor-pointer"
+                  >
+                    {navLabels.compareBridgeCta}
+                  </button>
+                </div>
+              </section>
+            )}
+
             {/* INTERACTIVE ARCHITECTURAL FLOOR PLANS EXPLORER */}
-            <FloorPlansExplorer
-              building={building}
-              onOpenConsultation={(planName) => {
-                setModalAction({
-                  title: `${tAudit.requestAuditBtn}: ${planName}`,
-                  subtitle: tAudit.prePurchaseAuditSubtitle,
-                });
-                setIsLeadModalOpen(true);
-              }}
-            />
+            <div id="plans" className="scroll-mt-32">
+              <FloorPlansExplorer
+                building={building}
+                onOpenConsultation={(planName) => {
+                  setModalAction({
+                    title: `${tAudit.requestAuditBtn}: ${planName}`,
+                    subtitle: tAudit.prePurchaseAuditSubtitle,
+                  });
+                  setIsLeadModalOpen(true);
+                }}
+              />
+            </div>
 
             {/* OFFICIAL DUBAI LAND DEPARTMENT (DLD) TRANSACTION LEDGER */}
-            <DldTransactionLedger building={building} />
+            <div id="dld" className="scroll-mt-32">
+              <DldTransactionLedger building={building} />
+            </div>
 
             {/* Object-Specific Pre-filled ROI Calculator */}
-            <RoiCalculator
-              isEmbedded
-              buildingName={building.name}
-              initialPriceAed={initialPrice}
-              initialYieldPercent={initialYield}
-            />
+            <div id="roi" className="scroll-mt-32 space-y-4">
+              <RoiCalculator
+                isEmbedded
+                buildingName={building.name}
+                initialPriceAed={initialPrice}
+                initialYieldPercent={initialYield}
+              />
+              {/* Honest bridge after ROI Calculator */}
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-4 px-5 rounded-2xl border border-[#E5DFD3] bg-[#FAF8F5]">
+                <span className="text-sm text-[#475569] font-medium">
+                  {navLabels.roiBridgeText}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    trackEvent("open_quiz_from_roi", { building: building.id, building_name: building.name });
+                    setIsQuizOpen(true);
+                  }}
+                  className="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#8C6A48] hover:bg-[#6D5135] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm cursor-pointer"
+                >
+                  {navLabels.roiBridgeCta}
+                </button>
+              </div>
+            </div>
 
             {/* Dedicated District Deep-Dive Navigation Banner */}
             <div className="p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#FAF8F5] via-[#EFECE4] to-[#FAF8F5] border-2 border-[#DDD7CA] shadow-soft-tint flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
@@ -901,7 +1154,7 @@ export default function BuildingDetailClient({
                   });
                   setIsLeadModalOpen(true);
                 }}
-                className="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-xs sm:text-sm uppercase tracking-wider shadow-md active:scale-98 transition-all cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#8C6A48] hover:bg-[#6D5135] text-white font-bold text-xs sm:text-sm uppercase tracking-wider shadow-md shadow-[#8C6A48]/20 active:scale-98 transition-all cursor-pointer"
               >
                 <span>📋</span>
                 <span>{tAudit.requestAuditBtn}</span>
@@ -916,7 +1169,7 @@ export default function BuildingDetailClient({
                     window.print();
                   }
                 }}
-                className="w-full block text-center px-4 py-3 rounded-xl border-2 border-[#8C6A48] bg-[#FAF8F5] hover:bg-[#8C6A48] text-[#8C6A48] hover:text-white font-bold text-xs tracking-wide transition-all shadow-xs cursor-pointer"
+                className="w-full block text-center px-4 py-3 rounded-xl border border-[#E2E8F0] bg-white hover:bg-[#F8FAFC] text-[#475569] hover:text-[#0F172A] font-semibold text-xs tracking-wide transition-all cursor-pointer"
               >
                 📥 {tAudit.downloadDossierBtn}
               </button>
@@ -1026,6 +1279,11 @@ export default function BuildingDetailClient({
           `${uiExtras.yearLabel}: ${building.yearBuilt}`,
           `ROI: ${building.investmentYield}`,
         ]}
+      />
+      <PropertyQuizModal
+        isOpen={isQuizOpen}
+        onClose={() => setIsQuizOpen(false)}
+        targetTower={building.name}
       />
     </article>
   );
