@@ -882,7 +882,7 @@ District Cooling: Consumption-Billed (Empower)
 Description: Recognized by Guinness World Records as the largest permanent vertical maze on a building, the 210-meter, 55-story Maze Tower on Sheikh Zayed Road was developed by Al Rostamani Group and designed by German firm Planquadrat. Its front and rear facades form a functional, solvable 3,947 m² labyrinth crafted from interconnected balconies and natural stone lines.
 
 ================================================================================
-3. DUBAI DISTRICTS & MASTER COMMUNITIES (16 DISTRICTS)
+3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)
 ================================================================================
 
 ---
@@ -1028,6 +1028,15 @@ Master Developer: Meraas
 Average Net ROI: 7.2% - 8.8%
 Key Landmarks: Ain Dubai (250 m — World's Tallest Observation Wheel), The Wharf (150+ Waterfront Restaurants, Cafes & Retail), Bluewaters Pedestrian Bridge (265 m Link to JBR), Banyan Tree Dubai (Formerly Caesars Palace Bluewaters), Bluewaters Residences (10 Mid-Rise Waterfront Apartment Buildings)
 Overview: Meraas's vibrant, pedestrian-first man-made lifestyle island off the coast of JBR, anchored by Ain Dubai—the world's tallest observation wheel (250 m)—and connected to Jumeirah Beach Residence via an iconic 265-meter waterfront pedestrian bridge.
+
+---
+District: Jumeirah Beach Residence (JBR)
+Slug: jbr
+URL: https://dubai-architecture.info/districts/jbr/
+Master Developer: Dubai Properties
+Average Net ROI: 7.5% - 9.2%
+Key Landmarks: The Walk at JBR (1.7 km Open-Air Shopping & Dining Promenade), The Beach by Meraas (Direct Public Beachfront, Cinema & Water Sports), Bluewaters Pedestrian Bridge (Direct Link to Ain Dubai), Six Residential Clusters (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan), Five-Star Beachfront Hotels (Rixos Premium, Hilton, Sofitel, Ritz-Carlton)
+Overview: Dubai's flagship 1.7-kilometer beachfront residential corridor developed by Dubai Properties, anchored by The Walk and The Beach, and renowned for the emirate's highest year-round short-term holiday rental demand.
 
 ================================================================================
 4. MASTER DEVELOPERS REGISTRY (12 DEVELOPERS)

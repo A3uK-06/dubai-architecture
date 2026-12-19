@@ -799,5 +799,61 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
       "Abendlicher Trubel rund um The Wharf.",
       "Hoher Einstiegspreis erfordert professionelles Vermietungsmanagement."
     ]
+  },
+  "jbr": {
+    "name": "Jumeirah Beach Residence (JBR)",
+    "developer": "Dubai Properties",
+    "overview": "Dubais 1,7 km lange Flaggschiff-Strandpromenade von Dubai Properties mit The Walk und The Beach — Spitzenreiter für Kurzzeitvermietung.",
+    "description": "JBR ist Dubais führendes Viertel für Ferienwohnungen und Strandleben. Direkt neben der Dubai Marina gelegen, vereinen 40 Türme direkten Strandzugang, Gastronomie entlang The Walk und die Dubai Tram.",
+    "urbanConcept": "Vertikales Resort im mediterran-arabischen Stil mit 40 Türmen (35 Wohn-, 5 Hoteltürme) in sechs Clustern (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan) entlang eines durchgehenden Podiums.",
+    "keyLandmarks": [
+      "The Walk at JBR (1,7 km Open-Air-Promenade)",
+      "The Beach by Meraas (direkter öffentlicher Strand)",
+      "Bluewaters-Fußgängerbrücke (Link zu Ain Dubai)",
+      "Sechs Wohncluster (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan)",
+      "Fünf-Sterne-Strandhotels (Rixos, Hilton, Sofitel, Ritz-Carlton)"
+    ],
+    "subZones": [
+      {
+        "name": "Rimal & Bahar (Zentraler Strandabschnitt)",
+        "character": "Herzstück von JBR direkt gegenüber The Beach und Ain Dubai.",
+        "pricePerSqFtAed": "2.200 - 3.400 AED/sq.ft",
+        "bestFor": "Hochausgelastete Ferienvermietung und Strandleben."
+      },
+      {
+        "name": "Sadaf & Murjan (Nördliches Tor)",
+        "character": "Etablierte Wohncluster nahe Ritz-Carlton mit großzügigen 1–4-Zimmer-Grundrissen.",
+        "pricePerSqFtAed": "1.900 - 2.800 AED/sq.ft",
+        "bestFor": "Familien und Langzeitmieter."
+      },
+      {
+        "name": "Shams & Amwaj (Südpromenade)",
+        "character": "Nahe der Bluewaters-Brücke und Dubai Harbour mit Tram-Anbindung.",
+        "pricePerSqFtAed": "2.100 - 3.300 AED/sq.ft",
+        "bestFor": "Investoren mit Fokus auf Wertsteigerung nahe Bluewaters."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Anbindung an die Sheikh Zayed Road (E11) über Al Marsa Street und Marina-Brücken.",
+      "rushHourBottleneck": "The Walk ist abends und an Wochenenden stark touristisch ausgelastet.",
+      "publicTransit": "Direkte Anbindung an die Dubai Tram (JBR 1 & 2) mit Umstieg zur Metro (DMCC / Sobha Realty).",
+      "walkabilityScore": "Sehr hoch (direkter Strand & Promenade)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Empower District Cooling für alle sechs Cluster.",
+      "stormwaterResilience": "Mittel bis hoch: erhöhte Podien mit modernisierter Küstenentwässerung.",
+      "serviceChargeRangeAed": "16 - 23 AED/sq.ft (wettbewerbsfähig für Strandlage).",
+      "occupancyRate": "90% - 96% (Spitzenauslastung in der Wintersaison).",
+      "targetTenantProfile": "Internationale Urlauber, europäische Familien, digitale Nomaden und Expats."
+    },
+    "investmentPros": [
+      "Einmalige 1,7 km direkte Strandlage mit ganzjähriger Nachfrage.",
+      "Günstigerer Einstiegspreis als neuere Luxusinseln.",
+      "Direkte Fußgängerbrücke zu Bluewaters/Ain Dubai und Dubai Tram."
+    ],
+    "investmentRisks": [
+      "Verkehr auf The Walk an Wochenenden und Winterabenden dicht.",
+      "Ältere Türme (2007–2010) erfordern Renovierungsprüfung pro Einheit."
+    ]
   }
 };

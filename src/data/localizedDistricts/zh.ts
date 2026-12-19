@@ -799,5 +799,61 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
       "The Wharf 周边低区住宅晚间可能受游客人流氛围声影响。",
       "单价门槛较高（3,400+ AED/平方英尺），需精细化租赁运营。"
     ]
+  },
+  "jbr": {
+    "name": "朱美拉海滩住宅区 (JBR)",
+    "developer": "Dubai Properties",
+    "overview": "由 Dubai Properties 开发的迪拜标志性 1.7 公里滨海住宅带，核心为 The Walk 步行街和 The Beach 海滩，拥有全迪拜最高的短租需求。",
+    "description": "JBR 是迪拜首屈一指的滨海度假屋与海滨生活区。紧邻迪拜码头，绵延 1.7 公里，40 座塔楼将公共海滩、露天餐饮与迪拜有轨电车融为一体，提供卓越的短租收益率。",
+    "urbanConcept": "采用地中海与阿拉伯风格设计的垂直度假社区，共 40 座塔楼（35 座住宅、5 座酒店），分为 Shams、Amwaj、Rimal、Bahar、Sadaf、Murjan 六大组团，俯瞰阿拉伯湾与蓝水岛。",
+    "keyLandmarks": [
+      "The Walk at JBR（1.7 公里露天购物餐饮长廊）",
+      "The Beach by Meraas（直达公共海滩、影院与水上运动）",
+      "蓝水岛步行桥（直通迪拜眼摩天轮）",
+      "六大住宅组团（Shams、Amwaj、Rimal、Bahar、Sadaf、Murjan）",
+      "五星级海滨酒店（Rixos Premium、Hilton、Sofitel、Ritz-Carlton）"
+    ],
+    "subZones": [
+      {
+        "name": "Rimal 与 Bahar（核心海滨段）",
+        "character": "直面 The Beach 与迪拜眼，人流量与旅游便利度最高。",
+        "pricePerSqFtAed": "2,200 - 3,400 AED/平方英尺",
+        "bestFor": "高入住率短租度假屋与海滨生活。"
+      },
+      {
+        "name": "Sadaf 与 Murjan（北区门户）",
+        "character": "靠近丽思卡尔顿及码头北桥，拥有宽敞的 1–4 居室户型。",
+        "pricePerSqFtAed": "1,900 - 2,800 AED/平方英尺",
+        "bestFor": "追求大户型的家庭与长租外籍人士。"
+      },
+      {
+        "name": "Shams 与 Amwaj（南区长廊）",
+        "character": "紧邻蓝水岛步行桥与迪拜港，电车直达，海景开阔。",
+        "pricePerSqFtAed": "2,100 - 3,300 AED/平方英尺",
+        "bestFor": "看好蓝水岛周边资产增值的投资者。"
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "经 Al Marsa 街与码头大桥连接谢赫扎耶德路 (E11)。",
+      "rushHourBottleneck": "The Walk 傍晚及周末游客较多，交通较拥堵。",
+      "publicTransit": "迪拜有轨电车（JBR 1 & JBR 2 站）直达，衔接 DMCC 与 Sobha Realty 地铁站。",
+      "walkabilityScore": "极高（直达海滩与步行街）"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Empower 区域集中供冷覆盖全部六大组团。",
+      "stormwaterResilience": "中高：抬高裙楼平台并升级沿岸排水系统。",
+      "serviceChargeRangeAed": "16 - 23 AED/平方英尺（核心海滨高层具竞争力）。",
+      "occupancyRate": "90% - 96%（迪拜冬季度假屋入住率最高区域之一）。",
+      "targetTenantProfile": "国际游客、欧洲家庭、数字游民及海滨长租客。"
+    },
+    "investmentPros": [
+      "稀缺 1.7 公里一线海滩与永久海景。",
+      "单价低于新兴豪华海岛，短租净收益率更高。",
+      "步行桥直通蓝水岛/迪拜眼并接入电车网络。"
+    ],
+    "investmentRisks": [
+      "周末及冬季晚间 The Walk 地面交通较繁忙。",
+      "2007–2010 年老楼需逐套核查装修状况以提升租金。"
+    ]
   }
 };

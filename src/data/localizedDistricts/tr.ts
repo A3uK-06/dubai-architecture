@@ -854,5 +854,61 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "The Wharf çevresinde akşam gürültüsü.",
       "Yüksek giriş maliyeti."
     ]
+  },
+  "jbr": {
+    "name": "Jumeirah Beach Residence (JBR)",
+    "developer": "Dubai Properties",
+    "overview": "Dubai Properties tarafından geliştirilen Dubai'nin 1,7 km'lik amiral gemisi sahil hattı; The Walk ve The Beach ile kısa dönem kiralamada lider.",
+    "description": "JBR, Dubai'nin en gözde sahil tatil evi ve yaşam bölgesidir. Dubai Marina'nın yanında 1,7 km boyunca uzanan 40 kule, doğrudan halk plajı, The Walk restoranları ve Dubai Tram bağlantısı sunar.",
+    "urbanConcept": "Altı kümeye (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan) bölünmüş 40 kuleden (35 konut, 5 otel) oluşan Akdeniz ve Arap tarzı dikey tatil köyü.",
+    "keyLandmarks": [
+      "The Walk at JBR (1,7 km açık hava promenadı)",
+      "The Beach by Meraas (doğrudan halk plajı)",
+      "Bluewaters Yaya Köprüsü (Ain Dubai bağlantısı)",
+      "Altı konut kümesi (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan)",
+      "5 yıldızlı sahil otelleri (Rixos, Hilton, Sofitel, Ritz-Carlton)"
+    ],
+    "subZones": [
+      {
+        "name": "Rimal ve Bahar (Merkez Sahil)",
+        "character": "The Beach ve Ain Dubai'nin tam karşısında JBR'ın kalbi.",
+        "pricePerSqFtAed": "2.200 - 3.400 AED/sq.ft",
+        "bestFor": "Yüksek doluluklu kısa dönem tatil kiralamaları."
+      },
+      {
+        "name": "Sadaf ve Murjan (Kuzey Girişi)",
+        "character": "Ritz-Carlton yakınında geniş 1–4 odalı daireler.",
+        "pricePerSqFtAed": "1.900 - 2.800 AED/sq.ft",
+        "bestFor": "Aileler ve uzun dönem kiracılar."
+      },
+      {
+        "name": "Shams ve Amwaj (Güney Promenad)",
+        "character": "Bluewaters köprüsü ve tramvay duraklarına yakın.",
+        "pricePerSqFtAed": "2.100 - 3.300 AED/sq.ft",
+        "bestFor": "Bluewaters çevresinde değer artışı hedefleyen yatırımcılar."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Al Marsa Street üzerinden Sheikh Zayed Road'a (E11) bağlantı.",
+      "rushHourBottleneck": "The Walk akşamları ve hafta sonları yoğun turist trafiği yaşar.",
+      "publicTransit": "DMCC ve Sobha Realty metrosuna bağlı Dubai Tram (JBR 1 & JBR 2) istasyonları.",
+      "walkabilityScore": "Çok yüksek (doğrudan plaj ve promenad)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Altı kümenin tamamı için Empower bölgesel soğutma.",
+      "stormwaterResilience": "Orta-yüksek: yükseltilmiş podyumlar ve yenilenmiş kıyı drenajı.",
+      "serviceChargeRangeAed": "16 - 23 AED/sq.ft.",
+      "occupancyRate": "%90 - %96.",
+      "targetTenantProfile": "Uluslararası tatilciler, Avrupalı aileler ve dijital göçebeler."
+    },
+    "investmentPros": [
+      "1,7 km doğrudan sahil konumu ve kalıcı deniz manzarası.",
+      "Yeni lüks adalara göre daha düşük giriş fiyatı.",
+      "Bluewaters/Ain Dubai'ye doğrudan yaya köprüsü."
+    ],
+    "investmentRisks": [
+      "Hafta sonları The Walk'ta trafik yoğun olabilir.",
+      "2007–2010 kulelerinde tadilat durumu kontrol edilmelidir."
+    ]
   }
 };

@@ -1042,4 +1042,68 @@ export const DISTRICTS: District[] = [
       "Premium entry prices (3,400+ AED/sq.ft) require strong rental management to maximize net yields.",
     ],
   },
+  {
+    id: "jbr",
+    slug: "jbr",
+    image: "/images/districts/jbr.webp",
+    name: "Jumeirah Beach Residence (JBR)",
+    developer: "Dubai Properties",
+    overview:
+      "Dubai's flagship 1.7-kilometer beachfront residential corridor developed by Dubai Properties, anchored by The Walk and The Beach, and renowned for the emirate's highest year-round short-term holiday rental demand.",
+    urbanConcept:
+      "Master-planned as a Mediterranean-and-Arabesque vertical resort community of 40 towers (35 residential and 5 hotel towers) divided into six distinct clusters (Shams, Amwaj, Rimal, Bahar, Sadaf, and Murjan) arranged along a continuous podium promenade overlooking the Arabian Gulf and Bluewaters Island.",
+    keyLandmarks: [
+      "The Walk at JBR (1.7 km Open-Air Shopping & Dining Promenade)",
+      "The Beach by Meraas (Direct Public Beachfront, Cinema & Water Sports)",
+      "Bluewaters Pedestrian Bridge (Direct Link to Ain Dubai)",
+      "Six Residential Clusters (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan)",
+      "Five-Star Beachfront Hotels (Rixos Premium, Hilton, Sofitel, Ritz-Carlton)",
+    ],
+    averageRoi: "7.5% - 9.2%",
+    iconicTowersCount: 40,
+    description:
+      "Jumeirah Beach Residence (JBR) is Dubai's premier beachfront holiday-home and lifestyle district. Stretching 1.7 km along the Arabian Gulf next to Dubai Marina, its 40 sand-toned towers combine direct public beach access, vibrant alfresco dining along The Walk, and Dubai Tram connectivity—delivering top-tier short-term rental yields.",
+    subZones: [
+      {
+        name: "Rimal & Bahar (Central Beachfront)",
+        character: "Heart of JBR directly facing The Beach and Ain Dubai, offering the highest pedestrian footfall and tourist convenience.",
+        pricePerSqFtAed: "2,200 - 3,400 AED/sq.ft",
+        bestFor: "High-occupancy short-term holiday rentals and beachfront lifestyle living.",
+      },
+      {
+        name: "Sadaf & Murjan (Northern Gateway)",
+        character: "Mature residential clusters closer to the Ritz-Carlton and Marina northern bridge with generous 1–4 bedroom floor plans.",
+        pricePerSqFtAed: "1,900 - 2,800 AED/sq.ft",
+        bestFor: "Families and long-term expat tenants seeking larger layouts near the beach.",
+      },
+      {
+        name: "Shams & Amwaj (Southern Promenade)",
+        character: "Closer to Bluewaters footbridge and Dubai Harbour, featuring direct tram stops and panoramic sea-and-wheel views.",
+        pricePerSqFtAed: "2,100 - 3,300 AED/sq.ft",
+        bestFor: "Investors targeting capital appreciation near Bluewaters and newer beachfront launches.",
+      },
+    ],
+    transitAnalysis: {
+      highwayAccess: "Connected to Sheikh Zayed Road (E11) via Al Marsa Street and Marina cross-bridges.",
+      rushHourBottleneck: "The Walk boulevard experiences heavy evening and weekend tourist congestion.",
+      publicTransit: "Served directly by Dubai Tram stations (JBR 1 & JBR 2) linking to DMCC and Sobha Realty Metro stations.",
+      walkabilityScore: "Very High (Direct Beach & Promenade)",
+    },
+    infrastructureAudit: {
+      chillerType: "Empower District Cooling serving all six residential clusters.",
+      stormwaterResilience: "Moderate-to-High: Elevated podium decks with coastal drainage upgrades along The Walk.",
+      serviceChargeRangeAed: "16 - 23 AED / sq.ft (Competitive for prime beachfront high-rise communities).",
+      occupancyRate: "90% - 96% (Peak winter holiday-home occupancy among the highest in Dubai).",
+      targetTenantProfile: "International holidaymakers, European families, digital nomads, and long-term beachfront expats.",
+    },
+    investmentPros: [
+      "Unmatched 1.7 km direct beachfront location with permanent sea views and massive year-round tourist demand.",
+      "Lower entry price per sq.ft than newer ultra-luxury beachfront islands, enabling strong net short-term rental yields.",
+      "Direct pedestrian bridge to Bluewaters Island / Ain Dubai and full Dubai Tram integration.",
+    ],
+    investmentRisks: [
+      "Ground-level traffic along The Walk can be congested on weekends and peak winter evenings.",
+      "Older towers (2007–2010) require unit-by-unit renovation due diligence to maximize short-term rental rates.",
+    ],
+  },
 ];
