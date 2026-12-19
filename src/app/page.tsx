@@ -481,10 +481,10 @@ export default function Home() {
                 {/* Soft fade-out mask before the submit button so long placeholders don't clip harshly */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute top-[1px] bottom-[1px] w-16 ${
+                  className={`pointer-events-none absolute top-[1px] bottom-[1px] w-32 ${
                     isRtl
-                      ? "left-[144px] bg-gradient-to-r from-white via-white/85 to-transparent"
-                      : "right-[144px] bg-gradient-to-l from-white via-white/85 to-transparent"
+                      ? "left-[144px] bg-gradient-to-r from-white via-white/80 to-transparent"
+                      : "right-[144px] bg-gradient-to-l from-white via-white/80 to-transparent"
                   }`}
                 />
                 <button
