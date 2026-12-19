@@ -7,6 +7,20 @@ import { useLang } from "@/context/LangContext";
 import { localeHref } from "@/i18n/languages";
 import LeadModal from "@/components/LeadModal";
 import { MATRIX_I18N } from "@/data/localizedMatrix";
+import { getLocalizedBuildingAuditReview } from "@/data/localizedAuditReview";
+
+const STANDARD_ACOUSTIC_FALLBACK: Record<string, string> = {
+  en: "Standard Acoustic Isolation",
+  ru: "Стандартная шумоизоляция",
+  ar: "عزل صوتي قياسي",
+  zh: "标准隔音",
+  de: "Standard-Schalldämmung",
+  fr: "Isolation acoustique standard",
+  it: "Isolamento acustico standard",
+  tr: "Standart Akustik Yalıtım",
+  hi: "मानक ध्वनि रोधन",
+  ur: "معیاری آواز کی روک تھام",
+};
 
 interface InvestmentLivabilityMatrixProps {
   buildings: Building[];
@@ -146,7 +160,9 @@ export default function InvestmentLivabilityMatrix({
                         {getLivabilityHighlights(b)}
                       </div>
                       <div className="text-[11px] text-[#78716C] line-clamp-1 mt-0.5">
-                        {b.auditReview?.soundproofingRating || "Standard Acoustic Isolation"}
+                        {getLocalizedBuildingAuditReview(b, lang)?.soundproofingRating ||
+                          STANDARD_ACOUSTIC_FALLBACK[lang] ||
+                          STANDARD_ACOUSTIC_FALLBACK.en}
                       </div>
                     </td>
 
