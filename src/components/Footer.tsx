@@ -46,7 +46,7 @@ export default function Footer() {
                 <div>
                   <span className="font-bold text-xl text-white tracking-tight">Dubai Architecture</span>
                   <span className="ml-2 px-2 py-0.5 text-xs font-semibold bg-white/10 text-amber-400 border border-white/20 rounded font-mono">
-                    EST. 2006
+                    EST. 2008
                   </span>
                 </div>
               </div>
@@ -172,12 +172,12 @@ export default function Footer() {
           {/* Bottom Bar */}
           <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-mono">
             <div>
-              © {new Date().getFullYear()} Dubai Architecture (dubai-architecture.info). {t.footer.rightsReserved}
+              © 2008–{new Date().getFullYear()} Dubai Architecture (dubai-architecture.info). {t.footer.rightsReserved}
             </div>
             <div className="flex items-center gap-4">
               <span>Dubai, United Arab Emirates</span>
               <span>•</span>
-              <span className="text-amber-400">Archive ID: DUB-ARCH-2006</span>
+              <span className="text-amber-400">Archive ID: DUB-ARCH-2008</span>
             </div>
           </div>
         </div>
