@@ -386,7 +386,7 @@ function resolveDiffUrls(baseRev, headRev) {
 
   if (changedFiles.length === 0) return [];
 
-  const { buildingSlugs, districtSlugs, developerSlugs, buildingDistrictMap } = loadCatalogSlugs();
+  const { buildingSlugs, districtSlugs, developerSlugs, comparisonSlugs, buildingDistrictMap } = loadCatalogSlugs();
   const routePaths = new Set();
 
   const buildingDataFiles = [
