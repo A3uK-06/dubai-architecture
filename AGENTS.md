@@ -42,5 +42,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 1. **100% 10-Language Translation**:
    - Every new building or district must be fully translated into all 10 site languages (`en`, `ru`, `ar`, `zh`, `de`, `fr`, `it`, `tr`, `hi`, `ur`) across `src/data/localizedContent.ts` and all technical spec dictionaries (`localizedFacadeSpecs.ts`, `localizedOperatingSpecs.ts`, `localizedVerticalTransportSpecs.ts`, `localizedWindStructuralSpecs.ts`, `localizedFoundationSpecs.ts`, etc.).
    - Only proper nouns (e.g., official building/developer/architect names) may remain untranslated when appropriate; all common nouns, descriptions, highlights, and technical specifications must be translated.
-2. **Complete SEO, LLM & Indexing Integration**:
-   - Ensure the new slug is registered in `scripts/push-indexing-api.mjs` and included in `public/sitemap*.xml`, `public/llms.txt`, and `public/llms-full.txt` (regenerated via `npm run build`).
+2. **Complete SEO, AIO, LLM & Indexing Integration (New & Modified Pages)**:
+   - Every time a **new page, section, building, district, developer, or comparison** is added — or an existing one is meaningfully updated — complete the full optimization checklist before finishing:
+     - **Meta tags & structured data**: unique localized `<title>`, `<meta name="description">`, canonical URL, reciprocal `hreflang` across all 10 languages, OpenGraph/Twitter tags, and relevant JSON-LD schema.
+     - **Images & `alt` text**: use localized helpers in `src/lib/imageAlt.ts` (all 10 languages, concise, natural, no keyword stuffing).
+     - **Sitemap registration**: register the route/data source in `scripts/generate-sitemaps.mjs` and regenerate `public/sitemap*.xml` via `npx tsx scripts/generate-sitemaps.mjs`.
+       - *Known GSC issue*: Google still fails to accept the root `sitemap.xml` index cleanly — always ensure each partitioned sub-sitemap (`sitemap-core.xml`, `sitemap-buildings.xml`, `sitemap-districts.xml`, `sitemap-developers.xml`) is independently valid, up to date, and includes all new URLs.
+     - **AIO / LLM registration**: register new sections/data sources in `scripts/generate-llms-txt.mjs` and regenerate `public/llms.txt` and `public/llms-full.txt` via `npx tsx scripts/generate-llms-txt.mjs`.
+     - **Indexing registration**: register new static routes in `staticFileRouteMap` and data-driven slug types in `loadCatalogSlugs()` + the diff handler of `scripts/push-indexing-api.mjs` (and run/offer `push-indexing-api.mjs` / `push-indexnow.mjs` when appropriate).
+   - **Encyclopedic Quality (Anti-Thin-Content / Anti-Slop)**:
+     - Dubai Architecture is an **independent encyclopedic architectural archive**, NOT a sales funnel or brokerage site.
+     - Never clutter pages with aggressive CTAs, keyword stuffing, repetitive boilerplate, or generic AI-generated filler. Search engines and AI systems must perceive every page as factual, high-signal reference documentation rather than a thin affiliate bridge or generated spam.
