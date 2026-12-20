@@ -19,5 +19,16 @@ export default function DesignTestPage() {
     notFound();
   }
 
-  return <BuildingDetailClient initialBuilding={building} />;
+  return (
+    <div className="design-test-no-borders">
+      <style>{`
+        .design-test-no-borders *:not(button):not(button *):not([role="button"]):not([role="button"] *):not(input):not(select):not(textarea) {
+          border-color: transparent !important;
+          --tw-ring-color: transparent !important;
+          --tw-ring-shadow: 0 0 #0000 !important;
+        }
+      `}</style>
+      <BuildingDetailClient initialBuilding={building} />
+    </div>
+  );
 }
