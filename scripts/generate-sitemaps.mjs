@@ -94,6 +94,7 @@ async function main() {
   const { BUILDINGS } = await import("../src/data/buildings.ts");
   const { DISTRICTS } = await import("../src/data/districts.ts");
   const { DEVELOPERS } = await import("../src/data/developers.ts");
+  const { DISTRICT_COMPARISONS } = await import("../src/data/comparisons.ts");
 
   const today = new Date().toISOString().split("T")[0];
 
@@ -104,6 +105,12 @@ async function main() {
     { path: "/districts/", priority: 0.8, freq: "weekly" },
     { path: "/developers/", priority: 0.8, freq: "weekly" },
     { path: "/calculator/", priority: 0.8, freq: "weekly" },
+    { path: "/compare/", priority: 0.9, freq: "weekly" },
+    ...DISTRICT_COMPARISONS.map((c) => ({
+      path: `/compare/${c.slug}/`,
+      priority: 0.8,
+      freq: "weekly",
+    })),
     { path: "/quiz/", priority: 0.9, freq: "weekly" },
     { path: "/golden-visa/", priority: 0.8, freq: "weekly" },
     { path: "/methodology/", priority: 0.7, freq: "monthly" },
