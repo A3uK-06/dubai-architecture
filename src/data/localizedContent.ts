@@ -864,6 +864,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построена Al Rostamani Group по проекту Planquadrat в 2011 году (официальное открытие в январе 2012 года) как один из самых необычных архитектурных ориентиров шоссе Шейха Зайда."
   },
+  "23-marina": {
+    "name": "23 Марина (23 Marina)",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "Дубай Марина",
+    "type": "Жилой небоскрёб",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами и периметральными колоннами",
+    "description": "Классический 88-этажный жилой супертолл высотой 392,8 м в Дубай Марине от Hircon International и архитектора Hafeez Contractor. Известен 57 частными бассейнами и индивидуальными лифтами к верхним дуплекс-пентхаусам; в 2012 году был самым высоким жилым зданием в мире.",
+    "architecturalHighlights": [
+      "Классический супертолл 392,8 м (88 этажей) со ступенчатым шпилем над Дубай Мариной и Пальмой Джумейра",
+      "Верхние дуплекс-пентхаусы оснащены частными лифтами с прямым выходом в квартиру",
+      "62 скоростных лифта, 57 частных бассейнов и три уровня велнес- и фитнес-инфраструктуры"
+    ],
+    "historicalNote": "Построен Hircon International (СП ETA Star и Hiranandani Group) по проекту Hafeez Contractor и завершён в 2012 году."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -959,6 +974,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "برنامج متعدد الاستخدامات من 55 طابقاً: 25 طابقاً للمكاتب، حديقة وسطى، 24 طابقاً سكنياً ومسبح على السطح"
     ],
     "historicalNote": "طورته مجموعة الرستماني وصممته Planquadrat واكتمل عام 2011 (افتتح رسمياً في يناير 2012) كأحد أبرز المعالم المعمارية الفريدة على شارع الشيخ زايد."
+  },
+  "23-marina": {
+    "name": "23 مارينا (23 Marina)",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "دبي مارينا",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية وأعمدة إطار خارجي",
+    "description": "يبلغ ارتفاع برج 23 مارينا 392.8 متراً بـ 88 طابقاً فوق سطح الأرض في دبي مارينا، من تطوير Hircon International وتصميم Hafeez Contractor. يشتهر بوجود 57 مسبحاً خاصاً ومصاعد خاصة لوحدات الدوبلكس والبنتهاوس في الطوابق العليا.",
+    "architecturalHighlights": [
+      "ناطحة سحاب كلاسيكية بارتفاع 392.8 م (88 طابقاً) تتوج ببرج هرمي متدرج مطل على دبي مارينا ونخلة جميرا",
+      "وحدات الدوبلكس والبنتهاوس العلوية مجهزة بمصاعد خاصة تفتح مباشرة داخل كل وحدة",
+      "يضم 62 مصعداً عالي السرعة و57 مسبحاً خاصاً وثلاثة طوابق لمرافق اللياقة والرفاهية"
+    ],
+    "historicalNote": "طورته شركة Hircon International وصممه Hafeez Contractor واكتمل في عام 2012 كأحد أطول الأبراج السكنية في دبي مارينا."
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -1737,6 +1767,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "Programme mixte de 55 étages : 25 étages de bureaux, jardin intermédiaire, 24 étages résidentiels et piscine sur le toit"
     ],
     "historicalNote": "Développée par Al Rostamani Group et conçue par Planquadrat, achevée en 2011 et inaugurée en janvier 2012 sur Sheikh Zayed Road."
+  },
+  "23-marina": {
+    "name": "23 Marina",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "Dubai Marina",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec voiles outriggers et colonnes périmétriques",
+    "description": "Culminant à 392,8 m avec 88 étages, 23 Marina est un supertall résidentiel emblématique de Dubai Marina développé par Hircon International et conçu par Hafeez Contractor, célèbre pour ses 57 piscines privées et ses ascenseurs privatifs.",
+    "architecturalHighlights": [
+      "Supertall classique de 392,8 m (88 étages) couronné d'une flèche à gradins",
+      "Duplex et penthouses supérieurs desservis par des ascenseurs privatifs directs",
+      "62 ascenseurs à grande vitesse, 57 bassins privés et trois niveaux de bien-être"
+    ],
+    "historicalNote": "Développé par Hircon International et conçu par Hafeez Contractor, achevé en 2012."
   },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
@@ -2566,6 +2611,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von der Al Rostamani Group und entworfen von Planquadrat, fertiggestellt 2011 (offizielle Eröffnung im Januar 2012)."
   },
+  "23-marina": {
+    "name": "23 Marina",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "Dubai Marina",
+    "type": "Wohngebäude",
+    "structuralSystem": "Stahlbetonkern mit Auslegerwänden und umlaufenden Rahmenstützen",
+    "description": "Der 392,8 Meter hohe, 88-stöckige 23 Marina ist ein klassischer Wohnsupertall in der Dubai Marina von Hircon International und Hafeez Contractor, bekannt für 57 private Pools und private Aufzüge zu den Duplex-Penthouses.",
+    "architecturalHighlights": [
+      "Klassischer 392,8-m-Supertall (88 Etagen) mit abgestufter Spitze über der Dubai Marina",
+      "Obere Duplex-Residenzen mit privaten Aufzügen direkt in die Wohnung",
+      "62 Hochgeschwindigkeitsaufzüge, 57 private Pools und drei Wellness-Ebenen"
+    ],
+    "historicalNote": "Entwickelt von Hircon International, entworfen von Hafeez Contractor und 2012 fertiggestellt."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3393,6 +3453,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "Programa mixto de 55 pisos: 25 plantas de oficinas, jardín intermedio, 24 plantas residenciales y piscina en la azotea"
     ],
     "historicalNote": "Desarrollada por Al Rostamani Group y diseñada por Planquadrat, completada en 2011 e inaugurada en enero de 2012 en Sheikh Zayed Road."
+  },
+  "23-marina": {
+    "name": "23 Marina",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "Dubai Marina",
+    "type": "Residencial",
+    "structuralSystem": "Núcleo central de hormigón armado con muros outrigger y columnas perimetrales",
+    "description": "Con 392,8 metros y 88 pisos, 23 Marina es un clásico rascacielos residencial en Dubai Marina desarrollado por Hircon International y diseñado por Hafeez Contractor, famoso por sus 57 piscinas privadas y ascensores privados a los áticos dúplex.",
+    "architecturalHighlights": [
+      "Clásico supertall de 392,8 m (88 pisos) con aguja escalonada sobre Dubai Marina",
+      "Dúplex superiores equipados con ascensores privados directos a cada unidad",
+      "62 ascensores de alta velocidad, 57 piscinas privadas y tres niveles de bienestar"
+    ],
+    "historicalNote": "Desarrollado por Hircon International y diseñado por Hafeez Contractor, completado en 2012."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -4222,6 +4297,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "由Al Rostamani集团开发、Planquadrat设计，于2011年竣工并于2012年1月正式启用。"
   },
+  "23-marina": {
+    "name": "23 Marina 大厦",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "迪拜码头",
+    "type": "住宅",
+    "structuralSystem": "钢筋混凝土核心筒配伸臂墙与外框柱",
+    "description": "23 Marina 高 392.8 米（88 层），是迪拜码头经典的住宅超高层摩天大楼，由 Hircon International 开发、Hafeez Contractor 设计，以 57 个私人泳池和直达顶层复式公寓的私人电梯闻名。",
+    "architecturalHighlights": [
+      "392.8 米（88 层）经典超高层建筑，配阶梯式塔尖俯瞰迪拜码头与棕榈岛",
+      "高层复式公寓配备直达室内的私人电梯",
+      "62 部高速电梯、57 个私人泳池及三层健康与健身设施"
+    ],
+    "historicalNote": "由 Hircon International 开发、Hafeez Contractor 设计，于 2012 年竣工。"
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5049,6 +5139,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "55階建ての複合構成：オフィス25層、中間階ガーデン、レジデンス24層、屋上プール"
     ],
     "historicalNote": "Al Rostamani Groupにより開発、Planquadratにより設計され、2011年に竣工（2012年1月公式開業）。"
+  },
+  "23-marina": {
+    "name": "23 マリーナ (23 Marina)",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "ドバイ・マリーナ",
+    "type": "レジデンス",
+    "structuralSystem": "鉄筋コンクリート造コア、アウトリガーウォールおよび外周柱",
+    "description": "高さ392.8m・地上88階建ての23マリーナは、Hircon International開発・Hafeez Contractor設計のドバイ・マリーナを代表する超高層レジデンスです。57のプライベートプールと上層デュプレックス直通の専用エレベーターで知られています。",
+    "architecturalHighlights": [
+      "ドバイ・マリーナとパーム・ジュメイラを望む392.8m（88階）のクラシカルな超高層",
+      "上層階のデュプレックスには住戸直結の専用エレベーターを完備",
+      "62基の高速エレベーター、57のプライベートプール、3層のウェルネス施設"
+    ],
+    "historicalNote": "Hircon Internationalにより開発、Hafeez Contractorにより設計され2012年に竣工。"
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -5878,6 +5983,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Al Rostamani Group이 개발하고 Planquadrat이 설계하여 2011년 완공(2012년 1월 공식 개장)되었습니다."
   },
+  "23-marina": {
+    "name": "23 마리나 (23 Marina)",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "두바이 마리나",
+    "type": "주거",
+    "structuralSystem": "철근 콘크리트 코어 및 아웃리거 월, 외주부 기둥",
+    "description": "높이 392.8m, 88층 규모의 23 마리나는 Hircon International이 개발하고 Hafeez Contractor가 설계한 두바이 마리나의 대표적인 초고층 주거 타워입니다. 57개의 전용 풀과 상층부 듀플렉스 펜트하우스 전용 엘리베이터로 유명합니다.",
+    "architecturalHighlights": [
+      "두바이 마리나와 팜 주메이라를 조망하는 392.8m(88층) 클래식 슈퍼톨",
+      "상층부 듀플렉스 세대 내부로 직접 연결되는 전용 엘리베이터",
+      "62대의 고속 엘리베이터, 57개의 전용 풀 및 3개 층 웰니스 시설"
+    ],
+    "historicalNote": "Hircon International이 개발하고 Hafeez Contractor가 설계해 2012년 완공되었습니다."
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6705,6 +6825,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "Programa misto de 55 andares: 25 andares de escritórios, jardim intermediário, 24 andares residenciais e piscina na cobertura"
     ],
     "historicalNote": "Desenvolvida pelo Al Rostamani Group e projetada pela Planquadrat, concluída em 2011 e inaugurada oficialmente em janeiro de 2012."
+  },
+  "23-marina": {
+    "name": "23 Marina",
+    "architect": "Hafeez Contractor",
+    "developer": "Hircon International",
+    "district": "Dubai Marina",
+    "type": "Residencial",
+    "structuralSystem": "Núcleo central de concreto armado com paredes outrigger e colunas perimetrais",
+    "description": "Com 392,8 metros e 88 andares, o 23 Marina é um clássico supertall residencial em Dubai Marina desenvolvido pela Hircon International e projetado por Hafeez Contractor, famoso por suas 57 piscinas privativas e elevadores privativos para coberturas duplex.",
+    "architecturalHighlights": [
+      "Supertall clássico de 392,8 m (88 andares) com torre escalonada sobre Dubai Marina",
+      "Residências duplex superiores com elevadores privativos diretos para cada unidade",
+      "62 elevadores de alta velocidade, 57 piscinas privativas e três níveis de bem-estar"
+    ],
+    "historicalNote": "Desenvolvido pela Hircon International e projetado por Hafeez Contractor, concluído em 2012."
   },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",

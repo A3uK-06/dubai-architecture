@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness reinforced concrete core with stepped upper crown": {
+    en: "High-stiffness reinforced concrete core with stepped upper crown",
+    ru: "Высокожёсткое железобетонное ядро со ступенчатой верхней короной",
+    ar: "نواة من الخرسانة المسلحة عالية الصلابة مع تاج علوي متدرج",
+    zh: "高刚度钢筋混凝土核心筒配阶梯式顶部皇冠",
+    de: "Hochsteifer Stahlbetonkern mit abgestufter oberer Krone",
+    fr: "Noyau en béton armé haute rigidité avec couronnement supérieur à gradins",
+    it: "Nucleo in calcestruzzo armato ad alta rigidezza con corona superiore a gradoni",
+    tr: "Kademeli üst taca sahip yüksek rijitlikli betonarme çekirdek",
+    hi: "स्टेप्ड ऊपरी क्राउन के साथ उच्च-कठोरता प्रबलित कंक्रीट कोर",
+    ur: "اسٹیپڈ بالائی تاج کے ساتھ اعلیٰ سختی والا مضبوط کنکریٹ کور",
+  },
   "High-stiffness reinforced concrete core with recessed balcony pockets": {
     en: "High-stiffness reinforced concrete core with recessed balcony pockets",
     ru: "Высокожёсткое железобетонное ядро с утопленными нишами балконов",
@@ -520,6 +532,18 @@ export const DAMPING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
+  "C80 - C85 High-Strength Concrete": {
+    en: "C80 - C85 High-Strength Concrete",
+    ru: "Высокопрочный бетон C80 - C85",
+    ar: "خرسانة عالية المقاومة فئة C80 - C85",
+    zh: "C80 - C85 高强混凝土",
+    de: "Hochfester Beton C80 - C85",
+    fr: "Béton haute résistance C80 - C85",
+    it: "Calcestruzzo ad alta resistenza C80 - C85",
+    tr: "C80 - C85 Yüksek Dayanımlı Beton",
+    hi: "C80 - C85 उच्च-शक्ति कंक्रीट",
+    ur: "C80 - C85 ہائی اسٹرینتھ کنکریٹ",
+  },
   "C65 - C75 High-Strength Concrete": {
     en: "C65 - C75 High-Strength Concrete",
     ru: "Высокопрочный бетон C65 - C75",

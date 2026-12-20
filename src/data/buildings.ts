@@ -4750,6 +4750,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Integrated maze balconies on residential levels"
     },
   },
+  {
+    id: "23-marina",
+    legacyId: "DUB-055",
+    slug: "23-marina",
+    image: "/images/buildings/23-marina.webp",
+    name: "23 Marina",
+    heightMeters: 392,
+    heightFeet: 1289,
+    floors: 88,
+    yearBuilt: 2012,
+    developer: "Hircon International",
+    architect: "Hafeez Contractor",
+    architectFirm: "Hafeez Contractor & KEO International Consultants",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.6,
+    featured: true,
+    investmentYield: "6.5% - 8.0%",
+    startingPriceAed: "AED 2,300,000+",
+    startingPriceUsd: "$626,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls and perimeter frame columns",
+    description: "Standing 392.8 meters tall with 88 floors above ground, 23 Marina is a classic residential supertall in Dubai Marina developed by Hircon International and designed by Hafeez Contractor. Famous for its 57 private plunge pools and dedicated private elevators serving upper-level duplex penthouses, it held the title of the world's tallest residential building upon completion in 2012.",
+    architecturalHighlights: [
+      "Classic 392.8 m (88-story) supertall crowned with a stepped spire overlooking Dubai Marina and Palm Jumeirah",
+      "Upper-level duplex residences feature dedicated private elevators opening directly into each unit",
+      "Includes 62 high-speed elevators, 57 plunge pools, and three levels of wellness and fitness amenities"
+    ],
+    historicalNote: "Developed by Hircon International (a joint venture of ETA Star and Hiranandani Group) and designed by Hafeez Contractor, completed in 2012 as one of the tallest residential towers in Dubai Marina.",
+    urbanIntegration: "Located in the Marina Tallest Block cluster, 4-minute walk to Dubai Tram and Marina Towers stations",
+    foundation: {
+      pilesCount: 240,
+      pileDepthMeters: 52,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.5 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "High-stiffness reinforced concrete core with stepped upper crown",
+      maxApexSwayMeters: "± 0.35 m",
+      concreteStrengthGrade: "C80 - C85 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control blue-green low-E curtain wall with aluminum fins",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.45 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 62,
+      maxSpeedMs: 8.0,
+      elevatorManufacturer: "Otis",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "High-speed passenger banks plus dedicated private elevators for duplex penthouses"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 18,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 83%",
+      balconyUsability: "Spacious private balconies and duplex plunge pool terraces"
+    },
+  },
 ];
 
 /**

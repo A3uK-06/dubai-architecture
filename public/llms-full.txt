@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (54 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (55 TOWERS)
 ================================================================================
 
 ---
@@ -880,6 +880,22 @@ Estimated Gross Yield: 6.8% - 8.2%
 Service Charge (Mollak): 24 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Recognized by Guinness World Records as the largest permanent vertical maze on a building, the 210-meter, 55-story Maze Tower on Sheikh Zayed Road was developed by Al Rostamani Group and designed by German firm Planquadrat. Its front and rear facades form a functional, solvable 3,947 m² labyrinth crafted from interconnected balconies and natural stone lines.
+
+---
+Tower: 23 Marina
+Slug: 23-marina
+URL: https://dubai-architecture.info/buildings/23-marina/
+Architectural Height: 392 m (1289 ft)
+Floors: 88
+Completion Year: 2012
+District: Dubai Marina
+Architect: Hafeez Contractor
+Developer: Hircon International
+Structural System: Reinforced concrete central core with outrigger walls and perimeter frame columns
+Estimated Gross Yield: 6.5% - 8.0%
+Service Charge (Mollak): 18 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Standing 392.8 meters tall with 88 floors above ground, 23 Marina is a classic residential supertall in Dubai Marina developed by Hircon International and designed by Hafeez Contractor. Famous for its 57 private plunge pools and dedicated private elevators serving upper-level duplex penthouses, it held the title of the world's tallest residential building upon completion in 2012.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

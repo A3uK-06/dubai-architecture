@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed passenger banks plus dedicated private elevators for duplex penthouses": {
+    en: "High-speed passenger banks plus dedicated private elevators for duplex penthouses",
+    ru: "Скоростные пассажирские группы и выделенные частные лифты для дуплекс-пентхаусов",
+    ar: "مجموعات مصاعد ركاب عالية السرعة بالإضافة إلى مصاعد خاصة مخصصة لوحدات الدوبلكس والبنتهاوس",
+    zh: "高速客梯分区，并配备复式顶层公寓专用私人电梯",
+    de: "Hochgeschwindigkeits-Aufzugsgruppen sowie private Aufzüge für Duplex-Penthouses",
+    fr: "Batteries d'ascenseurs rapides et ascenseurs privatifs dédiés aux penthouses en duplex",
+    it: "Gruppi di ascensori ad alta velocità più ascensori privati dedicati agli attici duplex",
+    tr: "Yüksek hızlı yolcu asansör grupları ve dubleks çatı katları için özel asansörler",
+    hi: "हाई-स्पीड यात्री लिफ्ट बैंक और डुप्लेक्स पेंटहाउस के लिए समर्पित निजी लिफ्ट",
+    ur: "تیز رفتار مسافر لفٹ بینک اور ڈوپلیکس پینٹ ہاؤسز کے لیے مخصوص نجی لفٹیں",
+  },
   "Separated commercial office and residential elevator banks with mid-level garden transfer": {
     "en": "Separated commercial office and residential elevator banks with mid-level garden transfer",
     "ru": "Раздельные лифтовые группы для офисов и жилых этажей с пересадкой на уровне среднего сада",

@@ -1,6 +1,18 @@
 // Operating Economics, Acoustics, Layout Efficiency and Urban Integration Localization across all 10 site languages
 
 export const COOLING_I18N: Record<string, Record<string, string>> = {
+  "Empower District Cooling (Dubai Marina Network)": {
+    en: "Empower District Cooling (Dubai Marina Network)",
+    ru: "Районное охлаждение Empower (сеть Дубай Марина)",
+    ar: "تبريد المناطق من إمباور (شبكة دبي مارينا)",
+    zh: "Empower 区域集中供冷（迪拜码头网络）",
+    de: "Empower Fernkühlung (Dubai Marina Netz)",
+    fr: "Refroidissement urbain Empower (Réseau Dubai Marina)",
+    it: "Teleraffreddamento Empower (Rete Dubai Marina)",
+    tr: "Empower Bölgesel Soğutma (Dubai Marina Ağı)",
+    hi: "Empower डिस्ट्रिक्ट कूलिंग (दुबई मरीना नेटवर्क)",
+    ur: "Empower ڈسٹرکٹ کولنگ (دبئی مرینا نیٹ ورک)"
+  },
   "Empower District Cooling (DIFC & SZR Network)": {
     en: "Empower District Cooling (DIFC & SZR Network)",
     ru: "Центральное районное охлаждение Empower (сеть DIFC и SZR)",
@@ -235,6 +247,18 @@ export const BILLING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
+  "STC 50 dB (Double-glazed coastal facade)": {
+    en: "STC 50 dB (Double-glazed coastal facade)",
+    ru: "STC 50 дБ (Двухкамерный прибрежный фасад)",
+    ar: "STC 50 ديسيبل (واجهة ساحلية زجاجية مزدوجة)",
+    zh: "STC 50 分贝（双层中空滨海幕墙）",
+    de: "STC 50 dB (Doppelverglaste Küstenfassade)",
+    fr: "STC 50 dB (Façade côtière double vitrage)",
+    it: "STC 50 dB (Facciata costiera a doppio vetro)",
+    tr: "STC 50 dB (Çift camlı kıyı cephesi)",
+    hi: "STC 50 dB (डबल-ग्लेज़्ड तटीय फसाड)",
+    ur: "STC 50 dB (ڈبل گلیزڈ ساحلی فساڈ)",
+  },
   "STC 52 dB (Double-glazed facade against Sheikh Zayed Road traffic)": {
     en: "STC 52 dB (Double-glazed facade against Sheikh Zayed Road traffic)",
     ru: "STC 52 дБ (Двухкамерный фасад от шума шоссе Шейха Зайда)",
@@ -988,6 +1012,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Located in the Marina Tallest Block cluster, 4-minute walk to Dubai Tram and Marina Towers stations": {
+    en: "Located in the Marina Tallest Block cluster, 4-minute walk to Dubai Tram and Marina Towers stations",
+    ru: "Расположен в высотном кластере Марины, 4 минуты пешком до станций Dubai Tram и Marina Towers",
+    ar: "يقع في مجمع الأبراج الشاهقة بمارينا، على بُعد 4 دقائق سيراً من محطتي ترام دبي وأبراج مارينا",
+    zh: "位于迪拜码头超高层建筑群，步行 4 分钟可达迪拜有轨电车及 Marina Towers 站",
+    de: "Im Hochhaus-Cluster der Marina gelegen, 4 Gehminuten zu Dubai Tram und Marina Towers",
+    fr: "Situé dans le pôle des plus hautes tours de la Marina, à 4 minutes à pied du tramway et de Marina Towers",
+    it: "Situato nel cluster delle torri più alte di Marina, a 4 minuti a piedi dal Dubai Tram e Marina Towers",
+    tr: "Marina'nın en yüksek kuleler kümesinde, Dubai Tram ve Marina Towers istasyonlarına 4 dakikalık yürüme mesafesinde",
+    hi: "मरीना के सबसे ऊंचे टावर क्लस्टर में स्थित, दुबई ट्राम और मरीना टावर्स स्टेशनों से 4 मिनट की पैदल दूरी पर",
+    ur: "مرینا کے بلند ترین ٹاور کلسٹر میں واقع، دبئی ٹرام اور مرینا ٹاورز اسٹیشنوں سے 4 منٹ کی پیدل مسافت پر",
+  },
   "Direct Sheikh Zayed Road frontage, 2-minute walk to Emirates Towers Metro Station": {
     "en": "Direct Sheikh Zayed Road frontage, 2-minute walk to Emirates Towers Metro Station",
     "ru": "Прямой выход на шоссе Шейха Зайда, 2 минуты пешком до станции метро Emirates Towers",
