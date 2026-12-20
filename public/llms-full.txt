@@ -1211,7 +1211,19 @@ Total Projects in Dubai: 45
 Description: Established in 1976, Tiger Group is one of the UAE's longest-standing development and construction conglomerates. Renowned for fully self-funded delivery across 270+ projects, Tiger is pioneering vertical megatall architecture with the 532-meter Tiger Sky Tower in Business Bay, holding five Guinness World Records including the world's highest residential rainforest.
 
 ================================================================================
-5. UAE 10-YEAR GOLDEN VISA VIA REAL ESTATE
+5. DISTRICT COMPARISONS (1 GUIDES)
+================================================================================
+Hub URL: https://dubai-architecture.info/compare/
+
+---
+Comparison: dubai-marina-vs-business-bay
+Slug: dubai-marina-vs-business-bay
+URL: https://dubai-architecture.info/compare/dubai-marina-vs-business-bay/
+Districts: dubai-marina vs business-bay
+Summary: 
+
+================================================================================
+6. UAE 10-YEAR GOLDEN VISA VIA REAL ESTATE
 ================================================================================
 - Minimum Real Estate Investment Threshold: 2,000,000 AED (~$545,000 USD / ~€505,000 EUR).
 - Property Types: Freehold residential or commercial properties located in designated investment zones.
@@ -1223,7 +1235,7 @@ Description: Established in 1976, Tiger Group is one of the UAE's longest-standi
 - Tax Status: 0% personal income tax, 0% capital gains tax, 0% wealth tax in the UAE.
 
 ================================================================================
-6. MULTILINGUAL DIRECTORY STRUCTURE
+7. MULTILINGUAL DIRECTORY STRUCTURE
 ================================================================================
 All pages are fully accessible across 10 languages:
 - English (Root): https://dubai-architecture.info/

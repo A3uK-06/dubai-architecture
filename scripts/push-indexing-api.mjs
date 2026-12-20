@@ -262,6 +262,7 @@ function loadCatalogSlugs() {
   const buildingSlugs = readSlugs("src/data/buildings.ts");
   const districtSlugs = readSlugs("src/data/districts.ts");
   const developerSlugs = readSlugs("src/data/developers.ts");
+  const comparisonSlugs = readSlugs("src/data/comparisons.ts");
 
   // Map each building slug to its districtSlug for cascading updates
   const buildingDistrictMap = new Map();
@@ -280,7 +281,7 @@ function loadCatalogSlugs() {
     }
   }
 
-  return { buildingSlugs, districtSlugs, developerSlugs, buildingDistrictMap };
+  return { buildingSlugs, districtSlugs, developerSlugs, comparisonSlugs, buildingDistrictMap };
 }
 
 function readGitFileAtRev(rev, filePath) {
@@ -414,6 +415,7 @@ function resolveDiffUrls(baseRev, headRev) {
     { match: (f) => f === "src/app/developers/page.tsx" || f === "src/data/localizedDevelopersPage.ts", route: "/developers/" },
     { match: (f) => f === "src/app/quiz/page.tsx" || f === "src/components/PropertyQuizStandalone.tsx" || f === "src/data/localizedQuiz.ts", route: "/quiz/" },
     { match: (f) => f === "src/app/calculator/page.tsx" || f === "src/components/RoiCalculator.tsx", route: "/calculator/" },
+    { match: (f) => f === "src/app/compare/page.tsx", route: "/compare/" },
     { match: (f) => f === "src/app/golden-visa/page.tsx", route: "/golden-visa/" },
     { match: (f) => f === "src/app/methodology/page.tsx" || f === "src/data/localizedMethodology.ts", route: "/methodology/" },
     { match: (f) => f === "src/app/about/page.tsx" || f === "src/components/AboutClient.tsx", route: "/about/" },
@@ -453,6 +455,14 @@ function resolveDiffUrls(baseRev, headRev) {
       if (file === "src/data/districts.ts" && touchedDistricts.size > 0) {
         routePaths.add("/districts/");
       }
+      continue;
+    }
+
+    // 3b. Comparison data
+    if (file === "src/data/comparisons.ts") {
+      const touchedComparisons = findTouchedSlugsInFile(file, baseRev, headRev, comparisonSlugs);
+      for (const cSlug of touchedComparisons) routePaths.add(`/compare/${cSlug}/`);
+      if (touchedComparisons.size > 0) routePaths.add("/compare/");
       continue;
     }
 

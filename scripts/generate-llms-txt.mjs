@@ -18,6 +18,7 @@ async function main() {
   const { BUILDINGS } = await import("../src/data/buildings.ts");
   const { DISTRICTS } = await import("../src/data/districts.ts");
   const { DEVELOPERS } = await import("../src/data/developers.ts");
+  const { DISTRICT_COMPARISONS } = await import("../src/data/comparisons.ts");
 
   console.log("🤖 Generating public/llms.txt and public/llms-full.txt...");
 
@@ -41,6 +42,7 @@ async function main() {
 - **Skyscrapers Catalog**: Architectural heights (CTBUH verified), engineering systems, tuned mass dampers, wind load mitigation, and Mollak service charge audits for ${BUILDINGS.length} iconic towers.
 - **Districts Guide**: Due diligence, transit bottlenecks, chiller infrastructure (Empower/Tabreed), and net yield benchmarks for ${DISTRICTS.length} master communities.
 - **Master Developers Registry**: Dubai Land Department (DLD) escrow account compliance, delivery punctuality track records, and historical portfolio analysis for ${DEVELOPERS.length} major developers.
+- **District Comparisons**: Side-by-side ROI, service charge, transit, and lifestyle comparisons (${DISTRICT_COMPARISONS.length} published guides) at https://dubai-architecture.info/compare/.
 - **UAE 10-Year Golden Visa**: Investment threshold (2,000,000 AED / ~$545,000 USD), freehold title deed verification, off-plan eligibility criteria.
 - **ROI & Yield Calculator**: Multi-currency net yield computation factoring in service charges, maintenance fees, and capital appreciation.
 
@@ -137,7 +139,27 @@ Description: ${dev.description}
 
   fullTxt += `
 ================================================================================
-5. UAE 10-YEAR GOLDEN VISA VIA REAL ESTATE
+5. DISTRICT COMPARISONS (${DISTRICT_COMPARISONS.length} GUIDES)
+================================================================================
+Hub URL: https://dubai-architecture.info/compare/
+`;
+
+  for (const c of DISTRICT_COMPARISONS) {
+    const enTitle = c.title?.en || c.slug;
+    const enSummary = c.summary?.en || "";
+    fullTxt += `
+---
+Comparison: ${enTitle}
+Slug: ${c.slug}
+URL: https://dubai-architecture.info/compare/${c.slug}/
+Districts: ${c.leftSlug} vs ${c.rightSlug}
+Summary: ${enSummary}
+`;
+  }
+
+  fullTxt += `
+================================================================================
+6. UAE 10-YEAR GOLDEN VISA VIA REAL ESTATE
 ================================================================================
 - Minimum Real Estate Investment Threshold: 2,000,000 AED (~$545,000 USD / ~€505,000 EUR).
 - Property Types: Freehold residential or commercial properties located in designated investment zones.
@@ -149,7 +171,7 @@ Description: ${dev.description}
 - Tax Status: 0% personal income tax, 0% capital gains tax, 0% wealth tax in the UAE.
 
 ================================================================================
-6. MULTILINGUAL DIRECTORY STRUCTURE
+7. MULTILINGUAL DIRECTORY STRUCTURE
 ================================================================================
 All pages are fully accessible across 10 languages:
 - English (Root): https://dubai-architecture.info/
