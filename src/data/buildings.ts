@@ -4754,7 +4754,7 @@ export const BUILDINGS: Building[] = [
     id: "23-marina",
     legacyId: "DUB-055",
     slug: "23-marina",
-    image: "/images/buildings/23-marina.webp",
+    image: "/images/buildings/23-marina-v2.webp",
     name: "23 Marina",
     heightMeters: 392,
     heightFeet: 1289,
