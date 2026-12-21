@@ -104,11 +104,11 @@ export default function CompareDistrictClient({
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {[left, right].map((d) => (
             <div key={d.slug} className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-5">
-              <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
-                <h2 className="text-xl font-bold text-[#0F172A]">{d.name}</h2>
+              <div className="flex flex-col gap-1.5 border-b border-[#E2E8F0] pb-3">
+                <h2 className="text-xl font-bold text-[#0F172A] leading-snug">{d.name}</h2>
                 <Link
                   href={localeHref(`/districts/${d.slug}/`, lang)}
-                  className="text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] shrink-0"
+                  className="text-xs font-bold text-[#8C6A48] hover:text-[#6D5135] w-fit transition-colors"
                 >
                   {ui.viewDistrictGuide(d.name)}
                 </Link>
