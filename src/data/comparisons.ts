@@ -18,6 +18,14 @@ export const DISTRICT_COMPARISONS: DistrictComparison[] = [
     chooseLeftKey: "marina",
     chooseRightKey: "businessBay",
   },
+  {
+    slug: "downtown-dubai-vs-creek-harbour",
+    leftSlug: "downtown-dubai",
+    rightSlug: "creek-harbour",
+    category: "district",
+    chooseLeftKey: "downtown",
+    chooseRightKey: "creekHarbour",
+  },
 ];
 
 export interface CompareUiLabels {
