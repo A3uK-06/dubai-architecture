@@ -879,6 +879,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен Hircon International (СП ETA Star и Hiranandani Group) по проекту Hafeez Contractor и завершён в 2012 году."
   },
+  "elite-residence": {
+    "name": "Элит Резиденс (Elite Residence)",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "Дубай Марина",
+    "type": "Жилой небоскрёб",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными рамными конструкциями",
+    "description": "Жилой супертолл высотой 380,5 метра (91 этаж) в первой линии небоскрёбов Дубай Марины от Tameer Holding и архитектора Аднана Саффарини. Завершён в 2012 году и включает 695 апартаментов с панорамным видом на Пальму Джумейра и Персидский залив.",
+    "architecturalHighlights": [
+      "380,5-метровый супертолл (91 этаж) в первой линии кластера Tallest Block Дубай Марины",
+      "Узнаваемый неоклассический бело-бронзовый фасад из сборного бетона с купольной короной",
+      "695 квартир, 12 скоростных лифтов, крытый и открытый бассейны и спа-зона"
+    ],
+    "historicalNote": "Построен Tameer Holding по проекту Аднана Саффарини и сдан в 2012 году как одно из самых высоких жилых зданий мира."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -989,6 +1004,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "يضم 62 مصعداً عالي السرعة و57 مسبحاً خاصاً وثلاثة طوابق لمرافق اللياقة والرفاهية"
     ],
     "historicalNote": "طورته شركة Hircon International وصممه Hafeez Contractor واكتمل في عام 2012 كأحد أطول الأبراج السكنية في دبي مارينا."
+  },
+  "elite-residence": {
+    "name": "إيليت ريزيدنس (Elite Residence)",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "دبي مارينا",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية",
+    "description": "برج سكني شاهق بارتفاع 380.5 متراً (91 طابقاً) في الصف الأول من ناطحات سحاب دبي مارينا، من تطوير Tameer Holding وتصميم عدنان سفاريني. اكتمل عام 2012 ويضم 695 شقة مطلة على نخلة جميرا والخليج العربي.",
+    "architecturalHighlights": [
+      "برج شاهق بارتفاع 380.5 م (91 طابقاً) في الصف الأول من دبي مارينا",
+      "واجهة كلاسيكية حديثة مميزة باللونين الأبيض والبرونزي مع قبة تاجية",
+      "695 وحدة سكنية يخدمها 12 مصعداً سريعاً ومسابح داخلية وخارجية ومنتجع صحي"
+    ],
+    "historicalNote": "طورته شركة Tameer Holding وصممه عدنان سفاريني واكتمل عام 2012."
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -1782,6 +1812,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "62 部高速电梯、57 个私人泳池及三层健康与健身设施"
     ],
     "historicalNote": "由 Hircon International 开发、Hafeez Contractor 设计，于 2012 年竣工。"
+  },
+  "elite-residence": {
+    "name": "精英公馆 (Elite Residence)",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "迪拜码头",
+    "type": "住宅",
+    "structuralSystem": "钢筋混凝土核心筒配周边抗弯框架",
+    "description": "位于迪拜码头第一排摩天大楼群的精英公馆高 380.5 米（91 层），由 Tameer Holding 开发、Adnan Saffarini 设计，2012 年竣工，共有 695 套俯瞰棕榈岛与阿拉伯湾的公寓。",
+    "architecturalHighlights": [
+      "迪拜码头前排 380.5 米（91 层）经典超高层住宅",
+      "标志性新古典主义白金预制混凝土立面配穹顶塔冠",
+      "695 套住宅、12 部高速电梯、室内外泳池与水疗设施"
+    ],
+    "historicalNote": "由 Tameer Holding 开发、Adnan Saffarini 设计，2012 年竣工。"
   },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
@@ -2626,6 +2671,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von Hircon International, entworfen von Hafeez Contractor und 2012 fertiggestellt."
   },
+  "elite-residence": {
+    "name": "Elite Residence",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "Dubai Marina",
+    "type": "Wohngebäude",
+    "structuralSystem": "Stahlbetonkern mit umlaufenden Rahmenkonstruktionen",
+    "description": "Die 380,5 Meter hohe, 91-stöckige Elite Residence in erster Reihe der Dubai Marina wurde von Tameer Holding entwickelt und von Adnan Saffarini entworfen. Sie wurde 2012 fertiggestellt und umfasst 695 Apartments.",
+    "architecturalHighlights": [
+      "380,5 m (91 Etagen) hoher Supertall in der ersten Reihe der Dubai Marina",
+      "Neoklassizistische weiß-bronzefarbene Betonfassade mit Kuppelkrone",
+      "695 Wohneinheiten, 12 Hochgeschwindigkeitsaufzüge, Innen-/Außenpools und Spa"
+    ],
+    "historicalNote": "Entwickelt von Tameer Holding, entworfen von Adnan Saffarini, fertiggestellt 2012."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3468,6 +3528,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "62 ascenseurs à grande vitesse, 57 bassins privés et trois niveaux de bien-être"
     ],
     "historicalNote": "Développé par Hircon International et conçu par Hafeez Contractor, achevé en 2012."
+  },
+  "elite-residence": {
+    "name": "Elite Residence",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "Dubai Marina",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec cadres périmétriques",
+    "description": "Culminant à 380,5 mètres sur 91 étages en première ligne de Dubai Marina, Elite Residence a été développée par Tameer Holding et conçue par Adnan Saffarini. Achevée en 2012, elle abrite 695 appartements.",
+    "architecturalHighlights": [
+      "Supertall de 380,5 m (91 étages) en première ligne de Dubai Marina",
+      "Façade néoclassique blanc et bronze en béton préfabriqué avec coupole",
+      "695 unités, 12 ascenseurs rapides, piscines intérieure/extérieure et spa"
+    ],
+    "historicalNote": "Développée par Tameer Holding et conçue par Adnan Saffarini, achevée en 2012."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -4312,6 +4387,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da Hircon International e progettato da Hafeez Contractor, completato nel 2012."
   },
+  "elite-residence": {
+    "name": "Elite Residence",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "Dubai Marina",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con telai perimetrali",
+    "description": "Alta 380,5 metri su 91 piani in prima fila a Dubai Marina, Elite Residence è stata sviluppata da Tameer Holding e progettata da Adnan Saffarini. Completata nel 2012, ospita 695 appartamenti.",
+    "architecturalHighlights": [
+      "Supertall di 380,5 m (91 piani) in prima fila nel Tallest Block di Dubai Marina",
+      "Facciata neoclassica bianca e bronzo in calcestruzzo prefabbricato con cupola",
+      "695 unità, 12 ascensori ad alta velocità, piscine interne/esterne e spa"
+    ],
+    "historicalNote": "Sviluppata da Tameer Holding e progettata da Adnan Saffarini, completata nel 2012."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5154,6 +5244,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "62 yüksek hızlı asansör, 57 özel havuz ve üç katlı sağlık ve fitness alanı"
     ],
     "historicalNote": "Hircon International tarafından geliştirildi, Hafeez Contractor tarafından tasarlandı ve 2012 yılında tamamlandı."
+  },
+  "elite-residence": {
+    "name": "Elite Residence",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "Dubai Marina",
+    "type": "Konut",
+    "structuralSystem": "Çevre moment çerçeveli betonarme merkezi çekirdek",
+    "description": "Dubai Marina'nın ilk sırasında 380,5 metre yüksekliğinde ve 91 katlı Elite Residence, Tameer Holding tarafından geliştirilmiş ve Adnan Saffarini tarafından tasarlanmıştır. 2012'de tamamlanmış olup 695 daireye sahiptir.",
+    "architecturalHighlights": [
+      "Dubai Marina ön sırasında 380,5 m (91 kat) yüksekliğinde gökdelen",
+      "Kubbeli taca sahip beyaz-bronz neoklasik prekast cephe",
+      "695 daire, 12 yüksek hızlı asansör, kapalı/açık havuzlar ve spa"
+    ],
+    "historicalNote": "Tameer Holding tarafından geliştirildi, Adnan Saffarini tarafından tasarlandı ve 2012'de tamamlandı."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -5998,6 +6103,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Hircon International द्वारा विकसित और Hafeez Contractor द्वारा डिज़ाइन किया गया, 2012 में पूर्ण।"
   },
+  "elite-residence": {
+    "name": "एलीट रेजिडेंस (Elite Residence)",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "दुबई मरीना",
+    "type": "आवासीय",
+    "structuralSystem": "परिधि फ्रेम के साथ प्रबलित कंक्रीट केंद्रीय कोर",
+    "description": "दुबई मरीना की पहली पंक्ति में 380.5 मीटर (91 मंजिल) ऊंचा एलीट रेजिडेंस, Tameer Holding द्वारा विकसित और Adnan Saffarini द्वारा डिज़ाइन किया गया है। 2012 में पूर्ण इस टॉवर में 695 अपार्टमेंट हैं।",
+    "architecturalHighlights": [
+      "दुबई मरीना की अग्रिम पंक्ति में 380.5 मीटर (91 मंजिला) सुपरटॉल",
+      "गुंबददार क्राउन के साथ विशिष्ट नवशास्त्रीय सफेद और कांस्य प्रीकास्ट फसाड",
+      "695 अपार्टमेंट, 12 हाई-स्पीड लिफ्ट, इनडोर/आउटडोर पूल और स्पा"
+    ],
+    "historicalNote": "Tameer Holding द्वारा विकसित और Adnan Saffarini द्वारा डिज़ाइन किया गया, 2012 में पूर्ण।"
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6840,6 +6960,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "62 تیز رفتار لفٹیں، 57 نجی پولز اور تین منزلہ ویلنیس و فٹنس سہولیات"
     ],
     "historicalNote": "Hircon International کی تیار کردہ اور Hafeez Contractor کی ڈیزائن کردہ عمارت، 2012 میں مکمل ہوئی۔"
+  },
+  "elite-residence": {
+    "name": "ایلیٹ ریزیڈنس (Elite Residence)",
+    "architect": "Adnan Saffarini",
+    "developer": "Tameer Holding",
+    "district": "دبئی مرینا",
+    "type": "رہائشی",
+    "structuralSystem": "بیرونی فریم کے ساتھ مضبوط کنکریٹ مرکزی کور",
+    "description": "دبئی مرینا کی پہلی قطار میں 380.5 میٹر بلند (91 منزلیں) ایلیٹ ریزیڈنس کو Tameer Holding نے تیار اور Adnan Saffarini نے ڈیزائن کیا ہے۔ 2012 میں مکمل ہونے والے اس ٹاور میں 695 اپارٹمنٹس ہیں۔",
+    "architecturalHighlights": [
+      "دبئی مرینا کی پہلی قطار میں 380.5 میٹر (91 منزلہ) سپرٹال",
+      "گنبد والے تاج کے ساتھ سفید اور کانسی رنگ کا نیوکلاسیکل پری کاسٹ فساڈ",
+      "695 اپارٹمنٹس، 12 تیز رفتار لفٹیں، انڈور/آؤٹ ڈور پولز اور اسپا"
+    ],
+    "historicalNote": "Tameer Holding کی تیار کردہ اور Adnan Saffarini کی ڈیزائن کردہ عمارت، 2012 میں مکمل ہوئی۔"
   },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",

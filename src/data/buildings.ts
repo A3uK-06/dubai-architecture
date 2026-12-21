@@ -4823,6 +4823,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Spacious private balconies and duplex plunge pool terraces"
     },
   },
+  {
+    id: "elite-residence",
+    legacyId: "DUB-056",
+    slug: "elite-residence",
+    image: "/images/buildings/elite-residence.webp",
+    name: "Elite Residence",
+    heightMeters: 380,
+    heightFeet: 1248,
+    floors: 91,
+    yearBuilt: 2012,
+    developer: "Tameer Holding",
+    architect: "Adnan Saffarini",
+    architectFirm: "Adnan Saffarini",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.5,
+    featured: true,
+    investmentYield: "6.6% - 8.2%",
+    startingPriceAed: "AED 1,650,000+",
+    startingPriceUsd: "$449,000+",
+    structuralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+    description: "Rising 380.5 meters across 91 total stories on the front row of Dubai Marina, Elite Residence is a neoclassical-inspired residential supertall developed by Tameer Holding and designed by Adnan Saffarini. Completed in 2012, it houses 695 apartments overlooking Palm Jumeirah and the Arabian Gulf.",
+    architecturalHighlights: [
+      "380.5 m (91-story) supertall anchored on the front row of Dubai Marina's Tallest Block",
+      "Distinctive neoclassical white-and-bronze precast facade with a domed crown",
+      "695 residential units served by 12 high-speed elevators, indoor/outdoor pools, and spa facilities"
+    ],
+    historicalNote: "Developed by Tameer Holding and designed by Adnan Saffarini, completed in 2012 as one of the world's tallest residential buildings upon opening.",
+    urbanIntegration: "Direct front-row Dubai Marina location, 3-minute walk to Marina Towers Tram Station",
+    foundation: {
+      pilesCount: 230,
+      pileDepthMeters: 50,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.4 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with perimeter moment-resisting frames",
+      dampingMechanism: "High-stiffness reinforced concrete core with neoclassical domed crown",
+      maxApexSwayMeters: "± 0.34 m",
+      concreteStrengthGrade: "C80 - C85 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall framed by precast concrete columns",
+      shgcSolarCoefficient: "SHGC 0.25",
+      uValueWPerM2K: "1.48 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 12,
+      maxSpeedMs: 7.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 30 seconds",
+      zoningStrategy: "High-speed residential elevator banks serving 91 stories"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 16,
+      slabToSlabHeightMeters: 3.5,
+      clearCeilingHeightMeters: 2.85,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 82%",
+      balconyUsability: "Private balconies with Palm Jumeirah and sea views"
+    },
+  },
 ];
 
 /**

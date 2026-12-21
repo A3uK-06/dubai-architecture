@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (55 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (56 TOWERS)
 ================================================================================
 
 ---
@@ -896,6 +896,22 @@ Estimated Gross Yield: 6.5% - 8.0%
 Service Charge (Mollak): 18 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Standing 392.8 meters tall with 88 floors above ground, 23 Marina is a classic residential supertall in Dubai Marina developed by Hircon International and designed by Hafeez Contractor. Famous for its 57 private plunge pools and dedicated private elevators serving upper-level duplex penthouses, it held the title of the world's tallest residential building upon completion in 2012.
+
+---
+Tower: Elite Residence
+Slug: elite-residence
+URL: https://dubai-architecture.info/buildings/elite-residence/
+Architectural Height: 380 m (1248 ft)
+Floors: 91
+Completion Year: 2012
+District: Dubai Marina
+Architect: Adnan Saffarini
+Developer: Tameer Holding
+Structural System: Reinforced concrete central core with perimeter moment-resisting frames
+Estimated Gross Yield: 6.6% - 8.2%
+Service Charge (Mollak): 16 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Rising 380.5 meters across 91 total stories on the front row of Dubai Marina, Elite Residence is a neoclassical-inspired residential supertall developed by Tameer Holding and designed by Adnan Saffarini. Completed in 2012, it houses 695 apartments overlooking Palm Jumeirah and the Arabian Gulf.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

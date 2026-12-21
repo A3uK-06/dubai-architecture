@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed residential elevator banks serving 91 stories": {
+    en: "High-speed residential elevator banks serving 91 stories",
+    ru: "Скоростные жилые лифтовые группы, обслуживающие 91 этаж",
+    ar: "مجموعات مصاعد سكنية عالية السرعة تخدم 91 طابقاً",
+    zh: "服务 91 层的高速住宅电梯群",
+    de: "Hochgeschwindigkeits-Wohnaufzugsgruppen für 91 Etagen",
+    fr: "Batteries d'ascenseurs résidentiels rapides desservant 91 étages",
+    it: "Gruppi di ascensori residenziali ad alta velocità per 91 piani",
+    tr: "91 kata hizmet veren yüksek hızlı konut asansör grupları",
+    hi: "91 मंजिलों की सेवा करने वाले हाई-स्पीड आवासीय लिफ्ट बैंक",
+    ur: "91 منزلوں کو خدمات فراہم کرنے والے تیز رفتار رہائشی لفٹ بینک",
+  },
   "High-speed passenger banks plus dedicated private elevators for duplex penthouses": {
     en: "High-speed passenger banks plus dedicated private elevators for duplex penthouses",
     ru: "Скоростные пассажирские группы и выделенные частные лифты для дуплекс-пентхаусов",

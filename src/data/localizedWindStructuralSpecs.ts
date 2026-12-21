@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness reinforced concrete core with neoclassical domed crown": {
+    en: "High-stiffness reinforced concrete core with neoclassical domed crown",
+    ru: "Высокожёсткое железобетонное ядро с неоклассической купольной короной",
+    ar: "نواة من الخرسانة المسلحة عالية الصلابة مع تاج قبة كلاسيكي حديث",
+    zh: "高刚度钢筋混凝土核心筒配新古典主义穹顶塔冠",
+    de: "Hochsteifer Stahlbetonkern mit neoklassizistischer Kuppelkrone",
+    fr: "Noyau en béton armé haute rigidité avec couronnement à coupole néoclassique",
+    it: "Nucleo in calcestruzzo armato ad alta rigidezza con corona a cupola neoclassica",
+    tr: "Neoklasik kubbeli taca sahip yüksek rijitlikli betonarme çekirdek",
+    hi: "नवशास्त्रीय गुंबददार क्राउन के साथ उच्च-कठोरता प्रबलित कंक्रीट कोर",
+    ur: "نیوکلاسیکل گنبد والے تاج کے ساتھ اعلیٰ سختی والا مضبوط کنکریٹ کور",
+  },
   "High-stiffness reinforced concrete core with stepped upper crown": {
     en: "High-stiffness reinforced concrete core with stepped upper crown",
     ru: "Высокожёсткое железобетонное ядро со ступенчатой верхней короной",
