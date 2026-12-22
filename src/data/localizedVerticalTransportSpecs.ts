@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Zoned passenger banks with dedicated elevator group for Fendi Casa residences": {
+    en: "Zoned passenger banks with dedicated elevator group for Fendi Casa residences",
+    ru: "Зонированные пассажирские группы с выделенным блоком лифтов для резиденций Fendi Casa",
+    ar: "مجموعات مصاعد مقسمة حسب المناطق مع مجموعة مخصصة لوحدات Fendi Casa",
+    zh: "分区客梯群，并设 Fendi Casa 住宅专属电梯组",
+    de: "Zonierte Aufzugsgruppen mit separatem Aufzugsblock für Fendi-Casa-Residenzen",
+    fr: "Batteries d'ascenseurs zonées avec groupe dédié aux résidences Fendi Casa",
+    it: "Gruppi di ascensori zonati con blocco dedicato alle residenze Fendi Casa",
+    tr: "Fendi Casa rezidansları için özel asansör grubuna sahip zonlu yolcu asansörleri",
+    hi: "Fendi Casa आवासों के लिए समर्पित लिफ्ट समूह के साथ ज़ोन किए गए यात्री लिफ्ट बैंक",
+    ur: "Fendi Casa رہائش گاہوں کے لیے مخصوص لفٹ گروپ کے ساتھ زونڈ مسافر لفٹ بینک",
+  },
   "High-speed residential elevator banks serving 91 stories": {
     en: "High-speed residential elevator banks serving 91 stories",
     ru: "Скоростные жилые лифтовые группы, обслуживающие 91 этаж",

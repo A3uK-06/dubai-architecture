@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (56 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (57 TOWERS)
 ================================================================================
 
 ---
@@ -912,6 +912,22 @@ Estimated Gross Yield: 6.6% - 8.2%
 Service Charge (Mollak): 16 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Rising 380.5 meters across 91 total stories on the front row of Dubai Marina, Elite Residence is a neoclassical-inspired residential supertall developed by Tameer Holding and designed by Adnan Saffarini. Completed in 2012, it houses 695 apartments overlooking Palm Jumeirah and the Arabian Gulf.
+
+---
+Tower: DAMAC Heights
+Slug: damac-heights
+URL: https://dubai-architecture.info/buildings/damac-heights/
+Architectural Height: 335 m (1099 ft)
+Floors: 86
+Completion Year: 2018
+District: Dubai Marina
+Architect: Aedas
+Developer: DAMAC Properties
+Structural System: Reinforced concrete central core with outrigger walls and sweeping curved floor plates
+Estimated Gross Yield: 6.4% - 7.9%
+Service Charge (Mollak): 19 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Rising 335.1 meters across 86 stories on the waterfront of Dubai Marina, DAMAC Heights was developed by DAMAC Properties and designed by Aedas. Its sculptural curved facade houses luxury residences, with upper floors (43–84) branded as DAMAC Residenze featuring bespoke interiors by Fendi Casa.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

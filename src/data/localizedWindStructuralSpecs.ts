@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Aerodynamically curved facade profile reducing vortex shedding": {
+    en: "Aerodynamically curved facade profile reducing vortex shedding",
+    ru: "Аэродинамически изогнутый профиль фасада, снижающий вихревой срыв",
+    ar: "واجهة منحنية ديناميكية هوائياً تقلل من تشكل الدوامات الهوائية",
+    zh: "空气动力学曲面立面轮廓，有效降低涡激振动",
+    de: "Aerodynamisch geschwungenes Fassadenprofil zur Reduzierung von Wirbelablösungen",
+    fr: "Profil de façade aérodynamique courbe réduisant le détachement tourbillonnaire",
+    it: "Profilo di facciata aerodinamico curvo che riduce il distacco dei vortici",
+    tr: "Girdap oluşumunu azaltan aerodinamik kavisli cephe profili",
+    hi: "वर्टेक्स शेडिंग को कम करने वाला एयरोडायनामिक घुमावदार फसाड प्रोफ़ाइल",
+    ur: "ورٹیکس شیڈنگ کو کم کرنے والا ایروڈائنامک خم دار فساڈ پروفائل",
+  },
   "High-stiffness reinforced concrete core with neoclassical domed crown": {
     en: "High-stiffness reinforced concrete core with neoclassical domed crown",
     ru: "Высокожёсткое железобетонное ядро с неоклассической купольной короной",

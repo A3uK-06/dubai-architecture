@@ -4896,6 +4896,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Private balconies with Palm Jumeirah and sea views"
     },
   },
+  {
+    id: "damac-heights",
+    legacyId: "DUB-057",
+    slug: "damac-heights",
+    image: "/images/buildings/damac-heights.webp",
+    name: "DAMAC Heights",
+    heightMeters: 335,
+    heightFeet: 1099,
+    floors: 86,
+    yearBuilt: 2018,
+    developer: "DAMAC Properties",
+    architect: "Aedas",
+    architectFirm: "Aedas",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.6,
+    featured: true,
+    investmentYield: "6.4% - 7.9%",
+    startingPriceAed: "AED 1,900,000+",
+    startingPriceUsd: "$517,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls and sweeping curved floor plates",
+    description: "Rising 335.1 meters across 86 stories on the waterfront of Dubai Marina, DAMAC Heights was developed by DAMAC Properties and designed by Aedas. Its sculptural curved facade houses luxury residences, with upper floors (43–84) branded as DAMAC Residenze featuring bespoke interiors by Fendi Casa.",
+    architecturalHighlights: [
+      "335.1 m (86-story) curved nautical silhouette designed by Aedas overlooking Palm Jumeirah",
+      "Upper levels branded as DAMAC Residenze with bespoke interiors and private lobby by Fendi Casa",
+      "Equipped with 12 zoned Toshiba ELBRIGHT elevators and waterfront infinity pool amenities"
+    ],
+    historicalNote: "Developed by DAMAC Properties and designed by Aedas, completed in 2018 as one of Dubai Marina's premier waterfront branded supertalls.",
+    urbanIntegration: "Direct front-row Dubai Marina location, 3-minute walk to Marina Towers Tram Station",
+    foundation: {
+      pilesCount: 220,
+      pileDepthMeters: 50,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.4 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "Aerodynamically curved facade profile reducing vortex shedding",
+      maxApexSwayMeters: "± 0.30 m",
+      concreteStrengthGrade: "C80 - C85 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control curved low-E curtain wall",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.45 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 12,
+      maxSpeedMs: 5.0,
+      elevatorManufacturer: "Toshiba",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 28 seconds",
+      zoningStrategy: "Zoned passenger banks with dedicated elevator group for Fendi Casa residences"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 19,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 83%",
+      balconyUsability: "Curved panoramic balconies with Palm Jumeirah and sea views"
+    },
+  },
 ];
 
 /**

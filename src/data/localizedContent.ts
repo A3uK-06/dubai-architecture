@@ -894,6 +894,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен Tameer Holding по проекту Аднана Саффарини и сдан в 2012 году как одно из самых высоких жилых зданий мира."
   },
+  "damac-heights": {
+    "name": "Дамак Хайтс (DAMAC Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Дубай Марина",
+    "type": "Жилой небоскрёб",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами и плавно изогнутыми плитами перекрытий",
+    "description": "Жилой супертолл высотой 335,1 м (86 этажей) на набережной Дубай Марины от DAMAC Properties и бюро Aedas. Скульптурный изогнутый фасад вмещает элитные апартаменты, а верхние этажи (43–84) выделены в бренд DAMAC Residenze с авторскими интерьерами Fendi Casa.",
+    "architecturalHighlights": [
+      "335,1-метровый изогнутый морской силуэт (86 этажей) от бюро Aedas с видом на Пальму Джумейра",
+      "Верхние этажи DAMAC Residenze с авторскими интерьерами и частным лобби от Fendi Casa",
+      "12 зонированных лифтов Toshiba ELBRIGHT и панорамный инфинити-бассейн на набережной"
+    ],
+    "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -1019,6 +1034,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "695 وحدة سكنية يخدمها 12 مصعداً سريعاً ومسابح داخلية وخارجية ومنتجع صحي"
     ],
     "historicalNote": "طورته شركة Tameer Holding وصممه عدنان سفاريني واكتمل عام 2012."
+  },
+  "damac-heights": {
+    "name": "داماك هايتس (DAMAC Heights)",
+    "architect": "Aedas",
+    "developer": "داماك العقارية (DAMAC Properties)",
+    "district": "دبي مارينا",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية وألواح طوابق منحنية",
+    "description": "يبلغ ارتفاع برج داماك هايتس 335.1 متراً (86 طابقاً) على واجهة دبي مارينا المائية، من تطوير داماك العقارية وتصميم Aedas. يضم البرج واجهة منحنية أنيقة، بينما تتميز الطوابق العليا (43–84) بتصاميم داخلية فاخرة من Fendi Casa تحت اسم داماك ريزيدنسي.",
+    "architecturalHighlights": [
+      "تصميم منحني انسيابي بارتفاع 335.1 م (86 طابقاً) من Aedas مطل على نخلة جميرا",
+      "الطوابق العليا تحت علامة داماك ريزيدنسي بتصاميم داخلية ولوبي خاص من Fendi Casa",
+      "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
+    ],
+    "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -1827,6 +1857,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "695 套住宅、12 部高速电梯、室内外泳池与水疗设施"
     ],
     "historicalNote": "由 Tameer Holding 开发、Adnan Saffarini 设计，2012 年竣工。"
+  },
+  "damac-heights": {
+    "name": "达马克高塔 (DAMAC Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "迪拜码头",
+    "type": "住宅",
+    "structuralSystem": "钢筋混凝土核心筒配伸臂墙与流线型曲面楼板",
+    "description": "位于迪拜码头滨水区的达马克高塔高 335.1 米（86 层），由 DAMAC Properties 开发、Aedas 建筑事务所设计。其雕塑感曲面幕墙内设豪华公寓，高层（43–84 层）为 DAMAC Residenze，配备意大利 Fendi Casa 定制室内设计。",
+    "architecturalHighlights": [
+      "Aedas 设计的 335.1 米（86 层）流线型航海轮廓，俯瞰棕榈岛",
+      "高层 DAMAC Residenze 由 Fendi Casa 定制室内装饰与专属大堂",
+      "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
+    ],
+    "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
   },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
@@ -2686,6 +2731,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von Tameer Holding, entworfen von Adnan Saffarini, fertiggestellt 2012."
   },
+  "damac-heights": {
+    "name": "DAMAC Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Wohngebäude",
+    "structuralSystem": "Stahlbetonkern mit Auslegerwänden und geschwungenen Geschossdecken",
+    "description": "Die 335,1 Meter hohen, 86-stöckigen DAMAC Heights direkt am Wasser der Dubai Marina wurden von DAMAC Properties entwickelt und von Aedas entworfen. Die oberen Etagen (43–84) bieten als DAMAC Residenze exklusive Interieurs von Fendi Casa.",
+    "architecturalHighlights": [
+      "335,1 m (86 Etagen) hohe geschwungene Silhouette von Aedas mit Blick auf Palm Jumeirah",
+      "Obere Etagen DAMAC Residenze mit maßgeschneiderten Interieurs und privater Lobby von Fendi Casa",
+      "12 zonierte Toshiba ELBRIGHT-Aufzüge und Infinity-Pool am Wasser"
+    ],
+    "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3543,6 +3603,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "695 unités, 12 ascenseurs rapides, piscines intérieure/extérieure et spa"
     ],
     "historicalNote": "Développée par Tameer Holding et conçue par Adnan Saffarini, achevée en 2012."
+  },
+  "damac-heights": {
+    "name": "DAMAC Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec voiles outriggers et dalles courbes",
+    "description": "Culminant à 335,1 mètres sur 86 étages au bord de Dubai Marina, DAMAC Heights a été développé par DAMAC Properties et conçu par Aedas. Les étages supérieurs (43–84), baptisés DAMAC Residenze, arborent des intérieurs signés Fendi Casa.",
+    "architecturalHighlights": [
+      "Silhouette nautique courbe de 335,1 m (86 étages) signée Aedas face à Palm Jumeirah",
+      "Étages supérieurs DAMAC Residenze avec intérieurs sur mesure et hall privé Fendi Casa",
+      "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
+    ],
+    "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -4402,6 +4477,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppata da Tameer Holding e progettata da Adnan Saffarini, completata nel 2012."
   },
+  "damac-heights": {
+    "name": "DAMAC Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger e solai curvi",
+    "description": "Alto 335,1 metri su 86 piani sul lungomare di Dubai Marina, DAMAC Heights è stato sviluppato da DAMAC Properties e progettato da Aedas. I piani superiori (43–84), denominati DAMAC Residenze, offrono interni firmati Fendi Casa.",
+    "architecturalHighlights": [
+      "Silhouette curva nautica di 335,1 m (86 piani) progettata da Aedas con vista su Palm Jumeirah",
+      "Piani superiori DAMAC Residenze con interni su misura e lobby privata Fendi Casa",
+      "12 ascensori Toshiba ELBRIGHT suddivisi per zone e piscina a sfioro"
+    ],
+    "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5259,6 +5349,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "695 daire, 12 yüksek hızlı asansör, kapalı/açık havuzlar ve spa"
     ],
     "historicalNote": "Tameer Holding tarafından geliştirildi, Adnan Saffarini tarafından tasarlandı ve 2012'de tamamlandı."
+  },
+  "damac-heights": {
+    "name": "DAMAC Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Konut",
+    "structuralSystem": "Outrigger duvarlı betonarme merkezi çekirdek ve kavisli kat plakaları",
+    "description": "Dubai Marina kıyısında 335,1 metre yüksekliğinde ve 86 katlı DAMAC Heights, DAMAC Properties tarafından geliştirilmiş ve Aedas tarafından tasarlanmıştır. Üst katlar (43–84) Fendi Casa imzalı iç mekanlara sahip DAMAC Residenze olarak sunulmaktadır.",
+    "architecturalHighlights": [
+      "Palm Jumeirah manzaralı Aedas tasarımı 335,1 m (86 kat) kavisli siluet",
+      "Fendi Casa özel iç mekanları ve lobisine sahip DAMAC Residenze üst katları",
+      "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
+    ],
+    "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -6118,6 +6223,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Tameer Holding द्वारा विकसित और Adnan Saffarini द्वारा डिज़ाइन किया गया, 2012 में पूर्ण।"
   },
+  "damac-heights": {
+    "name": "डैमैक हाइट्स (DAMAC Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "दुबई मरीना",
+    "type": "आवासीय",
+    "structuralSystem": "आउटरिगर दीवारों और घुमावदार फ्लोर प्लेट्स के साथ प्रबलित कंक्रीट केंद्रीय कोर",
+    "description": "दुबई मरीना के वाटरफ्रंट पर 335.1 मीटर (86 मंजिल) ऊंचा डैमैक हाइट्स, DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया है। ऊपरी मंजिलों (43–84) में Fendi Casa के कस्टम इंटीरियर के साथ DAMAC Residenze है।",
+    "architecturalHighlights": [
+      "पाम जुमेराह के दृश्य के साथ Aedas द्वारा डिज़ाइन किया गया 335.1 मीटर (86 मंजिला) घुमावदार सिल्हूट",
+      "Fendi Casa द्वारा निजी लॉबी और कस्टम इंटीरियर के साथ ऊपरी स्तर DAMAC Residenze",
+      "12 ज़ोन की गई Toshiba ELBRIGHT लिफ्ट और वाटरफ्रंट इन्फिनिटी पूल"
+    ],
+    "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -6975,6 +7095,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "695 اپارٹمنٹس، 12 تیز رفتار لفٹیں، انڈور/آؤٹ ڈور پولز اور اسپا"
     ],
     "historicalNote": "Tameer Holding کی تیار کردہ اور Adnan Saffarini کی ڈیزائن کردہ عمارت، 2012 میں مکمل ہوئی۔"
+  },
+  "damac-heights": {
+    "name": "ڈیمیک ہائٹس (DAMAC Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "دبئی مرینا",
+    "type": "رہائشی",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں اور خم دار فلور پلیٹس کے ساتھ مضبوط کنکریٹ مرکزی کور",
+    "description": "دبئی مرینا کے واٹر فرنٹ پر 335.1 میٹر (86 منزلہ) بلند ڈیمیک ہائٹس کو DAMAC Properties نے تیار اور Aedas نے ڈیزائن کیا ہے۔ بالائی منزلوں (43–84) کو Fendi Casa کے انٹیریئرز کے ساتھ DAMAC Residenze کہا جاتا ہے۔",
+    "architecturalHighlights": [
+      "پام جمیرہ کے نظارے کے ساتھ Aedas کا ڈیزائن کردہ 335.1 میٹر (86 منزلہ) خم دار ڈیزائن",
+      "Fendi Casa کی نجی لابی اور انٹیریئرز کے ساتھ بالائی منزلیں DAMAC Residenze",
+      "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
+    ],
+    "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
   },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",
