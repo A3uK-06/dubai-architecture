@@ -1,6 +1,30 @@
 import { LanguageCode } from "@/i18n/languages";
 
 export const LATERAL_SYSTEMS_I18N: Record<string, Partial<Record<LanguageCode, string>>> = {
+  "Reinforced concrete central core with outrigger walls": {
+    en: "Reinforced concrete central core with outrigger walls",
+    ru: "Железобетонное центральное ядро со стенами-аутригерами",
+    ar: "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    zh: "钢筋混凝土中央核心筒配伸臂墙",
+    de: "Stahlbeton-Zentralkern mit Auslegerwänden",
+    fr: "Noyau central en béton armé avec voiles outriggers",
+    it: "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    tr: "Outrigger duvarlı betonarme merkezi çekirdek",
+    hi: "आउटरिगर दीवारों के साथ प्रबलित कंक्रीट केंद्रीय कोर",
+    ur: "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ مرکزی کور"
+  },
+  "Reinforced concrete central core with perimeter moment-resisting frames": {
+    en: "Reinforced concrete central core with perimeter moment-resisting frames",
+    ru: "Железобетонное центральное ядро с периметральными рамными конструкциями",
+    ar: "نواة مركزية من الخرسانة المسلحة مع إطارات محيطية مقاومة للعزوم",
+    zh: "钢筋混凝土中央核心筒配周边抗弯框架",
+    de: "Stahlbeton-Zentralkern mit umlaufenden biegesteifen Rahmen",
+    fr: "Noyau central en béton armé avec cadres périmétriques résistants aux moments",
+    it: "Nucleo centrale in calcestruzzo armato con telai perimetrali resistenti al momento",
+    tr: "Çevre moment dayanımlı çerçeveli betonarme merkezi çekirdek",
+    hi: "परिधि मोमेंट-रेजिस्टिंग फ्रेम के साथ प्रबलित कंक्रीट केंद्रीय कोर",
+    ur: "بیرونی مومنٹ ریزسٹنگ فریم کے ساتھ مضبوط کنکریٹ مرکزی کور"
+  },
   "Hexagonal concrete core buttressed by three wing walls extending to perimeter columns": {
     ar: "نواة خرسانية سداسية مدعومة بثلاثة جدران جناحية تمتد إلى الأعمدة المحيطية",
     zh: "六边形中央混凝土核心筒，由三道延伸至外围立柱的翼墙形成Y型支撑",
