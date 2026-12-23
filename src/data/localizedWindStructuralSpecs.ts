@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Coupled multi-tower podium base with high-stiffness concrete cores": {
+    en: "Coupled multi-tower podium base with high-stiffness concrete cores",
+    ru: "Связанный подиум трёх башен с высокожёсткими железобетонными ядрами",
+    ar: "قاعدة منصة مترابطة متعددة الأبراج مع نوى خرسانية عالية الصلابة",
+    zh: "多塔楼耦合裙楼基座配高刚度钢筋混凝土核心筒",
+    de: "Gekoppelter Mehrturm-Sockel mit hochsteifen Stahlbetonkernen",
+    fr: "Socle podium multi-tours couplé avec noyaux en béton haute rigidité",
+    it: "Basamento podio multi-torre accoppiato con nuclei in calcestruzzo ad alta rigidezza",
+    tr: "Yüksek rijitlikli betonarme çekirdeklere sahip bağlantılı çok kuleli podyum tabanı",
+    hi: "उच्च-कठोरता कंक्रीट कोर के साथ युग्मित मल्टी-टावर पोडियम आधार",
+    ur: "اعلیٰ سختی والے کنکریٹ کورز کے ساتھ مربوط ملٹی ٹاور پوڈیم بیس",
+  },
   "Aerodynamically curved facade profile reducing vortex shedding": {
     en: "Aerodynamically curved facade profile reducing vortex shedding",
     ru: "Аэродинамически изогнутый профиль фасада, снижающий вихревой срыв",

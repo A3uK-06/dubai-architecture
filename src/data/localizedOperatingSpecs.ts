@@ -1012,6 +1012,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct gateway to Dubai Marina Walk, 2-minute walk to Marina Towers Tram Station": {
+    en: "Direct gateway to Dubai Marina Walk, 2-minute walk to Marina Towers Tram Station",
+    ru: "Прямой выход на променад Dubai Marina Walk, 2 минуты пешком до станции трамвая Marina Towers",
+    ar: "مدخل مباشر إلى ممشى دبي مارينا ووك، على بُعد دقيقتين سيراً من محطة ترام أبراج مارينا",
+    zh: "直通迪拜码头步行道入口，步行 2 分钟可达 Marina Towers 电车站",
+    de: "Direkter Zugang zum Dubai Marina Walk, 2 Gehminuten zur Tramstation Marina Towers",
+    fr: "Accès direct au Dubai Marina Walk, à 2 minutes à pied du tramway Marina Towers",
+    it: "Accesso diretto a Dubai Marina Walk, a 2 minuti a piedi dalla fermata tram Marina Towers",
+    tr: "Dubai Marina Walk'a doğrudan giriş, Marina Towers Tramvay İstasyonu'na 2 dakikalık yürüme mesafesinde",
+    hi: "दुबई मरीना वॉक का सीधा प्रवेश द्वार, मरीना टावर्स ट्राम स्टेशन से 2 मिनट की पैदल दूरी पर",
+    ur: "دبئی مرینا واک کا براہِ راست داخلی دروازہ، مرینا ٹاورز ٹرام اسٹیشن سے 2 منٹ کی پیدل مسافت پر",
+  },
   "Direct front-row Dubai Marina location, 3-minute walk to Marina Towers Tram Station": {
     en: "Direct front-row Dubai Marina location, 3-minute walk to Marina Towers Tram Station",
     ru: "Первая линия Дубай Марины, 3 минуты пешком до станции трамвая Marina Towers",

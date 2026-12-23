@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (57 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (58 TOWERS)
 ================================================================================
 
 ---
@@ -928,6 +928,22 @@ Estimated Gross Yield: 6.4% - 7.9%
 Service Charge (Mollak): 19 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Rising 335.1 meters across 86 stories on the waterfront of Dubai Marina, DAMAC Heights was developed by DAMAC Properties and designed by Aedas. Its sculptural curved facade houses luxury residences, with upper floors (43–84) branded as DAMAC Residenze featuring bespoke interiors by Fendi Casa.
+
+---
+Tower: Marina Gate
+Slug: marina-gate
+URL: https://dubai-architecture.info/buildings/marina-gate/
+Architectural Height: 262 m (860 ft)
+Floors: 64
+Completion Year: 2019
+District: Dubai Marina
+Architect: Aedas
+Developer: Select Group
+Structural System: Reinforced concrete central core with outrigger walls
+Estimated Gross Yield: 6.8% - 8.3%
+Service Charge (Mollak): 20 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Select Group and designed by Aedas, The Residences at Marina Gate is a flagship trio of contemporary waterfront towers occupying the prime gateway to Dubai Marina Walk. Sharing an 8-level retail and villa podium, the complex comprises Marina Gate I (206.5 m, 2018), Marina Gate II (262 m, 64 floors, 2019), and Jumeirah Living Marina Gate (224.3 m, 2020).
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

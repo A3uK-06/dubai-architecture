@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "marina-gate": {
+    "name": "Марина Гейт (Marina Gate)",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "Дубай Марина",
+    "type": "Многофункциональный комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами",
+    "description": "Флагманское трио современных башен от Select Group и бюро Aedas на лучшем участке променада Dubai Marina Walk. На общем 8-уровневом подиуме расположены Marina Gate I (206,5 м, 2018), Marina Gate II (262 м, 64 этажа, 2019) и Jumeirah Living Marina Gate (224,3 м, 2020).",
+    "architecturalHighlights": [
+      "Трио стеклянных башен с вертикальными ламелями на главном углу променада Dubai Marina Walk",
+      "Общий 8-уровневый подиум с ритейлом, виллами у променада, инфинити-бассейнами и спортплощадками",
+      "Третья башня (Jumeirah Living Marina Gate) предлагает пятизвёздочные сервисные резиденции"
+    ],
+    "historicalNote": "Построен Select Group по проекту Aedas в 2018–2020 годах как один из самых высокооценённых жилых комплексов Дубай Марины."
+  },
   "jw-marriott-marquis": {
     "name": "Джей Ви Марриотт Маркиз (JW Marriott Marquis)",
     "architect": "Archgroup Consultants",
@@ -1049,6 +1064,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "marina-gate": {
+    "name": "مارينا جيت (Marina Gate)",
+    "architect": "Aedas",
+    "developer": "سيليكت جروب (Select Group)",
+    "district": "دبي مارينا",
+    "type": "متعدد الاستخدامات",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    "description": "ثلاثية أبراج فاخرة من تطوير Select Group وتصميم Aedas في أفضل موقع على ممشى دبي مارينا ووك. يضم المجمع منصة مشتركة من 8 طوابق وتتكامل فيه أبراج مارينا جيت 1 (206.5 م، 2018)، مارينا جيت 2 (262 م، 64 طابقاً، 2019)، وجميرا ليفينج مارينا جيت (224.3 م، 2020).",
+    "architecturalHighlights": [
+      "ثلاثية أبراج زجاجية مع زعانف رأسية على أبرز زاوية في ممشى دبي مارينا ووك",
+      "منصة مشتركة من 8 طوابق تضم محلات تجارية وفلل ومسابح إنفينيتي وملاعب رياضية",
+      "البرج الثالث (جميرا ليفينج مارينا جيت) يوفر شققاً فندقية ومساكن ذات علامة تجارية خمس نجوم"
+    ],
+    "historicalNote": "طورته Select Group وصممته Aedas بين عامي 2018 و2020 كأحد أعلى المجمعات تقييماً في دبي مارينا."
   },
   "emirates-towers": {
     "name": "أبراج الإمارات",
@@ -1872,6 +1902,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "marina-gate": {
+    "name": "码头之门 (Marina Gate)",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "迪拜码头",
+    "type": "综合体",
+    "structuralSystem": "钢筋混凝土中央核心筒配伸臂墙",
+    "description": "由 Select Group 开发、Aedas 设计的码头之门是迪拜码头步行道黄金地段的标志性三子塔综合体。三座塔楼共享 8 层裙楼：一期（206.5 米，2018）、二期（262 米，64 层，2019）及卓美亚生活码头之门（224.3 米，2020）。",
+    "architecturalHighlights": [
+      "坐落于迪拜码头步行道核心转角的三座玻璃与金属格栅滨水塔楼",
+      "共享 8 层裙楼，设有商业、步行道别墅、无边泳池及运动球场",
+      "3 号塔楼（Jumeirah Living Marina Gate）提供五星级服务式公寓与品牌住宅"
+    ],
+    "historicalNote": "由 Select Group 开发、Aedas 设计，于 2018–2020 年间陆续落成。"
   },
   "emirates-towers": {
     "name": "阿联酋双塔 (Emirates Towers)",
@@ -2746,6 +2791,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "marina-gate": {
+    "name": "Marina Gate",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Mischnutzung",
+    "structuralSystem": "Stahlbeton-Zentralkern mit Auslegerwänden",
+    "description": "Entwickelt von Select Group und entworfen von Aedas, ist Marina Gate ein Premium-Trio moderner Türme direkt am Dubai Marina Walk: Marina Gate I (206,5 m, 2018), Marina Gate II (262 m, 64 Etagen, 2019) und Jumeirah Living Marina Gate (224,3 m, 2020).",
+    "architecturalHighlights": [
+      "Trio aus Glas- und Lamellentürmen an der besten Ecke des Dubai Marina Walk",
+      "Gemeinsames 8-stöckiges Podium mit Einzelhandel, Villen, Infinity-Pools und Sportplätzen",
+      "Turm 3 (Jumeirah Living Marina Gate) bietet Fünf-Sterne-Service-Residenzen"
+    ],
+    "historicalNote": "Entwickelt von Select Group, entworfen von Aedas zwischen 2018 und 2020."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -3618,6 +3678,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "marina-gate": {
+    "name": "Marina Gate",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Usage mixte",
+    "structuralSystem": "Noyau central en béton armé avec voiles outriggers",
+    "description": "Développé par Select Group et conçu par Aedas, Marina Gate est un trio emblématique de tours au bord du Dubai Marina Walk : Marina Gate I (206,5 m, 2018), Marina Gate II (262 m, 64 étages, 2019) et Jumeirah Living Marina Gate (224,3 m, 2020).",
+    "architecturalHighlights": [
+      "Trio de tours en verre et ailettes verticales à l'angle le plus prisé du Marina Walk",
+      "Podium commun de 8 niveaux avec commerces, villas, piscines à débordement et terrains de sport",
+      "La tour 3 (Jumeirah Living Marina Gate) propose des résidences avec services 5 étoiles"
+    ],
+    "historicalNote": "Développé par Select Group et conçu par Aedas entre 2018 et 2020."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -4492,6 +4567,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "marina-gate": {
+    "name": "Marina Gate",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Uso Misto",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    "description": "Sviluppato da Select Group e progettato da Aedas, Marina Gate è un trio di torri premium sul lungomare Dubai Marina Walk: Marina Gate I (206,5 m, 2018), Marina Gate II (262 m, 64 piani, 2019) e Jumeirah Living Marina Gate (224,3 m, 2020).",
+    "architecturalHighlights": [
+      "Trio di torri in vetro e alette verticali nell'angolo più ambito di Dubai Marina Walk",
+      "Podio condiviso di 8 livelli con negozi, ville, piscine a sfioro e campi sportivi",
+      "Torre 3 (Jumeirah Living Marina Gate) offre residenze servite a cinque stelle"
+    ],
+    "historicalNote": "Sviluppato da Select Group e progettato da Aedas tra il 2018 e il 2020."
+  },
   "emirates-towers": {
     "name": "Emirates Towers",
     "architect": "Hazel Wong",
@@ -5364,6 +5454,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "marina-gate": {
+    "name": "Marina Gate",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Karma Kullanım",
+    "structuralSystem": "Outrigger duvarlı betonarme merkezi çekirdek",
+    "description": "Select Group tarafından geliştirilen ve Aedas tarafından tasarlanan Marina Gate, Dubai Marina Walk'un en iyi noktasında yer alan üçlü kule kompleksidir: Marina Gate I (206,5 m, 2018), Marina Gate II (262 m, 64 kat, 2019) ve Jumeirah Living Marina Gate (224,3 m, 2020).",
+    "architecturalHighlights": [
+      "Dubai Marina Walk'un en prestijli köşesinde cam ve dikey kanatçıklı üçlü kule",
+      "Mağazalar, villalar, sonsuzluk havuzları ve spor sahaları içeren 8 katlı ortak podyum",
+      "3. Kule (Jumeirah Living Marina Gate) beş yıldızlı servisli ve markalı rezidanslar sunar"
+    ],
+    "historicalNote": "2018–2020 yılları arasında Select Group tarafından geliştirildi ve Aedas tarafından tasarlandı."
   },
   "emirates-towers": {
     "name": "Emirates Towers",
@@ -6238,6 +6343,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "marina-gate": {
+    "name": "मरीना गेट (Marina Gate)",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "दुबई मरीना",
+    "type": "मिश्रित उपयोग",
+    "structuralSystem": "आउटरिगर दीवारों के साथ प्रबलित कंक्रीट केंद्रीय कोर",
+    "description": "Select Group द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया मरीना गेट, दुबई मरीना वॉक के प्रमुख कोने पर स्थित तीन प्रीमियम टावरों का समूह है: मरीना गेट I (206.5 मीटर, 2018), मरीना गेट II (262 मीटर, 64 मंजिल, 2019) और जुमेराह लिविंग मरीना गेट (224.3 मीटर, 2020)।",
+    "architecturalHighlights": [
+      "दुबई मरीना वॉक के प्रमुख कोने पर ग्लास और वर्टिकल फिन्स वाले तीन वाटरफ्रंट टावर",
+      "रिटेल, विला, इन्फिनिटी पूल और खेल कोर्ट वाला साझा 8-स्तरीय पोडियम",
+      "टावर 3 (Jumeirah Living Marina Gate) फाइव-स्टार सर्विस वाले ब्रांडेड आवास प्रदान करता है"
+    ],
+    "historicalNote": "Select Group द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018–2020 के बीच पूर्ण।"
+  },
   "emirates-towers": {
     "name": "एमिरेट्स टावर्स (Emirates Towers)",
     "architect": "हेज़ल वोंग (Hazel Wong)",
@@ -7110,6 +7230,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "marina-gate": {
+    "name": "مرینا گیٹ (Marina Gate)",
+    "architect": "Aedas",
+    "developer": "Select Group",
+    "district": "دبئی مرینا",
+    "type": "مخلوط استعمال",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ مرکزی کور",
+    "description": "Select Group کی تیار کردہ اور Aedas کی ڈیزائن کردہ مرینا گیٹ دبئی مرینا واک کے بہترین مقام پر تین پریمیم ٹاورز کا مجموعہ ہے: مرینا گیٹ I (206.5 میٹر، 2018)، مرینا گیٹ II (262 میٹر، 64 منزلیں، 2019) اور جمیرہ لیونگ مرینا گیٹ (224.3 میٹر، 2020)۔",
+    "architecturalHighlights": [
+      "دبئی مرینا واک کے اہم کونے پر شیشے اور عمودی فنز والے تین واٹر فرنٹ ٹاورز",
+      "ریٹیل، ولاز، انفینٹی پولز اور کھیلوں کے کورٹس پر مشتمل مشترکہ 8 منزلہ پوڈیم",
+      "ٹاور 3 (Jumeirah Living Marina Gate) فائیو اسٹار سروسڈ اور برانڈڈ رہائش گاہیں فراہم کرتا ہے"
+    ],
+    "historicalNote": "2018 اور 2020 کے درمیان Select Group نے تیار اور Aedas نے ڈیزائن کیا۔"
   },
   "emirates-towers": {
     "name": "امارات ٹاورز (Emirates Towers)",

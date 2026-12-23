@@ -4969,6 +4969,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Curved panoramic balconies with Palm Jumeirah and sea views"
     },
   },
+  {
+    id: "marina-gate",
+    legacyId: "DUB-058",
+    slug: "marina-gate",
+    image: "/images/buildings/marina-gate.webp",
+    name: "Marina Gate",
+    heightMeters: 262,
+    heightFeet: 860,
+    floors: 64,
+    yearBuilt: 2019,
+    developer: "Select Group",
+    architect: "Aedas",
+    architectFirm: "Aedas",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Mixed-Use",
+    status: "Completed",
+    rating: 4.8,
+    featured: true,
+    investmentYield: "6.8% - 8.3%",
+    startingPriceAed: "AED 2,200,000+",
+    startingPriceUsd: "$599,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls",
+    description: "Developed by Select Group and designed by Aedas, The Residences at Marina Gate is a flagship trio of contemporary waterfront towers occupying the prime gateway to Dubai Marina Walk. Sharing an 8-level retail and villa podium, the complex comprises Marina Gate I (206.5 m, 2018), Marina Gate II (262 m, 64 floors, 2019), and Jumeirah Living Marina Gate (224.3 m, 2020).",
+    architecturalHighlights: [
+      "Trio of glass-and-fin waterfront towers anchored on the prime corner of Dubai Marina Walk",
+      "Shared 8-level podium housing retail, direct promenade villas, infinity pools, and sports courts",
+      "Tower 3 (Jumeirah Living Marina Gate) offers five-star serviced hospitality and branded residences"
+    ],
+    historicalNote: "Developed by Select Group and designed by Aedas between 2018 and 2020 as one of Dubai Marina's highest-rated residential complexes.",
+    urbanIntegration: "Direct gateway to Dubai Marina Walk, 2-minute walk to Marina Towers Tram Station",
+    foundation: {
+      pilesCount: 280,
+      pileDepthMeters: 48,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "Coupled multi-tower podium base with high-stiffness concrete cores",
+      maxApexSwayMeters: "± 0.26 m",
+      concreteStrengthGrade: "C80 - C85 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with vertical aluminum mesh fins",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.42 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 16,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "Independent high-speed residential and Jumeirah Living serviced-tower banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 20,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.95,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "80% - 84%",
+      balconyUsability: "Deep cantilevered balconies overlooking Marina Walk and the water"
+    },
+  },
 ];
 
 /**

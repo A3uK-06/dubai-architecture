@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Independent high-speed residential and Jumeirah Living serviced-tower banks": {
+    en: "Independent high-speed residential and Jumeirah Living serviced-tower banks",
+    ru: "Независимые скоростные лифтовые группы для жилых башен и сервисной башни Jumeirah Living",
+    ar: "مجموعات مصاعد عالية السرعة مستقلة للأبراج السكنية وبرج جميرا ليفينج الفندقي",
+    zh: "住宅塔楼与卓美亚生活服务式塔楼独立高速电梯群",
+    de: "Unabhängige Hochgeschwindigkeits-Aufzugsgruppen für Wohn- und Jumeirah-Living-Türme",
+    fr: "Batteries d'ascenseurs rapides indépendantes pour les tours résidentielles et Jumeirah Living",
+    it: "Gruppi di ascensori ad alta velocità indipendenti per le torri residenziali e Jumeirah Living",
+    tr: "Konut kuleleri ve Jumeirah Living servisli kulesi için bağımsız yüksek hızlı asansör grupları",
+    hi: "आवासीय और जुमेराह लिविंग सर्विस टावर के लिए स्वतंत्र हाई-स्पीड लिफ्ट बैंक",
+    ur: "رہائشی اور جمیرہ لیونگ سروسڈ ٹاورز کے لیے آزاد تیز رفتار لفٹ بینک",
+  },
   "Zoned passenger banks with dedicated elevator group for Fendi Casa residences": {
     en: "Zoned passenger banks with dedicated elevator group for Fendi Casa residences",
     ru: "Зонированные пассажирские группы с выделенным блоком лифтов для резиденций Fendi Casa",
