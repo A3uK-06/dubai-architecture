@@ -15,6 +15,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
    - Never reference or commit raw multi-megabyte uncompressed photos. Target size is < 150 KB.
    - Any raw images in `public/images/` can be automatically processed via `npm run optimize:images` (also executes automatically on `npm run build` via `prebuild`).
    - **Real Photographs Only (Strictly No AI Generation)**: NEVER use `image-generator` (Nano Banana) or any AI image generation tool for buildings, districts, or real-world architectural objects. Only use real, verified photographs with a permissive license (e.g., Wikimedia Commons CC, Pexels, Unsplash). If no real licensed photo can be found automatically, stop and ask the user to provide one.
+   - **Strip All Image Metadata**: Before adding or committing any image to the repository, strip all embedded metadata (`EXIF`, `XMP`, `IPTC`, GPS, etc.) — e.g., by re-encoding with `sharp` without `.withMetadata()`. Verify zero metadata remains.
 2. **Next.js `<Image>` Rules**:
    - `priority` is STRICTLY reserved for the single LCP Hero image of a page.
    - Cards, related listings, and modals must omit `priority` and use native lazy loading.
