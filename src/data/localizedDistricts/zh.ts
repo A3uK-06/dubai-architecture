@@ -194,6 +194,7 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "专属的 Palm District Cooling (Empower) 岛上独立供冷系统。",
       "stormwaterResilience": "外向直接排入开阔海湾深水区，水体自然循环顺畅，抗洪防涝等级最高。",
+      "occupancyRate": "92% - 95%（冬季高端旅游旺季峰值达 98%）。",
       "targetTenantProfile": "全球超高净值买家 (UHNWI)、国际体坛名流、影视巨星及外资家族信托。"
     },
     "investmentRisks": [
@@ -444,6 +445,7 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "伊玛尔自有的 Emaar District Cooling 高性能低碳集中区域制冷站。",
       "stormwaterResilience": "结合自然起伏地形打造的新一代生态渗水海绵城市排水工程系统。",
+      "occupancyRate": "96% - 98%（迪拜租户流动率最低的社区）。",
       "targetTenantProfile": "跨国巨头董事总经理、资深名医专家、国际外交官以及重视纯粹生活圈层的名门家庭。"
     },
     "investmentRisks": [

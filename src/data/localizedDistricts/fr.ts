@@ -194,6 +194,7 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Réseau urbain spécialisé Palm District Cooling (Empower).",
       "stormwaterResilience": "Évacuation directe vers le large avec écoulement gravitaire naturel ; risque zéro.",
+      "occupancyRate": "92% - 95% (pic à 98% pendant la saison touristique hivernale de luxe).",
       "targetTenantProfile": "Grandes fortunes mondiales (UHNWI), personnalités et familles exigeant une intimité maximale."
     },
     "investmentRisks": [
@@ -444,6 +445,7 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Centrales urbaines de refroidissement Emaar District Cooling haute performance.",
       "stormwaterResilience": "Infrastructures d'évacuation modernes avec zones de rétention paysagères.",
+      "occupancyRate": "96% - 98% (taux de rotation des locataires le plus bas de Dubaï).",
       "targetTenantProfile": "Cadres dirigeants, médecins spécialistes de grands hôpitaux, diplomates et familles aisées."
     },
     "investmentRisks": [

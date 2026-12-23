@@ -194,6 +194,7 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Spezielles Fernkältenetz Palm District Cooling (Empower).",
       "stormwaterResilience": "Direkter Abfluss in das offene Meer mit natürlichem Gefälle; kein Überflutungsrisiko.",
+      "occupancyRate": "92% - 95% (Spitzenwert 98% in der Winter-Luxustourismussaison).",
       "targetTenantProfile": "Superreiche UHNW-Privatinvestoren, Prominente und wohlhabende Familien."
     },
     "investmentRisks": [
@@ -444,6 +445,7 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Emaars eigene hocheffiziente Emaar District Cooling Zentralen.",
       "stormwaterResilience": "Moderne Entwässerungsinfrastruktur mit natürlichen Retentionsflächen im Park.",
+      "occupancyRate": "96% - 98% (niedrigste Mieterfluktuation in Dubai).",
       "targetTenantProfile": "Geschäftsführer, Chefärzte internationaler Kliniken, Diplomaten und anspruchsvolle Familien."
     },
     "investmentRisks": [
