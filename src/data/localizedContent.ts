@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "ocean-heights": {
+    "name": "Оушен Хайтс (Ocean Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Дубай Марина",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро с закручивающимися плитами перекрытий и стенами-аутригерами",
+    "description": "Спроектированный Эндрю Бромбергом из бюро Aedas и построенный DAMAC Properties, Ocean Heights — это 310-метровый 83-этажный закручивающийся жилой небоскрёб на прибрежной линии Дубай Марины. Его фирменная спиральная геометрия поворачивается и сужается в три этапа, открывая панорамные виды на Palm Jumeirah и Персидский залив и снижая ветровые вихри.",
+    "architecturalHighlights": [
+      "Знаковая 83-этажная закручивающаяся форма из трёх выразительных скульптурных изгибов, обращённых к морю",
+      "Спроектирован Эндрю Бромбергом (Aedas) для максимального обзора Palm Jumeirah и Персидского залива с верхних этажей",
+      "Один из первых сверхвысоких жилых ориентиров, сформировавших северный силуэт Дубай Марины"
+    ],
+    "historicalNote": "Достиг проектной высоты в декабре 2009 года и завершён в 2010 году как флагманский сверхвысокий проект DAMAC Properties в Дубай Марине."
+  },
   "marina-gate": {
     "name": "Марина Гейт (Marina Gate)",
     "architect": "Aedas",
@@ -1064,6 +1079,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "ocean-heights": {
+    "name": "أوشن هايتس (Ocean Heights)",
+    "architect": "Aedas",
+    "developer": "داماك العقارية (DAMAC Properties)",
+    "district": "دبي مارينا",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع بلاطات ملتوية وجدران دعم محيطية (أوتريجر)",
+    "description": "برج سكني ملتوٍ بارتفاع 310 أمتار و83 طابقاً على الواجهة البحرية لدبي مارينا، من تصميم أندرو برومبرغ في مكتب Aedas وتطوير داماك العقارية. يتميز بتصميمه الحلزوني الفريد الذي يدور ويتناقص على ثلاث مراحل لتعظيم الإطلالات البانورامية على نخلة جميرا والخليج العربي مع تقليل دوامات الرياح.",
+    "architecturalHighlights": [
+      "تصميم أيقوني ملتوٍ من 83 طابقاً يتشكل عبر ثلاث انحناءات نحتية موجهة نحو البحر",
+      "تصميم أندرو برومبرغ (Aedas) لتوفير أفضل إطلالات على نخلة جميرا والخليج العربي من الطوابق العليا",
+      "أحد أوائل المعالم السكنية فائقة الارتفاع التي رسمت الأفق الشمالي لدبي مارينا"
+    ],
+    "historicalNote": "اكتمل هيكله في ديسمبر 2009 وتم تسليمه في عام 2010 كمشروع داماك العقارية الرئيسي فائق الارتفاع في دبي مارينا."
   },
   "marina-gate": {
     "name": "مارينا جيت (Marina Gate)",
@@ -1902,6 +1932,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "ocean-heights": {
+    "name": "海天大厦 (Ocean Heights)",
+    "architect": "Aedas",
+    "developer": "达马克地产 (DAMAC Properties)",
+    "district": "迪拜码头",
+    "type": "住宅",
+    "structuralSystem": "带扭转楼板和伸臂墙的钢筋混凝土核心筒",
+    "description": "由 Aedas 建筑师安德鲁·布罗姆伯格设计、达马克地产开发的海天大厦是一座位于迪拜码头海滨前沿的 310 米高、83 层扭转住宅摩天大楼。其标志性的螺旋几何形态分三个阶段向上旋转收窄，在最大化朱美拉棕榈岛与阿拉伯湾全景视野的同时有效削弱风涡。",
+    "architecturalHighlights": [
+      "标志性的 83 层扭转造型，由三段朝向大海的雕塑感曲线构成",
+      "由安德鲁·布罗姆伯格 (Aedas) 设计，优化高层俯瞰朱美拉棕榈岛与阿拉伯湾的视野",
+      "塑造迪拜码头北部天际线的早期超高层住宅地标之一"
+    ],
+    "historicalNote": "于 2009 年 12 月封顶，2010 年竣工，是达马克地产在迪拜码头的旗舰级超高层项目。"
   },
   "marina-gate": {
     "name": "码头之门 (Marina Gate)",
@@ -2791,6 +2836,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "ocean-heights": {
+    "name": "Ocean Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit gedrehten Geschossdecken und Outrigger-Wänden",
+    "description": "Der von Andrew Bromberg (Aedas) entworfene und von DAMAC Properties entwickelte Ocean Heights ist ein 310 Meter hoher, 83-stöckiger gedrehter Wohnturm an der Küstenseite von Dubai Marina. Seine markante Korkenzieher-Geometrie verjüngt und dreht sich in drei Stufen nach oben, um Panoramablicke auf Palm Jumeirah und den Arabischen Golf zu maximieren und Windwirbel zu brechen.",
+    "architecturalHighlights": [
+      "Ikonische 83-stöckige, gedrehte Form in drei skulpturalen Kurven mit Ausrichtung zum Meer",
+      "Entworfen von Andrew Bromberg (Aedas) für optimale Sichtachsen auf Palm Jumeirah und den Golf",
+      "Eines der ersten superhohen Wohnwahrzeichen in der nördlichen Skyline von Dubai Marina"
+    ],
+    "historicalNote": "Im Dezember 2009 im Rohbau fertiggestellt und 2010 als Flaggschiff-Turm von DAMAC Properties in Dubai Marina eröffnet."
+  },
   "marina-gate": {
     "name": "Marina Gate",
     "architect": "Aedas",
@@ -3678,6 +3738,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "ocean-heights": {
+    "name": "Ocean Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec dalles torsadées et murs outriggers",
+    "description": "Conçue par Andrew Bromberg d'Aedas et développée par DAMAC Properties, Ocean Heights est une tour résidentielle torsadée de 310 mètres et 83 étages située sur le front de mer de Dubai Marina. Sa géométrie hélicoïdale emblématique pivote et s'affine en trois étapes afin d'optimiser les vues panoramiques sur Palm Jumeirah et le golfe Persique tout en atténuant les tourbillons de vent.",
+    "architecturalHighlights": [
+      "Silhouette torsadée emblématique de 83 étages dessinée en trois courbes sculpturales tournées vers la mer",
+      "Conçue par Andrew Bromberg (Aedas) pour maximiser les panoramas sur Palm Jumeirah et le golfe Persique",
+      "L'un des premiers repères résidentiels supertall définissant la silhouette nord de Dubai Marina"
+    ],
+    "historicalNote": "Achevée structurellement en décembre 2009 et livrée en 2010 en tant que tour phare de DAMAC Properties à Dubai Marina."
   },
   "marina-gate": {
     "name": "Marina Gate",
@@ -4567,6 +4642,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "ocean-heights": {
+    "name": "Ocean Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con solai tortuosi e pareti outrigger",
+    "description": "Progettata da Andrew Bromberg di Aedas e sviluppata da DAMAC Properties, Ocean Heights è una torre residenziale tortuosa alta 310 metri e 83 piani sul lungomare di Dubai Marina. La sua caratteristica geometria a spirale ruota e si assottiglia in tre fasi per massimizzare la vista panoramica su Palm Jumeirah e sul Golfo Persico, riducendo i vortici del vento.",
+    "architecturalHighlights": [
+      "Iconica forma tortuosa di 83 piani modellata in tre curve scultoree rivolte verso il mare",
+      "Progettata da Andrew Bromberg (Aedas) per ottimizzare le visuali su Palm Jumeirah e sul Golfo",
+      "Uno dei primi punti di riferimento residenziali supertall dello skyline settentrionale di Dubai Marina"
+    ],
+    "historicalNote": "Raggiunto il tetto nel dicembre 2009 e completata nel 2010 come torre ammiraglia di DAMAC Properties a Dubai Marina."
+  },
   "marina-gate": {
     "name": "Marina Gate",
     "architect": "Aedas",
@@ -5454,6 +5544,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "ocean-heights": {
+    "name": "Ocean Heights",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "Dubai Marina",
+    "type": "Konut",
+    "structuralSystem": "Burgu döşeme plakları ve destek duvarlarına (outrigger) sahip betonarme çekirdek",
+    "description": "Aedas'tan Andrew Bromberg tarafından tasarlanan ve DAMAC Properties tarafından geliştirilen Ocean Heights, Dubai Marina sahil hattında yer alan 310 metre yüksekliğinde, 83 katlı burgu formlu bir konut gökdelenidir. Üç kademede dönerek incelen spiral geometrisi, Palm Jumeirah ve Basra Körfezi manzarasını maksimize ederken rüzgâr girdaplarını azaltır.",
+    "architecturalHighlights": [
+      "Denize doğru dönen üç heykelsi kıvrımdan oluşan ikonik 83 katlı burgu tasarım",
+      "Üst katlardan Palm Jumeirah ve Körfez manzarasını en iyi şekilde sunan Andrew Bromberg (Aedas) imzası",
+      "Dubai Marina'nın kuzey siluetini şekillendiren ilk süper yüksek konut simgelerinden biri"
+    ],
+    "historicalNote": "Aralık 2009'da en üst seviyesine ulaşmış ve 2010 yılında DAMAC Properties'in amiral gemisi olarak tamamlanmıştır."
   },
   "marina-gate": {
     "name": "Marina Gate",
@@ -6343,6 +6448,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "ocean-heights": {
+    "name": "ओशन हाइट्स (Ocean Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "दुबई मरीना",
+    "type": "आवासीय",
+    "structuralSystem": "ट्विस्टिंग फ्लोर प्लेट और आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Aedas के एंड्रयू ब्रॉमबर्ग द्वारा डिज़ाइन और DAMAC Properties द्वारा विकसित, ओशन हाइट्स दुबई मरीना के समुद्र तट पर स्थित 310 मीटर ऊंचा, 83 मंजिला ट्विस्टिंग आवासीय गगनचुंबी इमारत है। इसकी विशिष्ट सर्पिल ज्यामिति तीन चरणों में घूमते हुए पतली होती है, जो हवा के भंवर को कम करते हुए पाम जुमेराह और अरब की खाड़ी का मनोरम दृश्य प्रदान करती है।",
+    "architecturalHighlights": [
+      "समुद्र की ओर मुड़ते हुए तीन विशिष्ट मूर्तिकला वक्रों से बनी 83 मंजिला प्रतिष्ठित ट्विस्टिंग आकृति",
+      "ऊपरी मंजिलों से पाम जुमेराह और अरब की खाड़ी के दृश्य को अनुकूलित करने के लिए एंड्रयू ब्रॉमबर्ग (Aedas) द्वारा डिज़ाइन",
+      "दुबई मरीना के उत्तरी क्षितिज को परिभाषित करने वाले शुरुआती सुपरटॉल आवासीय लैंडमार्क में से एक"
+    ],
+    "historicalNote": "दिसंबर 2009 में शीर्ष पर पहुंचा और 2010 में दुबई मरीना में DAMAC Properties के प्रमुख सुपरटॉल टावर के रूप में पूरा हुआ।"
+  },
   "marina-gate": {
     "name": "मरीना गेट (Marina Gate)",
     "architect": "Aedas",
@@ -7230,6 +7350,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "ocean-heights": {
+    "name": "اوشن ہائٹس (Ocean Heights)",
+    "architect": "Aedas",
+    "developer": "DAMAC Properties",
+    "district": "دبئی مرینا",
+    "type": "رہائشی",
+    "structuralSystem": "مڑی ہوئی فلور پلیٹوں اور آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Aedas کے اینڈریو برومبرگ کی ڈیزائن کردہ اور DAMAC Properties کی تیار کردہ، اوشن ہائٹس دبئی مرینا کے ساحلی کنارے پر ایک 310 میٹر بلند، 83 منزلہ مڑی ہوئی رہائشی فلک بوس عمارت ہے۔ اس کی منفرد گھماؤدار ساخت تین مراحل میں گھومتی اور پتلی ہوتی ہے تاکہ ہوا کے بھنور کو کم کرتے ہوئے پام جمیرہ اور خلیج عرب کے دلکش نظارے فراہم کیے جا سکیں۔",
+    "architecturalHighlights": [
+      "سمندر کی طرف مڑنے والے تین منفرد خموں پر مشتمل 83 منزلہ مشہور گھماؤدار شکل",
+      "اوپری منزلوں سے پام جمیرہ اور خلیج عرب کے نظاروں کو بہتر بنانے کے لیے اینڈریو برومبرگ (Aedas) کا ڈیزائن",
+      "دبئی مرینا کے شمالی اسکائی لائن کی پہچان بننے والے ابتدائی سپر ٹال رہائشی منصوبوں میں سے ایک"
+    ],
+    "historicalNote": "دسمبر 2009 میں مکمل بلندی کو پہنچا اور 2010 میں دبئی مرینا میں DAMAC Properties کے فلیگ شپ ٹاور کے طور پر مکمل ہوا۔"
   },
   "marina-gate": {
     "name": "مرینا گیٹ (Marina Gate)",

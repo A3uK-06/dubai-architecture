@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Three-stage twisting profile reducing vortex shedding and wind loads": {
+    en: "Three-stage twisting profile reducing vortex shedding and wind loads",
+    ru: "Трёхступенчатый закрученный профиль, снижающий вихревой срыв и ветровые нагрузки",
+    ar: "تصميم ملتوٍ ثلاثي المراحل يقلل من تكوّن الدوامات وأحمال الرياح",
+    zh: "三段式扭转外形有效降低涡激振动与风荷载",
+    de: "Dreistufiges gedrehtes Profil zur Reduzierung von Wirbelablösungen und Windlasten",
+    fr: "Profil torsadé en trois étapes réduisant le détachement tourbillonnaire et les charges de vent",
+    it: "Profilo tortuoso a tre stadi per ridurre il distacco dei vortici e i carichi del vento",
+    tr: "Girdap kopmasını ve rüzgâr yüklerini azaltan üç kademeli burgu profil",
+    hi: "वोर्टेक्स शेडिंग और हवा के भार को कम करने वाला तीन-चरणीय ट्विस्टिंग प्रोफाइल",
+    ur: "ورٹیکس شیڈنگ اور ہوا کے دباؤ کو کم کرنے والا تین مراحل کا مڑا ہوا پروفائل",
+  },
   "Coupled multi-tower podium base with high-stiffness concrete cores": {
     en: "Coupled multi-tower podium base with high-stiffness concrete cores",
     ru: "Связанный подиум трёх башен с высокожёсткими железобетонными ядрами",

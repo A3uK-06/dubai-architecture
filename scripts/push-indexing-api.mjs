@@ -172,6 +172,7 @@ function computeUrlPriorityScore(url) {
     "elite-residence",
     "damac-heights",
     "marina-gate",
+    "ocean-heights",
     "the-torch",
     "d1-tower",
     "rose-rayhaan",

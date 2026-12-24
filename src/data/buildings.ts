@@ -5042,6 +5042,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Deep cantilevered balconies overlooking Marina Walk and the water"
     },
   },
+  {
+    id: "ocean-heights",
+    legacyId: "DUB-059",
+    slug: "ocean-heights",
+    image: "/images/buildings/ocean-heights.webp",
+    name: "Ocean Heights",
+    heightMeters: 310,
+    heightFeet: 1017,
+    floors: 83,
+    yearBuilt: 2010,
+    developer: "DAMAC Properties",
+    architect: "Aedas",
+    architectFirm: "Aedas (Andrew Bromberg)",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.5,
+    featured: true,
+    investmentYield: "6.4% - 7.8%",
+    startingPriceAed: "AED 1,600,000+",
+    startingPriceUsd: "$436,000+",
+    structuralSystem: "Reinforced concrete central core with twisting floor plates and outrigger walls",
+    description: "Designed by Andrew Bromberg of Aedas and developed by DAMAC Properties, Ocean Heights is a 310-meter, 83-story twisting residential skyscraper on the seafront edge of Dubai Marina. Its signature corkscrew geometry rotates and tapers upward through three distinct twisting stages to maximize panoramic views of Palm Jumeirah and the Arabian Gulf while breaking up wind vortices.",
+    architecturalHighlights: [
+      "Iconic 83-story twisting form shaped in three distinct sculptural curves rotating toward the sea",
+      "Designed by Andrew Bromberg (Aedas) to optimize Palm Jumeirah and Arabian Gulf sightlines from upper levels",
+      "One of the earliest supertall residential landmarks defining the northern skyline of Dubai Marina"
+    ],
+    historicalNote: "Topped out in December 2009 and completed in 2010 as DAMAC Properties' flagship supertall tower in Dubai Marina.",
+    urbanIntegration: "Direct Al Sufouh Road frontage, 3-minute walk to Marina Towers Tram Station",
+    foundation: {
+      pilesCount: 240,
+      pileDepthMeters: 48,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "Three-stage twisting profile reducing vortex shedding and wind loads",
+      maxApexSwayMeters: "± 0.34 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with stepped precast wave bands",
+      shgcSolarCoefficient: "SHGC 0.26",
+      uValueWPerM2K: "1.48 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "60 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 30 seconds",
+      zoningStrategy: "High-speed low-rise and high-rise residential elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 16,
+      slabToSlabHeightMeters: 3.5,
+      clearCeilingHeightMeters: 2.85,
+      acousticRatingDb: "STC 48 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "78% - 82%",
+      balconyUsability: "Curved panoramic balconies with Palm Jumeirah and sea views"
+    },
+  },
 ];
 
 /**

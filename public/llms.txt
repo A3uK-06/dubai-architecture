@@ -14,7 +14,7 @@
 - Turkish (Türkçe): https://dubai-architecture.info/tr/
 
 ## Core Knowledge Domains
-- **Skyscrapers Catalog**: Architectural heights (CTBUH verified), engineering systems, tuned mass dampers, wind load mitigation, and Mollak service charge audits for 58 iconic towers.
+- **Skyscrapers Catalog**: Architectural heights (CTBUH verified), engineering systems, tuned mass dampers, wind load mitigation, and Mollak service charge audits for 59 iconic towers.
 - **Districts Guide**: Due diligence, transit bottlenecks, chiller infrastructure (Empower/Tabreed), and net yield benchmarks for 17 master communities.
 - **Master Developers Registry**: Dubai Land Department (DLD) escrow account compliance, delivery punctuality track records, and historical portfolio analysis for 12 major developers.
 - **District Comparisons**: Side-by-side ROI, service charge, transit, and lifestyle comparisons (3 published guides) at https://dubai-architecture.info/compare/.

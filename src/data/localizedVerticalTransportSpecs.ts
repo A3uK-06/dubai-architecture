@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed low-rise and high-rise residential elevator banks": {
+    en: "High-speed low-rise and high-rise residential elevator banks",
+    ru: "Скоростные лифтовые группы для нижних и верхних жилых зон",
+    ar: "مجموعات مصاعد سكنية عالية السرعة للطوابق المنخفضة والمرتفعة",
+    zh: "高速低区与高区住宅电梯群",
+    de: "Hochgeschwindigkeits-Aufzugsgruppen für untere und obere Wohnetagen",
+    fr: "Batteries d'ascenseurs résidentiels rapides pour les étages bas et élevés",
+    it: "Gruppi di ascensori residenziali ad alta velocità per piani bassi e alti",
+    tr: "Alçak ve yüksek katlı konut bölgeleri için yüksek hızlı asansör grupları",
+    hi: "निचले और ऊंचे आवासीय फ्लोर के लिए हाई-स्पीड लिफ्ट बैंक",
+    ur: "نچلی اور بالائی رہائشی منزلوں کے لیے تیز رفتار لفٹ بینک",
+  },
   "Independent high-speed residential and Jumeirah Living serviced-tower banks": {
     en: "Independent high-speed residential and Jumeirah Living serviced-tower banks",
     ru: "Независимые скоростные лифтовые группы для жилых башен и сервисной башни Jumeirah Living",

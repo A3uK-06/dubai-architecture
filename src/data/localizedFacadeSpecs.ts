@@ -13,6 +13,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
     hi: "प्राकृतिक पत्थर की भूलभुलैया पट्टियों से घिरी डबल-ग्लेज़्ड सोलर-कंट्रोल लो-ई कर्टेन वॉल",
     ur: "قدرتی پتھر کی بھولبلییا پٹیوں سے مزین ڈبل گلیزڈ سولر کنٹرول لو-ای کرٹین وال"
   },
+  "Double-glazed solar-control low-E curtain wall with stepped precast wave bands": {
+    en: "Double-glazed solar-control low-E curtain wall with stepped precast wave bands",
+    ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад со ступенчатыми сборными волнообразными поясами",
+    ar: "واجهة زجاجية مزدوجة عازلة للحرارة ومنخفضة الانبعاثية مع شرائط موجية متدرجة مسبقة الصب",
+    zh: "双层中空 Low-E 节能遮阳玻璃幕墙配阶梯状预制波浪饰带",
+    de: "Doppelverglaste Low-E-Sonnenschutz-Vorhangfassade mit abgestuften Beton-Wellenbändern",
+    fr: "Mur-rideau double vitrage à contrôle solaire et faible émissivité avec bandeaux en vague préfabriqués",
+    it: "Facciata continua a doppio vetro basso-emissivo con fasce ondulate prefabbricate a gradoni",
+    tr: "Kademeli prekast dalga bantlı çift camlı güneş kontrollü Low-E giydirme cephe",
+    hi: "स्टेप्ड प्रीकास्ट वेव बैंड के साथ डबल-ग्लेज़्ड सोलर-कंट्रोल लो-ई कर्टेन वॉल",
+    ur: "اسٹیپڈ پری کاسٹ ویو بینڈز کے ساتھ ڈبل گلیزڈ سولر کنٹرول لو-ای کرٹین وال",
+  },
   "Double-glazed solar-control low-E curtain wall with vertical aluminum mesh fins": {
     en: "Double-glazed solar-control low-E curtain wall with vertical aluminum mesh fins",
     ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад с вертикальными алюминиевыми сетчатыми ламелями",

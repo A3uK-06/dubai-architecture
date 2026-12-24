@@ -1012,6 +1012,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct Al Sufouh Road frontage, 3-minute walk to Marina Towers Tram Station": {
+    en: "Direct Al Sufouh Road frontage, 3-minute walk to Marina Towers Tram Station",
+    ru: "Прямой выход на улицу Al Sufouh Road, 3 минуты пешком до станции трамвая Marina Towers",
+    ar: "واجهة مباشرة على شارع الصفوح، على بُعد 3 دقائق سيراً من محطة ترام أبراج مارينا",
+    zh: "直面 Al Sufouh 路，步行 3 分钟可达 Marina Towers 电车站",
+    de: "Direkte Lage an der Al Sufouh Road, 3 Gehminuten zur Tramstation Marina Towers",
+    fr: "Façade directe sur Al Sufouh Road, à 3 minutes à pied du tramway Marina Towers",
+    it: "Affaccio diretto su Al Sufouh Road, a 3 minuti a piedi dalla fermata tram Marina Towers",
+    tr: "Al Sufouh Caddesi üzerinde doğrudan cephe, Marina Towers Tramvay İstasyonu'na 3 dakikalık yürüme mesafesinde",
+    hi: "अल सुफौह रोड पर सीधा फ्रंटेज, मरीना टावर्स ट्राम स्टेशन से 3 मिनट की पैदल दूरी पर",
+    ur: "الصفوح روڈ پر براہِ راست فرنٹ، مرینا ٹاورز ٹرام اسٹیشن سے 3 منٹ کی پیدل مسافت پر",
+  },
   "Direct gateway to Dubai Marina Walk, 2-minute walk to Marina Towers Tram Station": {
     en: "Direct gateway to Dubai Marina Walk, 2-minute walk to Marina Towers Tram Station",
     ru: "Прямой выход на променад Dubai Marina Walk, 2 минуты пешком до станции трамвая Marina Towers",

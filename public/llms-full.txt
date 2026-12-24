@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (58 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (59 TOWERS)
 ================================================================================
 
 ---
@@ -944,6 +944,22 @@ Estimated Gross Yield: 6.8% - 8.3%
 Service Charge (Mollak): 20 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Developed by Select Group and designed by Aedas, The Residences at Marina Gate is a flagship trio of contemporary waterfront towers occupying the prime gateway to Dubai Marina Walk. Sharing an 8-level retail and villa podium, the complex comprises Marina Gate I (206.5 m, 2018), Marina Gate II (262 m, 64 floors, 2019), and Jumeirah Living Marina Gate (224.3 m, 2020).
+
+---
+Tower: Ocean Heights
+Slug: ocean-heights
+URL: https://dubai-architecture.info/buildings/ocean-heights/
+Architectural Height: 310 m (1017 ft)
+Floors: 83
+Completion Year: 2010
+District: Dubai Marina
+Architect: Aedas
+Developer: DAMAC Properties
+Structural System: Reinforced concrete central core with twisting floor plates and outrigger walls
+Estimated Gross Yield: 6.4% - 7.8%
+Service Charge (Mollak): 16 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Designed by Andrew Bromberg of Aedas and developed by DAMAC Properties, Ocean Heights is a 310-meter, 83-story twisting residential skyscraper on the seafront edge of Dubai Marina. Its signature corkscrew geometry rotates and tapers upward through three distinct twisting stages to maximize panoramic views of Palm Jumeirah and the Arabian Gulf while breaking up wind vortices.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)
