@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (59 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (60 TOWERS)
 ================================================================================
 
 ---
@@ -960,6 +960,22 @@ Estimated Gross Yield: 6.4% - 7.8%
 Service Charge (Mollak): 16 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Designed by Andrew Bromberg of Aedas and developed by DAMAC Properties, Ocean Heights is a 310-meter, 83-story twisting residential skyscraper on the seafront edge of Dubai Marina. Its signature corkscrew geometry rotates and tapers upward through three distinct twisting stages to maximize panoramic views of Palm Jumeirah and the Arabian Gulf while breaking up wind vortices.
+
+---
+Tower: The Torch
+Slug: the-torch
+URL: https://dubai-architecture.info/buildings/the-torch/
+Architectural Height: 352 m (1155 ft)
+Floors: 86
+Completion Year: 2011
+District: Dubai Marina
+Architect: Khatib & Alami
+Developer: Select Group
+Structural System: Reinforced concrete central core with perimeter columns and outrigger walls
+Estimated Gross Yield: 6.5% - 7.9%
+Service Charge (Mollak): 15 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Select Group and designed by Khatib & Alami, The Torch (also known as Marina Torch) is a 352-meter, 86-story supertall residential skyscraper in Dubai Marina. Completed in May 2011, it briefly held the title of the world's tallest residential building and remains recognized for its dramatic stepped crown spire reminiscent of a flaming torch.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

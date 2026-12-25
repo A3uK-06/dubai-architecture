@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "High-speed residential passenger and service elevator banks serving 86 levels": {
+    en: "High-speed residential passenger and service elevator banks serving 86 levels",
+    ru: "Скоростные пассажирские и сервисные лифтовые группы, обслуживающие 86 уровней",
+    ar: "مجموعات مصاعد سكنية وخدمية عالية السرعة تخدم 86 طابقاً",
+    zh: "服务于 86 层的高速住宅客梯与服务电梯群",
+    de: "Hochgeschwindigkeits-Personen- und Serviceaufzüge für 86 Ebenen",
+    fr: "Batteries d'ascenseurs résidentiels et de service rapides desservant 86 niveaux",
+    it: "Gruppi di ascensori residenziali e di servizio ad alta velocità per 86 livelli",
+    tr: "86 kata hizmet veren yüksek hızlı konut yolcu ve servis asansörü grupları",
+    hi: "86 स्तरों की सेवा करने वाले हाई-स्पीड आवासीय यात्री और सर्विस लिफ्ट बैंक",
+    ur: "86 منزلوں کی خدمت کرنے والے تیز رفتار رہائشی مسافر اور سروس لفٹ بینک",
+  },
   "High-speed low-rise and high-rise residential elevator banks": {
     en: "High-speed low-rise and high-rise residential elevator banks",
     ru: "Скоростные лифтовые группы для нижних и верхних жилых зон",

@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Stepped upper crown geometry and tapered torch spire reducing vortex shedding": {
+    en: "Stepped upper crown geometry and tapered torch spire reducing vortex shedding",
+    ru: "Ступенчатая геометрия верхней короны и сужающийся шпиль «факела», снижающие вихревой срыв",
+    ar: "هندسة تاج علوي متدرج وبرج مدبب على شكل شعلة لتقليل تكوّن الدوامات",
+    zh: "阶梯状顶部塔冠与锥形火炬塔尖有效降低涡激振动",
+    de: "Abgestufte Kronengeometrie und verjüngte Fackelspitze zur Reduzierung von Wirbelablösungen",
+    fr: "Géométrie de couronne supérieure étagée et flèche en torche effilée réduisant le détachement tourbillonnaire",
+    it: "Geometria della corona superiore a gradoni e guglia affusolata a torcia per ridurre i vortici",
+    tr: "Girdap kopmasını azaltan kademeli üst taç geometrisi ve sivrilen meşale kulesi",
+    hi: "वोर्टेक्स शेडिंग को कम करने वाली स्टेप्ड ऊपरी क्राउन ज्यामिति और पतली टॉर्च स्पायर",
+    ur: "ورٹیکس شیڈنگ کو کم کرنے والی اسٹیپڈ بالائی کراؤن جیومیٹری اور نوکدار ٹارچ اسپائر",
+  },
   "Three-stage twisting profile reducing vortex shedding and wind loads": {
     en: "Three-stage twisting profile reducing vortex shedding and wind loads",
     ru: "Трёхступенчатый закрученный профиль, снижающий вихревой срыв и ветровые нагрузки",

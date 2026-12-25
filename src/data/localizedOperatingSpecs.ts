@@ -1012,6 +1012,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Corner plot on Al Sufouh Road and King Salman Bin Abdulaziz Al Saud Street, 2-minute walk to Marina Towers Tram Station": {
+    en: "Corner plot on Al Sufouh Road and King Salman Bin Abdulaziz Al Saud Street, 2-minute walk to Marina Towers Tram Station",
+    ru: "Угловой участок на Al Sufouh Road и King Salman Bin Abdulaziz Al Saud St, 2 минуты пешком до станции трамвая Marina Towers",
+    ar: "قطعة أرض زاوية على شارع الصفوح وشارع الملك سلمان بن عبدالعزيز آل سعود، على بُعد دقيقتين سيراً من محطة ترام أبراج مارينا",
+    zh: "位于 Al Sufouh 路与萨勒曼国王大街转角，步行 2 分钟可达 Marina Towers 电车站",
+    de: "Eckgrundstück an der Al Sufouh Road und King Salman Bin Abdulaziz Al Saud Street, 2 Gehminuten zur Tramstation Marina Towers",
+    fr: "Parcelle d'angle sur Al Sufouh Road et King Salman Bin Abdulaziz Al Saud Street, à 2 minutes à pied du tramway Marina Towers",
+    it: "Lotto d'angolo tra Al Sufouh Road e King Salman Bin Abdulaziz Al Saud Street, a 2 minuti a piedi dalla fermata tram Marina Towers",
+    tr: "Al Sufouh Caddesi ve Kral Salman bin Abdülaziz Caddesi köşesi, Marina Towers Tramvay İstasyonu'na 2 dakikalık yürüme mesafesinde",
+    hi: "अल सुफौह रोड और किंग सलमान बिन अब्दुलअजीज अल सऊद स्ट्रीट के कोने पर, मरीना टावर्स ट्राम स्टेशन से 2 मिनट की पैदल दूरी पर",
+    ur: "الصفوح روڈ اور کنگ سلمان بن عبدالعزیز آل سعود اسٹریٹ کے کونے پر، مرینا ٹاورز ٹرام اسٹیشن سے 2 منٹ کی پیدل مسافت پر",
+  },
   "Direct Al Sufouh Road frontage, 3-minute walk to Marina Towers Tram Station": {
     en: "Direct Al Sufouh Road frontage, 3-minute walk to Marina Towers Tram Station",
     ru: "Прямой выход на улицу Al Sufouh Road, 3 минуты пешком до станции трамвая Marina Towers",

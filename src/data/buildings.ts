@@ -5115,6 +5115,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Curved panoramic balconies with Palm Jumeirah and sea views"
     },
   },
+  {
+    id: "the-torch",
+    legacyId: "DUB-060",
+    slug: "the-torch",
+    image: "/images/buildings/the-torch.webp",
+    name: "The Torch",
+    heightMeters: 352,
+    heightFeet: 1155,
+    floors: 86,
+    yearBuilt: 2011,
+    developer: "Select Group",
+    architect: "Khatib & Alami",
+    architectFirm: "Khatib & Alami (National Engineering Bureau)",
+    district: "Dubai Marina",
+    districtSlug: "dubai-marina",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.3,
+    featured: true,
+    investmentYield: "6.5% - 7.9%",
+    startingPriceAed: "AED 1,350,000+",
+    startingPriceUsd: "$368,000+",
+    structuralSystem: "Reinforced concrete central core with perimeter columns and outrigger walls",
+    description: "Developed by Select Group and designed by Khatib & Alami, The Torch (also known as Marina Torch) is a 352-meter, 86-story supertall residential skyscraper in Dubai Marina. Completed in May 2011, it briefly held the title of the world's tallest residential building and remains recognized for its dramatic stepped crown spire reminiscent of a flaming torch.",
+    architecturalHighlights: [
+      "352-meter supertall silhouette crowned by a stepped metallic spire evoking a torch",
+      "Briefly held the world record as the tallest residential building upon completion in May 2011",
+      "Contains 682 residential apartments with panoramic views of Dubai Marina, Palm Jumeirah, and the Arabian Gulf"
+    ],
+    historicalNote: "Completed in May 2011 by Select Group and Khatib & Alami, The Torch became a landmark of Dubai Marina's rapid supertall era.",
+    urbanIntegration: "Corner plot on Al Sufouh Road and King Salman Bin Abdulaziz Al Saud Street, 2-minute walk to Marina Towers Tram Station",
+    foundation: {
+      pilesCount: 260,
+      pileDepthMeters: 50,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.4 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "Stepped upper crown geometry and tapered torch spire reducing vortex shedding",
+      maxApexSwayMeters: "± 0.36 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with stepped metallic crown cladding",
+      shgcSolarCoefficient: "SHGC 0.25",
+      uValueWPerM2K: "1.46 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "60 days"
+    },
+    verticalTransport: {
+      totalElevators: 8,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "KONE",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 35 seconds",
+      zoningStrategy: "High-speed residential passenger and service elevator banks serving 86 levels"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Dubai Marina Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 15,
+      slabToSlabHeightMeters: 3.45,
+      clearCeilingHeightMeters: 2.8,
+      acousticRatingDb: "STC 47 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "79% - 83%",
+      balconyUsability: "Wide corner balconies overlooking Dubai Marina and Palm Jumeirah"
+    },
+  },
 ];
 
 /**

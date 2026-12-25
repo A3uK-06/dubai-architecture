@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "the-torch": {
+    "name": "Зе Торч (The Torch)",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "Дубай Марина",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро с периметральными колоннами и стенами-аутригерами",
+    "description": "Построенный Select Group по проекту Khatib & Alami, The Torch (также известный как Marina Torch) — это 352-метровый 86-этажный сверхвысокий жилой небоскрёб в Дубай Марине. Завершённый в мае 2011 года, он ненадолго удерживал титул самого высокого жилого здания в мире и выделяется ступенчатым шпилем-короной, напоминающим пылающий факел.",
+    "architecturalHighlights": [
+      "352-метровый сверхвысокий силуэт, увенчанный ступенчатым металлическим шпилем в форме факела",
+      "На момент завершения в мае 2011 года являлся самым высоким жилым зданием в мире",
+      "682 жилых апартамента с панорамными видами на Дубай Марину, Palm Jumeirah и Персидский залив"
+    ],
+    "historicalNote": "Завершён в мае 2011 года Select Group и Khatib & Alami, став одним из символов сверхвысокой застройки Дубай Марины."
+  },
   "ocean-heights": {
     "name": "Оушен Хайтс (Ocean Heights)",
     "architect": "Aedas",
@@ -1079,6 +1094,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "the-torch": {
+    "name": "ذا تورش (The Torch)",
+    "architect": "خطيب وعلمي (Khatib & Alami)",
+    "developer": "سيليكت جروب (Select Group)",
+    "district": "دبي مارينا",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع أعمدة محيطية وجدران دعم (أوتريجر)",
+    "description": "برج ذا تورش (مارينا تورش) من تطوير Select Group وتصميم خطيب وعلمي هو ناطحة سحاب سكنية فائقة الارتفاع بارتفاع 352 متراً و86 طابقاً في دبي مارينا. اكتمل في مايو 2011، وحمل لفترة وجيزة لقب أطول مبنى سكني في العالم، ويتميز بتاجه المعدني المتدرج الذي يشبه الشعلة.",
+    "architecturalHighlights": [
+      "تصميم فائق الارتفاع بطول 352 متراً يتوجه تاج معدني متدرج يحاكي شكل الشعلة",
+      "حمل الرقم القياسي العالمي كأطول مبنى سكني عند اكتماله في مايو 2011",
+      "يضم 682 شقة سكنية بإطلالات بانورامية على دبي مارينا ونخلة جميرا والخليج العربي"
+    ],
+    "historicalNote": "اكتمل في مايو 2011 من قِبل Select Group وخطيب وعلمي ليصبح أحد أبرز معالم حقبة الأبراج فائقة الارتفاع في دبي مارينا."
   },
   "ocean-heights": {
     "name": "أوشن هايتس (Ocean Heights)",
@@ -1932,6 +1962,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "the-torch": {
+    "name": "火炬塔 (The Torch)",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "迪拜码头",
+    "type": "住宅",
+    "structuralSystem": "带外围柱与伸臂墙的钢筋混凝土核心筒",
+    "description": "由 Select Group 开发、Khatib & Alami 设计的火炬塔（又称 Marina Torch）是一座位于迪拜码头、高 352 米、86 层的超高层住宅摩天大楼。2011 年 5 月竣工时曾短暂保持世界最高住宅楼的纪录，并以宛如燃烧火炬的阶梯状金属塔冠闻名。",
+    "architecturalHighlights": [
+      "352 米超高层轮廓，顶部配有象征火炬的阶梯状金属塔尖",
+      "2011 年 5 月落成时曾荣膺世界最高住宅建筑称号",
+      "拥有 682 套住宅公寓，可俯瞰迪拜码头、朱美拉棕榈岛与阿拉伯湾全景"
+    ],
+    "historicalNote": "由 Select Group 与 Khatib & Alami 于 2011 年 5 月竣工，成为迪拜码头超高层时代的标志性地标。"
   },
   "ocean-heights": {
     "name": "海天大厦 (Ocean Heights)",
@@ -2836,6 +2881,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "the-torch": {
+    "name": "The Torch",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Außenstützen und Outrigger-Wänden",
+    "description": "Der von Select Group entwickelte und von Khatib & Alami entworfene The Torch (auch Marina Torch) ist ein 352 Meter hoher, 86-stöckiger Wohnturm in Dubai Marina. Nach seiner Fertigstellung im Mai 2011 war er kurzzeitig das höchste Wohngebäude der Welt und ist für seine abgestufte Metallkrone bekannt, die an eine Fackel erinnert.",
+    "architecturalHighlights": [
+      "352 Meter hohe Silhouette, gekrönt von einer abgestuften Metallspitze in Fackelform",
+      "Bei Fertigstellung im Mai 2011 kurzzeitig das höchste Wohngebäude der Welt",
+      "682 Wohnapartments mit Panoramablick auf Dubai Marina, Palm Jumeirah und den Arabischen Golf"
+    ],
+    "historicalNote": "Im Mai 2011 von Select Group und Khatib & Alami fertiggestellt, wurde The Torch zu einem Wahrzeichen von Dubai Marina."
+  },
   "ocean-heights": {
     "name": "Ocean Heights",
     "architect": "Aedas",
@@ -3738,6 +3798,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "the-torch": {
+    "name": "The Torch",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec poteaux périphériques et murs outriggers",
+    "description": "Développée par Select Group et conçue par Khatib & Alami, The Torch (aussi appelée Marina Torch) est une tour résidentielle de 352 mètres et 86 étages à Dubai Marina. Achevée en mai 2011, elle a brièvement détenu le record du plus haut immeuble résidentiel du monde et se distingue par sa couronne métallique étagée évoquant une torche.",
+    "architecturalHighlights": [
+      "Silhouette de 352 mètres couronnée d'une flèche métallique étagée évoquant une torche",
+      "A brièvement détenu le record mondial du plus haut immeuble résidentiel en mai 2011",
+      "682 appartements offrant des vues panoramiques sur Dubai Marina, Palm Jumeirah et le golfe Persique"
+    ],
+    "historicalNote": "Achevée en mai 2011 par Select Group et Khatib & Alami, The Torch est devenue un repère emblématique de Dubai Marina."
   },
   "ocean-heights": {
     "name": "Ocean Heights",
@@ -4642,6 +4717,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "the-torch": {
+    "name": "The Torch",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pilastri perimetrali e pareti outrigger",
+    "description": "Sviluppata da Select Group e progettata da Khatib & Alami, The Torch (nota anche come Marina Torch) è un grattacielo residenziale di 352 metri e 86 piani a Dubai Marina. Completata nel maggio 2011, ha detenuto brevemente il titolo di edificio residenziale più alto del mondo ed è celebre per la sua corona metallica a gradoni che ricorda una torcia.",
+    "architecturalHighlights": [
+      "Silhouette di 352 metri coronata da una guglia metallica a gradoni ispirata a una torcia",
+      "Breve detentrice del record mondiale come edificio residenziale più alto nel maggio 2011",
+      "682 appartamenti con vista panoramica su Dubai Marina, Palm Jumeirah e sul Golfo Persico"
+    ],
+    "historicalNote": "Completata nel maggio 2011 da Select Group e Khatib & Alami, The Torch è diventata un'icona dell'era supertall di Dubai Marina."
+  },
   "ocean-heights": {
     "name": "Ocean Heights",
     "architect": "Aedas",
@@ -5544,6 +5634,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "the-torch": {
+    "name": "The Torch",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "Dubai Marina",
+    "type": "Konut",
+    "structuralSystem": "Çevre kolonları ve destek duvarlarına (outrigger) sahip betonarme çekirdek",
+    "description": "Select Group tarafından geliştirilen ve Khatib & Alami tarafından tasarlanan The Torch (Marina Torch), Dubai Marina'da yer alan 352 metre yüksekliğinde, 86 katlı bir konut gökdelenidir. Mayıs 2011'de tamamlandığında kısa süreliğine dünyanın en yüksek konut binası unvanını almış ve meşaleyi andıran kademeli metal tacıyla tanınmaktadır.",
+    "architecturalHighlights": [
+      "Meşaleyi andıran kademeli metal taçla taçlandırılmış 352 metrelik süper yüksek siluet",
+      "Mayıs 2011'de tamamlandığında dünyanın en yüksek konut binası rekorunu kırmıştır",
+      "Dubai Marina, Palm Jumeirah ve Basra Körfezi manzaralı 682 konut dairesi"
+    ],
+    "historicalNote": "Mayıs 2011'de Select Group ve Khatib & Alami tarafından tamamlanan The Torch, Dubai Marina'nın önemli simgelerinden biri olmuştur."
   },
   "ocean-heights": {
     "name": "Ocean Heights",
@@ -6448,6 +6553,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "the-torch": {
+    "name": "द टॉर्च (The Torch)",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "दुबई मरीना",
+    "type": "आवासीय",
+    "structuralSystem": "परिधि स्तंभों और आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Select Group द्वारा विकसित और Khatib & Alami द्वारा डिज़ाइन किया गया द टॉर्च (मरीना टॉर्च) दुबई मरीना में 352 मीटर ऊंची, 86 मंजिला सुपरटॉल आवासीय गगनचुंबी इमारत है। मई 2011 में पूरा होने पर, इसने कुछ समय के लिए दुनिया की सबसे ऊंची आवासीय इमारत का खिताब अपने नाम किया था।",
+    "architecturalHighlights": [
+      "मशाल की तरह दिखने वाले स्टेप्ड मेटैलिक क्राउन के साथ 352 मीटर ऊंचा सिल्हूट",
+      "मई 2011 में पूरा होने पर दुनिया की सबसे ऊंची आवासीय इमारत का विश्व रिकॉर्ड",
+      "दुबई मरीना, पाम जुमेराह और अरब की खाड़ी के मनोरम दृश्य वाले 682 आवासीय अपार्टमेंट"
+    ],
+    "historicalNote": "Select Group और Khatib & Alami द्वारा मई 2011 में पूरा किया गया द टॉर्च दुबई मरीना का एक प्रमुख लैंडमार्क बना।"
+  },
   "ocean-heights": {
     "name": "ओशन हाइट्स (Ocean Heights)",
     "architect": "Aedas",
@@ -7350,6 +7470,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "the-torch": {
+    "name": "دی ٹارچ (The Torch)",
+    "architect": "Khatib & Alami",
+    "developer": "Select Group",
+    "district": "دبئی مرینا",
+    "type": "رہائشی",
+    "structuralSystem": "بیرونی ستونوں اور آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Select Group کی تیار کردہ اور Khatib & Alami کی ڈیزائن کردہ دی ٹارچ (مرینا ٹارچ) دبئی مرینا میں 352 میٹر بلند، 86 منزلہ رہائشی فلک بوس عمارت ہے۔ مئی 2011 میں مکمل ہونے پر اس نے مختصر عرصے کے لیے دنیا کی بلند ترین رہائشی عمارت کا اعزاز حاصل کیا اور اپنے مشعل نما دھاتی تاج کی بدولت مشہور ہے۔",
+    "architecturalHighlights": [
+      "مشعل کی شکل کے اسٹیپڈ دھاتی تاج سے آراستہ 352 میٹر بلند اسکائی لائن",
+      "مئی 2011 میں تکمیل پر دنیا کی بلند ترین رہائشی عمارت کا ریکارڈ قائم کیا",
+      "دبئی مرینا، پام جمیرہ اور خلیج عرب کے دلکش نظاروں والے 682 رہائشی اپارٹمنٹس"
+    ],
+    "historicalNote": "مئی 2011 میں Select Group اور Khatib & Alami کی جانب سے مکمل کی گئی دی ٹارچ دبئی مرینا کی ایک نمایاں پہچان بنی۔"
   },
   "ocean-heights": {
     "name": "اوشن ہائٹس (Ocean Heights)",
