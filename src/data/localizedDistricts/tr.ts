@@ -48,8 +48,8 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower bölgesel soğutma şebekesi (tüketime göre faturalandırma).",
       "stormwaterResilience": "Yüksek: Belediye pompa istasyonlarına bağlı derin drenaj kanalları.",
-      "serviceChargeRangeAed": "22 - 58 AED/sq.ft",
-      "occupancyRate": "93% - 96%",
+      "serviceChargeRangeAed": "22 - 58 AED/sq.ft (Burj Khalifa: ~55 AED; Emaar standardı: ~24 AED)",
+      "occupancyRate": "93% - 96% (istikrarlı yıllık ortalama)",
       "targetTenantProfile": "Uluslararası üst düzey yöneticiler, yatırım bankacıları ve varlıklı sakinler."
     },
     "investmentRisks": [
@@ -160,7 +160,7 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "chillerType": "Empower yüksek verimli bölgesel soğutma tesisleri.",
       "stormwaterResilience": "En Üst Düzey: Kesintisiz drenaj ve sıfır su birikintisi garantisi.",
       "serviceChargeRangeAed": "20 - 35 AED/sq.ft",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (BAE'deki en yüksek kurumsal kiracı tutma oranı)",
       "targetTenantProfile": "Hukuk ortakları, fon yöneticileri, yatırım bankacıları ve danışmanlar."
     },
     "investmentRisks": [
@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "chillerType": "Binaların büyük kısmında bağımsız klima (Chiller-Free altyapı).",
       "stormwaterResilience": "İyi: Dubai Belediyesi tarafından tamamlanan yeni yağmur suyu drenaj kanalları.",
       "serviceChargeRangeAed": "10 - 16 AED/sq.ft (Dubai'nin en düşük aidat oranları)",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (BAE'deki en yüksek kurumsal kiracı tutma oranı)",
       "targetTenantProfile": "Orta sınıf profesyoneller, genç aileler, havacılık ve perakende personeli."
     },
     "investmentRisks": [
@@ -494,7 +494,7 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "chillerType": "Emaar'ın çevre dostu modern bölgesel soğutma altyapısı.",
       "stormwaterResilience": "En Üst Düzey: Taşkınları tamamen önleyecek şekilde tasarlanmış altyapı şebekesi.",
       "serviceChargeRangeAed": "14 - 24 AED/sq.ft",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (BAE'deki en yüksek kurumsal kiracı tutma oranı)",
       "targetTenantProfile": "Uluslararası direktörler, uzman hekimler, okul çağında çocuklu aileler ve elit yatırımcılar."
     },
     "investmentRisks": [

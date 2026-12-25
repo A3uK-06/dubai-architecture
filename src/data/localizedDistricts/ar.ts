@@ -160,7 +160,7 @@ export const LOCALIZED_DISTRICTS_AR: Record<string, LocalizedDistrictData> = {
       "chillerType": "تبريد مائي مركزي عبر إمباور مع معايير كفاءة طاقة عالمية.",
       "stormwaterResilience": "أعلى المعايير: شبكة هندسية فائقة لمنع أي تجمع للمياه مع صيانة مستمرة.",
       "serviceChargeRangeAed": "20 - 35 درهم / قدم² سنوياً",
-      "occupancyRate": "96% - 99% (أعلى نسبة إشغال تجاري وسكني في دبي)",
+      "occupancyRate": "95% - 98% (أعلى نسبة احتفاظ بالشركات في الإمارات)",
       "targetTenantProfile": "الشركاء الإداريون، ومديرو صناديق الاستثمار، ومصرفيو الاستثمار، وخبراء الاستشارات القانونية."
     },
     "investmentRisks": [

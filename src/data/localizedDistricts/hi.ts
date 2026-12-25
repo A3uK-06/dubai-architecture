@@ -48,8 +48,8 @@ export const LOCALIZED_DISTRICTS_HI: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "एम्पावर (Empower) केंद्रीय जिला शीतलन प्रणाली।",
       "stormwaterResilience": "उच्च: नगरपालिका पंपिंग स्टेशनों से जुड़े उन्नत भूमिगत वर्षा जल चैनल।",
-      "serviceChargeRangeAed": "22 - 58 AED/वर्ग फुट",
-      "occupancyRate": "93% - 96%",
+      "serviceChargeRangeAed": "22 - 58 AED/वर्ग फुट (बुर्ज खलीफा: ~55 AED; Emaar मानक: ~24 AED)",
+      "occupancyRate": "93% - 96% (स्थिर वार्षिक औसत)",
       "targetTenantProfile": "अंतरराष्ट्रीय कॉर्पोरेट अधिकारी, निवेश बैंकर और संपन्न परिवार।"
     },
     "investmentRisks": [
@@ -160,7 +160,7 @@ export const LOCALIZED_DISTRICTS_HI: Record<string, LocalizedDistrictData> = {
       "chillerType": "एम्पावर आधुनिक केंद्रीय जिला शीतलन।",
       "stormwaterResilience": "सर्वोच्च: शून्य जलभराव सुनिश्चित करने वाली विश्वस्तरीय भूमिगत जल निकासी।",
       "serviceChargeRangeAed": "20 - 35 AED/वर्ग फुट",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (यूएई में उच्चतम कॉर्पोरेट किरायेदार प्रतिधारण)",
       "targetTenantProfile": "कानूनी साझेदार, फंड मैनेजर, निवेश बैंकर और अंतरराष्ट्रीय सलाहकार।"
     },
     "investmentRisks": [
@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_HI: Record<string, LocalizedDistrictData> = {
       "chillerType": "अधिकांश इमारतों में स्वतंत्र एयर कंडीशनिंग (चिलर-फ्री)।",
       "stormwaterResilience": "अच्छी: दुबई नगर पालिका द्वारा निर्मित नए तूफानी जल निकासी चैनल।",
       "serviceChargeRangeAed": "10 - 16 AED/वर्ग फुट (दुबई में सबसे कम सेवा शुल्क)",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (यूएई में उच्चतम कॉर्पोरेट किरायेदार प्रतिधारण)",
       "targetTenantProfile": "मध्यम वर्ग के पेशेवर, युवा परिवार, विमानन और खुदरा क्षेत्र के कर्मचारी।"
     },
     "investmentRisks": [
@@ -494,7 +494,7 @@ export const LOCALIZED_DISTRICTS_HI: Record<string, LocalizedDistrictData> = {
       "chillerType": "एम्मार की आधुनिक पर्यावरण-अनुकूल जिला शीतलन प्रणाली।",
       "stormwaterResilience": "सर्वोच्च: अंतरराष्ट्रीय इंजीनियरिंग मानकों पर आधारित पूर्ण जलभराव-मुक्त नेटवर्क।",
       "serviceChargeRangeAed": "14 - 24 AED/वर्ग फुट",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (यूएई में उच्चतम कॉर्पोरेट किरायेदार प्रतिधारण)",
       "targetTenantProfile": "बहुराष्ट्रीय कंपनियों के निदेशक, वरिष्ठ डॉक्टर, प्रवासी परिवार और विशिष्ट निवेशक।"
     },
     "investmentRisks": [

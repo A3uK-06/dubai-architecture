@@ -48,8 +48,8 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Teleriscaldamento e raffrescamento centralizzato Empower.",
       "stormwaterResilience": "Elevata: rete di drenaggio sotterranea avanzata collegata a stazioni di pompaggio municipali.",
-      "serviceChargeRangeAed": "22 - 58 AED/sq.ft",
-      "occupancyRate": "93% - 96%",
+      "serviceChargeRangeAed": "22 - 58 AED/sq.ft (Burj Khalifa: ~55 AED; standard Emaar: ~24 AED)",
+      "occupancyRate": "93% - 96% (media annua stabile)",
       "targetTenantProfile": "Manager internazionali, banchieri d'investimento e residenti facoltosi."
     },
     "investmentRisks": [
@@ -160,7 +160,7 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
       "chillerType": "Telerinfrescamento avanzato Empower.",
       "stormwaterResilience": "Massima: standard ingegneristici ottimali con zero ristagni.",
       "serviceChargeRangeAed": "20 - 35 AED/sq.ft",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (massima fidelizzazione corporate negli EAU)",
       "targetTenantProfile": "Partner di studi legali, direttori di hedge fund, banchieri e manager multinazionali."
     },
     "investmentRisks": [
@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
       "chillerType": "Aria condizionata autonoma (Chiller-Free) nella gran parte dei palazzi.",
       "stormwaterResilience": "Buona: opere di canalizzazione recente eseguite dalla municipalità.",
       "serviceChargeRangeAed": "10 - 16 AED/sq.ft (Tra le più basse di Dubai)",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (massima fidelizzazione corporate negli EAU)",
       "targetTenantProfile": "Professionisti della classe media, giovani famiglie, dipendenti del commercio e del settore aereo."
     },
     "investmentRisks": [
@@ -494,7 +494,7 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
       "chillerType": "Teleriscaldamento e raffrescamento Emaar ad alta efficienza.",
       "stormwaterResilience": "Massima: rete idraulica sotterranea dimensionata secondo i massimi requisiti ingegneristici.",
       "serviceChargeRangeAed": "14 - 24 AED/sq.ft",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (massima fidelizzazione corporate negli EAU)",
       "targetTenantProfile": "Manager internazionali, medici specialisti, famiglie con figli in età scolare e investitori qualificati."
     },
     "investmentRisks": [

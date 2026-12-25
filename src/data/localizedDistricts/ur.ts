@@ -48,8 +48,8 @@ export const LOCALIZED_DISTRICTS_UR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "ایم پاور (Empower) مرکزی ضلعی کولنگ سسٹم۔",
       "stormwaterResilience": "اعلیٰ: میونسپل پمپنگ اسٹیشنوں سے منسلک جدید زیر زمین نکاسی آب کے پائپ۔",
-      "serviceChargeRangeAed": "22 - 58 درہم / مربع فٹ",
-      "occupancyRate": "93% - 96%",
+      "serviceChargeRangeAed": "22 - 58 درہم / مربع فٹ (برج خلیفہ: ~55 درہم؛ Emaar معیار: ~24 درہم)",
+      "occupancyRate": "93% - 96% (مستحکم سالانہ اوسط)",
       "targetTenantProfile": "بین الاقوامی کارپوریٹ ایگزیکٹوز، انویسٹمنٹ بینکرز اور متمول سیاح۔"
     },
     "investmentRisks": [
@@ -160,7 +160,7 @@ export const LOCALIZED_DISTRICTS_UR: Record<string, LocalizedDistrictData> = {
       "chillerType": "ایم پاور جدید مرکزی ضلعی کولنگ۔",
       "stormwaterResilience": "انتہائی اعلیٰ: زیر زمین بارش کے پانی کی فوری نکاسی کا جدید ترین نظام۔",
       "serviceChargeRangeAed": "20 - 35 درہم / مربع فٹ",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (متحدہ عرب امارات میں سب سے زیادہ کارپوریٹ برقرار رکھنے کی شرح)",
       "targetTenantProfile": "لاء فرم پارٹنرز، ہیج فنڈ مینیجرز، بینکرز اور کنسلٹنٹس۔"
     },
     "investmentRisks": [
@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_UR: Record<string, LocalizedDistrictData> = {
       "chillerType": "اکثر عمارات میں اپنی انفرادی ایئر کنڈیشننگ (Chiller-Free عمارتیں)۔",
       "stormwaterResilience": "بہتر: دبئی میونسپلٹی کی طرف سے مکمل کردہ نئے ڈرینج چینلز۔",
       "serviceChargeRangeAed": "10 - 16 درہم / مربع فٹ (دبئی کے کم ترین مینٹیننس چارجز)",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (متحدہ عرب امارات میں سب سے زیادہ کارپوریٹ برقرار رکھنے کی شرح)",
       "targetTenantProfile": "مڈل کلاس پروفیشنلز، نوجوان فیملیز، ریٹیل اور ایوی ایشن اسٹاف۔"
     },
     "investmentRisks": [
@@ -494,7 +494,7 @@ export const LOCALIZED_DISTRICTS_UR: Record<string, LocalizedDistrictData> = {
       "chillerType": "ایمار کے جدید اور ماحول دوست مرکزی ضلعی کولنگ پلانٹس۔",
       "stormwaterResilience": "انتہائی اعلیٰ: کسی بھی قسم کے پانی جمع ہونے کو روکنے کے لیے جدید ترین ڈرینج۔",
       "serviceChargeRangeAed": "14 - 24 درہم / مربع فٹ",
-      "occupancyRate": "96% - 99%",
+      "occupancyRate": "95% - 98% (متحدہ عرب امارات میں سب سے زیادہ کارپوریٹ برقرار رکھنے کی شرح)",
       "targetTenantProfile": "ملٹی نیشنل ڈائریکٹرز، سینئر سرجنز، اسکول جانے والے بچوں کے خاندان اور باوقار سرمایہ کار۔"
     },
     "investmentRisks": [
