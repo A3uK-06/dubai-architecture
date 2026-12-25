@@ -44,7 +44,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower 集中区域供冷网络（强制接入；按各户实际使用能耗计量收费）。",
       "stormwaterResilience": "深度升级的现代化封闭式雨水收集管网，直连迪拜市政深层抽水泵站。",
-      "targetTenantProfile": "跨国企业高管、外资投行与基金合伙人以及来自全球的富裕旅居度假客。"
+      "targetTenantProfile": "跨国企业高管、外资投行与基金合伙人以及来自全球的富裕旅居度假客。",
+      "serviceChargeRangeAed": "22 - 58 迪拉姆 / 平方英尺（哈利法塔：~55 迪拉姆；Emaar 标准住宅：~24 迪拉姆）",
+      "occupancyRate": "93% - 96%（全年稳定高入住率）"
     },
     "investmentRisks": [
       "地标大厦的物业维护服务费较高（部分标志性楼盘达 55+ AED/平方英尺），一定程度上会影响被动投资者的净收益率。",
@@ -144,7 +146,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower 集中式高效区域供冷，设有双回路备用冷站保障。",
       "stormwaterResilience": "依托主干道深层地下高规格市政排水管网，排水能力强大。",
-      "targetTenantProfile": "外资投行合伙人、英国顶级律所律师、资深财富管理经理及加密基金创办人。"
+      "targetTenantProfile": "外资投行合伙人、英国顶级律所律师、资深财富管理经理及加密基金创办人。",
+      "serviceChargeRangeAed": "20 - 35 迪拉姆 / 平方英尺",
+      "occupancyRate": "95% - 98%（阿联酋最高的企业租户留存率）"
     },
     "investmentRisks": [
       "单套均价和每平方英尺单价较高，小户型资产的净租金回报率一般维持在 6.5% 左右区间。",

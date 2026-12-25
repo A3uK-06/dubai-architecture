@@ -44,7 +44,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Réseau de froid urbain Empower (obligatoire ; facturation selon consommation réelle).",
       "stormwaterResilience": "Réseau pluvial souterrain modernisé avec stations de pompage municipales de forte capacité.",
-      "targetTenantProfile": "Cadres dirigeants internationaux, banquiers d'affaires et touristes aisés de longue durée."
+      "targetTenantProfile": "Cadres dirigeants internationaux, banquiers d'affaires et touristes aisés de longue durée.",
+      "serviceChargeRangeAed": "22 - 58 AED / sq. ft. (Burj Khalifa : ~55 AED ; standard Emaar : ~24 AED)",
+      "occupancyRate": "93% - 96% (taux d'occupation annuel stable)"
     },
     "investmentRisks": [
       "Charges de copropriété élevées (jusqu'à 55+ AED/pi² dans les tours iconiques), réduisant le rendement net.",
@@ -144,7 +146,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Climatisation urbaine centralisée Empower avec centrales de secours redondantes.",
       "stormwaterResilience": "Collecteurs d'eaux pluviales de grande profondeur le long des axes majeurs.",
-      "targetTenantProfile": "Avocats d'affaires internationaux, gérants de hedge funds et directeurs financiers."
+      "targetTenantProfile": "Avocats d'affaires internationaux, gérants de hedge funds et directeurs financiers.",
+      "serviceChargeRangeAed": "20 - 35 AED / sq. ft.",
+      "occupancyRate": "95% - 98% (meilleure rétention corporate des ÉAU)"
     },
     "investmentRisks": [
       "Prix au pied carré élevé limitant le rendement net à environ 6,5% sur les petites surfaces.",

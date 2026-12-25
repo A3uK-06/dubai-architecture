@@ -44,7 +44,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower Fernkälte (verpflichtend; Abrechnung nach tatsächlichem Verbrauch).",
       "stormwaterResilience": "Umfassend modernisiertes unterirdisches Regenwassernetz mit direkter Anbindung an städtische Pumpstationen.",
-      "targetTenantProfile": "Internationale Führungskräfte, Investmentbanker und wohlhabende Langzeitgäste."
+      "targetTenantProfile": "Internationale Führungskräfte, Investmentbanker und wohlhabende Langzeitgäste.",
+      "serviceChargeRangeAed": "22 - 58 AED / sq. ft. (Burj Khalifa: ~55 AED; Emaar-Standard: ~24 AED)",
+      "occupancyRate": "93% - 96% (stabile Ganzjahresauslastung)"
     },
     "investmentRisks": [
       "Erhöhte Service Charges (bis zu 55+ AED/sq.ft in Landmark-Türmen), die die Nettorendite passiver Investoren dämpfen können.",
@@ -144,7 +146,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower Fernkälte mit dedizierten Reservekühlwerken.",
       "stormwaterResilience": "Tiefenentwässerungskollektoren entlang der Hauptverkehrsachsen.",
-      "targetTenantProfile": "Partner von Anwaltskanzleien, Hedgefonds-Manager und Finanzvorstände."
+      "targetTenantProfile": "Partner von Anwaltskanzleien, Hedgefonds-Manager und Finanzvorstände.",
+      "serviceChargeRangeAed": "20 - 35 AED / sq. ft.",
+      "occupancyRate": "95% - 98% (höchste Unternehmensbindung in den VAE)"
     },
     "investmentRisks": [
       "Hohe Kaufpreise pro Quadratfuß deckeln die Nettorendite kleiner Einheiten bei ca. 6,5%.",
