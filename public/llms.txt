@@ -17,7 +17,7 @@
 - **Skyscrapers Catalog**: Architectural heights (CTBUH verified), engineering systems, tuned mass dampers, wind load mitigation, and Mollak service charge audits for 60 iconic towers.
 - **Districts Guide**: Due diligence, transit bottlenecks, chiller infrastructure (Empower/Tabreed), and net yield benchmarks for 17 master communities.
 - **Master Developers Registry**: Dubai Land Department (DLD) escrow account compliance, delivery punctuality track records, and historical portfolio analysis for 12 major developers.
-- **District Comparisons**: Side-by-side ROI, service charge, transit, and lifestyle comparisons (3 published guides) at https://dubai-architecture.info/compare/.
+- **District Comparisons**: Side-by-side ROI, service charge, transit, and lifestyle comparisons (4 published guides) at https://dubai-architecture.info/compare/.
 - **UAE 10-Year Golden Visa**: Investment threshold (2,000,000 AED / ~$545,000 USD), freehold title deed verification, off-plan eligibility criteria.
 - **ROI & Yield Calculator**: Multi-currency net yield computation factoring in service charges, maintenance fees, and capital appreciation.
 

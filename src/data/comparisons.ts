@@ -34,6 +34,14 @@ export const DISTRICT_COMPARISONS: DistrictComparison[] = [
     chooseLeftKey: "palmJumeirah",
     chooseRightKey: "dubaiHills",
   },
+  {
+    slug: "difc-vs-downtown-dubai",
+    leftSlug: "difc",
+    rightSlug: "downtown-dubai",
+    category: "district",
+    chooseLeftKey: "difc",
+    chooseRightKey: "downtown",
+  },
 ];
 
 export interface CompareUiLabels {
