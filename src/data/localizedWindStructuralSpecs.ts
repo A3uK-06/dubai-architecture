@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "High-stiffness shear-wall core tuned for low lateral drift": {
+    en: "High-stiffness shear-wall core tuned for low lateral drift",
+    ru: "Высокожёсткое ядро с диафрагмами жёсткости для минимизации бокового смещения",
+    ar: "نواة عالية الصلابة بجدران قص مصممة لتقليل الانحراف الجانبي",
+    zh: "高刚度剪力墙核心筒设计，有效降低侧向位移",
+    de: "Hochsteifer Schubwandkern für geringe seitliche Auslenkung",
+    fr: "Noyau à voiles de contreventement haute rigidité limitant le déplacement latéral",
+    it: "Nucleo a pareti di taglio ad alta rigidezza per ridurre lo spostamento laterale",
+    tr: "Düşük yanal sapma için ayarlanmış yüksek rijitlikli perde duvar çekirdeği",
+    hi: "कम पार्श्व झुकाव के लिए ट्यून किया गया उच्च-कठोरता शीयर-वॉल कोर",
+    ur: "کم پس منظر کے جھکاؤ کے لیے اعلیٰ سختی والا شیئر وال کور",
+  },
   "Stepped upper crown geometry and tapered torch spire reducing vortex shedding": {
     en: "Stepped upper crown geometry and tapered torch spire reducing vortex shedding",
     ru: "Ступенчатая геометрия верхней короны и сужающийся шпиль «факела», снижающие вихревой срыв",

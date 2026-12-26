@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Dedicated high-speed passenger and service elevator bank for 44 floors": {
+    en: "Dedicated high-speed passenger and service elevator bank for 44 floors",
+    ru: "Выделенная скоростная пассажирская и сервисная лифтовая группа на 44 этажа",
+    ar: "مجموعة مصاعد ركاب وخدمة عالية السرعة مخصصة لـ 44 طابقاً",
+    zh: "服务 44 层的专用高速客梯与服务电梯群",
+    de: "Eigene Hochgeschwindigkeits-Personen- und Serviceaufzugsgruppe für 44 Etagen",
+    fr: "Batterie dédiée d'ascenseurs rapides pour passagers et de service desservant 44 étages",
+    it: "Gruppo dedicato di ascensori passeggeri e di servizio ad alta velocità per 44 piani",
+    tr: "44 kata hizmet veren özel yüksek hızlı yolcu ve servis asansörü grubu",
+    hi: "44 मंजिलों के लिए समर्पित हाई-स्पीड यात्री और सर्विस लिफ्ट बैंक",
+    ur: "44 منزلوں کے لیے مخصوص تیز رفتار مسافر اور سروس لفٹ بینک",
+  },
   "High-speed residential passenger and service elevator banks serving 86 levels": {
     en: "High-speed residential passenger and service elevator banks serving 86 levels",
     ru: "Скоростные пассажирские и сервисные лифтовые группы, обслуживающие 86 уровней",

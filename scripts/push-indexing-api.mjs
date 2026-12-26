@@ -174,6 +174,7 @@ function computeUrlPriorityScore(url) {
     "marina-gate",
     "ocean-heights",
     "the-torch",
+    "burj-crown",
     "d1-tower",
     "rose-rayhaan",
   ];

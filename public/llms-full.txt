@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (60 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (61 TOWERS)
 ================================================================================
 
 ---
@@ -976,6 +976,22 @@ Estimated Gross Yield: 6.5% - 7.9%
 Service Charge (Mollak): 15 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Developed by Select Group and designed by Khatib & Alami, The Torch (also known as Marina Torch) is a 352-meter, 86-story supertall residential skyscraper in Dubai Marina. Completed in May 2011, it briefly held the title of the world's tallest residential building and remains recognized for its dramatic stepped crown spire reminiscent of a flaming torch.
+
+---
+Tower: Burj Crown
+Slug: burj-crown
+URL: https://dubai-architecture.info/buildings/burj-crown/
+Architectural Height: 155 m (509 ft)
+Floors: 44
+Completion Year: 2023
+District: Downtown Dubai
+Architect: LWK + Partners
+Developer: Emaar Properties
+Structural System: Reinforced concrete central core with shear walls and flat slabs
+Estimated Gross Yield: 6.6% - 8.1%
+Service Charge (Mollak): 24 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Emaar Properties and designed by LWK + Partners, Burj Crown is a 44-story residential tower on Sheikh Mohammed bin Rashid Boulevard in Downtown Dubai. Completed in 2023 with 440 apartments, it is one of Emaar's final direct-view residential releases facing Dubai Opera, Burj Khalifa, and the Dubai Fountain.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

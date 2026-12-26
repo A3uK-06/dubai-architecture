@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "burj-crown": {
+    "name": "Бурдж Краун (Burj Crown)",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "Даунтаун Дубай",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами жёсткости и плоскими плитами",
+    "description": "Построенный Emaar Properties по проекту LWK + Partners, Burj Crown — это 44-этажная жилая башня на бульваре Sheikh Mohammed bin Rashid в Даунтауне Дубая. Завершённый в 2023 году комплекс на 440 апартаментов стал одним из последних видовых жилых проектов Emaar с прямыми видами на Dubai Opera, Burj Khalifa и фонтаны Дубая.",
+    "architecturalHighlights": [
+      "Современный 44-этажный стеклянный фасад с вертикальными ламелями на бульваре Sheikh Mohammed bin Rashid",
+      "Прямые видовые оси на Burj Khalifa, Dubai Opera и парковую зону Даунтауна",
+      "Смотровая терраса на крыше, инфинити-бассейн на подиуме и 440 жилых апартаментов"
+    ],
+    "historicalNote": "Запущен в январе 2020 года и сдан в 2023 году как один из финальных жилых проектов Emaar в квартале Opera District."
+  },
   "the-torch": {
     "name": "Зе Торч (The Torch)",
     "architect": "Khatib & Alami",
@@ -1094,6 +1109,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "burj-crown": {
+    "name": "برج كراون (Burj Crown)",
+    "architect": "LWK + Partners",
+    "developer": "إعمار العقارية (Emaar Properties)",
+    "district": "وسط مدينة دبي",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران قص وبلاطات مسطحة",
+    "description": "برج كراون من تطوير إعمار العقارية وتصميم LWK + Partners هو برج سكني مكون من 44 طابقاً على بوليفارد الشيخ محمد بن راشد في وسط مدينة دبي. اكتمل عام 2023 ويضم 440 شقة، ويعد من آخر مشاريع إعمار السكنية ذات الإطلالات المباشرة على أوبرا دبي وبرج خليفة ونافورة دبي.",
+    "architecturalHighlights": [
+      "واجهة زجاجية عصرية بارتفاع 44 طابقاً مع زعانف عمودية مباشرة على بوليفارد الشيخ محمد بن راشد",
+      "إطلالات مباشرة على برج خليفة وأوبرا دبي وحدائق وسط مدينة دبي",
+      "منصة مشاهدة على السطح ومسبح إنفينيتي و440 شقة سكنية"
+    ],
+    "historicalNote": "أُطلق في يناير 2020 وتم تسليمه في عام 2023 كأحد آخر الأبراج السكنية لإعمار في حي الأوبرا."
   },
   "the-torch": {
     "name": "ذا تورش (The Torch)",
@@ -1962,6 +1992,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "burj-crown": {
+    "name": "哈利法皇冠塔 (Burj Crown)",
+    "architect": "LWK + Partners",
+    "developer": "伊玛尔地产 (Emaar Properties)",
+    "district": "迪拜市中心",
+    "type": "住宅",
+    "structuralSystem": "钢筋混凝土核心筒配剪力墙与平板结构",
+    "description": "由伊玛尔地产开发、LWK + Partners 设计的 Burj Crown 是一座位于迪拜市中心谢赫穆罕默德·本·拉希德大道的 44 层住宅大厦。2023 年竣工，共 440 套公寓，是伊玛尔最后一批直面迪拜歌剧院、哈利法塔和迪拜喷泉的景观住宅项目之一。",
+    "architecturalHighlights": [
+      "屹立于谢赫穆罕默德·本·拉希德大道的 44 层现代玻璃与竖向翅片轮廓",
+      "直面哈利法塔、迪拜歌剧院及市中心公园景观",
+      "配备屋顶观景平台、裙楼无边泳池及 440 套住宅公寓"
+    ],
+    "historicalNote": "2020 年 1 月开盘，2023 年交付，是伊玛尔在歌剧院区的收官住宅塔楼之一。"
   },
   "the-torch": {
     "name": "火炬塔 (The Torch)",
@@ -2881,6 +2926,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "burj-crown": {
+    "name": "Burj Crown",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Schubwänden und Flachdecken",
+    "description": "Der von Emaar Properties entwickelte und von LWK + Partners entworfene Burj Crown ist ein 44-stöckiger Wohnturm am Sheikh Mohammed bin Rashid Boulevard in Downtown Dubai. Der 2023 fertiggestellte Turm mit 440 Apartments zählt zu Emaars letzten Wohnprojekten mit direktem Blick auf die Dubai Opera, den Burj Khalifa und die Dubai Fountain.",
+    "architecturalHighlights": [
+      "44-stöckige moderne Glas-und-Lamellen-Fassade direkt am Sheikh Mohammed bin Rashid Boulevard",
+      "Direkte Sichtachsen auf Burj Khalifa, Dubai Opera und die Grünanlagen von Downtown Dubai",
+      "Dachterrasse mit Ausblick, Infinity-Pool-Podium und 440 Wohnapartments"
+    ],
+    "historicalNote": "Im Januar 2020 gestartet und 2023 als einer der letzten Wohntürme von Emaar im Opera District übergeben."
+  },
   "the-torch": {
     "name": "The Torch",
     "architect": "Khatib & Alami",
@@ -3798,6 +3858,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "burj-crown": {
+    "name": "Burj Crown",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec voiles de contreventement et dalles plates",
+    "description": "Développée par Emaar Properties et conçue par LWK + Partners, Burj Crown est une tour résidentielle de 44 étages sur le boulevard Sheikh Mohammed bin Rashid à Downtown Dubai. Livrée en 2023 avec 440 appartements, elle fait partie des derniers projets résidentiels d'Emaar offrant une vue directe sur l'Opéra de Dubaï, le Burj Khalifa et la fontaine de Dubaï.",
+    "architecturalHighlights": [
+      "Silhouette contemporaine de 44 étages en verre et ailettes directement sur le boulevard Sheikh Mohammed bin Rashid",
+      "Perspectives directes sur le Burj Khalifa, l'Opéra de Dubaï et les parcs de Downtown Dubai",
+      "Terrasse panoramique sur le toit, piscine à débordement et 440 appartements résidentiels"
+    ],
+    "historicalNote": "Lancée en janvier 2020 et livrée en 2023 comme l'une des dernières tours résidentielles d'Emaar dans l'Opera District."
   },
   "the-torch": {
     "name": "The Torch",
@@ -4717,6 +4792,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "burj-crown": {
+    "name": "Burj Crown",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti di taglio e solai piani",
+    "description": "Sviluppata da Emaar Properties e progettata da LWK + Partners, Burj Crown è una torre residenziale di 44 piani su Sheikh Mohammed bin Rashid Boulevard a Downtown Dubai. Completata nel 2023 con 440 appartamenti, è uno degli ultimi progetti residenziali di Emaar con vista diretta sulla Dubai Opera, il Burj Khalifa e le fontane di Dubai.",
+    "architecturalHighlights": [
+      "Facciata contemporanea di 44 piani in vetro e alette verticali su Sheikh Mohammed bin Rashid Boulevard",
+      "Visuali dirette verso il Burj Khalifa, la Dubai Opera e i parchi di Downtown Dubai",
+      "Terrazza panoramica sul tetto, piscina a sfioro sul podio e 440 appartamenti residenziali"
+    ],
+    "historicalNote": "Lanciata nel gennaio 2020 e consegnata nel 2023 come una delle ultime torri residenziali di Emaar nell'Opera District."
+  },
   "the-torch": {
     "name": "The Torch",
     "architect": "Khatib & Alami",
@@ -5634,6 +5724,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "burj-crown": {
+    "name": "Burj Crown",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Konut",
+    "structuralSystem": "Perde duvarlı ve düz döşemeli betonarme merkezi çekirdek",
+    "description": "Emaar Properties tarafından geliştirilen ve LWK + Partners tarafından tasarlanan Burj Crown, Downtown Dubai'de Şeyh Muhammed bin Raşid Bulvarı üzerinde yer alan 44 katlı bir konut kulesidir. 2023 yılında 440 daire ile tamamlanan proje, Emaar'ın Dubai Opera, Burj Khalifa ve Dubai Fıskiyesi'ne doğrudan bakan son konut projelerinden biridir.",
+    "architecturalHighlights": [
+      "Şeyh Muhammed bin Raşid Bulvarı üzerinde 44 katlı çağdaş cam ve kanatçıklı cephe",
+      "Burj Khalifa, Dubai Opera ve Downtown Dubai parklarına doğrudan manzara",
+      "Çatı seyir terası, podyumda sonsuzluk havuzu ve 440 konut dairesi"
+    ],
+    "historicalNote": "Ocak 2020'de satışa çıkmış ve 2023'te Opera District'teki son Emaar konut kulelerinden biri olarak teslim edilmiştir."
   },
   "the-torch": {
     "name": "The Torch",
@@ -6553,6 +6658,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "burj-crown": {
+    "name": "बुर्ज क्राउन (Burj Crown)",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "डाउनटाउन दुबई",
+    "type": "आवासीय",
+    "structuralSystem": "शीयर दीवारों और फ्लैट स्लैब के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Emaar Properties द्वारा विकसित और LWK + Partners द्वारा डिज़ाइन किया गया, बुर्ज क्राउन डाउनटाउन दुबई में शेख मोहम्मद बिन राशिद बुलेवार्ड पर स्थित 44 मंजिला आवासीय टावर है। 2023 में 440 अपार्टमेंट के साथ पूरा हुआ यह टावर दुबई ओपेरा, बुर्ज खलीफा और दुबई फाउंटेन के सीधे दृश्य वाला Emaar के अंतिम आवासीय प्रोजेक्टों में से एक है।",
+    "architecturalHighlights": [
+      "शेख मोहम्मद बिन राशिद बुलेवार्ड पर सीधे स्थित 44 मंजिला आधुनिक कांच और फिन सिल्हूट",
+      "बुर्ज खलीफा, दुबई ओपेरा और डाउनटाउन दुबई पार्कों के सीधे दृश्य",
+      "छत पर अवलोकन डेक, इन्फिनिटी पूल पोडियम और 440 आवासीय अपार्टमेंट"
+    ],
+    "historicalNote": "जनवरी 2020 में लॉन्च किया गया और 2023 में ओपेरा डिस्ट्रिक्ट में Emaar के अंतिम आवासीय टावरों में से एक के रूप में सौंपा गया।"
+  },
   "the-torch": {
     "name": "द टॉर्च (The Torch)",
     "architect": "Khatib & Alami",
@@ -7470,6 +7590,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "burj-crown": {
+    "name": "برج کراؤن (Burj Crown)",
+    "architect": "LWK + Partners",
+    "developer": "Emaar Properties",
+    "district": "ڈاؤن ٹاؤن دبئی",
+    "type": "رہائشی",
+    "structuralSystem": "شیئر والز اور فلیٹ سلیب کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Emaar Properties کا تیار کردہ اور LWK + Partners کا ڈیزائن کردہ برج کراؤن ڈاؤن ٹاؤن دبئی میں شیخ محمد بن راشد بولیوارڈ پر 44 منزلہ رہائشی ٹاور ہے۔ 2023 میں 440 اپارٹمنٹس کے ساتھ مکمل ہونے والا یہ منصوبہ دبئی اوپرا، برج خلیفہ اور دبئی فاؤنٹین کے براہِ راست نظارے والے Emaar کے آخری رہائشی منصوبوں میں سے ایک ہے۔",
+    "architecturalHighlights": [
+      "شیخ محمد بن راشد بولیوارڈ پر واقع 44 منزلہ جدید شیشے اور فنز والا ڈیزائن",
+      "برج خلیفہ، دبئی اوپرا اور ڈاؤن ٹاؤن دبئی پارکس کے براہِ راست نظارے",
+      "چھت پر مشاہداتی ڈیک، انفینٹی پول پوڈیم اور 440 رہائشی اپارٹمنٹس"
+    ],
+    "historicalNote": "جنوری 2020 میں لانچ کیا گیا اور 2023 میں اوپرا ڈسٹرکٹ میں Emaar کے آخری رہائشی ٹاورز میں سے ایک کے طور پر حوالے کیا گیا۔"
   },
   "the-torch": {
     "name": "دی ٹارچ (The Torch)",

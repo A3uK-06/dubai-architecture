@@ -1,6 +1,18 @@
 // Operating Economics, Acoustics, Layout Efficiency and Urban Integration Localization across all 10 site languages
 
 export const COOLING_I18N: Record<string, Record<string, string>> = {
+  "Empower District Cooling (Downtown Dubai Network)": {
+    en: "Empower District Cooling (Downtown Dubai Network)",
+    ru: "Центральное охлаждение Empower (сеть Даунтауна Дубая)",
+    ar: "تبريد المناطق Empower (شبكة وسط مدينة دبي)",
+    zh: "Empower 区域供冷（迪拜市中心网络）",
+    de: "Empower Fernkälte (Downtown Dubai Netzwerk)",
+    fr: "Refroidissement urbain Empower (réseau Downtown Dubai)",
+    it: "Teleriscaldamento/raffrescamento Empower (rete Downtown Dubai)",
+    tr: "Empower Bölgesel Soğutma (Downtown Dubai Ağı)",
+    hi: "Empower डिस्ट्रिक्ट कूलिंग (डाउनटाउन दुबई नेटवर्क)",
+    ur: "Empower ڈسٹرکٹ کولنگ (ڈاؤن ٹاؤن دبئی نیٹ ورک)",
+  },
   "Empower District Cooling (Dubai Marina Network)": {
     en: "Empower District Cooling (Dubai Marina Network)",
     ru: "Районное охлаждение Empower (сеть Дубай Марина)",
@@ -501,6 +513,18 @@ export const COLUMN_I18N: Record<string, Record<string, string>> = {
     tr: "Minimum (kolonsuz geniş açıklıklar)",
     hi: "न्यूनतम (खुले स्पैन / कोई स्तंभ नहीं)",
     ur: "نہ ہونے کے برابر (بغیر ستونوں کے کشادہ کمرے)"
+  },
+  "Low (Flush Perimeter Shear Walls)": {
+    en: "Low (Flush Perimeter Shear Walls)",
+    ru: "Низкое (скрытые периметральные стены жёсткости)",
+    ar: "منخفض (جدران قص محيطية مدمجة)",
+    zh: "低（齐平外围剪力墙）",
+    de: "Gering (bündige Außen-Schubwände)",
+    fr: "Faible (voiles de contreventement périphériques affleurants)",
+    it: "Basso (pareti di taglio perimetrali a filo)",
+    tr: "Düşük (gömme çevre perde duvarları)",
+    hi: "कम (फ्लश परिधि शीयर दीवारें)",
+    ur: "کم (ہموار بیرونی شیئر دیواریں)",
   },
   "Moderate (Perimeter Columns)": {
     en: "Moderate (Perimeter Columns)",
@@ -1012,6 +1036,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct frontage on Sheikh Mohammed bin Rashid Boulevard, 3-minute walk to Dubai Opera and 8 minutes to The Dubai Mall": {
+    en: "Direct frontage on Sheikh Mohammed bin Rashid Boulevard, 3-minute walk to Dubai Opera and 8 minutes to The Dubai Mall",
+    ru: "Прямой выход на бульвар Sheikh Mohammed bin Rashid, 3 минуты пешком до Dubai Opera и 8 минут до The Dubai Mall",
+    ar: "واجهة مباشرة على بوليفارد الشيخ محمد بن راشد، على بُعد 3 دقائق سيراً من أوبرا دبي و8 دقائق من دبي مول",
+    zh: "直面谢赫穆罕默德·本·拉希德大道，步行 3 分钟至迪拜歌剧院、8 分钟至迪拜购物中心",
+    de: "Direkte Lage am Sheikh Mohammed bin Rashid Boulevard, 3 Gehminuten zur Dubai Opera und 8 Minuten zur Dubai Mall",
+    fr: "Façade directe sur le boulevard Sheikh Mohammed bin Rashid, à 3 min à pied de l'Opéra de Dubaï et 8 min du Dubai Mall",
+    it: "Affaccio diretto su Sheikh Mohammed bin Rashid Boulevard, a 3 min a piedi dalla Dubai Opera e 8 min dal Dubai Mall",
+    tr: "Şeyh Muhammed bin Raşid Bulvarı üzerinde doğrudan cephe, Dubai Opera'ya 3 dk ve Dubai Mall'a 8 dk yürüme mesafesinde",
+    hi: "शेख मोहम्मद बिन राशिद बुलेवार्ड पर सीधा फ्रंटेज, दुबई ओपेरा से 3 मिनट और दुबई मॉल से 8 मिनट की पैदल दूरी पर",
+    ur: "شیخ محمد بن راشد بولیوارڈ پر براہِ راست فرنٹ، دبئی اوپرا سے 3 منٹ اور دبئی مال سے 8 منٹ کی پیدل مسافت پر",
+  },
   "Corner plot on Al Sufouh Road and King Salman Bin Abdulaziz Al Saud Street, 2-minute walk to Marina Towers Tram Station": {
     en: "Corner plot on Al Sufouh Road and King Salman Bin Abdulaziz Al Saud Street, 2-minute walk to Marina Towers Tram Station",
     ru: "Угловой участок на Al Sufouh Road и King Salman Bin Abdulaziz Al Saud St, 2 минуты пешком до станции трамвая Marina Towers",

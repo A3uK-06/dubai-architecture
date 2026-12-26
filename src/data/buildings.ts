@@ -5188,6 +5188,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Wide corner balconies overlooking Dubai Marina and Palm Jumeirah"
     },
   },
+  {
+    id: "burj-crown",
+    legacyId: "DUB-061",
+    slug: "burj-crown",
+    image: "/images/buildings/burj-crown.webp",
+    name: "Burj Crown",
+    heightMeters: 155,
+    heightFeet: 509,
+    floors: 44,
+    yearBuilt: 2023,
+    developer: "Emaar Properties",
+    architect: "LWK + Partners",
+    architectFirm: "LWK + Partners",
+    district: "Downtown Dubai",
+    districtSlug: "downtown-dubai",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.7,
+    featured: true,
+    investmentYield: "6.6% - 8.1%",
+    startingPriceAed: "AED 1,950,000+",
+    startingPriceUsd: "$531,000+",
+    structuralSystem: "Reinforced concrete central core with shear walls and flat slabs",
+    description: "Developed by Emaar Properties and designed by LWK + Partners, Burj Crown is a 44-story residential tower on Sheikh Mohammed bin Rashid Boulevard in Downtown Dubai. Completed in 2023 with 440 apartments, it is one of Emaar's final direct-view residential releases facing Dubai Opera, Burj Khalifa, and the Dubai Fountain.",
+    architecturalHighlights: [
+      "44-story contemporary glass-and-fin silhouette directly on Sheikh Mohammed bin Rashid Boulevard",
+      "Direct sightlines toward Burj Khalifa, Dubai Opera, and the Downtown Dubai parklands",
+      "Active rooftop observation deck, infinity pool podium, and 440 residential apartments"
+    ],
+    historicalNote: "Launched in January 2020 and handed over in 2023 as one of Emaar Properties' final Opera District residential towers.",
+    urbanIntegration: "Direct frontage on Sheikh Mohammed bin Rashid Boulevard, 3-minute walk to Dubai Opera and 8 minutes to The Dubai Mall",
+    foundation: {
+      pilesCount: 160,
+      pileDepthMeters: 38,
+      pileDiameterMeters: "1.2 m",
+      raftThicknessMeters: "2.4 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with shear walls",
+      dampingMechanism: "High-stiffness shear-wall core tuned for low lateral drift",
+      maxApexSwayMeters: "± 0.14 m",
+      concreteStrengthGrade: "C60 - C70 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with bronze architectural fins",
+      shgcSolarCoefficient: "SHGC 0.23",
+      uValueWPerM2K: "1.38 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 6,
+      maxSpeedMs: 4.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "Dedicated high-speed passenger and service elevator bank for 44 floors"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Downtown Dubai Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 24,
+      slabToSlabHeightMeters: 3.55,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Low (Flush Perimeter Shear Walls)",
+      netToGrossRatio: "81% - 85%",
+      balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
+    },
+  },
 ];
 
 /**

@@ -13,6 +13,18 @@ export const GLAZING_I18N: Record<string, Record<string, string>> = {
     hi: "प्राकृतिक पत्थर की भूलभुलैया पट्टियों से घिरी डबल-ग्लेज़्ड सोलर-कंट्रोल लो-ई कर्टेन वॉल",
     ur: "قدرتی پتھر کی بھولبلییا پٹیوں سے مزین ڈبل گلیزڈ سولر کنٹرول لو-ای کرٹین وال"
   },
+  "Double-glazed solar-control low-E curtain wall with bronze architectural fins": {
+    en: "Double-glazed solar-control low-E curtain wall with bronze architectural fins",
+    ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад с бронзовыми архитектурными ламелями",
+    ar: "واجهة زجاجية مزدوجة عازلة للحرارة ومنخفضة الانبعاثية مع زعانف معمارية برونزية",
+    zh: "双层中空 Low-E 节能遮阳玻璃幕墙配青铜色建筑装饰翅片",
+    de: "Doppelverglaste Low-E-Sonnenschutz-Vorhangfassade mit bronzefarbenen Architekturlamellen",
+    fr: "Mur-rideau double vitrage à contrôle solaire et faible émissivité avec ailettes architecturales couleur bronze",
+    it: "Facciata continua a doppio vetro basso-emissivo con alette architettoniche color bronzo",
+    tr: "Bronz mimari kanatçıklı çift camlı güneş kontrollü Low-E giydirme cephe",
+    hi: "ब्रॉन्ज़ आर्किटेक्चरल फिन्स के साथ डबल-ग्लेज़्ड सोलर-कंट्रोल लो-ई कर्टेन वॉल",
+    ur: "کانسی کے آرکیٹیکچرل فنز کے ساتھ ڈبل گلیزڈ سولر کنٹرول لو-ای کرٹین وال",
+  },
   "Double-glazed solar-control low-E curtain wall with stepped metallic crown cladding": {
     en: "Double-glazed solar-control low-E curtain wall with stepped metallic crown cladding",
     ru: "Двухкамерный солнцезащитный низкоэмиссионный фасад со ступенчатой металлической облицовкой короны",
