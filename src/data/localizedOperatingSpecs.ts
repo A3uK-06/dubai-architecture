@@ -259,6 +259,18 @@ export const BILLING_I18N: Record<string, Record<string, string>> = {
 };
 
 export const ACOUSTIC_I18N: Record<string, Record<string, string>> = {
+  "STC 50 dB (Double-glazed urban facade)": {
+    en: "STC 50 dB (Double-glazed urban facade)",
+    ru: "STC 50 дБ (двухкамерный городской фасад)",
+    ar: "STC 50 ديسيبل (واجهة حضرية مزدوجة الزجاج)",
+    zh: "STC 50 dB（双层中空城市隔音幕墙）",
+    de: "STC 50 dB (Doppelverglaste Stadtfassade)",
+    fr: "STC 50 dB (Façade urbaine double vitrage)",
+    it: "STC 50 dB (Facciata urbana a doppio vetro)",
+    tr: "STC 50 dB (Çift camlı kentsel cephe)",
+    hi: "STC 50 dB (डबल-ग्लेज़्ड शहरी मुखौटा)",
+    ur: "STC 50 dB (ڈبل گلیزڈ شہری فاساڈ)",
+  },
   "STC 50 dB (Double-glazed coastal facade)": {
     en: "STC 50 dB (Double-glazed coastal facade)",
     ru: "STC 50 дБ (Двухкамерный прибрежный фасад)",

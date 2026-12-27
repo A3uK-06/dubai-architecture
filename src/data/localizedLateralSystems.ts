@@ -1,6 +1,18 @@
 import { LanguageCode } from "@/i18n/languages";
 
 export const LATERAL_SYSTEMS_I18N: Record<string, Partial<Record<LanguageCode, string>>> = {
+  "Reinforced concrete central core with shear walls": {
+    en: "Reinforced concrete central core with shear walls",
+    ru: "Железобетонное центральное ядро со стенами жёсткости",
+    ar: "نواة مركزية من الخرسانة المسلحة مع جدران قص",
+    zh: "带剪力墙的钢筋混凝土中央核心筒",
+    de: "Stahlbetonkern mit Schubwänden",
+    fr: "Noyau central en béton armé avec voiles de contreventement",
+    it: "Nucleo centrale in calcestruzzo armato con pareti di taglio",
+    tr: "Perde duvarlı betonarme merkezi çekirdek",
+    hi: "शीयर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    ur: "شیئر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+  },
   "Reinforced concrete central core with outrigger walls": {
     en: "Reinforced concrete central core with outrigger walls",
     ru: "Железобетонное центральное ядро со стенами-аутригерами",
