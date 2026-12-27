@@ -712,6 +712,18 @@ export const CONCRETE_GRADE_I18N: Record<string, Record<string, string>> = {
     hi: "संरचनात्मक स्टील सुपरस्ट्रक्चर के साथ उच्च श्रेणी की नींव कंक्रीट",
     ur: "اسٹیل سپر اسٹرکچر کے ساتھ ہائی گریڈ فاؤنڈیشن کنکریٹ بنیاد"
   },
+  "C80 High-Strength Concrete": {
+    en: "C80 High-Strength Concrete",
+    ru: "Высокопрочный бетон C80",
+    ar: "خرسانة عالية المقاومة C80",
+    zh: "C80 高强混凝土",
+    de: "Hochfester Beton C80",
+    fr: "Béton haute résistance C80",
+    it: "Calcestruzzo ad alta resistenza C80",
+    tr: "C80 Yüksek Dayanımlı Beton",
+    hi: "C80 उच्च-शक्ति कंक्रीट",
+    ur: "C80 اعلیٰ طاقت والا کنکریٹ",
+  },
   "C60 - C70 High-Strength Concrete": {
     en: "C60 - C70 High-Strength Concrete",
     ru: "Высокопрочный бетон C60–C70",

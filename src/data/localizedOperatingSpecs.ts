@@ -565,6 +565,30 @@ export const COLUMN_I18N: Record<string, Record<string, string>> = {
 };
 
 export const BALCONY_I18N: Record<string, Record<string, string>> = {
+  "Deep shaded balconies facing Burj Khalifa and Dubai Opera": {
+    en: "Deep shaded balconies facing Burj Khalifa and Dubai Opera",
+    ru: "Глубокие затенённые балконы с видом на Burj Khalifa и Dubai Opera",
+    ar: "شرفات عميقة مظللة تطل على برج خليفة وأوبرا دبي",
+    zh: "面向哈利法塔与迪拜歌剧院的深进深遮阳阳台",
+    de: "Tiefe, beschattete Balkone mit Blick auf Burj Khalifa und Dubai Opera",
+    fr: "Balcons profonds ombragés face au Burj Khalifa et à l'Opéra de Dubaï",
+    it: "Ampie balconate ombreggiate rivolte verso il Burj Khalifa e la Dubai Opera",
+    tr: "Burj Khalifa ve Dubai Opera'ya bakan derin gölgeli balkonlar",
+    hi: "बुर्ज खलीफा और दुबई ओपेरा की ओर गहरी छायादार बालकनियाँ",
+    ur: "برج خلیفہ اور دبئی اوپرا کی طرف گہری سایہ دار بالکونیاں",
+  },
+  "Shaded balconies overlooking Dubai Opera and Burj Khalifa": {
+    en: "Shaded balconies overlooking Dubai Opera and Burj Khalifa",
+    ru: "Затенённые балконы с видом на Dubai Opera и Burj Khalifa",
+    ar: "شرفات مظللة تطل على أوبرا دبي وبرج خليفة",
+    zh: "俯瞰迪拜歌剧院与哈利法塔的遮阳阳台",
+    de: "Beschattete Balkone mit Blick auf Dubai Opera und Burj Khalifa",
+    fr: "Balcons ombragés avec vue sur l'Opéra de Dubaï et le Burj Khalifa",
+    it: "Balconi ombreggiati con vista sulla Dubai Opera e sul Burj Khalifa",
+    tr: "Dubai Opera ve Burj Khalifa manzaralı gölgeli balkonlar",
+    hi: "दुबई ओपेरा और बुर्ज खलीफा के दृश्य वाली छायादार बालकनियाँ",
+    ur: "دبئی اوپرا اور برج خلیفہ کے نظارے والی سایہ دار بالکونیاں",
+  },
   "Enclosed curtain-wall envelope with private setback sky terraces": {
     en: "Enclosed curtain-wall envelope with private setback sky terraces",
     ru: "Герметичный фасад с частными террасами на архитектурных уступах",
