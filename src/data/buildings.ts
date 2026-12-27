@@ -5256,7 +5256,7 @@ export const BUILDINGS: Building[] = [
       acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
     },
     layoutEfficiency: {
-      columnImpact: "Low (Flush Perimeter Shear Walls)",
+      columnImpact: "Moderate (Perimeter Columns)",
       netToGrossRatio: "81% - 85%",
       balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
     },
@@ -5329,7 +5329,7 @@ export const BUILDINGS: Building[] = [
       acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
     },
     layoutEfficiency: {
-      columnImpact: "Low (Flush Perimeter Shear Walls)",
+      columnImpact: "Moderate (Perimeter Columns)",
       netToGrossRatio: "81% - 85%",
       balconyUsability: "Shaded balconies overlooking Dubai Opera and Burj Khalifa"
     },
