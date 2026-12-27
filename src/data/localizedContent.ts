@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "forte-towers": {
+    "name": "Форте Тауэрс (Forte Towers)",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "Даунтаун Дубай",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами и общим подиумом",
+    "description": "Построенный Emaar Properties по проекту японского архитектурного бюро Nikken Sekkei, Forte Towers — это комплекс башен-близнецов в самом сердце культурного квартала Opera District в Даунтауне Дубая. Завершённый в 2023 году проект объединяет 71-этажную башню высотой 290 м и 41-этажную башню на общем подиуме с примерно 919 апартаментами.",
+    "architecturalHighlights": [
+      "Композиция из двух башен (71 и 41 этаж), обрамляющая Dubai Opera в Даунтауне Дубая",
+      "Минималистичные подсвеченные архитектурные рамы по проекту бюро Nikken Sekkei",
+      "Общий подиум с культурным ритейлом, ресторанами и примерно 919 жилыми апартаментами"
+    ],
+    "historicalNote": "Спроектирован Nikken Sekkei и завершён Emaar Properties в середине 2023 года как одна из центральных построек квартала Opera District."
+  },
   "burj-crown": {
     "name": "Бурдж Краун (Burj Crown)",
     "architect": "LWK + Partners",
@@ -1109,6 +1124,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "forte-towers": {
+    "name": "أبراج فورتي (Forte Towers)",
+    "architect": "Nikken Sekkei",
+    "developer": "إعمار العقارية (Emaar Properties)",
+    "district": "وسط مدينة دبي",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم (أوتريجر) ومنصة مشتركة",
+    "description": "أبراج فورتي من تطوير إعمار العقارية وتصميم المكتب الياباني Nikken Sekkei هي مجمع برجين توأمين في قلب حي الأوبرا بوسط مدينة دبي. اكتمل المشروع في 2023 ويضم برجاً رئيسياً من 71 طابقاً بارتفاع 290 متراً وبرجاً مرافقاً من 41 طابقاً فوق منصة مشتركة تضم نحو 919 شقة سكنية.",
+    "architecturalHighlights": [
+      "تصميم من برجين توأمين (71 و41 طابقاً) يطلان على أوبرا دبي في وسط المدينة",
+      "إطارات معمارية مضاءة بأسلوب بسيط من تصميم مكتب Nikken Sekkei",
+      "منصة مشتركة تضم متاجر ثقافية ومطاعم ونحو 919 وحدة سكنية"
+    ],
+    "historicalNote": "صممه Nikken Sekkei وأتمته إعمار العقارية في منتصف عام 2023 كمعلم رئيسي في حي الأوبرا."
   },
   "burj-crown": {
     "name": "برج كراون (Burj Crown)",
@@ -1992,6 +2022,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "forte-towers": {
+    "name": "福特双塔 (Forte Towers)",
+    "architect": "Nikken Sekkei",
+    "developer": "伊玛尔地产 (Emaar Properties)",
+    "district": "迪拜市中心",
+    "type": "住宅",
+    "structuralSystem": "带伸臂墙与共享裙楼的钢筋混凝土核心筒",
+    "description": "由伊玛尔地产开发、日本知名建筑事务所日建设计 (Nikken Sekkei) 打造的福特双塔坐落于迪拜市中心歌剧院区核心。2023 年竣工，由一座 71 层、高 290 米的主塔和一座 41 层副塔组成，共享商业裙楼，共约 919 套住宅公寓。",
+    "architecturalHighlights": [
+      "71 层与 41 层双塔组合，环抱迪拜市中心歌剧院",
+      "日建设计操刀的极简主义发光建筑外框轮廓",
+      "共享裙楼汇集文化商业、餐饮及约 919 套住宅单位"
+    ],
+    "historicalNote": "由 Nikken Sekkei 设计，伊玛尔地产于 2023 年中竣工交付，成为歌剧院区的核心地标。"
   },
   "burj-crown": {
     "name": "哈利法皇冠塔 (Burj Crown)",
@@ -2926,6 +2971,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "forte-towers": {
+    "name": "Forte Towers",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Outrigger-Wänden und gemeinsamem Sockel",
+    "description": "Die von Emaar Properties entwickelten und vom japanischen Architekturbüro Nikken Sekkei entworfenen Forte Towers sind ein Doppelturmkomplex im Herzen des Opera District in Downtown Dubai. Das 2023 fertiggestellte Projekt verbindet einen 71-stöckigen, 290 m hohen Hauptturm mit einem 41-stöckigen Turm über einem gemeinsamen Podium mit rund 919 Apartments.",
+    "architecturalHighlights": [
+      "Doppelturm-Ensemble (71 und 41 Etagen) direkt an der Dubai Opera in Downtown Dubai",
+      "Minimalistische, beleuchtete Architekturrahmen nach dem Entwurf von Nikken Sekkei",
+      "Gemeinsames Podium mit Gastronomie, Einzelhandel und rund 919 Wohneinheiten"
+    ],
+    "historicalNote": "Von Nikken Sekkei entworfen und Mitte 2023 von Emaar Properties als Herzstück des Opera District fertiggestellt."
+  },
   "burj-crown": {
     "name": "Burj Crown",
     "architect": "LWK + Partners",
@@ -3858,6 +3918,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "forte-towers": {
+    "name": "Forte Towers",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec murs outriggers et socle partagé",
+    "description": "Développées par Emaar Properties et conçues par l'agence japonaise Nikken Sekkei, les Forte Towers forment un complexe de deux tours au cœur de l'Opera District à Downtown Dubai. Achevé en 2023, l'ensemble associe une tour principale de 71 étages (290 m) et une tour de 41 étages sur un podium commun regroupant environ 919 appartements.",
+    "architecturalHighlights": [
+      "Composition en deux tours (71 et 41 étages) encadrant l'Opéra de Dubaï à Downtown Dubai",
+      "Cadres architecturaux minimalistes illuminés conçus par Nikken Sekkei",
+      "Podium partagé avec commerces culturels, restaurants et environ 919 logements"
+    ],
+    "historicalNote": "Conçues par Nikken Sekkei et livrées par Emaar Properties à la mi-2023 comme pièce maîtresse de l'Opera District."
   },
   "burj-crown": {
     "name": "Burj Crown",
@@ -4792,6 +4867,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "forte-towers": {
+    "name": "Forte Towers",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger e podio condiviso",
+    "description": "Sviluppate da Emaar Properties e progettate dallo studio giapponese Nikken Sekkei, le Forte Towers sono un complesso residenziale gemello nel cuore dell'Opera District di Downtown Dubai. Completato nel 2023, abbina una torre principale di 71 piani (290 m) e una torre di 41 piani su un podio comune con circa 919 appartamenti.",
+    "architecturalHighlights": [
+      "Composizione a torri gemelle (71 e 41 piani) accanto alla Dubai Opera",
+      "Cornici architettoniche minimaliste illuminate firmate da Nikken Sekkei",
+      "Podio condiviso con retail culturale, ristorazione e circa 919 unità residenziali"
+    ],
+    "historicalNote": "Progettate da Nikken Sekkei e completate da Emaar Properties a metà 2023 come fulcro dell'Opera District."
+  },
   "burj-crown": {
     "name": "Burj Crown",
     "architect": "LWK + Partners",
@@ -5724,6 +5814,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "forte-towers": {
+    "name": "Forte Towers",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Konut",
+    "structuralSystem": "Destek duvarları (outrigger) ve ortak podyumlu betonarme merkezi çekirdek",
+    "description": "Emaar Properties tarafından geliştirilen ve Japon mimarlık ofisi Nikken Sekkei tarafından tasarlanan Forte Towers, Downtown Dubai'nin Opera District bölgesinin kalbinde yer alan ikiz kuleli bir konut kompleksidir. 2023'te tamamlanan proje, 71 katlı (290 m) ana kule ile 41 katlı ikinci kuleyi yaklaşık 919 daireli ortak bir podyum üzerinde birleştirir.",
+    "architecturalHighlights": [
+      "Downtown Dubai'de Dubai Opera'yı çerçeveleyen ikiz kule tasarımı (71 ve 41 kat)",
+      "Nikken Sekkei imzalı minimalist aydınlatmalı mimari çerçeveler",
+      "Kültürel perakende, yeme-içme ve yaklaşık 919 konut birimli ortak podyum"
+    ],
+    "historicalNote": "Nikken Sekkei tarafından tasarlanmış ve 2023 ortasında Emaar Properties tarafından Opera District'in merkez projesi olarak tamamlanmıştır."
   },
   "burj-crown": {
     "name": "Burj Crown",
@@ -6658,6 +6763,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "forte-towers": {
+    "name": "फोर्टे टावर्स (Forte Towers)",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "डाउनटाउन दुबई",
+    "type": "आवासीय",
+    "structuralSystem": "आउट्रिगर दीवारों और साझा पोडियम के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Emaar Properties द्वारा विकसित और जापानी वास्तुशिल्प फर्म Nikken Sekkei द्वारा डिज़ाइन किया गया फोर्टे टावर्स डाउनटाउन दुबई के ओपेरा डिस्ट्रिक्ट के केंद्र में स्थित एक ट्विन-टावर आवासीय परिसर है। 2023 में पूरा हुआ यह प्रोजेक्ट लगभग 919 अपार्टमेंट वाले साझा पोडियम पर 71 मंजिला (290 मीटर) और 41 मंजिला टावर को जोड़ता है।",
+    "architecturalHighlights": [
+      "डाउनटाउन दुबई में दुबई ओपेरा के सामने ट्विन-टावर संरचना (71 और 41 मंजिल)",
+      "Nikken Sekkei द्वारा डिज़ाइन किए गए मिनिमलिस्ट प्रबुद्ध आर्किटेक्चरल फ्रेम",
+      "सांस्कृतिक रिटेल, डाइनिंग और लगभग 919 आवासीय इकाइयों के साथ साझा पोडियम"
+    ],
+    "historicalNote": "Nikken Sekkei द्वारा डिज़ाइन और 2023 के मध्य में Emaar Properties द्वारा ओपेरा डिस्ट्रिक्ट के केंद्र के रूप में पूरा किया गया।"
+  },
   "burj-crown": {
     "name": "बुर्ज क्राउन (Burj Crown)",
     "architect": "LWK + Partners",
@@ -7590,6 +7710,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "forte-towers": {
+    "name": "فورٹے ٹاورز (Forte Towers)",
+    "architect": "Nikken Sekkei",
+    "developer": "Emaar Properties",
+    "district": "ڈاؤن ٹاؤن دبئی",
+    "type": "رہائشی",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں اور مشترکہ پوڈیم کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Emaar Properties کا تیار کردہ اور جاپانی آرکیٹیکچر فرم Nikken Sekkei کا ڈیزائن کردہ فورٹے ٹاورز ڈاؤن ٹاؤن دبئی کے اوپرا ڈسٹرکٹ کے قلب میں ٹوئن ٹاور رہائشی کمپلیکس ہے۔ 2023 میں مکمل ہونے والا یہ منصوبہ تقریباً 919 اپارٹمنٹس والے مشترکہ پوڈیم پر 71 منزلہ (290 میٹر) اور 41 منزلہ ٹاورز پر مشتمل ہے۔",
+    "architecturalHighlights": [
+      "ڈاؤن ٹاؤن دبئی میں دبئی اوپرا کے ساتھ ٹوئن ٹاور ڈیزائن (71 اور 41 منزلیں)",
+      "Nikken Sekkei کے ڈیزائن کردہ جدید روشن آرکیٹیکچرل فریم",
+      "ثقافتی ریٹیل، ڈائننگ اور تقریباً 919 رہائشی یونٹس کے ساتھ مشترکہ پوڈیم"
+    ],
+    "historicalNote": "Nikken Sekkei کی ڈیزائن کردہ اور 2023 کے وسط میں Emaar Properties کے ہاتھوں مکمل ہونے والا اوپرا ڈسٹرکٹ کا مرکزی منصوبہ۔"
   },
   "burj-crown": {
     "name": "برج کراؤن (Burj Crown)",

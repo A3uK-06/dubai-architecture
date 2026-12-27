@@ -1,6 +1,18 @@
 // Vertical Transport (Elevators) Specifications Localization across all 10 site languages
 
 export const ZONING_I18N: Record<string, Record<string, string>> = {
+  "Independent high-speed residential banks for Tower 1 (71 floors) and Tower 2 (41 floors)": {
+    en: "Independent high-speed residential banks for Tower 1 (71 floors) and Tower 2 (41 floors)",
+    ru: "Независимые скоростные жилые лифтовые группы для Башни 1 (71 этаж) и Башни 2 (41 этаж)",
+    ar: "مجموعات مصاعد سكنية عالية السرعة مستقلة للبرج 1 (71 طابقاً) والبرج 2 (41 طابقاً)",
+    zh: "1 号楼（71 层）与 2 号楼（41 层）独立高速住宅电梯群",
+    de: "Unabhängige Hochgeschwindigkeits-Aufzugsgruppen für Turm 1 (71 Etagen) und Turm 2 (41 Etagen)",
+    fr: "Batteries résidentielles rapides indépendantes pour la Tour 1 (71 étages) et la Tour 2 (41 étages)",
+    it: "Gruppi residenziali ad alta velocità indipendenti per la Torre 1 (71 piani) e la Torre 2 (41 piani)",
+    tr: "Kule 1 (71 kat) ve Kule 2 (41 kat) için bağımsız yüksek hızlı konut asansörü grupları",
+    hi: "टावर 1 (71 मंजिल) और टावर 2 (41 मंजिल) के लिए स्वतंत्र हाई-स्पीड आवासीय लिफ्ट बैंक",
+    ur: "ٹاور 1 (71 منزلیں) اور ٹاور 2 (41 منزلیں) کے لیے آزاد تیز رفتار رہائشی لفٹ بینک",
+  },
   "Dedicated high-speed passenger and service elevator bank for 44 floors": {
     en: "Dedicated high-speed passenger and service elevator bank for 44 floors",
     ru: "Выделенная скоростная пассажирская и сервисная лифтовая группа на 44 этажа",

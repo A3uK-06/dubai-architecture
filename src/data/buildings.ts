@@ -5261,6 +5261,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
     },
   },
+  {
+    id: "forte-towers",
+    legacyId: "DUB-062",
+    slug: "forte-towers",
+    image: "/images/buildings/forte-towers.webp",
+    name: "Forte Towers",
+    heightMeters: 290,
+    heightFeet: 951,
+    floors: 71,
+    yearBuilt: 2023,
+    developer: "Emaar Properties",
+    architect: "Nikken Sekkei",
+    architectFirm: "Nikken Sekkei",
+    district: "Downtown Dubai",
+    districtSlug: "downtown-dubai",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.7,
+    featured: true,
+    investmentYield: "6.5% - 8.0%",
+    startingPriceAed: "AED 2,100,000+",
+    startingPriceUsd: "$572,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls and shared podium",
+    description: "Developed by Emaar Properties and designed by Japanese architecture firm Nikken Sekkei, Forte Towers is a twin-tower residential complex in the heart of Downtown Dubai's Opera District. Completed in 2023, the development pairs a 71-story, 290-meter primary tower with a 41-story companion tower over a shared retail podium housing roughly 919 apartments.",
+    architecturalHighlights: [
+      "Twin-tower composition (71 and 41 stories) framing Dubai Opera in Downtown Dubai",
+      "Minimalist illuminated architectural frames designed by Nikken Sekkei",
+      "Shared podium with cultural retail, dining, and roughly 919 residential units"
+    ],
+    historicalNote: "Designed by Nikken Sekkei and completed by Emaar Properties in mid-2023 as a centerpiece of the Opera District.",
+    urbanIntegration: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    foundation: {
+      pilesCount: 280,
+      pileDepthMeters: 48,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "Coupled twin-tower podium base with high-stiffness concrete cores",
+      maxApexSwayMeters: "± 0.28 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with illuminated vertical frames",
+      shgcSolarCoefficient: "SHGC 0.23",
+      uValueWPerM2K: "1.40 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 12,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "Independent high-speed residential banks for Tower 1 (71 floors) and Tower 2 (41 floors)"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Downtown Dubai Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 24,
+      slabToSlabHeightMeters: 3.55,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Low (Flush Perimeter Shear Walls)",
+      netToGrossRatio: "81% - 85%",
+      balconyUsability: "Shaded balconies overlooking Dubai Opera and Burj Khalifa"
+    },
+  },
 ];
 
 /**

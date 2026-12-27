@@ -1036,6 +1036,18 @@ export const BALCONY_I18N: Record<string, Record<string, string>> = {
 };
 
 export const URBAN_I18N: Record<string, Record<string, string>> = {
+  "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall": {
+    en: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    ru: "Прямой выход на бульвар Sheikh Mohammed bin Rashid и Dubai Opera, 5 минут пешком до The Dubai Mall",
+    ar: "وصول مباشر إلى بوليفارد الشيخ محمد بن راشد وأوبرا دبي، على بُعد 5 دقائق سيراً من دبي مول",
+    zh: "直通谢赫穆罕默德·本·拉希德大道与迪拜歌剧院，步行 5 分钟可达迪拜购物中心",
+    de: "Direkter Zugang zum Sheikh Mohammed bin Rashid Boulevard und zur Dubai Opera, 5 Gehminuten zur Dubai Mall",
+    fr: "Accès direct au boulevard Sheikh Mohammed bin Rashid et à l'Opéra de Dubaï, à 5 min à pied du Dubai Mall",
+    it: "Accesso diretto a Sheikh Mohammed bin Rashid Boulevard e alla Dubai Opera, a 5 min a piedi dal Dubai Mall",
+    tr: "Şeyh Muhammed bin Raşid Bulvarı ve Dubai Opera'ya doğrudan erişim, Dubai Mall'a 5 dk yürüme mesafesinde",
+    hi: "शेख मोहम्मद बिन राशिद बुलेवार्ड और दुबई ओपेरा तक सीधी पहुंच, दुबई मॉल से 5 मिनट की पैदल दूरी पर",
+    ur: "شیخ محمد بن راشد بولیوارڈ اور دبئی اوپرا تک براہِ راست رسائی، دبئی مال سے 5 منٹ کی پیدل مسافت پر",
+  },
   "Direct frontage on Sheikh Mohammed bin Rashid Boulevard, 3-minute walk to Dubai Opera and 8 minutes to The Dubai Mall": {
     en: "Direct frontage on Sheikh Mohammed bin Rashid Boulevard, 3-minute walk to Dubai Opera and 8 minutes to The Dubai Mall",
     ru: "Прямой выход на бульвар Sheikh Mohammed bin Rashid, 3 минуты пешком до Dubai Opera и 8 минут до The Dubai Mall",

@@ -1,6 +1,18 @@
 // Wind Engineering and Structural Specs Localization across all 10 site languages
 
 export const DAMPING_I18N: Record<string, Record<string, string>> = {
+  "Coupled twin-tower podium base with high-stiffness concrete cores": {
+    en: "Coupled twin-tower podium base with high-stiffness concrete cores",
+    ru: "Связанный подиум башен-близнецов с высокожёсткими железобетонными ядрами",
+    ar: "قاعدة منصة مترابطة للبرجين التوأمين مع نوى خرسانية عالية الصلابة",
+    zh: "双塔耦合裙楼基座配高刚度钢筋混凝土核心筒",
+    de: "Gekoppelter Doppelturm-Sockel mit hochsteifen Stahlbetonkernen",
+    fr: "Socle podium de tours jumelles couplé avec noyaux en béton haute rigidité",
+    it: "Basamento podio per torri gemelle accoppiato con nuclei in calcestruzzo ad alta rigidezza",
+    tr: "Yüksek rijitlikli betonarme çekirdeklere sahip bağlantılı ikiz kule podyum tabanı",
+    hi: "उच्च-कठोरता कंक्रीट कोर के साथ युग्मित ट्विन-टावर पोडियम आधार",
+    ur: "اعلیٰ سختی والے کنکریٹ کورز کے ساتھ مربوط ٹوئن ٹاور پوڈیم بیس",
+  },
   "High-stiffness shear-wall core tuned for low lateral drift": {
     en: "High-stiffness shear-wall core tuned for low lateral drift",
     ru: "Высокожёсткое ядро с диафрагмами жёсткости для минимизации бокового смещения",
