@@ -96,7 +96,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Gemischt: Empower / Tabreed in Großprojekten; eigenständige Chiller auf älteren Privattürmen.",
       "stormwaterResilience": "Direkte natürliche Entwässerung in den Meereskanal; kein Risiko von Staunässe.",
-      "targetTenantProfile": "Internationale Fachkräfte, digitale Nomaden und Yachtliebhaber."
+      "targetTenantProfile": "Internationale Fachkräfte, digitale Nomaden und Yachtliebhaber.",
+      "serviceChargeRangeAed": "14 - 28 AED / sq. ft. (Emaar-Cluster: ~18 AED; private Türme: ~15-22 AED)",
+      "occupancyRate": "94% - 97% ganzjährig"
     },
     "investmentRisks": [
       "Deutliche Qualitätsunterschiede zwischen Tier-1-Entwicklern (Emaar, Select Group) und Altbauten aus 2006–2008.",

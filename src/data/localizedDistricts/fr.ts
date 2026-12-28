@@ -96,7 +96,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Mixte : Empower / Tabreed dans les grands ensembles ; groupes autonomes sur les immeubles plus anciens.",
       "stormwaterResilience": "Écoulement gravitaire direct vers le canal marin ; aucun risque d'inondation.",
-      "targetTenantProfile": "Cadres expatriés européens, spécialistes de la tech et passionnés de nautisme."
+      "targetTenantProfile": "Cadres expatriés européens, spécialistes de la tech et passionnés de nautisme.",
+      "serviceChargeRangeAed": "14 - 28 AED / sq. ft. (clusters Emaar : ~18 AED ; tours privées : ~15-22 AED)",
+      "occupancyRate": "94% - 97% toute l'année"
     },
     "investmentRisks": [
       "Écarts notables de qualité entre promoteurs de rang mondial (Emaar, Select Group) et résidences privées de 2006–2008.",

@@ -96,7 +96,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "混合模式：大型综合体采用 Empower/Tabreed 集中供冷；部分老楼采用独立冷水机组。",
       "stormwaterResilience": "雨水依靠自然重力直接排入开阔海湾运河，全区无任何积水风险。",
-      "targetTenantProfile": "欧美专业技术移民、科技新贵、数字游民及热爱游艇帆船航海的高净值群体。"
+      "targetTenantProfile": "欧美专业技术移民、科技新贵、数字游民及热爱游艇帆船航海的高净值群体。",
+      "serviceChargeRangeAed": "14 - 28 迪拉姆 / 平方英尺（Emaar 经典组团：~18 迪拉姆；私人塔楼：~15-22 迪拉姆）",
+      "occupancyRate": "94% - 97%（全年高入住率）"
     },
     "investmentRisks": [
       "一线顶尖开发商（Emaar、Select Group）与早期2006–2008年落成的老旧私人公寓在施工质量上存在明显差异。",
