@@ -176,6 +176,7 @@ function computeUrlPriorityScore(url) {
     "the-torch",
     "burj-crown",
     "forte-towers",
+    "grande-downtown",
     "d1-tower",
     "rose-rayhaan",
   ];

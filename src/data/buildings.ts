@@ -5334,6 +5334,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Shaded balconies overlooking Dubai Opera and Burj Khalifa"
     },
   },
+  {
+    id: "grande-downtown",
+    legacyId: "DUB-063",
+    slug: "grande-downtown",
+    image: "/images/buildings/grande-downtown.webp",
+    name: "Grande Downtown",
+    heightMeters: 287,
+    heightFeet: 942,
+    floors: 78,
+    yearBuilt: 2022,
+    developer: "Emaar Properties",
+    architect: "SSH / WSP",
+    architectFirm: "SSH & WSP",
+    district: "Downtown Dubai",
+    districtSlug: "downtown-dubai",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.8,
+    featured: true,
+    investmentYield: "6.4% - 7.8%",
+    startingPriceAed: "AED 2,400,000+",
+    startingPriceUsd: "$653,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls",
+    description: "Developed by Emaar Properties with architecture and engineering by SSH and WSP, Grande Downtown (Grande Signature Residences) is a 78-story, 287-meter residential skyscraper directly overlooking the Dubai Fountain and Burj Khalifa in the Opera District. Completed in June 2022, it pairs sleek stepped glass-and-fin geometry with ultra-luxury upper-level residences.",
+    architecturalHighlights: [
+      "78-story, 287-meter landmark positioned directly across from the Dubai Fountain and Burj Khalifa",
+      "Sleek stepped vertical curtain wall with rounded corner balconies maximizing panoramic sightlines",
+      "Exclusive Grande Signature Residences penthouses occupying the top levels under the crown"
+    ],
+    historicalNote: "Completed by Emaar Properties in June 2022 as one of the tallest and most coveted residential towers in Downtown Dubai's Opera District.",
+    urbanIntegration: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    foundation: {
+      pilesCount: 240,
+      pileDepthMeters: 48,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.2 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "High-stiffness shear-wall core tuned for low lateral drift",
+      maxApexSwayMeters: "± 0.27 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with stepped vertical mullions",
+      shgcSolarCoefficient: "SHGC 0.23",
+      uValueWPerM2K: "1.39 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 14,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "KONE",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "High-speed low-rise and high-rise residential elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Downtown Dubai Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 24,
+      slabToSlabHeightMeters: 3.6,
+      clearCeilingHeightMeters: 2.95,
+      acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "80% - 84%",
+      balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
+    },
+  },
 ];
 
 /**

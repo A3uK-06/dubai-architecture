@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "grande-downtown": {
+    "name": "Гранде Даунтаун (Grande Downtown)",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "Даунтаун Дубай",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами",
+    "description": "Построенный Emaar Properties при участии бюро SSH и WSP, Grande Downtown (Grande Signature Residences) — это 78-этажный жилой небоскрёб высотой 287 м прямо напротив фонтанов Дубая и Burj Khalifa в квартале Opera District. Завершённый в июне 2022 года проект сочетает строгий ступенчатый фасад из стекла и ламелей с ультралюкс-резиденциями на верхних этажах.",
+    "architecturalHighlights": [
+      "78-этажный небоскрёб высотой 287 м прямо напротив фонтанов Дубая и Burj Khalifa",
+      "Строгий ступенчатый витражный фасад со скруглёнными угловыми балконами для панорамного обзора",
+      "Эксклюзивные пентхаусы Grande Signature Residences на верхних уровнях под короной"
+    ],
+    "historicalNote": "Завершён Emaar Properties в июне 2022 года как один из самых высоких и престижных жилых комплексов квартала Opera District."
+  },
   "forte-towers": {
     "name": "Форте Тауэрс (Forte Towers)",
     "architect": "Nikken Sekkei",
@@ -1124,6 +1139,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "grande-downtown": {
+    "name": "غراندي داون تاون (Grande Downtown)",
+    "architect": "SSH / WSP",
+    "developer": "إعمار العقارية (Emaar Properties)",
+    "district": "وسط مدينة دبي",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    "description": "برج غراندي داون تاون (Grande Signature Residences) من تطوير إعمار العقارية وتصميم وهندسة SSH وWSP هو ناطحة سحاب سكنية مكونة من 78 طابقاً بارتفاع 287 متراً تطل مباشرة على نافورة دبي وبرج خليفة في حي الأوبرا. اكتمل في يونيو 2022 ويجمع بين واجهة زجاجية متدرجة أنيقة ومساكن فاخرة جداً في الطوابق العليا.",
+    "architecturalHighlights": [
+      "معلم بارتفاع 287 متراً و78 طابقاً يقع مباشرة مقابل نافورة دبي وبرج خليفة",
+      "واجهة زجاجية متدرجة مع شرفات زاوية منحنية تعزز الإطلالات البانورامية",
+      "شقق بنتهاوس Grande Signature Residences الحصرية في الطوابق العليا أسفل التاج"
+    ],
+    "historicalNote": "أتمته إعمار العقارية في يونيو 2022 كأحد أطول وأرقى الأبراج السكنية في حي الأوبرا بوسط مدينة دبي."
   },
   "forte-towers": {
     "name": "أبراج فورتي (Forte Towers)",
@@ -2022,6 +2052,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "grande-downtown": {
+    "name": "格兰德市中心大厦 (Grande Downtown)",
+    "architect": "SSH / WSP",
+    "developer": "伊玛尔地产 (Emaar Properties)",
+    "district": "迪拜市中心",
+    "type": "住宅",
+    "structuralSystem": "带伸臂墙的钢筋混凝土中央核心筒",
+    "description": "由伊玛尔地产开发、SSH 与 WSP 联合设计与工程顾问打造的 Grande Downtown（Grande Signature Residences）是一座位于歌剧院区、直面迪拜喷泉与哈利法塔的 78 层、287 米高住宅摩天大楼。于 2022 年 6 月竣工，融合利落的阶梯式玻璃幕墙与高层超奢华公寓。",
+    "architecturalHighlights": [
+      "78 层、287 米地标高度，正对迪拜喷泉与哈利法塔",
+      "阶梯式竖向玻璃幕墙配弧形转角阳台，最大化全景视野",
+      "顶层王冠之下设有专属 Grande Signature Residences 超奢华顶层公寓"
+    ],
+    "historicalNote": "2022 年 6 月由伊玛尔地产竣工交付，成为迪拜市中心歌剧院区最高且最具代表性的住宅塔楼之一。"
   },
   "forte-towers": {
     "name": "福特双塔 (Forte Towers)",
@@ -2971,6 +3016,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "grande-downtown": {
+    "name": "Grande Downtown",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Outrigger-Wänden",
+    "description": "Der von Emaar Properties mit Architektur und Ingenieurtechnik von SSH und WSP entwickelte Grande Downtown (Grande Signature Residences) ist ein 78-stöckiger, 287 Meter hoher Wohnturm direkt gegenüber der Dubai Fountain und dem Burj Khalifa im Opera District. Fertiggestellt im Juni 2022, verbindet er eine elegante abgestufte Glasfassade mit Ultra-Luxus-Residenzen in den oberen Etagen.",
+    "architecturalHighlights": [
+      "78-stöckiges, 287 Meter hohes Wahrzeichen direkt gegenüber der Dubai Fountain und dem Burj Khalifa",
+      "Abgestufte Vorhangfassade mit abgerundeten Eckbalkonen für maximale Panoramablicke",
+      "Exklusive Grande Signature Residences Penthouses in den obersten Etagen"
+    ],
+    "historicalNote": "Im Juni 2022 von Emaar Properties als einer der höchsten und begehrtesten Wohntürme im Opera District fertiggestellt."
+  },
   "forte-towers": {
     "name": "Forte Towers",
     "architect": "Nikken Sekkei",
@@ -3918,6 +3978,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "grande-downtown": {
+    "name": "Grande Downtown",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec murs outriggers",
+    "description": "Développée par Emaar Properties avec l'architecture et l'ingénierie de SSH et WSP, Grande Downtown (Grande Signature Residences) est une tour résidentielle de 78 étages et 287 mètres surplombant directement la fontaine de Dubaï et le Burj Khalifa dans l'Opera District. Achevée en juin 2022, elle associe une élégante façade vitrée étagée à des résidences ultra-luxueuses aux étages supérieurs.",
+    "architecturalHighlights": [
+      "Repère de 78 étages et 287 mètres situé directement face à la fontaine de Dubaï et au Burj Khalifa",
+      "Mur-rideau vertical étagé avec balcons d'angle arrondis maximisant les vues panoramiques",
+      "Penthouses exclusifs Grande Signature Residences occupant les niveaux supérieurs sous la couronne"
+    ],
+    "historicalNote": "Achevée par Emaar Properties en juin 2022 comme l'une des tours résidentielles les plus hautes et prisées de l'Opera District."
   },
   "forte-towers": {
     "name": "Forte Towers",
@@ -4867,6 +4942,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "grande-downtown": {
+    "name": "Grande Downtown",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    "description": "Sviluppata da Emaar Properties con architettura e ingegneria di SSH e WSP, Grande Downtown (Grande Signature Residences) è un grattacielo residenziale di 78 piani e 287 metri direttamente affacciato sulle fontane di Dubai e sul Burj Khalifa nell'Opera District. Completato nel giugno 2022, unisce un'elegante facciata vetrata a gradoni a residenze ultra-lusso ai piani alti.",
+    "architecturalHighlights": [
+      "Torre di 78 piani e 287 metri situata direttamente di fronte alle fontane di Dubai e al Burj Khalifa",
+      "Facciata continua verticale a gradoni con balconi angolari curvi per massime viste panoramiche",
+      "Esclusivi attici Grande Signature Residences ai livelli più alti sotto la corona"
+    ],
+    "historicalNote": "Completata da Emaar Properties nel giugno 2022 come una delle torri residenziali più alte e ambite dell'Opera District."
+  },
   "forte-towers": {
     "name": "Forte Towers",
     "architect": "Nikken Sekkei",
@@ -5814,6 +5904,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "grande-downtown": {
+    "name": "Grande Downtown",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "Downtown Dubai",
+    "type": "Konut",
+    "structuralSystem": "Destek duvarlarına (outrigger) sahip betonarme merkezi çekirdek",
+    "description": "Emaar Properties tarafından geliştirilen ve mimarlık/mühendislik hizmetleri SSH ve WSP tarafından üstlenilen Grande Downtown (Grande Signature Residences), Opera District'te doğrudan Dubai Fıskiyesi ve Burj Khalifa'ya bakan 78 katlı, 287 metre yüksekliğinde bir konut gökdelenidir. Haziran 2022'de tamamlanan proje, zarif kademeli cam cepheyi üst katlardaki ultra lüks dairelerle buluşturur.",
+    "architecturalHighlights": [
+      "Doğrudan Dubai Fıskiyesi ve Burj Khalifa karşısında yer alan 78 katlı, 287 metrelik simge yapı",
+      "Panoramik manzarayı maksimize eden yuvarlatılmış köşe balkonlu kademeli giydirme cephe",
+      "Üst katlarda taç altında yer alan özel Grande Signature Residences çatı katları"
+    ],
+    "historicalNote": "Haziran 2022'de Emaar Properties tarafından Opera District'in en yüksek ve en prestijli konut kulelerinden biri olarak tamamlanmıştır."
   },
   "forte-towers": {
     "name": "Forte Towers",
@@ -6763,6 +6868,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "grande-downtown": {
+    "name": "ग्रांडे डाउनटाउन (Grande Downtown)",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "डाउनटाउन दुबई",
+    "type": "आवासीय",
+    "structuralSystem": "आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Emaar Properties द्वारा विकसित और SSH व WSP की वास्तुकला तथा इंजीनियरिंग के साथ निर्मित, ग्रांडे डाउनटाउन (Grande Signature Residences) ओपेरा डिस्ट्रिक्ट में दुबई फाउंटेन और बुर्ज खलीफा के ठीक सामने स्थित 78 मंजिला, 287 मीटर ऊंचा आवासीय गगनचुंबी इमारत है। जून 2022 में पूरा हुआ यह टावर आधुनिक स्टेप्ड ग्लास फसाड को ऊपरी मंजिलों के अल्ट्रा-लक्जरी आवासों के साथ जोड़ता है।",
+    "architecturalHighlights": [
+      "दुबई फाउंटेन और बुर्ज खलीफा के ठीक सामने स्थित 78 मंजिला, 287 मीटर ऊंचा लैंडमार्क",
+      "पैनोरमिक दृश्यों को बढ़ाने वाली घुमावदार कॉर्नर बालकनियों के साथ स्टेप्ड कर्टेन वॉल",
+      "क्राउन के नीचे शीर्ष मंजिलों पर विशेष Grande Signature Residences पेंटहाउस"
+    ],
+    "historicalNote": "जून 2022 में Emaar Properties द्वारा डाउनटाउन दुबई के ओपेरा डिस्ट्रिक्ट में सबसे ऊंचे और प्रतिष्ठित आवासीय टावरों में से एक के रूप में पूरा किया गया।"
+  },
   "forte-towers": {
     "name": "फोर्टे टावर्स (Forte Towers)",
     "architect": "Nikken Sekkei",
@@ -7710,6 +7830,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "grande-downtown": {
+    "name": "گرانڈے ڈاؤن ٹاؤن (Grande Downtown)",
+    "architect": "SSH / WSP",
+    "developer": "Emaar Properties",
+    "district": "ڈاؤن ٹاؤن دبئی",
+    "type": "رہائشی",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Emaar Properties کی تیار کردہ اور SSH و WSP کے ڈیزائن کردہ گرانڈے ڈاؤن ٹاؤن (Grande Signature Residences) اوپرا ڈسٹرکٹ میں دبئی فاؤنٹین اور برج خلیفہ کے عین سامنے ایک 78 منزلہ، 287 میٹر بلند رہائشی فلک بوس عمارت ہے۔ جون 2022 میں مکمل ہونے والا یہ ٹاور جدید اسٹیپڈ گلاس فاساڈ کو بالائی منزلوں کی الٹرا لگژری رہائش گاہوں کے ساتھ جوڑتا ہے۔",
+    "architecturalHighlights": [
+      "دبئی فاؤنٹین اور برج خلیفہ کے عین سامنے واقع 78 منزلہ، 287 میٹر بلند لینڈ مارک",
+      "دلکش پینورامک نظاروں کے لیے گول کارنر بالکونیوں والی اسٹیپڈ کرٹین وال",
+      "کراؤن کے نیچے سب سے اوپری منزلوں پر خصوصی Grande Signature Residences پینٹ ہاؤسز"
+    ],
+    "historicalNote": "جون 2022 میں Emaar Properties کی جانب سے ڈاؤن ٹاؤن دبئی کے اوپرا ڈسٹرکٹ کے بلند ترین اور ممتاز ترین رہائشی ٹاورز میں سے ایک کے طور پر مکمل کیا گیا۔"
   },
   "forte-towers": {
     "name": "فورٹے ٹاورز (Forte Towers)",

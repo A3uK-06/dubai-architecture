@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (62 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (63 TOWERS)
 ================================================================================
 
 ---
@@ -1008,6 +1008,22 @@ Estimated Gross Yield: 6.5% - 8.0%
 Service Charge (Mollak): 24 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Developed by Emaar Properties and designed by Japanese architecture firm Nikken Sekkei, Forte Towers is a twin-tower residential complex in the heart of Downtown Dubai's Opera District. Completed in 2023, the development pairs a 71-story, 290-meter primary tower with a 41-story companion tower over a shared retail podium housing roughly 919 apartments.
+
+---
+Tower: Grande Downtown
+Slug: grande-downtown
+URL: https://dubai-architecture.info/buildings/grande-downtown/
+Architectural Height: 287 m (942 ft)
+Floors: 78
+Completion Year: 2022
+District: Downtown Dubai
+Architect: SSH / WSP
+Developer: Emaar Properties
+Structural System: Reinforced concrete central core with outrigger walls
+Estimated Gross Yield: 6.4% - 7.8%
+Service Charge (Mollak): 24 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Emaar Properties with architecture and engineering by SSH and WSP, Grande Downtown (Grande Signature Residences) is a 78-story, 287-meter residential skyscraper directly overlooking the Dubai Fountain and Burj Khalifa in the Opera District. Completed in June 2022, it pairs sleek stepped glass-and-fin geometry with ultra-luxury upper-level residences.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)
