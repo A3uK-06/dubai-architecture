@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (63 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (64 TOWERS)
 ================================================================================
 
 ---
@@ -1024,6 +1024,22 @@ Estimated Gross Yield: 6.4% - 7.8%
 Service Charge (Mollak): 24 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Developed by Emaar Properties with architecture and engineering by SSH and WSP, Grande Downtown (Grande Signature Residences) is a 78-story, 287-meter residential skyscraper directly overlooking the Dubai Fountain and Burj Khalifa in the Opera District. Completed in June 2022, it pairs sleek stepped glass-and-fin geometry with ultra-luxury upper-level residences.
+
+---
+Tower: The Lana Residences
+Slug: the-lana-residences
+URL: https://dubai-architecture.info/buildings/the-lana-residences/
+Architectural Height: 136 m (446 ft)
+Floors: 32
+Completion Year: 2024
+District: Business Bay
+Architect: Foster + Partners
+Developer: Omniyat
+Structural System: Reinforced concrete central core with outrigger walls
+Estimated Gross Yield: 5.8% - 7.1%
+Service Charge (Mollak): 48 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Omniyat and designed by Foster + Partners with interiors by Gilles & Boissier, The Lana Residences is an ultra-luxury waterfront twin-tower complex managed by Dorchester Collection on the Dubai Water Canal in Business Bay. Completed in early 2024, it pairs just 39 private residences with a 225-key five-star hotel.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)

@@ -5407,6 +5407,79 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
     },
   },
+  {
+    id: "the-lana-residences",
+    legacyId: "DUB-064",
+    slug: "the-lana-residences",
+    image: "/images/buildings/the-lana-residences.webp",
+    name: "The Lana Residences",
+    heightMeters: 136,
+    heightFeet: 446,
+    floors: 32,
+    yearBuilt: 2024,
+    developer: "Omniyat",
+    architect: "Foster + Partners",
+    architectFirm: "Foster + Partners",
+    district: "Business Bay",
+    districtSlug: "business-bay",
+    type: "Mixed-Use",
+    status: "Completed",
+    rating: 4.9,
+    featured: true,
+    investmentYield: "5.8% - 7.1%",
+    startingPriceAed: "AED 21,000,000+",
+    startingPriceUsd: "$5,720,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls",
+    description: "Developed by Omniyat and designed by Foster + Partners with interiors by Gilles & Boissier, The Lana Residences is an ultra-luxury waterfront twin-tower complex managed by Dorchester Collection on the Dubai Water Canal in Business Bay. Completed in early 2024, it pairs just 39 private residences with a 225-key five-star hotel.",
+    architecturalHighlights: [
+      "Interlocking cantilevered volumes by Foster + Partners elevated on slender colonnades above the canal",
+      "Ultra-low-density residential offering of only 39 Dorchester Collection-managed private residences",
+      "Direct Marasi Bay Marina frontage with private yacht berths and panoramic Burj Khalifa sightlines"
+    ],
+    historicalNote: "Completed in 2023 and officially opened in early 2024 as Dorchester Collection's flagship Middle East address.",
+    urbanIntegration: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    foundation: {
+      pilesCount: 220,
+      pileDepthMeters: 42,
+      pileDiameterMeters: "1.2 m",
+      raftThicknessMeters: "2.8 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "High-stiffness shear-wall core tuned for low lateral drift",
+      maxApexSwayMeters: "± 0.12 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with deep cantilevered horizontal terraces",
+      shgcSolarCoefficient: "SHGC 0.22",
+      uValueWPerM2K: "1.35 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "30 days"
+    },
+    verticalTransport: {
+      totalElevators: 10,
+      maxSpeedMs: 4.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 20 seconds",
+      zoningStrategy: "High-speed low-rise and high-rise residential elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Business Bay Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 48,
+      slabToSlabHeightMeters: 4.2,
+      clearCeilingHeightMeters: 3.6,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "82% - 86%",
+      balconyUsability: "Deep cantilevered balconies overlooking Marina Walk and the water"
+    },
+  },
 ];
 
 /**

@@ -909,6 +909,21 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "the-lana-residences": {
+    "name": "Зе Лана Резиденсес (The Lana Residences)",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Бизнес-Бэй",
+    "type": "Многофункциональный комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами",
+    "description": "Построенный Omniyat по проекту Foster + Partners с интерьерами от Gilles & Boissier, The Lana Residences — это ультралюксовый прибрежный комплекс из двух башен под управлением Dorchester Collection на канале Dubai Water Canal в Бизнес-Бэй. Завершённый в начале 2024 года проект объединяет всего 39 частных резиденций и пятизвёздочный отель на 225 номеров.",
+    "architecturalHighlights": [
+      "Взаимосвязанные консольные объёмы от Foster + Partners, приподнятые на стройных колоннадах над каналом",
+      "Сверхнизкая плотность: всего 39 частных резиденций под управлением Dorchester Collection",
+      "Прямая первая линия Marasi Bay Marina с частными причалами для яхт и видом на Burj Khalifa"
+    ],
+    "historicalNote": "Завершён в 2023 году и официально открыт в начале 2024 года как флагманский адрес Dorchester Collection на Ближнем Востоке."
+  },
   "grande-downtown": {
     "name": "Гранде Даунтаун (Grande Downtown)",
     "architect": "SSH / WSP",
@@ -1139,6 +1154,21 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "the-lana-residences": {
+    "name": "ذا لانا ريزيدنسز (The Lana Residences)",
+    "architect": "Foster + Partners",
+    "developer": "أمنيات (Omniyat)",
+    "district": "الخليج التجاري (Business Bay)",
+    "type": "متعدد الاستخدامات",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    "description": "مشروع ذا لانا ريزيدنسز من تطوير أمنيات وتصميم Foster + Partners وتصاميم داخلية من Gilles & Boissier هو مجمع فاخر للغاية من برجين بإدارة Dorchester Collection على قناة دبي المائية في الخليج التجاري. اكتمل في أوائل 2024 ويضم 39 مسكناً خاصاً فقط وفندقاً من فئة خمس نجوم يضم 225 غرفة.",
+    "architecturalHighlights": [
+      "كتل معمارية متشابكة ومعلقة من تصميم Foster + Partners مرتكزة على أعمدة رشيقة فوق القناة",
+      "كثافة سكنية منخفضة للغاية مع 39 مسكناً خاصاً فقط بإدارة Dorchester Collection",
+      "واجهة مباشرة على مرسى مراسي باي مع مراسٍ خاصة لليخوت وإطلالات بانورامية على برج خليفة"
+    ],
+    "historicalNote": "اكتمل عام 2023 وافتُتح رسمياً في أوائل عام 2024 كعنوان رئيسي لمجموعة Dorchester Collection في الشرق الأوسط."
   },
   "grande-downtown": {
     "name": "غراندي داون تاون (Grande Downtown)",
@@ -2052,6 +2082,21 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "the-lana-residences": {
+    "name": "拉娜公馆 (The Lana Residences)",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "商业湾 (Business Bay)",
+    "type": "综合体",
+    "structuralSystem": "带伸臂墙的钢筋混凝土中央核心筒",
+    "description": "由 Omniyat 开发、Foster + Partners 设计、Gilles & Boissier 操刀室内设计的拉娜公馆 (The Lana Residences) 是位于商业湾迪拜水运河畔、由多切斯特精选酒店集团 (Dorchester Collection) 管理的超奢华双塔滨水综合体。2024 年初竣工，仅设 39 套私人官邸并配建一座拥有 225 间客房的五星级酒店。",
+    "architecturalHighlights": [
+      "Foster + Partners 设计的错落悬挑建筑体量，由修长柱廊托举于运河之上",
+      "极致低密度：仅 39 套由 Dorchester Collection 管理的私人官邸",
+      "直面 Marasi Bay 游艇码头，享私人游艇泊位与哈利法塔全景视野"
+    ],
+    "historicalNote": "2023 年落成，2024 年初正式启幕，成为多切斯特精选酒店集团在中东的旗舰地标。"
   },
   "grande-downtown": {
     "name": "格兰德市中心大厦 (Grande Downtown)",
@@ -3016,6 +3061,21 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "the-lana-residences": {
+    "name": "The Lana Residences",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Business Bay",
+    "type": "Mischnutzung",
+    "structuralSystem": "Stahlbetonkern mit Outrigger-Wänden",
+    "description": "Die von Omniyat entwickelten und von Foster + Partners (Interieur: Gilles & Boissier) entworfenen The Lana Residences sind ein Ultra-Luxus-Doppelturmkomplex der Dorchester Collection am Dubai Water Canal in Business Bay. Der Anfang 2024 eröffnete Komplex vereint nur 39 private Residenzen mit einem Fünf-Sterne-Hotel mit 225 Zimmern.",
+    "architecturalHighlights": [
+      "Ineinandergreifende, auskragende Baukörper von Foster + Partners auf schlanken Kolonnaden über dem Kanal",
+      "Extrem geringe Dichte mit nur 39 privaten Residenzen unter Verwaltung der Dorchester Collection",
+      "Direkte Lage an der Marasi Bay Marina mit privaten Yachtliegeplätzen und Burj-Khalifa-Blick"
+    ],
+    "historicalNote": "2023 fertiggestellt und Anfang 2024 als Flaggschiff-Adresse der Dorchester Collection im Nahen Osten eröffnet."
+  },
   "grande-downtown": {
     "name": "Grande Downtown",
     "architect": "SSH / WSP",
@@ -3978,6 +4038,21 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "the-lana-residences": {
+    "name": "The Lana Residences",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Business Bay",
+    "type": "Usage mixte",
+    "structuralSystem": "Noyau central en béton armé avec murs outriggers",
+    "description": "Développées par Omniyat et conçues par Foster + Partners (intérieurs par Gilles & Boissier), The Lana Residences forment un complexe ultra-luxueux de deux tours géré par Dorchester Collection au bord du Dubai Water Canal à Business Bay. Achevé début 2024, il réunit seulement 39 résidences privées et un hôtel cinq étoiles de 225 chambres.",
+    "architecturalHighlights": [
+      "Volumes en porte-à-faux imbriqués signés Foster + Partners portés par de fines colonnades sur le canal",
+      "Densité ultra-faible avec seulement 39 résidences privées gérées par Dorchester Collection",
+      "Façade directe sur la marina de Marasi Bay avec postes d'amarrage privés et vues sur le Burj Khalifa"
+    ],
+    "historicalNote": "Achevées en 2023 et ouvertes officiellement début 2024 comme adresse phare de Dorchester Collection au Moyen-Orient."
   },
   "grande-downtown": {
     "name": "Grande Downtown",
@@ -4942,6 +5017,21 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "the-lana-residences": {
+    "name": "The Lana Residences",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Business Bay",
+    "type": "Uso misto",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    "description": "Sviluppate da Omniyat e progettate da Foster + Partners con interni di Gilles & Boissier, The Lana Residences sono un complesso gemello ultra-lusso gestito da Dorchester Collection sul Dubai Water Canal a Business Bay. Completato all'inizio del 2024, abbina appena 39 residenze private a un hotel cinque stelle da 225 camere.",
+    "architecturalHighlights": [
+      "Volumi a sbalzo intrecciati di Foster + Partners sostenuti da snelli colonnati sul canale",
+      "Bassissima densità residenziale con sole 39 residenze private gestite da Dorchester Collection",
+      "Affaccio diretto su Marasi Bay Marina con posti barca privati e vista sul Burj Khalifa"
+    ],
+    "historicalNote": "Completate nel 2023 e inaugurate all'inizio del 2024 come indirizzo di punta di Dorchester Collection in Medio Oriente."
+  },
   "grande-downtown": {
     "name": "Grande Downtown",
     "architect": "SSH / WSP",
@@ -5904,6 +5994,21 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "the-lana-residences": {
+    "name": "The Lana Residences",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "Business Bay",
+    "type": "Karma Kullanım",
+    "structuralSystem": "Destek duvarlarına (outrigger) sahip betonarme merkezi çekirdek",
+    "description": "Omniyat tarafından geliştirilen, Foster + Partners tarafından tasarlanan ve iç mekânları Gilles & Boissier imzası taşıyan The Lana Residences, Business Bay'de Dubai Water Canal üzerinde Dorchester Collection tarafından yönetilen ultra lüks bir ikiz kule kompleksidir. 2024 başında tamamlanan proje, yalnızca 39 özel rezidans ile 225 odalı beş yıldızlı bir oteli birleştirir.",
+    "architecturalHighlights": [
+      "Kanal üzerinde zarif kolonatlarla yükselen Foster + Partners imzalı kenetli konsol hacimler",
+      "Dorchester Collection yönetiminde yalnızca 39 özel rezidansla ultra düşük yoğunluk",
+      "Özel yat bağlama alanları ve Burj Khalifa manzaralı doğrudan Marasi Bay Marina cephesi"
+    ],
+    "historicalNote": "2023'te tamamlanmış ve 2024 başında Dorchester Collection'ın Orta Doğu'daki amiral gemisi olarak açılmıştır."
   },
   "grande-downtown": {
     "name": "Grande Downtown",
@@ -6868,6 +6973,21 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "the-lana-residences": {
+    "name": "द लाना रेसिडेंसेस (The Lana Residences)",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "बिजनेस बे",
+    "type": "मिश्रित उपयोग",
+    "structuralSystem": "आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Omniyat द्वारा विकसित और Foster + Partners (इंटीरियर: Gilles & Boissier) द्वारा डिज़ाइन किया गया द लाना रेसिडेंसेस बिजनेस बे में दुबई वाटर कैनाल पर Dorchester Collection द्वारा प्रबंधित एक अल्ट्रा-लक्जरी ट्विन-टावर परिसर है। 2024 की शुरुआत में पूरा हुआ यह प्रोजेक्ट केवल 39 निजी आवासों और 225 कमरों वाले पांच सितारा होटल को जोड़ता है।",
+    "architecturalHighlights": [
+      "नहर के ऊपर स्तंभों पर उठे Foster + Partners के आपस में जुड़े कैंटिलीवर वॉल्यूम",
+      "Dorchester Collection द्वारा प्रबंधित केवल 39 निजी आवासों के साथ अत्यंत कम घनत्व",
+      "निजी यॉट बर्थ और बुर्ज खलीफा के दृश्यों के साथ सीधा Marasi Bay Marina फ्रंटेज"
+    ],
+    "historicalNote": "2023 में पूरा हुआ और 2024 की शुरुआत में मध्य पूर्व में Dorchester Collection के प्रमुख पते के रूप में खुला।"
+  },
   "grande-downtown": {
     "name": "ग्रांडे डाउनटाउन (Grande Downtown)",
     "architect": "SSH / WSP",
@@ -7830,6 +7950,21 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "the-lana-residences": {
+    "name": "دی لانا ریذیڈنسز (The Lana Residences)",
+    "architect": "Foster + Partners",
+    "developer": "Omniyat",
+    "district": "بزنس بے",
+    "type": "مخلوط استعمال",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Omniyat کی تیار کردہ اور Foster + Partners (انٹیرئیر: Gilles & Boissier) کی ڈیزائن کردہ دی لانا ریذیڈنسز بزنس بے میں دبئی واٹر کینال پر Dorchester Collection کے زیر انتظام ایک الٹرا لگژری ٹوئن ٹاور کمپلیکس ہے۔ 2024 کے آغاز میں مکمل ہونے والا یہ منصوبہ محض 39 نجی رہائش گاہوں اور 225 کمروں پر مشتمل فائیو اسٹار ہوٹل کو یکجا کرتا ہے۔",
+    "architecturalHighlights": [
+      "نہر کے اوپر باریک ستونوں پر قائم Foster + Partners کے باہم جڑے ہوئے کینٹیلیور والیومز",
+      "Dorchester Collection کے زیر انتظام صرف 39 نجی رہائش گاہوں کے ساتھ نہایت کم گنجائش",
+      "نجی یاٹ برتھ اور برج خلیفہ کے نظاروں کے ساتھ براہِ راست Marasi Bay Marina فرنٹ"
+    ],
+    "historicalNote": "2023 میں مکمل ہوا اور 2024 کے آغاز میں مشرقِ وسطیٰ میں Dorchester Collection کے فلیگ شپ پتے کے طور پر کھلا۔"
   },
   "grande-downtown": {
     "name": "گرانڈے ڈاؤن ٹاؤن (Grande Downtown)",
