@@ -109,7 +109,7 @@ export const SITE_LINKS = [
 // create free alerts at https://www.google.com/alerts with "Deliver to: RSS feed"
 // and paste the generated feed URL below.
 export const FEEDS = [
-  // --- Reddit (direct native RSS) ---
+  // --- Reddit (direct native RSS — works out of the box) ---
   {
     name: "Reddit r/dubairealestate (new)",
     platform: "reddit",
@@ -118,9 +118,37 @@ export const FEEDS = [
     skipKeywordFilter: true, // Almost every post in this subreddit is relevant
   },
   {
+    name: "Reddit r/DubaiProperty (new)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/DubaiProperty/new/.rss",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
+  {
     name: "Reddit r/dubai (real estate search)",
     platform: "reddit",
-    url: "https://www.reddit.com/r/dubai/search.rss?q=property+OR+apartment+OR+marina+OR+business+bay+OR+golden+visa+OR+dld&restrict_sr=1&sort=new",
+    url: "https://www.reddit.com/r/dubai/search.rss?q=property+OR+apartment+OR+marina+OR+business+bay+OR+golden+visa+OR+dld+OR+emaar+OR+damac&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/UAE (real estate search)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/UAE/search.rss?q=dubai+property+OR+apartment+OR+golden+visa+OR+real+estate+OR+rent+vs+buy&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/expats (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/expats/search.rss?q=dubai&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/realestateinvesting (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/realestateinvesting/search.rss?q=dubai&restrict_sr=1&sort=new",
     enabled: true,
     skipKeywordFilter: false,
   },
@@ -132,31 +160,70 @@ export const FEEDS = [
     skipKeywordFilter: false,
   },
   {
-    name: "Reddit r/Finanzen (dubai)",
+    name: "Reddit r/IndianStreetBets (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/IndianStreetBets/search.rss?q=dubai&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/NRI (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/NRI/search.rss?q=dubai&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/FIREPakistan (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/FIREPakistan/search.rss?q=dubai&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/UKPersonalFinance (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/UKPersonalFinance/search.rss?q=dubai&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+  {
+    name: "Reddit r/Finanzen (dubai DE)",
     platform: "reddit",
     url: "https://www.reddit.com/r/Finanzen/search.rss?q=dubai&restrict_sr=1&sort=new",
     enabled: true,
     skipKeywordFilter: false,
   },
   {
-    name: "Reddit r/vosfinances (dubai)",
+    name: "Reddit r/vosfinances (dubai FR)",
     platform: "reddit",
     url: "https://www.reddit.com/r/vosfinances/search.rss?q=dubai&restrict_sr=1&sort=new",
     enabled: true,
     skipKeywordFilter: false,
   },
-
-  // --- Google Alerts RSS (paste your generated URLs & set enabled: true) ---
   {
-    name: "Quora (Dubai real estate)",
+    name: "Reddit r/Egypt (dubai)",
+    platform: "reddit",
+    url: "https://www.reddit.com/r/Egypt/search.rss?q=dubai+property+OR+real+estate+OR+apartment&restrict_sr=1&sort=new",
+    enabled: true,
+    skipKeywordFilter: false,
+  },
+
+  // --- Google Alerts RSS (Quora, LinkedIn, X, Expat.com, Wertpapier-Forum) ---
+  // Create each alert at https://www.google.com/alerts -> Deliver to: RSS feed
+  // and paste the generated feed URL below, then set enabled: true.
+  {
+    name: "Quora (Dubai real estate EN)",
     platform: "quora",
+    // Query: site:quora.com ("dubai marina" OR "business bay" OR "golden visa" OR "buy property in dubai" OR "dld fee")
     url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_QUORA",
     enabled: false,
     skipKeywordFilter: true,
   },
   {
-    name: "LinkedIn (Dubai real estate)",
+    name: "LinkedIn (Dubai real estate EN)",
     platform: "linkedin",
+    // Query: site:linkedin.com/posts ("dubai real estate" OR "dubai marina" OR "business bay" OR "golden visa dubai")
     url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_LINKEDIN",
     enabled: false,
     skipKeywordFilter: true,
@@ -164,6 +231,7 @@ export const FEEDS = [
   {
     name: "X / Twitter (Dubai EN/AR)",
     platform: "x",
+    // Query: site:x.com ("dubai marina" OR "business bay" OR "golden visa dubai" OR "عقارات دبي" OR "الاستثمار في دبي")
     url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_X",
     enabled: false,
     skipKeywordFilter: true,
@@ -171,6 +239,7 @@ export const FEEDS = [
   {
     name: "Expat.com (Dubai EN/FR)",
     platform: "expat",
+    // Query: site:expat.com/forum/ ("dubai" AND ("property" OR "apartment" OR "buy" OR "immobilier" OR "acheter"))
     url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_EXPAT",
     enabled: false,
     skipKeywordFilter: false,
@@ -178,6 +247,7 @@ export const FEEDS = [
   {
     name: "Wertpapier-Forum (DE)",
     platform: "wertpapier",
+    // Query: site:wertpapier-forum.de ("dubai" AND ("immobilien" OR "wohnung" OR "investieren" OR "etf"))
     url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_WERTPAPIER",
     enabled: false,
     skipKeywordFilter: false,
