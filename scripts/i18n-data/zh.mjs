@@ -1,21 +1,21 @@
 export const zh = {
   "siteTitle": "迪拜建筑",
   "siteSubtitle": "建筑百科全书与顶级摩天大楼",
-  "tagline": "自2006年起记录迪拜天际线。建筑工程与奢华地产投资机遇的交汇点。",
+  "tagline": "自2007年起记录迪拜天际线。建筑工程与奢华地产投资机遇的交汇点。",
   "nav": {
     "home": "首页",
     "catalog": "摩天大楼",
     "districts": "重点区域",
     "calculator": "投资回报率计算器",
     "goldenVisa": "黄金签证",
-    "archive": "历史档案 (2006)",
+    "archive": "历史档案 (2007)",
     "contactBroker": "咨询可售房源"
   },
   "hero": {
-    "badge": "权威历史域名 • 始于2006年",
+    "badge": "权威历史域名 • 始于2007年",
     "title": "探索迪拜建筑奇迹与",
     "titleHighlight": "标志性摩天大楼",
-    "subtitle": "始于2006年的独立建筑历史档案：摩天大楼结构工程指标、深基坑地质力学、涡激振动阻尼、迪拜土地局 (DLD) 市政规费及高端地产投资审计。",
+    "subtitle": "始于2007年的独立建筑历史档案：摩天大楼结构工程指标、深基坑地质力学、涡激振动阻尼、迪拜土地局 (DLD) 市政规费及高端地产投资审计。",
     "searchPlaceholder": "搜索大厦、建筑大师或区域（如哈利法塔、福斯特、滨海区）...",
     "ctaCatalog": "探索建筑档案",
     "ctaInvestment": "精选投资机遇",
@@ -347,11 +347,11 @@ export const zh = {
     "defaultMessage": "您好！我正在通过 Dubai-Architecture.info 浏览迪拜地标建筑与高端房产投资档案，希望了解更多可售房源信息。"
   },
   "footer": {
-    "description": "始于2006年的迪拜摩天大楼历史建筑学术百科全书。结构工程档案、建筑技术规格书及阿联酋官方持牌高端不动产咨询。",
+    "description": "始于2007年的迪拜摩天大楼历史建筑学术百科全书。结构工程档案、建筑技术规格书及阿联酋官方持牌高端不动产咨询。",
     "linksTitle": "快速导航与档案库",
     "legalTitle": "行业监管与合规声明",
     "disclaimer": "Dubai-Architecture.info 创立于2006年，为独立建筑学研究及历史数据库。所有房产经纪咨询均严格遵守迪拜土地局 (DLD) 和不动产监管局 (RERA) 现行法律法规。",
-    "rightsReserved": "保留所有权利。始于2006年的历史建筑资料数据库。",
+    "rightsReserved": "保留所有权利。始于2007年的历史建筑资料数据库。",
     "historicalArchiveNote": "持续18年守护迪拜垂直建筑遗产与城市天际线演进历史。"
   }
 };

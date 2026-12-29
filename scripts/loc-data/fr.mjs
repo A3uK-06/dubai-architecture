@@ -12,7 +12,7 @@ export const BUILDINGS_FR = {
       "Plus de 26 000 panneaux de verre taillés à la main réfléchissant la chaleur extrême",
       "Abrite le premier Armani Hotel au monde et les plus hautes plateformes panoramiques"
     ],
-    historicalNote: "Objet central de recherche des archives dubai-architecture.info depuis le début du chantier en 2006 sous le nom de 'Burj Dubai'.",
+    historicalNote: "Objet central de recherche des archives dubai-architecture.info depuis le début du chantier en 2007 sous le nom de 'Burj Dubai'.",
     structuralSystem: "Noyau monolithique en béton haute performance avec contreforts et stabilisateurs"
   },
   "emirates-towers": {
@@ -27,7 +27,7 @@ export const BUILDINGS_FR = {
       "Porte d'entrée triomphale du centre d'affaires de Dubaï",
       "Ascenseurs panoramiques vitrés longeant la façade extérieure"
     ],
-    historicalNote: "Complexe phare répertorié dans notre base depuis sa fondation en 2006.",
+    historicalNote: "Complexe phare répertorié dans notre base depuis sa fondation en 2007.",
     structuralSystem: "Structure mixte acier-béton surmontée d'une ferme spatiale triangulaire en acier"
   },
   "burj-al-arab": {

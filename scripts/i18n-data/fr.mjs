@@ -1,21 +1,21 @@
 export const fr = {
   "siteTitle": "Architecture de Dubaï",
   "siteSubtitle": "Encyclopédie architecturale & Gratte-ciel d'exception",
-  "tagline": "Documentant la skyline de Dubaï depuis 2006. L'ingénierie architecturale au service des investissements immobiliers de prestige.",
+  "tagline": "Documentant la skyline de Dubaï depuis 2007. L'ingénierie architecturale au service des investissements immobiliers de prestige.",
   "nav": {
     "home": "Accueil",
     "catalog": "Gratte-ciel",
     "districts": "Quartiers",
     "calculator": "Calculateur de Rendement",
     "goldenVisa": "Golden Visa",
-    "archive": "Archives (2006)",
+    "archive": "Archives (2007)",
     "contactBroker": "Demander des unités"
   },
   "hero": {
-    "badge": "Domaine de confiance historique • Depuis 2006",
+    "badge": "Domaine de confiance historique • Depuis 2007",
     "title": "Merveilles architecturales et",
     "titleHighlight": "gratte-ciel emblématiques de Dubaï",
-    "subtitle": "Archives architecturales indépendantes depuis 2006 : passeports d'ingénierie structurelle, géotechnique des fondations, atténuation des tourbillons de vent, charges DLD et audits d'investissement.",
+    "subtitle": "Archives architecturales indépendantes depuis 2007 : passeports d'ingénierie structurelle, géotechnique des fondations, atténuation des tourbillons de vent, charges DLD et audits d'investissement.",
     "searchPlaceholder": "Rechercher une tour, un architecte ou un quartier (ex. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Explorer l'architecture",
     "ctaInvestment": "Opportunités d'investissement",
@@ -347,11 +347,11 @@ export const fr = {
     "defaultMessage": "Bonjour ! Je vous contacte via Dubai-Architecture.info pour obtenir des renseignements sur les gratte-ciel et opportunités d'investissement."
   },
   "footer": {
-    "description": "L'encyclopédie architecturale de référence sur les gratte-ciel de Dubaï depuis 2006. Archives d'ingénierie, fiches techniques et conseil immobilier de prestige agréé.",
+    "description": "L'encyclopédie architecturale de référence sur les gratte-ciel de Dubaï depuis 2007. Archives d'ingénierie, fiches techniques et conseil immobilier de prestige agréé.",
     "linksTitle": "Navigation & Archives",
     "legalTitle": "Cadre légal & Réglementation",
     "disclaimer": "Dubai-Architecture.info est une base documentaire architecturale indépendante créée en 2006. Les prestations d'intermédiation respectent les lois du DLD et de la RERA.",
-    "rightsReserved": "Tous droits réservés. Base de données architecturale historique depuis 2006.",
+    "rightsReserved": "Tous droits réservés. Base de données architecturale historique depuis 2007.",
     "historicalArchiveNote": "Plus de 18 ans au service de la préservation du patrimoine architectural vertical de Dubaï."
   }
 };

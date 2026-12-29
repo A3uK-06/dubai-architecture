@@ -313,7 +313,7 @@ export const BUILDINGS: Building[] = [
       "Symbolic gateway to modern Dubai's international financial district",
       "Curved perimeter glass elevators providing panoramic skyline views",
     ],
-    historicalNote: "The signature flagship towers documented since the launch of dubai-architecture.info in 2006.",
+    historicalNote: "The signature flagship towers documented since the launch of dubai-architecture.info in 2007.",
     structuralSystem: "Steel and concrete composite frame with triangular spatial truss crown",
     mainContractor: "Al Ghurair Multiplex",
     structuralEngineer: "Hyder Consulting & Norr Group",

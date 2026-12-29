@@ -38,7 +38,7 @@ export default function AiQuickFactsAndCitations({
             </h3>
           </div>
           <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white border border-[#DDD7CA] text-[#78716C]">
-            EST. 2006 • ID: {building.legacyId || building.id}
+            EST. 2007 • ID: {building.legacyId || building.id}
           </span>
         </div>
 

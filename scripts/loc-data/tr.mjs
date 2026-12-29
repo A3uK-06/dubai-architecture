@@ -12,7 +12,7 @@ export const BUILDINGS_TR = {
       "Kavurucu güneşe karşı 26.000'den fazla el kesimi yüksek yansıtıcılı ısı yalıtım camı",
       "Dünyanın ilk Armani Hotel'ine ve gezegenin en yüksek seyir teraslarına ev sahipliği yapar"
     ],
-    historicalNote: "2006 yılında 'Burj Dubai' adıyla inşaatına başlandığı günden bu yana dubai-architecture.info arşivinin temel araştırma nesnesidir.",
+    historicalNote: "2007 yılında 'Burj Dubai' adıyla inşaatına başlandığı günden bu yana dubai-architecture.info arşivinin temel araştırma nesnesidir.",
     structuralSystem: "Çevresel payandalar ve dış desteklerle güçlendirilmiş yüksek dayanımlı betonarme çekirdek"
   },
   "emirates-towers": {
@@ -27,7 +27,7 @@ export const BUILDINGS_TR = {
       "Dubai'nin finansal kalbinin sembolik zafer kapısı",
       "Dış cephe boyunca dikey hareket eden panoramik cam asansörler"
     ],
-    historicalNote: "2006 yılında kurulan arşivimizde ilk günden itibaren yer alan amiral gemisi kompleks.",
+    historicalNote: "2007 yılında kurulan arşivimizde ilk günden itibaren yer alan amiral gemisi kompleks.",
     structuralSystem: "Zirvesinde uzaysal üçgen çelik kafes bulunan çelik ve betonarme kompozit taşıyıcı sistem"
   },
   "burj-al-arab": {

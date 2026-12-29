@@ -1,21 +1,21 @@
 export const de = {
   "siteTitle": "Dubai Architektur",
   "siteSubtitle": "Architektur-Enzyklopädie & Premium-Wolkenkratzer",
-  "tagline": "Dokumentation der Skyline von Dubai seit 2006. Architektonische Ingenieurskunst trifft erstklassige Immobilieninvestitionen.",
+  "tagline": "Dokumentation der Skyline von Dubai seit 2007. Architektonische Ingenieurskunst trifft erstklassige Immobilieninvestitionen.",
   "nav": {
     "home": "Startseite",
     "catalog": "Wolkenkratzer",
     "districts": "Bezirke",
     "calculator": "ROI-Rechner",
     "goldenVisa": "Golden Visa",
-    "archive": "Archiv (2006)",
+    "archive": "Archiv (2007)",
     "contactBroker": "Objekte anfragen"
   },
   "hero": {
-    "badge": "Historische Vertrauens-Domain • Seit 2006",
+    "badge": "Historische Vertrauens-Domain • Seit 2007",
     "title": "Dubais Architekturwunder und",
     "titleHighlight": "ikonische Wolkenkratzer",
-    "subtitle": "Unabhängiges Architekturarchiv seit 2006: bautechnische Pässe, geotechnische Tiefgründungen, Wirbeldämpfung, offizielle DLD-Kommunalgebühren und Renditeprüfungen.",
+    "subtitle": "Unabhängiges Architekturarchiv seit 2007: bautechnische Pässe, geotechnische Tiefgründungen, Wirbeldämpfung, offizielle DLD-Kommunalgebühren und Renditeprüfungen.",
     "searchPlaceholder": "Turm, Architekt oder Bezirk suchen (z. B. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Architektur erkunden",
     "ctaInvestment": "Investitionsmöglichkeiten",
@@ -347,11 +347,11 @@ export const de = {
     "defaultMessage": "Guten Tag! Ich interessiere mich über Dubai-Architecture.info für Luxuswolkenkratzer und Investmentmöglichkeiten."
   },
   "footer": {
-    "description": "Die historische Architektur-Enzyklopädie für Dubai-Wolkenkratzer seit 2006. Bautechnische Archive, Gebäudepässe und lizenzierte Immobilienberatung.",
+    "description": "Die historische Architektur-Enzyklopädie für Dubai-Wolkenkratzer seit 2007. Bautechnische Archive, Gebäudepässe und lizenzierte Immobilienberatung.",
     "linksTitle": "Navigation & Archiv",
     "legalTitle": "Regulierung & Recht",
     "disclaimer": "Dubai-Architecture.info ist ein unabhängiges Architektur- und Forschungsarchiv, gegründet 2006. Maklerdienstleistungen unterliegen den Vorschriften des DLD und der RERA.",
-    "rightsReserved": "Alle Rechte vorbehalten. Historische Architekturdatenbank seit 2006.",
+    "rightsReserved": "Alle Rechte vorbehalten. Historische Architekturdatenbank seit 2007.",
     "historicalArchiveNote": "Bewahrung des architektonischen Erbes und des vertikalen Urbanismus in Dubai seit über 18 Jahren."
   }
 };

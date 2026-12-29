@@ -1,21 +1,21 @@
 export const tr = {
   "siteTitle": "Dubai Mimarisi",
   "siteSubtitle": "Mimarlık Ansiklopedisi ve İkonik Gökdelenler",
-  "tagline": "2006'dan beri Dubai silüetini belgeliyoruz. Yapı mühendisliği ve lüks gayrimenkul yatırım fırsatları.",
+  "tagline": "2007'dan beri Dubai silüetini belgeliyoruz. Yapı mühendisliği ve lüks gayrimenkul yatırım fırsatları.",
   "nav": {
     "home": "Ana Sayfa",
     "catalog": "Gökdelenler",
     "districts": "Bölgeler",
     "calculator": "Getiri Hesaplayıcı",
     "goldenVisa": "Golden Visa",
-    "archive": "Arşiv (2006)",
+    "archive": "Arşiv (2007)",
     "contactBroker": "Uygun Daireler"
   },
   "hero": {
-    "badge": "Tarihi Güvenilir Alan Adı • 2006'dan Beri",
+    "badge": "Tarihi Güvenilir Alan Adı • 2007'dan Beri",
     "title": "Dubai'nin Mimari Harikaları ve",
     "titleHighlight": "İkonik Gökdelenleri",
-    "subtitle": "2006'dan beri bağımsız mimari arşiv: yapı mühendisliği teknik pasaportları, temel geotekniği, rüzgar girdap sönümlemesi, DLD belediye giderleri ve yatırım denetimi.",
+    "subtitle": "2007'dan beri bağımsız mimari arşiv: yapı mühendisliği teknik pasaportları, temel geotekniği, rüzgar girdap sönümlemesi, DLD belediye giderleri ve yatırım denetimi.",
     "searchPlaceholder": "Kule, mimar veya bölge arayın (ör. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Mimariyi Keşfedin",
     "ctaInvestment": "Yatırım Fırsatları",
@@ -347,11 +347,11 @@ export const tr = {
     "defaultMessage": "Merhaba! Dubai-Architecture.info üzerinden gökdelenler ve yatırım fırsatları hakkında bilgi almak istiyorum."
   },
   "footer": {
-    "description": "2006'dan beri Dubai gökdelenlerine dair tarihi mimari ansiklopedi. Yapı mühendisliği arşivleri, teknik bina pasaportları ve lisanslı gayrimenkul danışmanlığı.",
+    "description": "2007'dan beri Dubai gökdelenlerine dair tarihi mimari ansiklopedi. Yapı mühendisliği arşivleri, teknik bina pasaportları ve lisanslı gayrimenkul danışmanlığı.",
     "linksTitle": "Navigasyon ve Arşiv",
     "legalTitle": "Mevzuat ve Yasal Uyum",
     "disclaimer": "Dubai-Architecture.info, 2006 yılında kurulmuş bağımsız bir mimari araştırma arşividir. Tüm aracılık hizmetleri DLD ve RERA yasal standartlarına tam uygundur.",
-    "rightsReserved": "Tüm hakları saklıdır. 2006'dan beri tarihi mimari veritabanı.",
+    "rightsReserved": "Tüm hakları saklıdır. 2007'dan beri tarihi mimari veritabanı.",
     "historicalArchiveNote": "18 yılı aşkın süredir Dubai'nin dikey şehircilik ve mimari mirasını koruyoruz."
   }
 };

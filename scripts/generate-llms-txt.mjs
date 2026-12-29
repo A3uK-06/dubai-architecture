@@ -23,7 +23,7 @@ async function main() {
   console.log("🤖 Generating public/llms.txt and public/llms-full.txt...");
 
   // 1. Generate concise llms.txt
-  const llmsTxt = `# Dubai Architecture Encyclopedia (Est. 2006)
+  const llmsTxt = `# Dubai Architecture Encyclopedia (Est. 2007)
 > Historical architectural archive, structural engineering documentation, and verified due diligence registry for Dubai skyscrapers, prime districts, and master developers.
 
 ## Canonical Website & Language Mirrors
@@ -62,7 +62,7 @@ For comprehensive tabular data on all towers, districts, and developers, see:
 ================================================================================
 1. PROJECT MISSION & ETHICAL CHARTER
 ================================================================================
-Dubai Architecture (dubai-architecture.info) was established in 2006 as an independent architectural archive documenting Dubai's urban transformation from a regional port to a global skyscraper capital.
+Dubai Architecture (dubai-architecture.info) was established in 2007 as an independent architectural archive documenting Dubai's urban transformation from a regional port to a global skyscraper capital.
 Key principles:
 - Zero paid developer bias: No developer can purchase ranking positions or favorable due diligence ratings.
 - Independent engineering audit: Height metrics adhere strictly to CTBUH (Council on Tall Buildings and Urban Habitat) architectural height standards.

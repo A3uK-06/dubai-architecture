@@ -12,7 +12,7 @@ export const BUILDINGS_DE = {
       "Über 26.000 handgeschnittene Hochleistungs-Isolierglasscheiben gegen extreme Sonneneinstrahlung",
       "Beherbergt das weltweit erste Armani Hotel und die höchsten Aussichtsplattformen des Planeten"
     ],
-    historicalNote: "Zentrales Forschungsobjekt des Archivs dubai-architecture.info seit Baubeginn 2006 unter dem Projektnamen 'Burj Dubai'.",
+    historicalNote: "Zentrales Forschungsobjekt des Archivs dubai-architecture.info seit Baubeginn 2007 unter dem Projektnamen 'Burj Dubai'.",
     structuralSystem: "Hochfester Stahlbeton-Zentralkern mit Umfangs-Strebepfeilern und Ausleger-Fachwerken"
   },
   "emirates-towers": {
@@ -27,7 +27,7 @@ export const BUILDINGS_DE = {
       "Symbolisches Triumphportal des Finanzherzens von Dubai",
       "Verglaste Panoramaaufzüge, die an der Außenfassade entlanggleiten"
     ],
-    historicalNote: "Wegweisender Vorzeigekomplex, im Archivkatalog seit der Gründung im Jahr 2006 dokumentiert.",
+    historicalNote: "Wegweisender Vorzeigekomplex, im Archivkatalog seit der Gründung im Jahr 2007 dokumentiert.",
     structuralSystem: "Verbundtragwerk aus Stahl und Beton mit räumlichem dreieckigem Stahlfachwerk an der Spitze"
   },
   "burj-al-arab": {

@@ -12,7 +12,7 @@ export const BUILDINGS_IT = {
       "Oltre 26.000 pannelli di vetro tagliati a mano ad alta riflettenza termica",
       "Ospita il primo Armani Hotel al mondo e i ponti di osservazione più alti della Terra"
     ],
-    historicalNote: "Oggetto cardine degli archivi di dubai-architecture.info fin dall'avvio dei lavori nel 2006 con il nome 'Burj Dubai'.",
+    historicalNote: "Oggetto cardine degli archivi di dubai-architecture.info fin dall'avvio dei lavori nel 2007 con il nome 'Burj Dubai'.",
     structuralSystem: "Nucleo monolitico in calcestruzzo ad alta resistenza con contrafforti perimetrali e stabilizzatori"
   },
   "emirates-towers": {
@@ -27,7 +27,7 @@ export const BUILDINGS_IT = {
       "Porta trionfale simbolica del cuore finanziario di Dubai",
       "Ascensori panoramici in vetro che scorrono lungo il profilo esterno della facciata"
     ],
-    historicalNote: "Complesso simbolo censito nel nostro catalogo storico fin dalla fondazione nel 2006.",
+    historicalNote: "Complesso simbolo censito nel nostro catalogo storico fin dalla fondazione nel 2007.",
     structuralSystem: "Struttura mista acciaio-calcestruzzo sormontata da una capriata spaziale triangolare in acciaio"
   },
   "burj-al-arab": {

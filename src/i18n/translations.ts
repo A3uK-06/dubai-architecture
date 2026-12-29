@@ -363,21 +363,21 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
   en: {
   "siteTitle": "Dubai Architecture",
   "siteSubtitle": "Architectural Encyclopedia & Premium Skyscrapers",
-  "tagline": "Documenting Dubai's skyline since 2006. Architectural engineering meets luxury real estate opportunities.",
+  "tagline": "Documenting Dubai's skyline since 2007. Architectural engineering meets luxury real estate opportunities.",
   "nav": {
     "home": "Home",
     "catalog": "Skyscrapers",
     "districts": "Districts",
     "calculator": "ROI Calculator",
     "goldenVisa": "Golden Visa",
-    "archive": "Archive (2006)",
+    "archive": "Archive (2007)",
     "contactBroker": "Inquire Units"
   },
   "hero": {
-    "badge": "🏛️ Est. 2006 • 3,000+ Backlinks • Cited by Springer, Lund University & Wikipedia",
+    "badge": "🏛️ Est. 2007 • 3,000+ Backlinks • Cited by Springer, Lund University & Wikipedia",
     "title": "Dubai Architectural Marvels &",
     "titleHighlight": "Iconic Skyscrapers",
-    "subtitle": "Independent architectural archive since 2006: structural engineering passports, foundation geotechnics, vortex damping, DLD municipal tariffs, and prime investment audits.",
+    "subtitle": "Independent architectural archive since 2007: structural engineering passports, foundation geotechnics, vortex damping, DLD municipal tariffs, and prime investment audits.",
     "searchPlaceholder": "Search tower, architect or district (e.g. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Explore Architecture",
     "ctaInvestment": "Investment Opportunities",
@@ -710,32 +710,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Hello! I am inquiring through Dubai-Architecture.info regarding luxury skyscrapers and investment opportunities."
   },
   "footer": {
-    "description": "The historical architectural encyclopedia of Dubai skyscrapers since 2006. Structural engineering archives, technical passports, and accredited luxury real estate advisory.",
+    "description": "The historical architectural encyclopedia of Dubai skyscrapers since 2007. Structural engineering archives, technical passports, and accredited luxury real estate advisory.",
     "linksTitle": "Navigation & Archives",
     "legalTitle": "Regulatory & Compliance",
     "disclaimer": "Dubai-Architecture.info is an independent architectural encyclopedia and research archive established in 2006. Real estate brokerage services comply with Dubai Land Department (DLD) and Real Estate Regulatory Agency (RERA) regulations.",
-    "rightsReserved": "All rights reserved. Historical architectural database since 2006.",
+    "rightsReserved": "All rights reserved. Historical architectural database since 2007.",
     "historicalArchiveNote": "Preserving architectural heritage and vertical urbanism in Dubai for over 20 years."
   }
 },
   ru: {
   "siteTitle": "Архитектура Дубая",
   "siteSubtitle": "Архитектурная энциклопедия и премиальные небоскребы",
-  "tagline": "Документируем скайлайн Дубая с 2006 года. Архитектурная инженерия и премиальные инвестиционные возможности.",
+  "tagline": "Документируем скайлайн Дубая с 2007 года. Архитектурная инженерия и премиальные инвестиционные возможности.",
   "nav": {
     "home": "Главная",
     "catalog": "Небоскребы",
     "districts": "Районы",
     "calculator": "Калькулятор ROI",
     "goldenVisa": "Золотая виза",
-    "archive": "Архив (2006)",
+    "archive": "Архив (2007)",
     "contactBroker": "Запросить объекты"
   },
   "hero": {
-    "badge": "🏛️ Основан в 2006 г. • 3 000+ ссылок • Цитируется в Springer, Lund University и Wikipedia",
+    "badge": "🏛️ Основан в 2007 г. • 3 000+ ссылок • Цитируется в Springer, Lund University и Wikipedia",
     "title": "Архитектурные шедевры и",
     "titleHighlight": "культовые небоскребы Дубая",
-    "subtitle": "Независимый архитектурный архив с 2006 года: инженерные паспорта небоскребов, геотехника фундаментов, аэродинамическое гашение вихрей, тарифы DLD и инвестиционный аудит.",
+    "subtitle": "Независимый архитектурный архив с 2007 года: инженерные паспорта небоскребов, геотехника фундаментов, аэродинамическое гашение вихрей, тарифы DLD и инвестиционный аудит.",
     "searchPlaceholder": "Поиск башни, архитектора или района (напр. Бурдж-Халифа, Foster, Марина)...",
     "ctaCatalog": "Смотреть архитектуру",
     "ctaInvestment": "Инвестиционные возможности",
@@ -1068,32 +1068,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Здравствуйте! Я обращаюсь через Dubai-Architecture.info по поводу небоскребов и инвестиционных предложений."
   },
   "footer": {
-    "description": "Историческая архитектурная энциклопедия небоскребов Дубая с 2006 года. Инженерные архивы, технические паспорта и аккредитованный консалтинг по недвижимости.",
+    "description": "Историческая архитектурная энциклопедия небоскребов Дубая с 2007 года. Инженерные архивы, технические паспорта и аккредитованный консалтинг по недвижимости.",
     "linksTitle": "Навигация и архив",
     "legalTitle": "Регулирование и право",
     "disclaimer": "Dubai-Architecture.info — независимый архитектурный и исследовательский архив, основанный в 2006 году. Брокерские услуги соответствуют регуляторным стандартам DLD и RERA.",
-    "rightsReserved": "Все права защищены. Историческая база данных архитектуры с 2006 года.",
+    "rightsReserved": "Все права защищены. Историческая база данных архитектуры с 2007 года.",
     "historicalArchiveNote": "Сохраняем архитектурное наследие и вертикальный урбанизм Дубая на протяжении более 20 лет."
   }
 },
   ar: {
   "siteTitle": "عمارة دبي",
   "siteSubtitle": "موسوعة العمارة وناطحات السحاب الفاخرة",
-  "tagline": "توثيق أفق دبي منذ عام 2006. تلتقي الهندسة المعمارية بأرقى فرص الاستثمار العقاري.",
+  "tagline": "توثيق أفق دبي منذ عام 2007. تلتقي الهندسة المعمارية بأرقى فرص الاستثمار العقاري.",
   "nav": {
     "home": "الرئيسية",
     "catalog": "ناطحات السحاب",
     "districts": "المناطق",
     "calculator": "حاسبة العائد",
     "goldenVisa": "الإقامة الذهبية",
-    "archive": "الأرشيف (2006)",
+    "archive": "الأرشيف (2007)",
     "contactBroker": "طلب الوحدات"
   },
   "hero": {
-    "badge": "🏛️ تأسس عام 2006 • أكثر من 3000 رابط عالمي • موثق في Springer وLund University وWikipedia",
+    "badge": "🏛️ تأسس عام 2007 • أكثر من 3000 رابط عالمي • موثق في Springer وLund University وWikipedia",
     "title": "روائع دبي المعمارية و",
     "titleHighlight": "أيقونات ناطحات السحاب",
-    "subtitle": "أرشيف معماري مستقل منذ 2006: جوازات الهندسة الإنشائية، ميكانيكا التربة والأساسات العميقة، تخميد الرياح، رسوم خدمات دائرة الأراضي والأملاك والتدقيق الاستثماري.",
+    "subtitle": "أرشيف معماري مستقل منذ 2007: جوازات الهندسة الإنشائية، ميكانيكا التربة والأساسات العميقة، تخميد الرياح، رسوم خدمات دائرة الأراضي والأملاك والتدقيق الاستثماري.",
     "searchPlaceholder": "ابحث عن برج، مهندس أو منطقة (مثل برج خليفة، نورمان فوستر، المارينا)...",
     "ctaCatalog": "استكشف العمارة",
     "ctaInvestment": "فرص الاستثمار",
@@ -1426,32 +1426,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "مرحباً! أود الاستفسار من خلال موقع Dubai-Architecture.info حول ناطحات السحاب والفرص الاستثمارية المتاحة."
   },
   "footer": {
-    "description": "الموسوعة التاريخية الأكاديمية لناطحات سحاب دبي منذ عام 2006. أرشيف الهندسة الإنشائية، الجوازات الفنية، والوساطة العقارية الفاخرة المعتمدة.",
+    "description": "الموسوعة التاريخية الأكاديمية لناطحات سحاب دبي منذ عام 2007. أرشيف الهندسة الإنشائية، الجوازات الفنية، والوساطة العقارية الفاخرة المعتمدة.",
     "linksTitle": "التنقل والأرشيف",
     "legalTitle": "الأنظمة والامتثال القانوني",
-    "disclaimer": "موقع Dubai-Architecture.info هو أرشيف وبحث معماري مستقل تأسس عام 2006. تخضع خدمات الوساطة العقارية لأنظمة دائرة الأراضي والأملاك ومؤسسة التنظيم العقاري في دبي (ريرا).",
-    "rightsReserved": "جميع الحقوق محفوظة. قاعدة البيانات المعمارية التاريخية منذ 2006.",
+    "disclaimer": "موقع Dubai-Architecture.info هو أرشيف وبحث معماري مستقل تأسس عام 2007. تخضع خدمات الوساطة العقارية لأنظمة دائرة الأراضي والأملاك ومؤسسة التنظيم العقاري في دبي (ريرا).",
+    "rightsReserved": "جميع الحقوق محفوظة. قاعدة البيانات المعمارية التاريخية منذ 2007.",
     "historicalArchiveNote": "حفظ التراث المعماري والعمران العمودي لمدينة دبي لأكثر من 20 عاماً."
   }
 },
   zh: {
   "siteTitle": "迪拜建筑",
   "siteSubtitle": "建筑百科全书与顶级摩天大楼",
-  "tagline": "自2006年起记录迪拜天际线。建筑工程与奢华地产投资机遇的交汇点。",
+  "tagline": "自2007年起记录迪拜天际线。建筑工程与奢华地产投资机遇的交汇点。",
   "nav": {
     "home": "首页",
     "catalog": "摩天大楼",
     "districts": "重点区域",
     "calculator": "投资回报率计算器",
     "goldenVisa": "黄金签证",
-    "archive": "历史档案 (2006)",
+    "archive": "历史档案 (2007)",
     "contactBroker": "咨询可售房源"
   },
   "hero": {
-    "badge": "🏛️ 始于2006年 • 3,000+条权威外链 • 获Springer、隆德大学及维基百科文献引用",
+    "badge": "🏛️ 始于2007年 • 3,000+条权威外链 • 获Springer、隆德大学及维基百科文献引用",
     "title": "探索迪拜建筑奇迹与",
     "titleHighlight": "标志性摩天大楼",
-    "subtitle": "始于2006年的独立建筑历史档案：摩天大楼结构工程指标、深基坑地质力学、涡激振动阻尼、迪拜土地局 (DLD) 市政规费及高端地产投资审计。",
+    "subtitle": "始于2007年的独立建筑历史档案：摩天大楼结构工程指标、深基坑地质力学、涡激振动阻尼、迪拜土地局 (DLD) 市政规费及高端地产投资审计。",
     "searchPlaceholder": "搜索大厦、建筑大师或区域（如哈利法塔、福斯特、滨海区）...",
     "ctaCatalog": "探索建筑档案",
     "ctaInvestment": "精选投资机遇",
@@ -1784,32 +1784,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "您好！我正在通过 Dubai-Architecture.info 浏览迪拜地标建筑与高端房产投资档案，希望了解更多可售房源信息。"
   },
   "footer": {
-    "description": "始于2006年的迪拜摩天大楼历史建筑学术百科全书。结构工程档案、建筑技术规格书及阿联酋官方持牌高端不动产咨询。",
+    "description": "始于2007年的迪拜摩天大楼历史建筑学术百科全书。结构工程档案、建筑技术规格书及阿联酋官方持牌高端不动产咨询。",
     "linksTitle": "快速导航与档案库",
     "legalTitle": "行业监管与合规声明",
     "disclaimer": "Dubai-Architecture.info 创立于2006年，为独立建筑学研究及历史数据库。所有房产经纪咨询均严格遵守迪拜土地局 (DLD) 和不动产监管局 (RERA) 现行法律法规。",
-    "rightsReserved": "保留所有权利。始于2006年的历史建筑资料数据库。",
+    "rightsReserved": "保留所有权利。始于2007年的历史建筑资料数据库。",
     "historicalArchiveNote": "持续20年守护迪拜垂直建筑遗产与城市天际线演进历史。"
   }
 },
   de: {
   "siteTitle": "Dubai Architektur",
   "siteSubtitle": "Architektur-Enzyklopädie & Premium-Wolkenkratzer",
-  "tagline": "Dokumentation der Skyline von Dubai seit 2006. Architektonische Ingenieurskunst trifft erstklassige Immobilieninvestitionen.",
+  "tagline": "Dokumentation der Skyline von Dubai seit 2007. Architektonische Ingenieurskunst trifft erstklassige Immobilieninvestitionen.",
   "nav": {
     "home": "Startseite",
     "catalog": "Wolkenkratzer",
     "districts": "Bezirke",
     "calculator": "ROI-Rechner",
     "goldenVisa": "Golden Visa",
-    "archive": "Archiv (2006)",
+    "archive": "Archiv (2007)",
     "contactBroker": "Objekte anfragen"
   },
   "hero": {
-    "badge": "🏛️ Seit 2006 • 3.000+ Backlinks • Zitiert von Springer, Lund University & Wikipedia",
+    "badge": "🏛️ Seit 2007 • 3.000+ Backlinks • Zitiert von Springer, Lund University & Wikipedia",
     "title": "Dubais Architekturwunder und",
     "titleHighlight": "ikonische Wolkenkratzer",
-    "subtitle": "Unabhängiges Architekturarchiv seit 2006: bautechnische Pässe, geotechnische Tiefgründungen, Wirbeldämpfung, offizielle DLD-Kommunalgebühren und Renditeprüfungen.",
+    "subtitle": "Unabhängiges Architekturarchiv seit 2007: bautechnische Pässe, geotechnische Tiefgründungen, Wirbeldämpfung, offizielle DLD-Kommunalgebühren und Renditeprüfungen.",
     "searchPlaceholder": "Turm, Architekt oder Bezirk suchen (z. B. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Architektur erkunden",
     "ctaInvestment": "Investitionsmöglichkeiten",
@@ -2142,32 +2142,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Guten Tag! Ich interessiere mich über Dubai-Architecture.info für Luxuswolkenkratzer und Investmentmöglichkeiten."
   },
   "footer": {
-    "description": "Die historische Architektur-Enzyklopädie für Dubai-Wolkenkratzer seit 2006. Bautechnische Archive, Gebäudepässe und lizenzierte Immobilienberatung.",
+    "description": "Die historische Architektur-Enzyklopädie für Dubai-Wolkenkratzer seit 2007. Bautechnische Archive, Gebäudepässe und lizenzierte Immobilienberatung.",
     "linksTitle": "Navigation & Archiv",
     "legalTitle": "Regulierung & Recht",
     "disclaimer": "Dubai-Architecture.info ist ein unabhängiges Architektur- und Forschungsarchiv, gegründet 2006. Maklerdienstleistungen unterliegen den Vorschriften des DLD und der RERA.",
-    "rightsReserved": "Alle Rechte vorbehalten. Historische Architekturdatenbank seit 2006.",
+    "rightsReserved": "Alle Rechte vorbehalten. Historische Architekturdatenbank seit 2007.",
     "historicalArchiveNote": "Bewahrung des architektonischen Erbes und des vertikalen Urbanismus in Dubai seit über 20 Jahren."
   }
 },
   fr: {
   "siteTitle": "Architecture de Dubaï",
   "siteSubtitle": "Encyclopédie architecturale & Gratte-ciel d'exception",
-  "tagline": "Documentant la skyline de Dubaï depuis 2006. L'ingénierie architecturale au service des investissements immobiliers de prestige.",
+  "tagline": "Documentant la skyline de Dubaï depuis 2007. L'ingénierie architecturale au service des investissements immobiliers de prestige.",
   "nav": {
     "home": "Accueil",
     "catalog": "Gratte-ciel",
     "districts": "Quartiers",
     "calculator": "Calculateur de Rendement",
     "goldenVisa": "Golden Visa",
-    "archive": "Archives (2006)",
+    "archive": "Archives (2007)",
     "contactBroker": "Demander des unités"
   },
   "hero": {
-    "badge": "🏛️ Fondé en 2006 • 3 000+ rétroliens • Cité par Springer, Lund University & Wikipédia",
+    "badge": "🏛️ Fondé en 2007 • 3 000+ rétroliens • Cité par Springer, Lund University & Wikipédia",
     "title": "Merveilles architecturales et",
     "titleHighlight": "gratte-ciel emblématiques de Dubaï",
-    "subtitle": "Archives architecturales indépendantes depuis 2006 : passeports d'ingénierie structurelle, géotechnique des fondations, atténuation des tourbillons de vent, charges DLD et audits d'investissement.",
+    "subtitle": "Archives architecturales indépendantes depuis 2007 : passeports d'ingénierie structurelle, géotechnique des fondations, atténuation des tourbillons de vent, charges DLD et audits d'investissement.",
     "searchPlaceholder": "Rechercher une tour, un architecte ou un quartier (ex. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Explorer l'architecture",
     "ctaInvestment": "Opportunités d'investissement",
@@ -2500,32 +2500,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Bonjour ! Je vous contacte via Dubai-Architecture.info pour obtenir des renseignements sur les gratte-ciel et opportunités d'investissement."
   },
   "footer": {
-    "description": "L'encyclopédie architecturale de référence sur les gratte-ciel de Dubaï depuis 2006. Archives d'ingénierie, fiches techniques et conseil immobilier de prestige agréé.",
+    "description": "L'encyclopédie architecturale de référence sur les gratte-ciel de Dubaï depuis 2007. Archives d'ingénierie, fiches techniques et conseil immobilier de prestige agréé.",
     "linksTitle": "Navigation et Archives",
     "legalTitle": "Cadre légal & Réglementation",
     "disclaimer": "Dubai-Architecture.info est une base documentaire architecturale indépendante créée en 2006. Les prestations d'intermédiation respectent les lois du DLD et de la RERA.",
-    "rightsReserved": "Tous droits réservés. Base de données architecturale historique depuis 2006.",
+    "rightsReserved": "Tous droits réservés. Base de données architecturale historique depuis 2007.",
     "historicalArchiveNote": "Plus de 20 ans au service de la préservation du patrimoine architectural vertical de Dubaï."
   }
 },
   hi: {
   "siteTitle": "दुबई आर्किटेक्चर",
   "siteSubtitle": "स्थापत्य विश्वकोश और गगनचुंबी इमारतें",
-  "tagline": "2006 से दुबई के स्काईलाइन का दस्तावेजीकरण। संरचनात्मक इंजीनियरिंग और लक्जरी रियल एस्टेट निवेश के अवसर।",
+  "tagline": "2007 से दुबई के स्काईलाइन का दस्तावेजीकरण। संरचनात्मक इंजीनियरिंग और लक्जरी रियल एस्टेट निवेश के अवसर।",
   "nav": {
     "home": "होम",
     "catalog": "गगनचुंबी इमारतें",
     "districts": "जिले / क्षेत्र",
     "calculator": "आरओआई कैलकुलेटर",
     "goldenVisa": "गोल्डन वीज़ा",
-    "archive": "संग्रह (2006)",
+    "archive": "संग्रह (2007)",
     "contactBroker": "उपलब्ध संपत्तियां"
   },
   "hero": {
-    "badge": "🏛️ 2006 से स्थापित • 3,000+ बैकलिंक्स • Springer, Lund University और Wikipedia द्वारा उद्धृत",
+    "badge": "🏛️ 2007 से स्थापित • 3,000+ बैकलिंक्स • Springer, Lund University और Wikipedia द्वारा उद्धृत",
     "title": "दुबई के स्थापत्य चमत्कार और",
     "titleHighlight": "प्रतिष्ठित गगनचुंबी इमारतें",
-    "subtitle": "2006 से स्वतंत्र वास्तुशिल्प संग्रह: संरचनात्मक इंजीनियरिंग पासपोर्ट, नींव भू-तकनीक, भंवर अवमंदन (vortex damping), डीएलडी नगरपालिका शुल्क और निवेश ऑडिट।",
+    "subtitle": "2007 से स्वतंत्र वास्तुशिल्प संग्रह: संरचनात्मक इंजीनियरिंग पासपोर्ट, नींव भू-तकनीक, भंवर अवमंदन (vortex damping), डीएलडी नगरपालिका शुल्क और निवेश ऑडिट।",
     "searchPlaceholder": "इमारत, वास्तुकार या क्षेत्र खोजें (जैसे बुर्ज खलीफा, फोस्टर, मरीना)...",
     "ctaCatalog": "आर्किटेक्चर देखें",
     "ctaInvestment": "निवेश के अवसर",
@@ -2858,32 +2858,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "नमस्ते! मैं Dubai-Architecture.info के माध्यम से गगनचुंबी इमारतों और निवेश के अवसरों के संबंध में पूछताछ कर रहा हूं।"
   },
   "footer": {
-    "description": "2006 से दुबई गगनचुंबी इमारतों का ऐतिहासिक वास्तुशिल्प विश्वकोश। संरचनात्मक इंजीनियरिंग अभिलेखागार, तकनीकी पासपोर्ट और मान्यता प्राप्त रियल एस्टेट सलाहकार।",
+    "description": "2007 से दुबई गगनचुंबी इमारतों का ऐतिहासिक वास्तुशिल्प विश्वकोश। संरचनात्मक इंजीनियरिंग अभिलेखागार, तकनीकी पासपोर्ट और मान्यता प्राप्त रियल एस्टेट सलाहकार।",
     "linksTitle": "नेविगेशन और अभिलेखागार",
     "legalTitle": "नियामक और कानूनी अनुपालन",
     "disclaimer": "Dubai-Architecture.info 2006 में स्थापित एक स्वतंत्र वास्तुशिल्प विश्वकोश है। ब्रोकरेज सेवाएं दुबई भूमि विभाग (DLD) और रेरा (RERA) के नियमों का पालन करती हैं।",
-    "rightsReserved": "सर्वाधिकार सुरक्षित। 2006 से ऐतिहासिक वास्तुशिल्प डेटाबेस।",
+    "rightsReserved": "सर्वाधिकार सुरक्षित। 2007 से ऐतिहासिक वास्तुशिल्प डेटाबेस।",
     "historicalArchiveNote": "20 से अधिक वर्षों से दुबई की स्थापत्य विरासत और गगनचुंबी इमारतों का संरक्षण।"
   }
 },
   ur: {
   "siteTitle": "دبئی آرکیٹیکچر",
   "siteSubtitle": "تعمیراتی انسائیکلوپیڈیا اور شاہکار فلک بوس عمارتیں",
-  "tagline": "2006 سے دبئی کے اسکائی لائن کی مستند دستاویز۔ تعمیراتی انجینئرنگ اور لگژری ریئل اسٹیٹ سرمایہ کاری۔",
+  "tagline": "2007 سے دبئی کے اسکائی لائن کی مستند دستاویز۔ تعمیراتی انجینئرنگ اور لگژری ریئل اسٹیٹ سرمایہ کاری۔",
   "nav": {
     "home": "ہوم",
     "catalog": "فلک بوس عمارتیں",
     "districts": "علاقے",
     "calculator": "منافع کیلکولیٹر",
     "goldenVisa": "گولڈن ویزا",
-    "archive": "آرکائیو (2006)",
+    "archive": "آرکائیو (2007)",
     "contactBroker": "دستیاب یونٹس"
   },
   "hero": {
-    "badge": "🏛️ 2006 میں قائم شدہ • 3,000+ روابط • Springer، Lund University اور Wikipedia میں حوالہ جات",
+    "badge": "🏛️ 2007 میں قائم شدہ • 3,000+ روابط • Springer، Lund University اور Wikipedia میں حوالہ جات",
     "title": "دبئی کے تعمیراتی شاہکار اور",
     "titleHighlight": "فلک بوس عمارتیں",
-    "subtitle": "2006 سے خود مختار تعمیراتی آرکائیو: ساختی انجینئرنگ پاسپورٹ، بنیادوں کی جیوٹیکنیکل جانچ، ہوائی دباؤ میں کمی (vortex damping)، ڈی ایل ڈی بلدیاتی فیس اور سرمایہ کاری آڈٹ۔",
+    "subtitle": "2007 سے خود مختار تعمیراتی آرکائیو: ساختی انجینئرنگ پاسپورٹ، بنیادوں کی جیوٹیکنیکل جانچ، ہوائی دباؤ میں کمی (vortex damping)، ڈی ایل ڈی بلدیاتی فیس اور سرمایہ کاری آڈٹ۔",
     "searchPlaceholder": "برج، معمار یا علاقہ تلاش کریں (جیسے برج خلیفہ، نورمن فوسٹر، میرینا)...",
     "ctaCatalog": "آرکیٹیکچر دیکھیں",
     "ctaInvestment": "سرمایہ کاری کے مواقع",
@@ -3216,32 +3216,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "ہیلو! میں Dubai-Architecture.info کے ذریعے فلک بوس عمارتوں اور سرمایہ کاری کے مواقع کے بارے میں معلومات حاصل کرنا چاہتا ہوں۔"
   },
   "footer": {
-    "description": "2006 سے دبئی کی فلک بوس عمارتوں کا تاریخی تعمیراتی انسائیکلوپیڈیا۔ ساختی انجینئرنگ کے دستاویزات، تکنیکی پاسپورٹس اور منظور شدہ ریئل اسٹیٹ کنسلٹنسی۔",
+    "description": "2007 سے دبئی کی فلک بوس عمارتوں کا تاریخی تعمیراتی انسائیکلوپیڈیا۔ ساختی انجینئرنگ کے دستاویزات، تکنیکی پاسپورٹس اور منظور شدہ ریئل اسٹیٹ کنسلٹنسی۔",
     "linksTitle": "نیویگیشن اور آرکائیو",
     "legalTitle": "قوانین اور قواعد و ضوابط",
     "disclaimer": "Dubai-Architecture.info 2006 میں قائم کیا گیا ایک آزاد تعمیراتی تحقیقی ڈیٹا بیس ہے۔ ریئل اسٹیٹ کی تمام خدمات DLD اور RERA کے قوانین کے مطابق ہیں۔",
-    "rightsReserved": "جملہ حقوق محفوظ ہیں۔ 2006 سے تاریخی تعمیراتی ڈیٹا بیس۔",
+    "rightsReserved": "جملہ حقوق محفوظ ہیں۔ 2007 سے تاریخی تعمیراتی ڈیٹا بیس۔",
     "historicalArchiveNote": "20 سال سے زیادہ عرصے سے دبئی کے تعمیراتی ورثے اور عمودی شہروں کی حفاظت۔"
   }
 },
   it: {
   "siteTitle": "Architettura di Dubai",
   "siteSubtitle": "Enciclopedia dell'architettura e grattacieli di lusso",
-  "tagline": "Documentiamo lo skyline di Dubai dal 2006. L'ingegneria strutturale incontra le migliori opportunità immobiliari.",
+  "tagline": "Documentiamo lo skyline di Dubai dal 2007. L'ingegneria strutturale incontra le migliori opportunità immobiliari.",
   "nav": {
     "home": "Home",
     "catalog": "Grattacieli",
     "districts": "Distretti",
     "calculator": "Calcolatore ROI",
     "goldenVisa": "Golden Visa",
-    "archive": "Archivio (2006)",
+    "archive": "Archivio (2007)",
     "contactBroker": "Richiedi Unità"
   },
   "hero": {
-    "badge": "🏛️ Fondato nel 2006 • 3.000+ backlink • Citato da Springer, Lund University e Wikipedia",
+    "badge": "🏛️ Fondato nel 2007 • 3.000+ backlink • Citato da Springer, Lund University e Wikipedia",
     "title": "I capolavori architettonici e i",
     "titleHighlight": "grattacieli iconici di Dubai",
-    "subtitle": "Archivio architettonico indipendente dal 2006: passaporti di ingegneria strutturale, geotecnica delle fondazioni profonde, smorzamento aerodinamico, tariffe DLD e audit degli investimenti.",
+    "subtitle": "Archivio architettonico indipendente dal 2007: passaporti di ingegneria strutturale, geotecnica delle fondazioni profonde, smorzamento aerodinamico, tariffe DLD e audit degli investimenti.",
     "searchPlaceholder": "Cerca torri, architetti o quartieri (es. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Esplora l'Architettura",
     "ctaInvestment": "Opportunità di Investimento",
@@ -3574,32 +3574,32 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Buongiorno! Vi contatto tramite Dubai-Architecture.info per ricevere dettagli sui grattacieli e sulle migliori opportunità di investimento."
   },
   "footer": {
-    "description": "L'enciclopedia storica di architettura dedicata ai grattacieli di Dubai dal 2006. Documentazione ingegneristica, schede tecniche e consulenza immobiliare abilitata.",
+    "description": "L'enciclopedia storica di architettura dedicata ai grattacieli di Dubai dal 2007. Documentazione ingegneristica, schede tecniche e consulenza immobiliare abilitata.",
     "linksTitle": "Navigazione & Archivio",
     "legalTitle": "Regolamentazione & Aspetti Legali",
     "disclaimer": "Dubai-Architecture.info è un archivio di ricerca indipendente fondato nel 2006. I servizi di intermediazione immobiliare rispettano le normative ufficiali DLD e RERA.",
-    "rightsReserved": "Tutti i diritti riservati. Database storico di architettura dal 2006.",
+    "rightsReserved": "Tutti i diritti riservati. Database storico di architettura dal 2007.",
     "historicalArchiveNote": "Custodiamo il patrimonio architettonico e l'urbanesimo verticale di Dubai da oltre 20 anni."
   }
 },
   tr: {
   "siteTitle": "Dubai Mimarisi",
   "siteSubtitle": "Mimarlık Ansiklopedisi ve İkonik Gökdelenler",
-  "tagline": "2006'dan beri Dubai silüetini belgeliyoruz. Yapı mühendisliği ve lüks gayrimenkul yatırım fırsatları.",
+  "tagline": "2007'dan beri Dubai silüetini belgeliyoruz. Yapı mühendisliği ve lüks gayrimenkul yatırım fırsatları.",
   "nav": {
     "home": "Ana Sayfa",
     "catalog": "Gökdelenler",
     "districts": "Bölgeler",
     "calculator": "Getiri Hesaplayıcı",
     "goldenVisa": "Golden Visa",
-    "archive": "Arşiv (2006)",
+    "archive": "Arşiv (2007)",
     "contactBroker": "Uygun Daireler"
   },
   "hero": {
-    "badge": "🏛️ 2006'da Kuruldu • 3.000+ Bağlantı • Springer, Lund University ve Wikipedia Tarafından Alıntılandı",
+    "badge": "🏛️ 2007'da Kuruldu • 3.000+ Bağlantı • Springer, Lund University ve Wikipedia Tarafından Alıntılandı",
     "title": "Dubai'nin Mimari Harikaları ve",
     "titleHighlight": "İkonik Gökdelenleri",
-    "subtitle": "2006'dan beri bağımsız mimari arşiv: yapı mühendisliği teknik pasaportları, temel geotekniği, rüzgar girdap sönümlemesi, DLD belediye giderleri ve yatırım denetimi.",
+    "subtitle": "2007'dan beri bağımsız mimari arşiv: yapı mühendisliği teknik pasaportları, temel geotekniği, rüzgar girdap sönümlemesi, DLD belediye giderleri ve yatırım denetimi.",
     "searchPlaceholder": "Kule, mimar veya bölge arayın (ör. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Mimariyi Keşfedin",
     "ctaInvestment": "Yatırım Fırsatları",
@@ -3932,11 +3932,11 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationDictionary> = {
     "defaultMessage": "Merhaba! Dubai-Architecture.info üzerinden gökdelenler ve yatırım fırsatları hakkında bilgi almak istiyorum."
   },
   "footer": {
-    "description": "2006'dan beri Dubai gökdelenlerine dair tarihi mimari ansiklopedi. Yapı mühendisliği arşivleri, teknik bina pasaportları ve lisanslı gayrimenkul danışmanlığı.",
+    "description": "2007'dan beri Dubai gökdelenlerine dair tarihi mimari ansiklopedi. Yapı mühendisliği arşivleri, teknik bina pasaportları ve lisanslı gayrimenkul danışmanlığı.",
     "linksTitle": "Navigasyon ve Arşiv",
     "legalTitle": "Mevzuat ve Yasal Uyum",
     "disclaimer": "Dubai-Architecture.info, 2006 yılında kurulmuş bağımsız bir mimari araştırma arşividir. Tüm aracılık hizmetleri DLD ve RERA yasal standartlarına tam uygundur.",
-    "rightsReserved": "Tüm hakları saklıdır. 2006'dan beri tarihi mimari veritabanı.",
+    "rightsReserved": "Tüm hakları saklıdır. 2007'dan beri tarihi mimari veritabanı.",
     "historicalArchiveNote": "20 yılı aşkın süredir Dubai'nin dikey şehircilik ve mimari mirasını koruyoruz."
   }
 },

@@ -36,8 +36,8 @@ const TARGET_LANGS = [
 const STATIC_ROUTE_SEO = {
   ru: {
     "": {
-      title: "Архитектура Дубая | Энциклопедия небоскребов и инвестиций с 2006 года",
-      description: "Исторический архитектурный архив небоскребов Дубая с 2006 года. Инженерные шедевры, ТТХ башен и инвестиции в недвижимость ОАЭ.",
+      title: "Архитектура Дубая | Энциклопедия небоскребов и инвестиций с 2007 года",
+      description: "Исторический архитектурный архив небоскребов Дубая с 2007 года. Инженерные шедевры, ТТХ башен и инвестиции в недвижимость ОАЭ.",
     },
     buildings: {
       title: "Каталог небоскребов Дубая | Все башни, ТТХ и аудит — Dubai Architecture",
@@ -48,8 +48,8 @@ const STATIC_ROUTE_SEO = {
       description: "Сравнительный анализ ключевых районов Дубая (Downtown, Dubai Marina, Palm Jumeirah, DIFC): цены DLD, арендная доходность и риски.",
     },
     about: {
-      title: "Об архитектурном архиве Дубая | Осн. в 2006 году — Dubai Architecture",
-      description: "История создания, редакционная миссия и методология независимого инженерного аудита небоскребов Дубая с 2006 года.",
+      title: "Об архитектурном архиве Дубая | Осн. в 2007 году — Dubai Architecture",
+      description: "История создания, редакционная миссия и методология независимого инженерного аудита небоскребов Дубая с 2007 года.",
     },
     developers: {
       title: "Застройщики Дубая | Реестр девелоперов, эскроу-рейтинги DLD и проекты",
@@ -86,8 +86,8 @@ const STATIC_ROUTE_SEO = {
   },
   ar: {
     "": {
-      title: "معمارية دبي | موسوعة ناطحات السحاب والاستثمار منذ 2006",
-      description: "الأرشيف المعماري التاريخي لناطحات السحاب في دبي منذ عام 2006. روائع الهندسة المعمارية وفرص الاستثمار العقاري الفاخر.",
+      title: "معمارية دبي | موسوعة ناطحات السحاب والاستثمار منذ 2007",
+      description: "الأرشيف المعماري التاريخي لناطحات السحاب في دبي منذ عام 2007. روائع الهندسة المعمارية وفرص الاستثمار العقاري الفاخر.",
     },
     buildings: {
       title: "دليل ناطحات السحاب في دبي | جميع الأبراج والمواصفات الهندسية",
@@ -98,7 +98,7 @@ const STATIC_ROUTE_SEO = {
       description: "تحليل مقارن لأهم مناطق دبي (داون تاون، دبي مارينا، نخلة جميرا، مركز دبي المالي): بيانات DLD وعوائد الإيجار.",
     },
     about: {
-      title: "عن أرشيف معمارية دبي | تأسس عام 2006",
+      title: "عن أرشيف معمارية دبي | تأسس عام 2007",
       description: "تاريخ الأرشيف، الرؤية التحريرية ومنهجية التدقيق الهندسي لناطحات السحاب في دبي.",
     },
     developers: {
@@ -136,7 +136,7 @@ const STATIC_ROUTE_SEO = {
   },
   hi: {
     "": {
-      title: "दुबई वास्तुकला | 2006 से गगनचुंबी इमारतों और रियल एस्टेट का विश्वकोश",
+      title: "दुबई वास्तुकला | 2007 से गगनचुंबी इमारतों और रियल एस्टेट का विश्वकोश",
       description: "दुबई के प्रतिष्ठित स्काईलाइन और इंजीनियरिंग चमत्कारों का आधिकारिक संग्रह। निवेश रिटर्न और लक्जरी संपत्तियों का विश्लेषण।",
     },
     buildings: {
@@ -148,8 +148,8 @@ const STATIC_ROUTE_SEO = {
       description: "डाउनटाउन दुबई, दुबई मरीना, पाम जुमेराह और DIFC का तुलनात्मक विश्लेषण: DLD लेनदेन डेटा, यील्ड और बुनियादी ढांचा।",
     },
     about: {
-      title: "दुबई आर्किटेक्चर आर्काइव के बारे में | 2006 से स्थापित",
-      description: "2006 से दुबई की गगनचुंबी इमारतों के स्वतंत्र इंजीनियरिंग ऑडिट, संपादकीय मिशन और डेटा सत्यापन का इतिहास।",
+      title: "दुबई आर्किटेक्चर आर्काइव के बारे में | 2007 से स्थापित",
+      description: "2007 से दुबई की गगनचुंबी इमारतों के स्वतंत्र इंजीनियरिंग ऑडिट, संपादकीय मिशन और डेटा सत्यापन का इतिहास।",
     },
     developers: {
       title: "दुबई के शीर्ष डेवलपर्स | DLD एस्क्रो रेटिंग और प्रोजेक्ट्स",
@@ -186,7 +186,7 @@ const STATIC_ROUTE_SEO = {
   },
   zh: {
     "": {
-      title: "迪拜建筑与摩天大楼百科 (始于2006) | 豪华房地产投资",
+      title: "迪拜建筑与摩天大楼百科 (始于2007) | 豪华房地产投资",
       description: "记录迪拜天际线与工程奇迹的历史档案。全面解析摩天大楼结构与迪拜黄金签证房地产投资机遇。",
     },
     buildings: {
@@ -198,7 +198,7 @@ const STATIC_ROUTE_SEO = {
       description: "迪拜市中心、迪拜码头、朱美拉棕榈岛及 DIFC 等核心板块对比：DLD 成交价格、净租金收益与风险评估。",
     },
     about: {
-      title: "关于迪拜建筑档案馆 | 始于 2006 年",
+      title: "关于迪拜建筑档案馆 | 始于 2007 年",
       description: "迪拜摩天大楼独立工程审计档案库的发展历程、编辑使命与建筑数据核查体系。",
     },
     developers: {
@@ -236,8 +236,8 @@ const STATIC_ROUTE_SEO = {
   },
   de: {
     "": {
-      title: "Dubai Architektur | Wolkenkratzer & Immobilien Enzyklopädie seit 2006",
-      description: "Das historische Architekturarchiv der Wolkenkratzer Dubais seit 2006. Ingenieur-Meisterwerke und Luxusimmobilien-Investitionen.",
+      title: "Dubai Architektur | Wolkenkratzer & Immobilien Enzyklopädie seit 2007",
+      description: "Das historische Architekturarchiv der Wolkenkratzer Dubais seit 2007. Ingenieur-Meisterwerke und Luxusimmobilien-Investitionen.",
     },
     buildings: {
       title: "Dubai Wolkenkratzer-Katalog | Alle Türme, Technik & Audits",
@@ -248,7 +248,7 @@ const STATIC_ROUTE_SEO = {
       description: "Vergleich der Top-Lagen in Dubai (Downtown, Dubai Marina, Palm Jumeirah, DIFC): DLD-Preise, Mietrenditen und Infrastruktur.",
     },
     about: {
-      title: "Über das Dubai Architekturarchiv | Gegründet 2006",
+      title: "Über das Dubai Architekturarchiv | Gegründet 2007",
       description: "Geschichte des Archivs, redaktionelle Unabhängigkeit und Methodik der technischen Prüfung von Wolkenkratzern in Dubai.",
     },
     developers: {
@@ -286,8 +286,8 @@ const STATIC_ROUTE_SEO = {
   },
   fr: {
     "": {
-      title: "Architecture de Dubaï | Encyclopédie des Gratte-ciel depuis 2006",
-      description: "L'archive architecturale historique des gratte-ciel de Dubaï depuis 2006. Chefs-d'œuvre d'ingénierie et investissements de luxe.",
+      title: "Architecture de Dubaï | Encyclopédie des Gratte-ciel depuis 2007",
+      description: "L'archive architecturale historique des gratte-ciel de Dubaï depuis 2007. Chefs-d'œuvre d'ingénierie et investissements de luxe.",
     },
     buildings: {
       title: "Catalogue des Gratte-ciel de Dubaï | Tours, Ingénierie & Audits",
@@ -298,7 +298,7 @@ const STATIC_ROUTE_SEO = {
       description: "Analyse comparative des quartiers clés de Dubaï (Downtown, Dubai Marina, Palm Jumeirah, DIFC) : prix au m² et rentabilité.",
     },
     about: {
-      title: "À Propos de l'Archive Architecture de Dubaï | Fondée en 2006",
+      title: "À Propos de l'Archive Architecture de Dubaï | Fondée en 2007",
       description: "Histoire de l'archive, ligne éditoriale indépendante et méthodologie d'audit d'ingénierie des gratte-ciel de Dubaï.",
     },
     developers: {
@@ -336,7 +336,7 @@ const STATIC_ROUTE_SEO = {
   },
   ur: {
     "": {
-      title: "دبئی فن تعمیر | 2006 سے فلک بوس عمارات اور رئیل اسٹیٹ انسائیکلوپیڈیا",
+      title: "دبئی فن تعمیر | 2007 سے فلک بوس عمارات اور رئیل اسٹیٹ انسائیکلوپیڈیا",
       description: "دبئی کی فلک بوس عمارتوں اور تاریخی فن تعمیر کا مکمل دستاویزی آرکائیو اور رئیل اسٹیٹ سرمایہ کاری گائیڈ۔",
     },
     buildings: {
@@ -348,8 +348,8 @@ const STATIC_ROUTE_SEO = {
       description: "ڈاؤن ٹاؤن دبئی، دبئی مرینا، پام جمیرہ اور DIFC کا تقابلی جائزہ: DLD قیمتیں، کرایہ کی آمدنی اور سہولیات۔",
     },
     about: {
-      title: "دبئی آرکیٹیکچر آرکائیو کے بارے میں | 2006 سے قائم",
-      description: "2006 سے دبئی کی فلک بوس عمارتوں کے آزاد انجینئرنگ آڈٹ، ادارتی مشن اور ڈیٹا کی تصدیق کی تاریخ۔",
+      title: "دبئی آرکیٹیکچر آرکائیو کے بارے میں | 2007 سے قائم",
+      description: "2007 سے دبئی کی فلک بوس عمارتوں کے آزاد انجینئرنگ آڈٹ، ادارتی مشن اور ڈیٹا کی تصدیق کی تاریخ۔",
     },
     developers: {
       title: "دبئی کے بہترین ڈویلپرز | DLD ایسکرو ریٹنگ اور منصوبے",
@@ -386,8 +386,8 @@ const STATIC_ROUTE_SEO = {
   },
   it: {
     "": {
-      title: "Architettura di Dubai | Enciclopedia Grattacieli e Immobili dal 2006",
-      description: "L'archivio architettonico storico dei grattacieli di Dubai dal 2006. Capolavori ingegneristici e investimenti di lusso.",
+      title: "Architettura di Dubai | Enciclopedia Grattacieli e Immobili dal 2007",
+      description: "L'archivio architettonico storico dei grattacieli di Dubai dal 2007. Capolavori ingegneristici e investimenti di lusso.",
     },
     buildings: {
       title: "Catalogo Grattacieli di Dubai | Tutte le Torri, Dati e Audit",
@@ -398,7 +398,7 @@ const STATIC_ROUTE_SEO = {
       description: "Confronto tra i principali distretti di Dubai (Downtown, Dubai Marina, Palm Jumeirah, DIFC): prezzi DLD e rendimenti netti.",
     },
     about: {
-      title: "Chi Siamo — Archivio Architettura di Dubai | Dal 2006",
+      title: "Chi Siamo — Archivio Architettura di Dubai | Dal 2007",
       description: "Storia dell'archivio, missione editoriale indipendente e metodologia di audit ingegneristico sui grattacieli di Dubai.",
     },
     developers: {
@@ -436,8 +436,8 @@ const STATIC_ROUTE_SEO = {
   },
   tr: {
     "": {
-      title: "Dubai Mimarisi | 2006'dan Beri Gökdelenler ve Gayrimenkul Ansiklopedisi",
-      description: "2006'dan bu yana Dubai gökdelenlerinin tarihi mimari arşivi. Mühendislik şaheserleri ve lüks gayrimenkul yatırımları.",
+      title: "Dubai Mimarisi | 2007'dan Beri Gökdelenler ve Gayrimenkul Ansiklopedisi",
+      description: "2007'dan bu yana Dubai gökdelenlerinin tarihi mimari arşivi. Mühendislik şaheserleri ve lüks gayrimenkul yatırımları.",
     },
     buildings: {
       title: "Dubai Gökdelen Kataloğu | Tüm Kuleler, Teknik Veriler ve Denetim",
@@ -448,8 +448,8 @@ const STATIC_ROUTE_SEO = {
       description: "Dubai'nin önde gelen bölgelerinin karşılaştırmalı analizi (Downtown, Dubai Marina, Palm Jumeirah, DIFC): DLD verileri ve net getiri.",
     },
     about: {
-      title: "Dubai Mimarlık Arşivi Hakkında | 2006'dan Beri",
-      description: "2006'dan bu yana Dubai gökdelenlerinin bağımsız mühendislik denetimi, yayın politikası ve arşiv tarihçesi.",
+      title: "Dubai Mimarlık Arşivi Hakkında | 2007'dan Beri",
+      description: "2007'dan bu yana Dubai gökdelenlerinin bağımsız mühendislik denetimi, yayın politikası ve arşiv tarihçesi.",
     },
     developers: {
       title: "Dubai'nin En İyi Gayrimenkul Geliştiricileri | DLD Derecelendirmeleri",

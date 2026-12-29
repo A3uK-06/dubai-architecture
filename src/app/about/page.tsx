@@ -5,13 +5,13 @@ import AboutClient from "@/components/AboutClient";
 import { getSeoAlternates } from "@/lib/seoAlternates";
 
 export const metadata: Metadata = {
-  title: "About Dubai Architecture Archive | Est. 2006 — Structural & Heritage Encyclopedia",
+  title: "About Dubai Architecture Archive | Est. 2007 — Structural & Heritage Encyclopedia",
   description:
-    "The history, editorial mission, and structural engineering methodology of Dubai-Architecture.info. Documenting UAE skyscrapers since 2006 with open cadastral validation.",
+    "The history, editorial mission, and structural engineering methodology of Dubai-Architecture.info. Documenting UAE skyscrapers since 2007 with open cadastral validation.",
   alternates: getSeoAlternates("/about/"),
   openGraph: {
-    title: "About Dubai Architecture Archive | Est. 2006",
-    description: "Historical archive and structural engineering encyclopedia of Dubai skyscrapers since 2006.",
+    title: "About Dubai Architecture Archive | Est. 2007",
+    description: "Historical archive and structural engineering encyclopedia of Dubai skyscrapers since 2007.",
     url: "https://dubai-architecture.info/about/",
     siteName: "Dubai Architecture",
     type: "website",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Dubai Architecture Archive (Est. 2006)",
+    title: "About Dubai Architecture Archive (Est. 2007)",
     description: "Historical archive and structural engineering encyclopedia of Dubai skyscrapers.",
     images: ["https://dubai-architecture.info/images/hero-dubai-skyline.jpg"],
   },

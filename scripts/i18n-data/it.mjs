@@ -1,21 +1,21 @@
 export const it = {
   "siteTitle": "Architettura di Dubai",
   "siteSubtitle": "Enciclopedia dell'architettura e grattacieli di lusso",
-  "tagline": "Documentiamo lo skyline di Dubai dal 2006. L'ingegneria strutturale incontra le migliori opportunità immobiliari.",
+  "tagline": "Documentiamo lo skyline di Dubai dal 2007. L'ingegneria strutturale incontra le migliori opportunità immobiliari.",
   "nav": {
     "home": "Home",
     "catalog": "Grattacieli",
     "districts": "Distretti",
     "calculator": "Calcolatore ROI",
     "goldenVisa": "Golden Visa",
-    "archive": "Archivio (2006)",
+    "archive": "Archivio (2007)",
     "contactBroker": "Richiedi Unità"
   },
   "hero": {
-    "badge": "Dominio Storico di Riferimento • Dal 2006",
+    "badge": "Dominio Storico di Riferimento • Dal 2007",
     "title": "I capolavori architettonici e i",
     "titleHighlight": "grattacieli iconici di Dubai",
-    "subtitle": "Archivio architettonico indipendente dal 2006: passaporti di ingegneria strutturale, geotecnica delle fondazioni profonde, smorzamento aerodinamico, tariffe DLD e audit degli investimenti.",
+    "subtitle": "Archivio architettonico indipendente dal 2007: passaporti di ingegneria strutturale, geotecnica delle fondazioni profonde, smorzamento aerodinamico, tariffe DLD e audit degli investimenti.",
     "searchPlaceholder": "Cerca torri, architetti o quartieri (es. Burj Khalifa, Foster, Marina)...",
     "ctaCatalog": "Esplora l'Architettura",
     "ctaInvestment": "Opportunità di Investimento",
@@ -347,11 +347,11 @@ export const it = {
     "defaultMessage": "Buongiorno! Vi contatto tramite Dubai-Architecture.info per ricevere dettagli sui grattacieli e sulle migliori opportunità di investimento."
   },
   "footer": {
-    "description": "L'enciclopedia storica di architettura dedicata ai grattacieli di Dubai dal 2006. Documentazione ingegneristica, schede tecniche e consulenza immobiliare abilitata.",
+    "description": "L'enciclopedia storica di architettura dedicata ai grattacieli di Dubai dal 2007. Documentazione ingegneristica, schede tecniche e consulenza immobiliare abilitata.",
     "linksTitle": "Navigazione & Archivio",
     "legalTitle": "Regolamentazione & Aspetti Legali",
     "disclaimer": "Dubai-Architecture.info è un archivio di ricerca indipendente fondato nel 2006. I servizi di intermediazione immobiliare rispettano le normative ufficiali DLD e RERA.",
-    "rightsReserved": "Tutti i diritti riservati. Database storico di architettura dal 2006.",
+    "rightsReserved": "Tutti i diritti riservati. Database storico di architettura dal 2007.",
     "historicalArchiveNote": "Custodiamo il patrimonio architettonico e l'urbanesimo verticale di Dubai da oltre 18 anni."
   }
 };

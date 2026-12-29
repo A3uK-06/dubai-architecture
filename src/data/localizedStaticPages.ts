@@ -27,13 +27,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Institutional Heritage",
     badgeSecondary: "EST. 2006 • Digital Architectural Almanac",
     title: "About the Dubai Architecture Historical Archive",
-    subtitle: "Continuous documentation of Dubai's skyscrapers since 2006: rigorous structural engineering audits, DLD transaction verification, and independent real estate due diligence.",
+    subtitle: "Continuous documentation of Dubai's skyscrapers since 2007: rigorous structural engineering audits, DLD transaction verification, and independent real estate due diligence.",
     sections: [
       {
         tag: "Chapter 01 • Archive Heritage",
-        heading: "1. Documenting Dubai's Skyline Evolution Since 2006",
+        heading: "1. Documenting Dubai's Skyline Evolution Since 2007",
         paragraphs: [
-          "Founded in 2006, Dubai Architecture (dubai-architecture.info) began as an open digital chronicle when Dubai was transforming into the global capital of supertall engineering. While the first foundation piles of Burj Khalifa were being driven, our archive was already documenting structural heights, aerodynamic testing, and construction milestones across Sheikh Zayed Road and Dubai Marina.",
+          "Founded in 2007, Dubai Architecture (dubai-architecture.info) began as an open digital chronicle when Dubai was transforming into the global capital of supertall engineering. While the first foundation piles of Burj Khalifa were being driven, our archive was already documenting structural heights, aerodynamic testing, and construction milestones across Sheikh Zayed Road and Dubai Marina.",
           "Over nearly two decades, we have tracked Dubai's evolution from isolated towers to bioclimatic master communities, cantilevered feats like One Za'abeel, and parametric landmarks like the Museum of the Future.",
         ],
         bullets: [
@@ -60,13 +60,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Институциональное наследие",
     badgeSecondary: "ОСН. В 2006 ГОДУ • Цифровой архитектурный альманах",
     title: "Об архитектурном историческом архиве Dubai Architecture",
-    subtitle: "Непрерывная оцифровка небоскребов Дубая с 2006 года: строгая инженерная экспертиза, кадастровая сверка транзакций DLD и независимый аудит премиальной недвижимости ОАЭ.",
+    subtitle: "Непрерывная оцифровка небоскребов Дубая с 2007 года: строгая инженерная экспертиза, кадастровая сверка транзакций DLD и независимый аудит премиальной недвижимости ОАЭ.",
     sections: [
       {
         tag: "Глава 01 • Наследие архива",
-        heading: "1. Летопись эволюции Дубая: с 2006 года до эпохи мега-высоток",
+        heading: "1. Летопись эволюции Дубая: с 2007 года до эпохи мега-высоток",
         paragraphs: [
-          "Основанный в 2006 году, проект Dubai Architecture (dubai-architecture.info) изначально создавался как открытая цифровая летопись в момент, когда Дубай только начинал превращение в мировую столицу высотного строительства. Когда первые сваи забивались в фундамент Бурдж-Халифа, наш архив уже документировал инженерные инновации Sheikh Zayed Road и Dubai Marina.",
+          "Основанный в 2007 году, проект Dubai Architecture (dubai-architecture.info) изначально создавался как открытая цифровая летопись в момент, когда Дубай только начинал превращение в мировую столицу высотного строительства. Когда первые сваи забивались в фундамент Бурдж-Халифа, наш архив уже документировал инженерные инновации Sheikh Zayed Road и Dubai Marina.",
           "За полных два десятилетия мы проследили трансформацию дубайской архитектуры от отдельных башен до целостных мастер-сообществ, инженерных консолей One Za'abeel и параметрических форм Museum of the Future.",
         ],
         bullets: [
@@ -93,13 +93,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "إرث مؤسسي ومعماري",
     badgeSecondary: "تأسس عام 2006 • الأرشيف المعماري الرقمي",
     title: "عن الأرشيف المعماري التاريخي لدبي (Dubai Architecture)",
-    subtitle: "توثيق مستمر لناطحات سحاب دبي منذ عام 2006: تدقيق هندسي دقيق، ومطابقة لصفقات دائرة الأراضي والأملاك (DLD)، وتقييم مستقل للعقارات الفاخرة في الإمارات.",
+    subtitle: "توثيق مستمر لناطحات سحاب دبي منذ عام 2007: تدقيق هندسي دقيق، ومطابقة لصفقات دائرة الأراضي والأملاك (DLD)، وتقييم مستقل للعقارات الفاخرة في الإمارات.",
     sections: [
       {
         tag: "الفصل 01 • إرث الأرشيف",
-        heading: "1. توثيق تطور أفق دبي منذ عام 2006 حتى عصر الأبراج الشاهقة",
+        heading: "1. توثيق تطور أفق دبي منذ عام 2007 حتى عصر الأبراج الشاهقة",
         paragraphs: [
-          "تأسس مشروع Dubai Architecture (dubai-architecture.info) عام 2006 كسجل رقمي مفتوح في اللحظة التي بدأت فيها دبي تحولها إلى العاصمة العالمية للهندسة الشاهقة. ومنذ وضع الأساسات الأولى لبرج خليفة، كان أرشيفنا يوثق الارتفاعات والاختبارات الهوائية ومعالم شارع الشيخ زايد ودبي مارينا.",
+          "تأسس مشروع Dubai Architecture (dubai-architecture.info) عام 2007 كسجل رقمي مفتوح في اللحظة التي بدأت فيها دبي تحولها إلى العاصمة العالمية للهندسة الشاهقة. ومنذ وضع الأساسات الأولى لبرج خليفة، كان أرشيفنا يوثق الارتفاعات والاختبارات الهوائية ومعالم شارع الشيخ زايد ودبي مارينا.",
           "على مدار قرابة عقدين، رصدنا تطور العمارة في دبي من الأبراج المنفردة إلى المجتمعات المتكاملة والتحف الهندسية مثل ون زعبيل ومتحف المستقبل.",
         ],
         bullets: [
@@ -126,13 +126,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "机构级历史档案",
     badgeSecondary: "创立于 2006 年 • 数字建筑年鉴",
     title: "关于 Dubai Architecture 迪拜建筑历史档案",
-    subtitle: "自 2006 年起持续记录迪拜摩天大楼演进：严谨的结构工程审计、迪拜土地局（DLD）成交核验与独立的阿联酋高端不动产尽职调查。",
+    subtitle: "自 2007 年起持续记录迪拜摩天大楼演进：严谨的结构工程审计、迪拜土地局（DLD）成交核验与独立的阿联酋高端不动产尽职调查。",
     sections: [
       {
         tag: "第一章 • 档案传承",
-        heading: "1. 自 2006 年起见证迪拜天际线演进",
+        heading: "1. 自 2007 年起见证迪拜天际线演进",
         paragraphs: [
-          "创立于 2006 年，Dubai Architecture (dubai-architecture.info) 最初作为开放数字建筑编年史诞生。在哈利法塔打下首批基桩之时，我们的档案便已开始记录谢赫扎耶德路与迪拜码头的工程里程碑。",
+          "创立于 2007 年，Dubai Architecture (dubai-architecture.info) 最初作为开放数字建筑编年史诞生。在哈利法塔打下首批基桩之时，我们的档案便已开始记录谢赫扎耶德路与迪拜码头的工程里程碑。",
           "近二十年来，我们完整追踪了迪拜建筑从单体高楼迈向生态综合社区、One Za'abeel 悬挑奇观与未来博物馆参数化地标的历程。",
         ],
         bullets: [
@@ -159,13 +159,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Institutionelles Archiv",
     badgeSecondary: "GEGR. 2006 • Digitaler Architekturalmanach",
     title: "Über das historische Architekturarchiv Dubai Architecture",
-    subtitle: "Kontinuierliche Dokumentation von Dubais Wolkenkratzern seit 2006: unabhängige Bauwerksprüfung, DLD-Transaktionsabgleich und fundierte Immobilien-Analysen.",
+    subtitle: "Kontinuierliche Dokumentation von Dubais Wolkenkratzern seit 2007: unabhängige Bauwerksprüfung, DLD-Transaktionsabgleich und fundierte Immobilien-Analysen.",
     sections: [
       {
         tag: "Kapitel 01 • Archivgeschichte",
-        heading: "1. Chronik der Skyline Dubais seit 2006",
+        heading: "1. Chronik der Skyline Dubais seit 2007",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) wurde 2006 als offenes digitales Archiv gegründet, als Dubai zur Welthauptstadt des Hochhausbaus aufstieg. Schon beim Bau der Fundamente des Burj Khalifa dokumentierten wir Höhen, Windkanaltests und Meilensteine entlang der Sheikh Zayed Road und in Dubai Marina.",
+          "Dubai Architecture (dubai-architecture.info) wurde 2007 als offenes digitales Archiv gegründet, als Dubai zur Welthauptstadt des Hochhausbaus aufstieg. Schon beim Bau der Fundamente des Burj Khalifa dokumentierten wir Höhen, Windkanaltests und Meilensteine entlang der Sheikh Zayed Road und in Dubai Marina.",
           "Über nahezu zwei Jahrzehnte haben wir die Entwicklung von Einzelhochhäusern hin zu nachhaltigen Stadtquartieren, One Za'abeel und dem Museum of the Future begleitet.",
         ],
         bullets: [
@@ -192,13 +192,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Patrimoine Institutionnel",
     badgeSecondary: "FONDÉ EN 2006 • Almanach Architectural Numérique",
     title: "À propos des archives historiques Dubai Architecture",
-    subtitle: "Documentation continue des gratte-ciel de Dubaï depuis 2006 : audits d'ingénierie rigoureux, vérification des transactions DLD et analyse immobilière indépendante.",
+    subtitle: "Documentation continue des gratte-ciel de Dubaï depuis 2007 : audits d'ingénierie rigoureux, vérification des transactions DLD et analyse immobilière indépendante.",
     sections: [
       {
         tag: "Chapitre 01 • Héritage des archives",
-        heading: "1. Chronique de l'évolution de Dubaï depuis 2006",
+        heading: "1. Chronique de l'évolution de Dubaï depuis 2007",
         paragraphs: [
-          "Fondé en 2006, Dubai Architecture (dubai-architecture.info) a vu le jour comme chronique numérique ouverte au moment où Dubaï devenait la capitale mondiale des tours géantes. Dès les premières fondations de Burj Khalifa, nos archives documentaient déjà Sheikh Zayed Road et Dubai Marina.",
+          "Fondé en 2007, Dubai Architecture (dubai-architecture.info) a vu le jour comme chronique numérique ouverte au moment où Dubaï devenait la capitale mondiale des tours géantes. Dès les premières fondations de Burj Khalifa, nos archives documentaient déjà Sheikh Zayed Road et Dubai Marina.",
           "En près de deux décennies, nous avons suivi la transformation architecturale de Dubaï jusqu'aux prouesses de One Za'abeel et du Museum of the Future.",
         ],
         bullets: [
@@ -225,13 +225,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Patrimonio Istituzionale",
     badgeSecondary: "FONDATO NEL 2006 • Almanacco Architettonico Digitale",
     title: "Informazioni sull'archivio storico Dubai Architecture",
-    subtitle: "Documentazione continua dei grattacieli di Dubai dal 2006: audit ingegneristici rigorosi, verifica delle transazioni DLD e analisi immobiliare indipendente.",
+    subtitle: "Documentazione continua dei grattacieli di Dubai dal 2007: audit ingegneristici rigorosi, verifica delle transazioni DLD e analisi immobiliare indipendente.",
     sections: [
       {
         tag: "Capitolo 01 • Storia dell'archivio",
-        heading: "1. Cronaca dello skyline di Dubai dal 2006",
+        heading: "1. Cronaca dello skyline di Dubai dal 2007",
         paragraphs: [
-          "Fondato nel 2006, Dubai Architecture (dubai-architecture.info) è nato come archivio digitale aperto mentre Dubai diventava la capitale mondiale dell'ingegneria verticale. Già durante le fondamenta del Burj Khalifa documentavamo altezze e innovazioni lungo Sheikh Zayed Road e Dubai Marina.",
+          "Fondato nel 2007, Dubai Architecture (dubai-architecture.info) è nato come archivio digitale aperto mentre Dubai diventava la capitale mondiale dell'ingegneria verticale. Già durante le fondamenta del Burj Khalifa documentavamo altezze e innovazioni lungo Sheikh Zayed Road e Dubai Marina.",
           "In quasi vent'anni abbiamo seguito l'evoluzione di Dubai fino a icone come One Za'abeel e il Museum of the Future.",
         ],
         bullets: [
@@ -258,13 +258,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "Kurumsal Mimari Arşiv",
     badgeSecondary: "KURULUŞ 2006 • Dijital Mimari Almanak",
     title: "Dubai Architecture Tarihsel Mimari Arşivi Hakkında",
-    subtitle: "2006'dan bu yana Dubai gökdelenlerinin kesintisiz belgelenmesi: bağımsız mühendislik denetimi, DLD işlem doğrulaması ve objektif gayrimenkul analizi.",
+    subtitle: "2007'dan bu yana Dubai gökdelenlerinin kesintisiz belgelenmesi: bağımsız mühendislik denetimi, DLD işlem doğrulaması ve objektif gayrimenkul analizi.",
     sections: [
       {
         tag: "Bölüm 01 • Arşiv Mirası",
-        heading: "1. 2006'dan Günümüze Dubai Silüetinin Evrimi",
+        heading: "1. 2007'dan Günümüze Dubai Silüetinin Evrimi",
         paragraphs: [
-          "2006 yılında kurulan Dubai Architecture (dubai-architecture.info), Dubai'nin yüksek yapı mühendisliğinin küresel başkentine dönüştüğü yıllarda açık bir dijital arşiv olarak doğdu. Burj Khalifa'nın ilk temel kazıkları çakılırken Sheikh Zayed Yolu ve Dubai Marina projelerini belgeliyorduk.",
+          "2007 yılında kurulan Dubai Architecture (dubai-architecture.info), Dubai'nin yüksek yapı mühendisliğinin küresel başkentine dönüştüğü yıllarda açık bir dijital arşiv olarak doğdu. Burj Khalifa'nın ilk temel kazıkları çakılırken Sheikh Zayed Yolu ve Dubai Marina projelerini belgeliyorduk.",
           "Yaklaşık yirmi yıldır tekil kulelerden bütüncül yaşam alanlarına, One Za'abeel'e ve Gelecek Müzesi'ne uzanan dönüşümü kayıt altına alıyoruz.",
         ],
         bullets: [
@@ -291,13 +291,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "संस्थागत विरासत",
     badgeSecondary: "स्थापना 2006 • डिजिटल वास्तुशिल्प संग्रह",
     title: "Dubai Architecture ऐतिहासिक वास्तुशिल्प संग्रह के बारे में",
-    subtitle: "2006 से दुबई की गगनचुंबी इमारतों का निरंतर दस्तावेज़ीकरण: कठोर इंजीनियरिंग ऑडिट, DLD लेनदेन सत्यापन और स्वतंत्र रियल एस्टेट विश्लेषण।",
+    subtitle: "2007 से दुबई की गगनचुंबी इमारतों का निरंतर दस्तावेज़ीकरण: कठोर इंजीनियरिंग ऑडिट, DLD लेनदेन सत्यापन और स्वतंत्र रियल एस्टेट विश्लेषण।",
     sections: [
       {
         tag: "अध्याय 01 • संग्रह की विरासत",
-        heading: "1. 2006 से दुबई की स्काईलाइन का दस्तावेज़ीकरण",
+        heading: "1. 2007 से दुबई की स्काईलाइन का दस्तावेज़ीकरण",
         paragraphs: [
-          "2006 में स्थापित, Dubai Architecture (dubai-architecture.info) की शुरुआत एक खुले डिजिटल संग्रह के रूप में हुई जब दुबई ऊंची इमारतों की वैश्विक राजधानी बन रहा था। बुर्ज खलीफा की नींव के समय से ही हमारा संग्रह शेख जायद रोड और दुबई मरीना की इंजीनियरिंग उपलब्धियों को दर्ज कर रहा है।",
+          "2007 में स्थापित, Dubai Architecture (dubai-architecture.info) की शुरुआत एक खुले डिजिटल संग्रह के रूप में हुई जब दुबई ऊंची इमारतों की वैश्विक राजधानी बन रहा था। बुर्ज खलीफा की नींव के समय से ही हमारा संग्रह शेख जायद रोड और दुबई मरीना की इंजीनियरिंग उपलब्धियों को दर्ज कर रहा है।",
           "लगभग दो दशकों में हमने वन ज़ाबील और म्यूजियम ऑफ द फ्यूचर जैसी आधुनिक उपलब्धियों तक दुबई के वास्तुशिल्प विकास को सहेजा है।",
         ],
         bullets: [
@@ -324,13 +324,13 @@ export const ABOUT_PAGE_I18N: Record<LanguageCode, StaticPageContent> = {
     badgePrimary: "ادارہ جاتی ورثہ",
     badgeSecondary: "قیام 2006 • ڈیجیٹل تعمیراتی آرکائیو",
     title: "دبئی آرکیٹیکچر تاریخی آرکائیو کے بارے میں",
-    subtitle: "2006 سے دبئی کی فلک بوس عمارتوں کی مسلسل دستاویزات: مستند انجینئرنگ آڈٹ، ڈی ایل ڈی ٹرانزیکشنز کی تصدیق اور غیر جانبدارانہ رئیل اسٹیٹ تجزیہ۔",
+    subtitle: "2007 سے دبئی کی فلک بوس عمارتوں کی مسلسل دستاویزات: مستند انجینئرنگ آڈٹ، ڈی ایل ڈی ٹرانزیکشنز کی تصدیق اور غیر جانبدارانہ رئیل اسٹیٹ تجزیہ۔",
     sections: [
       {
         tag: "باب 01 • آرکائیو کا ورثہ",
-        heading: "1. 2006 سے دبئی کے افق کے ارتقاء کی تاریخ",
+        heading: "1. 2007 سے دبئی کے افق کے ارتقاء کی تاریخ",
         paragraphs: [
-          "2006 میں قائم ہونے والا Dubai Architecture (dubai-architecture.info) ایک کھلے ڈیجیٹل آرکائیو کے طور پر شروع ہوا جب دبئی بلند عمارتوں کا عالمی مرکز بن رہا تھا۔ برج خلیفہ کی بنیادوں کے وقت سے ہی ہمارا آرکائیو شیخ زاید روڈ اور دبئی مرینا کے منصوبوں کو محفوظ کر رہا ہے۔",
+          "2007 میں قائم ہونے والا Dubai Architecture (dubai-architecture.info) ایک کھلے ڈیجیٹل آرکائیو کے طور پر شروع ہوا جب دبئی بلند عمارتوں کا عالمی مرکز بن رہا تھا۔ برج خلیفہ کی بنیادوں کے وقت سے ہی ہمارا آرکائیو شیخ زاید روڈ اور دبئی مرینا کے منصوبوں کو محفوظ کر رہا ہے۔",
           "تقریباً دو دہائیوں کے دوران ہم نے ون زعبيل اور میوزیم آف دی فیوچر جیسے جدید شاہکاروں تک دبئی کی تعمیراتی ترقی کو ریکارڈ کیا ہے۔",
         ],
         bullets: [
@@ -366,7 +366,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Article 01 • Institutional Status",
         heading: "1. Independent Architectural Directory & Research Portal",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) is an independent architectural archive and analytical research portal established in 2006. We are not a property developer and we never hold client funds.",
+          "Dubai Architecture (dubai-architecture.info) is an independent architectural archive and analytical research portal established in 2007. We are not a property developer and we never hold client funds.",
           "All architectural audits, floor plans, and engineering specifications are published strictly for research and informational purposes.",
         ],
       },
@@ -395,7 +395,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Статья 01 • Институциональный статус",
         heading: "1. Независимый архитектурный каталог и исследовательский ресурс",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) является независимым архитектурным каталогом и аналитической платформой, основанной в 2006 году. Мы не являемся застройщиком и не принимаем средства клиентов.",
+          "Dubai Architecture (dubai-architecture.info) является независимым архитектурным каталогом и аналитической платформой, основанной в 2007 году. Мы не являемся застройщиком и не принимаем средства клиентов.",
           "Все архитектурные аудиты, планировки и инженерные характеристики публикуются исключительно в исследовательских и информационных целях.",
         ],
       },
@@ -424,7 +424,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "المادة 01 • الصفة المؤسسية",
         heading: "1. دليل معماري مستقل ومنصة أبحاث وتحليلات",
         paragraphs: [
-          "تعمل منصة Dubai Architecture (dubai-architecture.info) كأرشيف معماري مستقل ومنصة أبحاث تأسست عام 2006. نحن لسنا مطوراً عقارياً ولا نحتفظ بأموال العملاء.",
+          "تعمل منصة Dubai Architecture (dubai-architecture.info) كأرشيف معماري مستقل ومنصة أبحاث تأسست عام 2007. نحن لسنا مطوراً عقارياً ولا نحتفظ بأموال العملاء.",
           "تُنشر جميع التدقيقات المعمارية والمخططات والمواصفات الهندسية لأغراض بحثية ومعلوماتية بحتة.",
         ],
       },
@@ -453,7 +453,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "第一条 • 机构定位",
         heading: "1. 独立建筑档案与研究分析平台",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) 是创立于 2006 年的独立建筑百科与工程研究平台。本平台并非开发商，也不经手或托管任何客户资金。",
+          "Dubai Architecture (dubai-architecture.info) 是创立于 2007 年的独立建筑百科与工程研究平台。本平台并非开发商，也不经手或托管任何客户资金。",
           "所有建筑审计、户型图与工程参数均仅用于研究与信息参考。",
         ],
       },
@@ -482,7 +482,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Artikel 01 • Institutioneller Status",
         heading: "1. Unabhängiges Architekturverzeichnis & Forschungsportal",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) ist ein 2006 gegründetes unabhängiges Architekturarchiv und Analyseportal. Wir sind kein Bauträger und verwalten keine Kundengelder.",
+          "Dubai Architecture (dubai-architecture.info) ist ein 2007 gegründetes unabhängiges Architekturarchiv und Analyseportal. Wir sind kein Bauträger und verwalten keine Kundengelder.",
           "Alle Architektur-Audits, Grundrisse und technischen Daten dienen ausschließlich Informations- und Forschungszwecken.",
         ],
       },
@@ -511,7 +511,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Article 01 • Statut institutionnel",
         heading: "1. Répertoire architectural indépendant et portail de recherche",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) est une archive architecturale et une plateforme d'analyse indépendante fondée en 2006. Nous ne sommes pas promoteur et ne détenons aucun fonds client.",
+          "Dubai Architecture (dubai-architecture.info) est une archive architecturale et une plateforme d'analyse indépendante fondée en 2007. Nous ne sommes pas promoteur et ne détenons aucun fonds client.",
           "Tous les audits, plans et fiches techniques sont publiés exclusivement à des fins d'information et de recherche.",
         ],
       },
@@ -540,7 +540,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Articolo 01 • Status istituzionale",
         heading: "1. Archivio architettonico indipendente e portale di ricerca",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) è un archivio architettonico e portale di analisi indipendente fondato nel 2006. Non siamo uno sviluppatore immobiliare e non deteniamo fondi dei clienti.",
+          "Dubai Architecture (dubai-architecture.info) è un archivio architettonico e portale di analisi indipendente fondato nel 2007. Non siamo uno sviluppatore immobiliare e non deteniamo fondi dei clienti.",
           "Tutti gli audit, le planimetrie e le specifiche tecniche sono pubblicati esclusivamente a scopo informativo e di ricerca.",
         ],
       },
@@ -569,7 +569,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "Madde 01 • Kurumsal Statü",
         heading: "1. Bağımsız Mimari Katalog ve Araştırma Platformu",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info), 2006 yılında kurulmuş bağımsız bir mimari arşiv ve analiz platformudur. İnşaat geliştiricisi değiliz ve müşteri fonu tutmayız.",
+          "Dubai Architecture (dubai-architecture.info), 2007 yılında kurulmuş bağımsız bir mimari arşiv ve analiz platformudur. İnşaat geliştiricisi değiliz ve müşteri fonu tutmayız.",
           "Tüm mimari denetimler, kat planları ve teknik özellikler yalnızca araştırma ve bilgilendirme amaçlı yayınlanır.",
         ],
       },
@@ -598,7 +598,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "अनुच्छेद 01 • संस्थागत स्थिति",
         heading: "1. स्वतंत्र वास्तुशिल्प निर्देशिका और अनुसंधान पोर्टल",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) 2006 में स्थापित एक स्वतंत्र वास्तुशिल्प संग्रह और अनुसंधान मंच है। हम संपत्ति डेवलपर नहीं हैं और न ही ग्राहकों की धनराशि रखते हैं।",
+          "Dubai Architecture (dubai-architecture.info) 2007 में स्थापित एक स्वतंत्र वास्तुशिल्प संग्रह और अनुसंधान मंच है। हम संपत्ति डेवलपर नहीं हैं और न ही ग्राहकों की धनराशि रखते हैं।",
           "सभी वास्तुशिल्प ऑडिट, फ्लोर प्लान और इंजीनियरिंग विवरण केवल अनुसंधान और जानकारी के उद्देश्य से प्रकाशित किए जाते हैं।",
         ],
       },
@@ -627,7 +627,7 @@ export const AFFILIATE_DISCLOSURE_I18N: Record<LanguageCode, StaticPageContent> 
         tag: "دفعہ 01 • ادارہ جاتی حیثیت",
         heading: "1. آزاد تعمیراتی ڈائریکٹری اور تحقیقی پلیٹ فارم",
         paragraphs: [
-          "Dubai Architecture (dubai-architecture.info) 2006 میں قائم ہونے والا ایک آزاد تعمیراتی آرکائیو اور تحقیقی پورٹل ہے۔ ہم پراپرٹی ڈویلپر نہیں ہیں اور نہ ہی کلائنٹس کی رقوم رکھتے ہیں۔",
+          "Dubai Architecture (dubai-architecture.info) 2007 میں قائم ہونے والا ایک آزاد تعمیراتی آرکائیو اور تحقیقی پورٹل ہے۔ ہم پراپرٹی ڈویلپر نہیں ہیں اور نہ ہی کلائنٹس کی رقوم رکھتے ہیں۔",
           "تمام تعمیراتی آڈٹ، فلور پلانز اور انجینئرنگ تفصیلات صرف تحقیق اور معلومات کے لیے شائع کی جاتی ہیں۔",
         ],
       },

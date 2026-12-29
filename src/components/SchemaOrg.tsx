@@ -43,7 +43,7 @@ export default function SchemaOrg({
         name: "Dubai Architecture",
         alternateName: "Dubai Architecture & Skyscrapers Encyclopedia",
         description:
-          "Historical encyclopedia of Dubai skyscrapers and architectural heritage since 2006, connecting investors with premium property allocations.",
+          "Historical encyclopedia of Dubai skyscrapers and architectural heritage since 2007, connecting investors with premium property allocations.",
         inLanguage: ["en", "ru", "ar", "hi", "zh", "de", "fr", "ur", "it", "tr"],
         potentialAction: {
           "@type": "SearchAction",
@@ -56,7 +56,7 @@ export default function SchemaOrg({
         "@id": `${BASE_URL}/#organization`,
         name: "Dubai Architecture",
         url: `${BASE_URL}/`,
-        foundingDate: "2006",
+        foundingDate: "2007",
         logo: `${BASE_URL}/icon.svg`,
         sameAs: [
           "https://en.wikipedia.org/wiki/Architecture_of_Dubai",
@@ -462,8 +462,8 @@ export default function SchemaOrg({
           "@type": "AboutPage",
           "@id": `${BASE_URL}/about/#webpage`,
           url: `${BASE_URL}/about/`,
-          name: "About Dubai Architecture Archive (Est. 2006)",
-          description: "Historical archive and structural engineering encyclopedia of Dubai skyscrapers, established in 2006.",
+          name: "About Dubai Architecture Archive (Est. 2007)",
+          description: "Historical archive and structural engineering encyclopedia of Dubai skyscrapers, established in 2007.",
           isPartOf: { "@id": `${BASE_URL}/#website` },
           about: { "@id": `${BASE_URL}/#organization` },
         },

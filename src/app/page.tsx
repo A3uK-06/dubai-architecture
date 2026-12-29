@@ -535,7 +535,7 @@ export default function Home() {
                       {(HOME_I18N[lang] || HOME_I18N.en).heritageTitle}
                     </span>
                     <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#F1F5F9] text-[#475569] border border-[#CBD5E1]">
-                      EST. 2006
+                      EST. 2007
                     </span>
                   </div>
                   <div className="text-[11px] text-[#64748B] mt-0.5">

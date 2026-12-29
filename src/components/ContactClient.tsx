@@ -69,7 +69,7 @@ export default function ContactClient() {
 
               <div className="p-3.5 rounded-xl bg-white border border-[#DDD7CA]">
                 <div className="text-[#78716C]">{tC.archiveRegistryLabel}</div>
-                <div className="text-sm font-bold text-[#1C1917] mt-0.5">DUB-ARCH-EST-2006</div>
+                <div className="text-sm font-bold text-[#1C1917] mt-0.5">DUB-ARCH-EST-2007</div>
               </div>
 
               <div className="p-3.5 rounded-xl bg-white border border-[#DDD7CA]">

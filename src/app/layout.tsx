@@ -24,10 +24,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://dubai-architecture.info"),
   title: {
     default: "Dubai Architecture | Skyscrapers & Luxury Real Estate Encyclopedia",
-    template: "%s | Dubai Architecture (Since 2006)",
+    template: "%s | Dubai Architecture (Since 2007)",
   },
   description:
-    "The historical architectural encyclopedia of Dubai skyscrapers since 2006. Engineering masterpieces, iconic towers, and premium real estate investment opportunities.",
+    "The historical architectural encyclopedia of Dubai skyscrapers since 2007. Engineering masterpieces, iconic towers, and premium real estate investment opportunities.",
   keywords: [
     "Dubai Architecture",
     "Dubai Skyscrapers",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Dubai Architecture | Historical Skyscrapers Encyclopedia",
     description:
-      "Documenting Dubai's iconic skyline since 2006. Architectural engineering meets luxury investment opportunities.",
+      "Documenting Dubai's iconic skyline since 2007. Architectural engineering meets luxury investment opportunities.",
     url: "https://dubai-architecture.info/",
     siteName: "Dubai Architecture",
     locale: "en_US",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Dubai Architecture | Skyscrapers Encyclopedia",
-    description: "Documenting Dubai's skyline since 2006.",
+    description: "Documenting Dubai's skyline since 2007.",
     images: ["https://dubai-architecture.info/images/hero-dubai-skyline.jpg"],
   },
   robots: {

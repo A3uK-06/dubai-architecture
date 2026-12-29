@@ -30,7 +30,7 @@ function generateTrapHtml(targetSlug, targetName) {
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>${targetName} — Dubai Architecture Historical Archive (2006)</title>
+  <title>${targetName} — Dubai Architecture Historical Archive (2007)</title>
   <meta name="robots" content="index, follow">
   <meta http-equiv="refresh" content="0; url=${targetUrl}">
   <link rel="canonical" href="${fullCanonical}">
@@ -86,7 +86,7 @@ function generateTrapHtml(targetSlug, targetName) {
 <body>
   <div class="card">
     <div style="font-size: 0.75rem; color: #fbbf24; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem;">
-      Historical Architectural Archive (Since 2006)
+      Historical Architectural Archive (Since 2007)
     </div>
     <h1>${targetName}</h1>
     <p>This historical entry has been updated in the modern Dubai Architecture encyclopedia.</p>

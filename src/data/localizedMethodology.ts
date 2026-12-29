@@ -31,7 +31,7 @@ export interface MethodologyI18nLabels {
 export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   en: {
     badge: "E-E-A-T & Regulatory Compliance",
-    badgeEst: "EST. 2006 • Dubai Land Department",
+    badgeEst: "EST. 2007 • Dubai Land Department",
     title: "Analytical Methodology, Data Verification & Regulatory Status",
     subtitle: "Transparent valuation frameworks, empirical data validation procedures, and official licensing compliance with accredited UAE brokerage partners.",
     sec1Title: "1. Yield Calculation Framework (Gross vs Net Return)",
@@ -58,7 +58,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   ru: {
     badge: "E-E-A-T & DLD Compliance",
-    badgeEst: "ОСН. В 2006 ГОДУ • Dubai Land Department",
+    badgeEst: "ОСН. В 2007 ГОДУ • Dubai Land Department",
     title: "Методология расчетов, источники данных и правовой статус",
     subtitle: "Прозрачные алгоритмы оценки инвестиционной привлекательности, регламент сбора данных и структура партнерства с лицензированными брокерами ОАЭ.",
     sec1Title: "1. Методология расчета доходности (валовая и чистая)",
@@ -85,7 +85,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   ar: {
     badge: "الامتثال التنظيمي ومعايير E-E-A-T",
-    badgeEst: "تأسس في 2006 • دائرة الأراضي والأملاك بدبي",
+    badgeEst: "تأسس في 2007 • دائرة الأراضي والأملاك بدبي",
     title: "منهجية التحليل والتحقق من البيانات والوضع القانوني",
     subtitle: "أطر التقييم الشفافة، وإجراءات تدقيق البيانات الواقعية، والامتثال للوائح دائرة الأراضي والأملاك والشراكة مع الوسطاء المعتمدين.",
     sec1Title: "1. منهجية حساب العائد الاستثماري (الإجمالي مقابل الصافي)",
@@ -112,7 +112,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   zh: {
     badge: "E-E-A-T 权威合规认证",
-    badgeEst: "创立于 2006 年 • 迪拜土地局 DLD 官方监管",
+    badgeEst: "创立于 2007 年 • 迪拜土地局 DLD 官方监管",
     title: "投资分析测算方法学、数据核验机制与法规合规说明",
     subtitle: "透明的资产估值分析框架、严谨的客观数据核实验证流程，以及与阿联酋持牌经纪机构的深度战略合作。",
     sec1Title: "1. 投资回报率（ROI）测算框架：毛回报 vs 净回报",
@@ -139,7 +139,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   de: {
     badge: "E-E-A-T & DLD-Regulierungskonformität",
-    badgeEst: "GEGR. 2006 • Dubai Land Department",
+    badgeEst: "GEGR. 2007 • Dubai Land Department",
     title: "Berechnungsmethodik, Datenverifikation und Rechtsstatus",
     subtitle: "Transparente Bewertungsmodelle, empirische Datenüberprüfung und vollständige Regulierungskonformität mit lizenzierten Maklerpartnern der VAE.",
     sec1Title: "1. Rendite-Berechnungsmethodik (Brutto- vs. Netto-Rendite)",
@@ -166,7 +166,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   fr: {
     badge: "Conformité Réglementaire E-E-A-T & DLD",
-    badgeEst: "FONDÉ EN 2006 • Dubai Land Department",
+    badgeEst: "FONDÉ EN 2007 • Dubai Land Department",
     title: "Méthodologie d'Analyse, Vérification des Données et Cadre Légal",
     subtitle: "Modèles d'évaluation transparents, protocoles de vérification empirique et conformité intégrale avec les agences de courtage agréées aux Émirats.",
     sec1Title: "1. Méthodologie du Rendement Locatif (Brut vs Net)",
@@ -193,7 +193,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   it: {
     badge: "Conformità Regolamentare E-E-A-T & DLD",
-    badgeEst: "FONDATO NEL 2006 • Dubai Land Department",
+    badgeEst: "FONDATO NEL 2007 • Dubai Land Department",
     title: "Metodologia di Calcolo, Verifica dei Dati e Quadro Giuridico",
     subtitle: "Modelli di valutazione trasparenti, procedure di audit empirico dei dati e piena conformità con i broker autorizzati degli Emirati Arabi Uniti.",
     sec1Title: "1. Metodologia di Calcolo del Rendimento (Lordo vs Netto)",
@@ -220,7 +220,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   tr: {
     badge: "E-E-A-T & DLD Mevzuat Uyumluluğu",
-    badgeEst: "KURULUŞ: 2006 • Dubai Arazi Departmanı (DLD)",
+    badgeEst: "KURULUŞ: 2007 • Dubai Arazi Departmanı (DLD)",
     title: "Analitik Metodoloji, Veri Doğrulama ve Yasal Statü",
     subtitle: "Şeffaf değerleme modelleri, ampirik veri doğrulama prosedürleri ve BAE lisanslı emlak brokerlarıyla resmi mevzuat ortaklığı.",
     sec1Title: "1. Getiri Hesaplama Metodolojisi (Brüt ve Net Getiri)",
@@ -247,7 +247,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   hi: {
     badge: "E-E-A-T और डीएलडी विनियामक अनुपालन",
-    badgeEst: "स्थापना 2006 • दुबई भूमि विभाग (DLD)",
+    badgeEst: "स्थापना 2007 • दुबई भूमि विभाग (DLD)",
     title: "विश्लेषणात्मक कार्यप्रणाली, डेटा सत्यापन और कानूनी स्थिति",
     subtitle: "पारदर्शी मूल्यांकन ढांचा, अनुभवजन्य डेटा सत्यापन प्रक्रियाएं और यूएई के लाइसेंस प्राप्त ब्रोकरेज भागीदारों के साथ आधिकारिक अनुपालन।",
     sec1Title: "1. रिटर्न गणना पद्धति (सकल बनाम शुद्ध रिटर्न)",
@@ -274,7 +274,7 @@ export const METHODOLOGY_I18N: Record<LanguageCode, MethodologyI18nLabels> = {
   },
   ur: {
     badge: "E-E-A-T اور ڈی ایل ڈی قانونی ضوابط کی پابندی",
-    badgeEst: "قیام 2006 • دبئی لینڈ ڈیپارٹمنٹ",
+    badgeEst: "قیام 2007 • دبئی لینڈ ڈیپارٹمنٹ",
     title: "تجزیاتی طریقہ کار، ڈیٹا کی توثیق اور قانونی حیثیت",
     subtitle: "شفاف مالیاتی ماڈلز، زمینی ڈیٹا کی توثیقی طریقہ کار اور متحدہ عرب امارات کے لائسنس یافتہ بروکر پارٹنرز کے ساتھ باقاعدہ تعمیل۔",
     sec1Title: "1. منافع کے تخمینے کا طریقہ کار (مجموعی بمقابلہ خالص آمدنی)",

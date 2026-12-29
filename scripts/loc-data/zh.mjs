@@ -12,7 +12,7 @@ export const BUILDINGS_ZH = {
       "超过26,000块手工切割的高反光隔热幕墙玻璃",
       "设有全球首家阿玛尼酒店 (Armani Hotel) 及全球最高观景台"
     ],
-    historicalNote: "自2006年以'迪拜塔'之名动工以来，一直是dubai-architecture.info档案的核心研究对象。",
+    historicalNote: "自2007年以'迪拜塔'之名动工以来，一直是dubai-architecture.info档案的核心研究对象。",
     structuralSystem: "高强混凝土核心筒配周边扶壁与伸臂桁架系统"
   },
   "emirates-towers": {
@@ -27,7 +27,7 @@ export const BUILDINGS_ZH = {
       "迪拜金融心脏地带标志性的凯旋门意象",
       "沿建筑外轮廓垂直穿梭的全景玻璃高速电梯"
     ],
-    historicalNote: "自2006年本档案库建立第一天起即收录的旗舰级经典建筑。",
+    historicalNote: "自2007年本档案库建立第一天起即收录的旗舰级经典建筑。",
     structuralSystem: "钢与混凝土组合结构，顶部设大型空间三角形钢桁架"
   },
   "burj-al-arab": {

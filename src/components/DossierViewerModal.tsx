@@ -119,7 +119,7 @@ export default function DossierViewerModal({
           <div className="border-b-2 border-[#0F172A] pb-6 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
             <div>
               <div className="text-xs font-mono font-bold uppercase tracking-widest text-[#8C6A48]">
-                Dubai Architecture Heritage Registry • Est. 2006
+                Dubai Architecture Heritage Registry • Est. 2007
               </div>
               <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight mt-1 font-heading">
                 {building.name}
