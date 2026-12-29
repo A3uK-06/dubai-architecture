@@ -1,0 +1,320 @@
+#!/usr/bin/env node
+
+/**
+ * Free RSS -> Keyword Filter -> Gemini AI Draft -> Discord Webhook monitor.
+ * Zero external npm dependencies (requires Node.js 18+).
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { FEEDS, KEYWORDS, SITE_LINKS, WARMUP_LEVELS } from "./config.mjs";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const STATE_PATH = path.join(__dirname, "state.json");
+const ENV_PATH = path.join(__dirname, ".env");
+
+function loadEnv() {
+  if (!fs.existsSync(ENV_PATH)) return;
+  const lines = fs.readFileSync(ENV_PATH, "utf8").split(/\r?\n/);
+  for (const line of lines) {
+    const match = line.match(/^\s*([\w.-]+)\s*=\s*(.*)?\s*$/);
+    if (!match) continue;
+    const key = match[1];
+    let val = (match[2] || "").trim();
+    if (
+      (val.startsWith('"') && val.endsWith('"')) ||
+      (val.startsWith("'") && val.endsWith("'"))
+    ) {
+      val = val.slice(1, -1);
+    }
+    if (!process.env[key]) process.env[key] = val;
+  }
+}
+
+loadEnv();
+
+const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_URL || "";
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const MAX_ITEMS_PER_RUN = Number(process.env.MAX_ITEMS_PER_RUN || "5");
+const DRY_RUN = process.argv.includes("--dry-run");
+
+function loadState() {
+  if (!fs.existsSync(STATE_PATH)) {
+    return { seen: [], initialized: false };
+  }
+  try {
+    return JSON.parse(fs.readFileSync(STATE_PATH, "utf8"));
+  } catch {
+    return { seen: [], initialized: false };
+  }
+}
+
+function saveState(state) {
+  // Keep only the last 1000 seen IDs so state.json stays tiny
+  state.seen = state.seen.slice(-1000);
+  fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), "utf8");
+}
+
+function decodeXml(str = "") {
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractTag(block, tag) {
+  const re = new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, "i");
+  const m = block.match(re);
+  return m ? decodeXml(m[1]) : "";
+}
+
+function extractAtomLink(block) {
+  const m = block.match(/<link[^>]*href=["']([^"']+)["'][^>]*>/i);
+  if (m) return decodeXml(m[1]);
+  return extractTag(block, "link");
+}
+
+function parseFeed(xml) {
+  const items = [];
+  // Atom (<entry>) — used by Reddit & Google Alerts
+  const entries = xml.match(/<entry[\s\S]*?<\/entry>/gi) || [];
+  for (const entry of entries) {
+    const title = extractTag(entry, "title");
+    const link = extractAtomLink(entry);
+    const id = extractTag(entry, "id") || link || title;
+    const summary =
+      extractTag(entry, "content") || extractTag(entry, "summary") || "";
+    if (link) items.push({ id, title, link, summary: summary.slice(0, 1200) });
+  }
+  if (items.length > 0) return items;
+
+  // Classic RSS (<item>)
+  const rssItems = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
+  for (const item of rssItems) {
+    const title = extractTag(item, "title");
+    const link = extractTag(item, "link");
+    const id = extractTag(item, "guid") || link || title;
+    const summary =
+      extractTag(item, "description") || extractTag(item, "content:encoded") || "";
+    if (link) items.push({ id, title, link, summary: summary.slice(0, 1200) });
+  }
+  return items;
+}
+
+function matchesKeywords(item, skipFilter) {
+  if (skipFilter) return true;
+  const haystack = `${item.title} ${item.summary}`.toLowerCase();
+  return KEYWORDS.some((kw) => haystack.includes(kw.toLowerCase()));
+}
+
+async function generateDraft({ feed, item }) {
+  const warmup = WARMUP_LEVELS[feed.platform] || "new";
+  const linkRule =
+    warmup === "new"
+      ? "Account warmup level is NEW: DO NOT include any URL or mention the website name at all."
+      : warmup === "warming"
+        ? "Account warmup level is WARMING: Do NOT include a URL unless the post explicitly asks for a comparison table, calculator, or Golden Visa breakdown (at most ~1 in 5 replies)."
+        : "Account warmup level is TRUSTED: You may naturally include ONE relevant URL from the list below as a data source, never as a sales pitch.";
+
+  const linksBlock =
+    warmup === "new"
+      ? "(Links disabled for NEW accounts.)"
+      : SITE_LINKS.map((l) => `- ${l.url} — ${l.topic}`).join("\n");
+
+  const prompt = `You help a human contributor write natural, helpful, non-spammy replies on real estate & architecture discussions about Dubai.
+
+Platform: ${feed.platform} (${feed.name})
+${linkRule}
+
+Available reference pages (use ONLY if allowed and directly relevant):
+${linksBlock}
+
+Post title: ${item.title}
+Post excerpt: ${item.summary}
+Post URL: ${item.link}
+
+Strict style rules:
+1. Write the reply in the EXACT SAME LANGUAGE as the original post (e.g. EN, DE, FR, AR).
+2. Sound like a real, slightly opinionated human — NOT an AI assistant.
+   - FORBIDDEN: "Great question!", "Here's the breakdown:", "In conclusion", "Let's dive in", excessive em-dashes, bullet lists with bold labels.
+   - Keep it concise (2–5 sentences), natural rhythm, concrete observations.
+3. Humor / humanity (ONLY when appropriate and light; skip humor if the post is strictly serious or sensitive):
+   - You MAY add a friendly joke, light irony, cultural/meme allusion, or playful self-deprecating line (e.g., joking about massive budgets like "which cartel do I need to join to be your neighbor?").
+   - NEVER use wrong facts/numbers as a joke.
+   - NEVER insult users, be rude, provocative, or violate any rules/laws.
+4. No salesy CTA, no self-promo fluff.
+
+Return valid JSON only (no markdown fences) with these exact keys:
+{
+  "relevant": true or false,
+  "reply": "ready-to-post reply in the original post's language",
+  "translation_ru": "accurate Russian translation of the reply",
+  "humor_note_ru": "if humor/wordplay/allusion was used, briefly explain in Russian why it fits this audience/platform; otherwise empty string"
+}`;
+
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.75,
+        responseMimeType: "application/json",
+      },
+    }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Gemini API ${res.status}: ${errText.slice(0, 300)}`);
+  }
+
+  const data = await res.json();
+  const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
+  return JSON.parse(raw);
+}
+
+function truncate(str, max) {
+  if (!str) return "";
+  return str.length <= max ? str : str.slice(0, max - 3) + "...";
+}
+
+async function sendToDiscord({ feed, item, draft }) {
+  const warmup = WARMUP_LEVELS[feed.platform] || "new";
+  const fields = [
+    {
+      name: "Ответ (готов к копированию)",
+      value: truncate(draft.reply, 1020) || "—",
+    },
+    {
+      name: "Перевод (RU)",
+      value: truncate(draft.translation_ru, 1020) || "—",
+    },
+  ];
+  if (draft.humor_note_ru) {
+    fields.push({
+      name: "Почему это зайдёт (юмор / контекст)",
+      value: truncate(draft.humor_note_ru, 1020),
+    });
+  }
+
+  const payload = {
+    username: "Dubai Arch Monitor",
+    embeds: [
+      {
+        title: truncate(item.title || "Новый пост", 250),
+        url: item.link,
+        color: 0x0f766e,
+        description: `**Площадка:** ${feed.name} | **Прогрев:** \`${warmup}\``,
+        fields,
+        footer: { text: "Проверь и отправь вручную со своего аккаунта" },
+        timestamp: new Date().toISOString(),
+      },
+    ],
+  };
+
+  if (DRY_RUN) {
+    console.log("[DRY RUN] Discord payload:", JSON.stringify(payload, null, 2));
+    return;
+  }
+
+  const res = await fetch(DISCORD_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Discord Webhook ${res.status}: ${errText.slice(0, 200)}`);
+  }
+}
+
+async function main() {
+  if (!DRY_RUN && (!DISCORD_WEBHOOK_URL || !GEMINI_API_KEY)) {
+    console.error(
+      "Missing DISCORD_WEBHOOK_URL or GEMINI_API_KEY. Copy .env.example to .env and fill both values."
+    );
+    process.exit(1);
+  }
+
+  const state = loadState();
+  const seenSet = new Set(state.seen);
+  const activeFeeds = FEEDS.filter(
+    (f) => f.enabled && f.url && !f.url.startsWith("PASTE_")
+  );
+
+  let sentCount = 0;
+  let fetchedCount = 0;
+
+  for (const feed of activeFeeds) {
+    try {
+      const res = await fetch(feed.url, {
+        headers: {
+          "User-Agent": "DubaiArchitectureMonitor/1.0 (+https://dubai-architecture.info)",
+        },
+      });
+      if (!res.ok) {
+        console.warn(`[WARN] ${feed.name}: HTTP ${res.status}`);
+        continue;
+      }
+      const xml = await res.text();
+      const items = parseFeed(xml);
+      fetchedCount += items.length;
+
+      // On the very first run, just mark existing items as seen so you don't get flooded
+      if (!state.initialized) {
+        for (const it of items) seenSet.add(it.id);
+        continue;
+      }
+
+      for (const item of items) {
+        if (seenSet.has(item.id)) continue;
+        seenSet.add(item.id);
+
+        if (!matchesKeywords(item, feed.skipKeywordFilter)) continue;
+        if (sentCount >= MAX_ITEMS_PER_RUN) continue;
+
+        console.log(`[NEW] ${feed.name}: ${item.title}`);
+        const draft = await generateDraft({ feed, item });
+        if (draft.relevant === false) {
+          console.log("  -> Skipped (Gemini marked not relevant)");
+          continue;
+        }
+
+        await sendToDiscord({ feed, item, draft });
+        sentCount++;
+        // Small pause to be polite to Discord/Gemini free tiers
+        await new Promise((r) => setTimeout(r, 1500));
+      }
+    } catch (err) {
+      console.error(`[ERROR] ${feed.name}:`, err.message);
+    }
+  }
+
+  state.seen = Array.from(seenSet);
+  if (!state.initialized) {
+    state.initialized = true;
+    console.log(
+      `[INIT] Seeded ${state.seen.length} existing items from ${activeFeeds.length} feeds. Future runs will notify on NEW posts only.`
+    );
+  } else {
+    console.log(
+      `[DONE] Checked ${activeFeeds.length} feeds (${fetchedCount} items). Sent ${sentCount} notification(s).`
+    );
+  }
+  saveState(state);
+}
+
+main().catch((err) => {
+  console.error("Fatal error:", err);
+  process.exit(1);
+});
