@@ -216,40 +216,40 @@ export const FEEDS = [
     name: "Quora (Dubai real estate EN)",
     platform: "quora",
     // Query: site:quora.com ("dubai marina" OR "business bay" OR "golden visa" OR "buy property in dubai" OR "dld fee")
-    url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_QUORA",
-    enabled: false,
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/800969132602517673",
+    enabled: true,
     skipKeywordFilter: true,
   },
   {
     name: "LinkedIn (Dubai real estate EN)",
     platform: "linkedin",
     // Query: site:linkedin.com/posts ("dubai real estate" OR "dubai marina" OR "business bay" OR "golden visa dubai")
-    url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_LINKEDIN",
-    enabled: false,
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/6084903135039417553",
+    enabled: true,
     skipKeywordFilter: true,
   },
   {
     name: "X / Twitter (Dubai EN/AR)",
     platform: "x",
     // Query: site:x.com ("dubai marina" OR "business bay" OR "golden visa dubai" OR "عقارات دبي" OR "الاستثمار في دبي")
-    url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_X",
-    enabled: false,
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/2307117097892381277",
+    enabled: true,
     skipKeywordFilter: true,
   },
   {
     name: "Expat.com (Dubai EN/FR)",
     platform: "expat",
     // Query: site:expat.com/forum/ ("dubai" AND ("property" OR "apartment" OR "buy" OR "immobilier" OR "acheter"))
-    url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_EXPAT",
-    enabled: false,
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/4995509638868407314",
+    enabled: true,
     skipKeywordFilter: false,
   },
   {
     name: "Wertpapier-Forum (DE)",
     platform: "wertpapier",
     // Query: site:wertpapier-forum.de ("dubai" AND ("immobilien" OR "wohnung" OR "investieren" OR "etf"))
-    url: "PASTE_GOOGLE_ALERTS_RSS_URL_FOR_WERTPAPIER",
-    enabled: false,
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/12406421608180579104",
+    enabled: true,
     skipKeywordFilter: false,
   },
 ];
