@@ -5480,6 +5480,152 @@ export const BUILDINGS: Building[] = [
       balconyUsability: "Deep cantilevered balconies overlooking Marina Walk and the water"
     },
   },
+  {
+    id: "peninsula-five",
+    legacyId: "DUB-065",
+    slug: "peninsula-five",
+    image: "/images/buildings/peninsula-five.webp",
+    name: "Peninsula Five",
+    heightMeters: 135,
+    heightFeet: 443,
+    floors: 36,
+    yearBuilt: 2024,
+    developer: "Select Group",
+    architect: "Select Group Design Studio",
+    architectFirm: "Select Group",
+    district: "Business Bay",
+    districtSlug: "business-bay",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.7,
+    featured: true,
+    investmentYield: "7.2% - 8.8%",
+    startingPriceAed: "AED 1,650,000+",
+    startingPriceUsd: "$449,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls",
+    description: "Developed by Select Group within the island-style Peninsula master community on the Dubai Water Canal in Business Bay, Peninsula Five (The Signature Collection) is a 36-story waterfront residential tower completed in Q4 2024. With roughly 381 apartments and canal-front duplexes, it blends high rental yields with direct promenade access and Burj Khalifa skyline views.",
+    architecturalHighlights: [
+      "36-story contemporary waterfront tower set on a landscaped Dubai Water Canal peninsula",
+      "Floor-to-ceiling solar-control glazing framed by crisp vertical panels and illuminated crown",
+      "Part of Select Group's walkable master-planned enclave featuring parks, retail, and canal boardwalk"
+    ],
+    historicalNote: "Handed over in Q4 2024 by Select Group as a flagship release of the Peninsula Business Bay waterfront community.",
+    urbanIntegration: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    foundation: {
+      pilesCount: 190,
+      pileDepthMeters: 42,
+      pileDiameterMeters: "1.2 m",
+      raftThicknessMeters: "2.6 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "High-stiffness shear-wall core tuned for low lateral drift",
+      maxApexSwayMeters: "± 0.12 m",
+      concreteStrengthGrade: "C60 - C70 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with stepped vertical mullions",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.40 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "45 days"
+    },
+    verticalTransport: {
+      totalElevators: 6,
+      maxSpeedMs: 4.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 25 seconds",
+      zoningStrategy: "High-speed low-rise and high-rise residential elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Business Bay Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 19,
+      slabToSlabHeightMeters: 3.5,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed coastal facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "81% - 85%",
+      balconyUsability: "Deep cantilevered balconies overlooking Marina Walk and the water"
+    },
+  },
+  {
+    id: "regalia-by-deyaar",
+    legacyId: "DUB-066",
+    slug: "regalia-by-deyaar",
+    image: "/images/buildings/regalia-by-deyaar.webp",
+    name: "Regalia by Deyaar",
+    heightMeters: 331,
+    heightFeet: 1086,
+    floors: 70,
+    yearBuilt: 2026,
+    developer: "Deyaar",
+    architect: "National Engineering Bureau",
+    architectFirm: "National Engineering Bureau (NEB)",
+    district: "Business Bay",
+    districtSlug: "business-bay",
+    type: "Residential",
+    status: "Completed",
+    rating: 4.6,
+    featured: true,
+    investmentYield: "7.0% - 8.5%",
+    startingPriceAed: "AED 1,250,000+",
+    startingPriceUsd: "$340,000+",
+    structuralSystem: "Reinforced concrete central core with outrigger walls",
+    description: "Developed by Deyaar and engineered by National Engineering Bureau (NEB), Regalia by Deyaar is a 70-story, 331-meter supertall residential skyscraper in Business Bay—the tallest tower ever built by Deyaar. Housing over 900 smart-home-enabled residences, it features an Olympic-size infinity pool podium and panoramic views across Downtown Dubai and the Dubai Water Canal.",
+    architecturalHighlights: [
+      "70-story, 331-meter landmark—the tallest residential skyscraper developed by Deyaar",
+      "Smart-home automation integrated across more than 900 residences from studios to penthouses",
+      "Elevated leisure deck with an Olympic-size infinity pool overlooking Downtown Dubai"
+    ],
+    historicalNote: "Designed by National Engineering Bureau and completed by Deyaar in 2026 as its flagship Business Bay supertall tower.",
+    urbanIntegration: "Direct access to Sheikh Mohammed bin Rashid Boulevard and Dubai Opera, 5-minute walk to The Dubai Mall",
+    foundation: {
+      pilesCount: 280,
+      pileDepthMeters: 52,
+      pileDiameterMeters: "1.5 m",
+      raftThicknessMeters: "3.4 m",
+      bedrockType: "Dense calcarenite and gypsiferous sandstone with cathodic corrosion protection"
+    },
+    windStructural: {
+      lateralSystem: "Reinforced concrete central core with outrigger walls",
+      dampingMechanism: "High-stiffness shear-wall core tuned for low lateral drift",
+      maxApexSwayMeters: "± 0.34 m",
+      concreteStrengthGrade: "C80 High-Strength Concrete"
+    },
+    facade: {
+      glazingType: "Double-glazed solar-control low-E curtain wall with stepped vertical mullions",
+      shgcSolarCoefficient: "SHGC 0.24",
+      uValueWPerM2K: "1.42 W/m²K",
+      bmuCleaningSystem: "Rooftop telescopic BMU cradling system",
+      cleaningCycleDays: "60 days"
+    },
+    verticalTransport: {
+      totalElevators: 12,
+      maxSpeedMs: 6.0,
+      elevatorManufacturer: "Schindler",
+      doubleDeckCars: false,
+      peakWaitingSeconds: "< 30 seconds",
+      zoningStrategy: "High-speed low-rise and high-rise residential elevator banks"
+    },
+    operatingSpecs: {
+      coolingProvider: "Empower District Cooling (Business Bay Network)",
+      chillerBilling: "Consumption-Billed (Empower)",
+      annualServiceChargeAedSqFt: 18,
+      slabToSlabHeightMeters: 3.55,
+      clearCeilingHeightMeters: 2.9,
+      acousticRatingDb: "STC 50 dB (Double-glazed urban facade)"
+    },
+    layoutEfficiency: {
+      columnImpact: "Moderate (Perimeter Columns)",
+      netToGrossRatio: "79% - 83%",
+      balconyUsability: "Deep shaded balconies facing Burj Khalifa and Dubai Opera"
+    },
+  },
 ];
 
 /**

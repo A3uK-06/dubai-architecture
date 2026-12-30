@@ -909,6 +909,36 @@ export const LOCALIZED_BUILDINGS_RU: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Построен DAMAC Properties по проекту Aedas и завершён в 2018 году как один из главных брендированных небоскрёбов Дубай Марины."
   },
+  "peninsula-five": {
+    "name": "Пенинсула Файв (Peninsula Five)",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "Бизнес-Бэй",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами",
+    "description": "Построенный Select Group в рамках островного мастер-проекта Peninsula на канале Dubai Water Canal в Бизнес-Бэй, Peninsula Five (The Signature Collection) — это 36-этажная прибрежная жилая башня, сданная в 4 квартале 2024 года. Комплекс на ~381 апартамент и дуплекс сочетает высокую арендную доходность с прямым выходом на набережную.",
+    "architecturalHighlights": [
+      "36-этажная современная башня на благоустроенном полуострове канала Dubai Water Canal",
+      "Панорамное солнцезащитное остекление в обрамлении вертикальных панелей с подсветкой короны",
+      "Часть пешеходного мастер-проекта Select Group с парками, ритейлом и набережной"
+    ],
+    "historicalNote": "Сдан в 4 квартале 2024 года Select Group как флагманский релиз прибрежного квартала Peninsula в Бизнес-Бэй."
+  },
+  "regalia-by-deyaar": {
+    "name": "Регалия Деяр (Regalia by Deyaar)",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "Бизнес-Бэй",
+    "type": "Жилой комплекс",
+    "structuralSystem": "Железобетонное центральное ядро со стенами-аутригерами",
+    "description": "Построенный Deyaar по проекту National Engineering Bureau (NEB), Regalia by Deyaar — это 70-этажный жилой небоскрёб высотой 331 м в Бизнес-Бэй, самый высокий проект за всю историю девелопера Deyaar. Более 900 резиденций оснащены системой «Умный дом», а на подиуме расположен олимпийский инфинити-бассейн с видом на Даунтаун Дубая.",
+    "architecturalHighlights": [
+      "70-этажный небоскрёб высотой 331 м — самая высокая жилая башня девелопера Deyaar",
+      "Система «Умный дом» в более чем 900 резиденциях от студий до пентхаусов",
+      "Подиум с олимпийским инфинити-бассейном и панорамой на Даунтаун Дубая"
+    ],
+    "historicalNote": "Спроектирован National Engineering Bureau и завершён Deyaar в 2026 году как флагманский сверхвысокий проект в Бизнес-Бэй."
+  },
   "the-lana-residences": {
     "name": "Зе Лана Резиденсес (The Lana Residences)",
     "architect": "Foster + Partners",
@@ -1154,6 +1184,36 @@ export const LOCALIZED_BUILDINGS_AR: Record<string, LocalizedBuildingData> = {
       "مجهز بـ 12 مصعداً مقسماً من Toshiba ELBRIGHT ومسبح إنفينيتي مطل على الواجهة المائية"
     ],
     "historicalNote": "طورته داماك العقارية وصممته Aedas واكتمل في عام 2018 كأحد أبرز الأبراج الفاخرة في دبي مارينا."
+  },
+  "peninsula-five": {
+    "name": "بينينسولا فايف (Peninsula Five)",
+    "architect": "Select Group Design Studio",
+    "developer": "سيليكت جروب (Select Group)",
+    "district": "الخليج التجاري (Business Bay)",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    "description": "برج بينينسولا فايف (The Signature Collection) من تطوير Select Group ضمن مجتمع Peninsula الجزيري على قناة دبي المائية في الخليج التجاري، وهو برج سكني مكون من 36 طابقاً اكتمل في الربع الرابع من 2024. يضم نحو 381 شقة ودوبلكس ويجمع بين عائد إيجاري مرتفع وإطلالة مباشرة على القناة.",
+    "architecturalHighlights": [
+      "برج عصري من 36 طابقاً على شبه جزيرة منسقة مطلة على قناة دبي المائية",
+      "واجهة زجاجية ممتدة من الأرض حتى السقف بإطارات رأسية وتاج مضاء",
+      "جزء من مجمع سكني متكامل للمشاة يضم حدائق ومتاجر وممشى مائي"
+    ],
+    "historicalNote": "تم تسليمه في الربع الرابع من 2024 من قِبل Select Group كإطلاق رئيسي لمجتمع Peninsula في الخليج التجاري."
+  },
+  "regalia-by-deyaar": {
+    "name": "ريغاليا من ديار (Regalia by Deyaar)",
+    "architect": "National Engineering Bureau",
+    "developer": "ديار (Deyaar)",
+    "district": "الخليج التجاري (Business Bay)",
+    "type": "سكني",
+    "structuralSystem": "نواة مركزية من الخرسانة المسلحة مع جدران دعم محيطية (أوتريجر)",
+    "description": "برج ريغاليا من ديار بتصميم وهندسة National Engineering Bureau (NEB) هو ناطحة سحاب سكنية فائقة الارتفاع من 70 طابقاً وبارتفاع 331 متراً في الخليج التجاري، وهو أطول برج تشيده ديار. يضم أكثر من 900 وحدة ذكية مع مسبح إنفينيتي أولمبي يطل على وسط مدينة دبي.",
+    "architecturalHighlights": [
+      "برج من 70 طابقاً وبارتفاع 331 متراً — أطول برج سكني من تطوير ديار",
+      "أتمتة المنزل الذكي في أكثر من 900 وحدة سكنية من الاستوديوهات إلى البنتهاوس",
+      "منصة ترفيهية مرتفعة تضم مسبح إنفينيتي أولمبي يطل على وسط مدينة دبي"
+    ],
+    "historicalNote": "صممه National Engineering Bureau وأنجزته ديار في عام 2026 كأبرز مشاريعها فائقة الارتفاع في الخليج التجاري."
   },
   "the-lana-residences": {
     "name": "ذا لانا ريزيدنسز (The Lana Residences)",
@@ -2082,6 +2142,36 @@ export const LOCALIZED_BUILDINGS_ZH: Record<string, LocalizedBuildingData> = {
       "配备 12 部东芝 ELBRIGHT 分区电梯及滨水无边泳池"
     ],
     "historicalNote": "由 DAMAC Properties 开发、Aedas 设计，于 2018 年竣工。"
+  },
+  "peninsula-five": {
+    "name": "半岛五号 (Peninsula Five)",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "商业湾 (Business Bay)",
+    "type": "住宅",
+    "structuralSystem": "带伸臂墙的钢筋混凝土中央核心筒",
+    "description": "由 Select Group 开发、坐落于商业湾迪拜水运河半岛总体规划社区内的半岛五号 (Peninsula Five) 是一座 36 层滨水住宅大厦，于 2024 年第四季度交付。共约 381 套公寓及复式住宅，兼具高租金回报率与直通运河步道的优势。",
+    "architecturalHighlights": [
+      "矗立于迪拜水运河半岛上的 36 层现代滨水塔楼",
+      "通高遮阳玻璃幕墙配利落竖向装饰板与发光塔冠",
+      "Select Group 打造的宜步行水岸社区组成部分，配套公园与商业"
+    ],
+    "historicalNote": "2024 年第四季度由 Select Group 交付，成为商业湾 Peninsula 滨水社区的旗舰项目。"
+  },
+  "regalia-by-deyaar": {
+    "name": "德亚尔御殿 (Regalia by Deyaar)",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "商业湾 (Business Bay)",
+    "type": "住宅",
+    "structuralSystem": "带伸臂墙的钢筋混凝土中央核心筒",
+    "description": "由 Deyaar 开发、National Engineering Bureau (NEB) 设计的 Regalia by Deyaar 是一座位于商业湾的 70 层、331 米高超高层住宅摩天大楼，为 Deyaar 迄今开发的最高住宅塔楼。拥有超过 900 套智能家居住宅及俯瞰迪拜市中心的奥运尺寸无边泳池。",
+    "architecturalHighlights": [
+      "70 层、331 米超高层地标，Deyaar 史上最高住宅大厦",
+      "超过 900 套从开间到顶层复式均配备智能家居自动化系统",
+      "配备俯瞰迪拜市中心的奥运标准无边泳池与高端休闲平台"
+    ],
+    "historicalNote": "由 National Engineering Bureau 设计，Deyaar 于 2026 年竣工，成为商业湾旗舰级超高层项目。"
   },
   "the-lana-residences": {
     "name": "拉娜公馆 (The Lana Residences)",
@@ -3061,6 +3151,36 @@ export const LOCALIZED_BUILDINGS_DE: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Entwickelt von DAMAC Properties, entworfen von Aedas, fertiggestellt 2018."
   },
+  "peninsula-five": {
+    "name": "Peninsula Five",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "Business Bay",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Outrigger-Wänden",
+    "description": "Der von Select Group in der Insel-Wohnanlage Peninsula am Dubai Water Canal in Business Bay entwickelte Peninsula Five (The Signature Collection) ist ein 36-stöckiger Wohnturm, der im 4. Quartal 2024 fertiggestellt wurde. Rund 381 Apartments und Duplexes vereinen hohe Mietrenditen mit direkter Uferlage.",
+    "architecturalHighlights": [
+      "36-stöckiger moderner Uferturm auf einer begrünten Halbinsel am Dubai Water Canal",
+      "Raumhohe Sonnenschutzverglasung mit vertikalen Paneelen und beleuchteter Krone",
+      "Teil des fußgängerfreundlichen Select-Group-Quartiers mit Parks und Promenade"
+    ],
+    "historicalNote": "Im 4. Quartal 2024 von Select Group als Flaggschiff der Peninsula-Community übergeben."
+  },
+  "regalia-by-deyaar": {
+    "name": "Regalia by Deyaar",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "Business Bay",
+    "type": "Wohnen",
+    "structuralSystem": "Stahlbetonkern mit Outrigger-Wänden",
+    "description": "Der von Deyaar entwickelte und vom National Engineering Bureau (NEB) geplante Regalia by Deyaar ist ein 70-stöckiger, 331 Meter hoher Wohnturm in Business Bay – der höchste Turm in der Geschichte von Deyaar. Über 900 Smart-Home-Einheiten und ein olympischer Infinity-Pool prägen das Projekt.",
+    "architecturalHighlights": [
+      "70-stöckiges, 331 Meter hohes Wahrzeichen – höchstes Wohngebäude von Deyaar",
+      "Smart-Home-Automatisierung in über 900 Apartments vom Studio bis zum Penthouse",
+      "Erhöhtes Freizeitdeck mit olympischem Infinity-Pool und Blick auf Downtown Dubai"
+    ],
+    "historicalNote": "Vom National Engineering Bureau entworfen und 2026 von Deyaar in Business Bay fertiggestellt."
+  },
   "the-lana-residences": {
     "name": "The Lana Residences",
     "architect": "Foster + Partners",
@@ -4038,6 +4158,36 @@ export const LOCALIZED_BUILDINGS_FR: Record<string, LocalizedBuildingData> = {
       "12 ascenseurs zonés Toshiba ELBRIGHT et piscine à débordement en front de mer"
     ],
     "historicalNote": "Développé par DAMAC Properties et conçu par Aedas, achevé en 2018."
+  },
+  "peninsula-five": {
+    "name": "Peninsula Five",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "Business Bay",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec murs outriggers",
+    "description": "Développée par Select Group au sein du quartier insulaire Peninsula sur le Dubai Water Canal à Business Bay, Peninsula Five (The Signature Collection) est une tour résidentielle de 36 étages livrée fin 2024. Avec environ 381 appartements et duplex, elle allie rendement locatif élevé et accès direct à la promenade.",
+    "architecturalHighlights": [
+      "Tour contemporaine de 36 étages sur une péninsule paysagée du Dubai Water Canal",
+      "Baies vitrées pleine hauteur encadrées de panneaux verticaux et couronne illuminée",
+      "Intégrée au quartier piétonnier de Select Group avec parcs et commerces"
+    ],
+    "historicalNote": "Livrée au T4 2024 par Select Group comme résidence phare de la communauté Peninsula."
+  },
+  "regalia-by-deyaar": {
+    "name": "Regalia by Deyaar",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "Business Bay",
+    "type": "Résidentiel",
+    "structuralSystem": "Noyau central en béton armé avec murs outriggers",
+    "description": "Développée par Deyaar et conçue par National Engineering Bureau (NEB), Regalia by Deyaar est une tour résidentielle de 70 étages et 331 mètres à Business Bay — la plus haute jamais construite par Deyaar. Elle regroupe plus de 900 logements domotisés et une piscine à débordement olympique face à Downtown Dubai.",
+    "architecturalHighlights": [
+      "Tour de 70 étages et 331 mètres — le plus haut gratte-ciel résidentiel de Deyaar",
+      "Domotique intégrée dans plus de 900 logements du studio au penthouse",
+      "Terrasse loisirs avec piscine à débordement olympique face à Downtown Dubai"
+    ],
+    "historicalNote": "Conçue par National Engineering Bureau et achevée par Deyaar en 2026 à Business Bay."
   },
   "the-lana-residences": {
     "name": "The Lana Residences",
@@ -5017,6 +5167,36 @@ export const LOCALIZED_BUILDINGS_IT: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "Sviluppato da DAMAC Properties e progettato da Aedas, completato nel 2018."
   },
+  "peninsula-five": {
+    "name": "Peninsula Five",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "Business Bay",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    "description": "Sviluppata da Select Group all'interno del master-project insulare Peninsula sul Dubai Water Canal a Business Bay, Peninsula Five (The Signature Collection) è una torre residenziale di 36 piani consegnata nel Q4 2024. Con circa 381 appartamenti e duplex offre rendimenti elevati e accesso diretto al lungocanale.",
+    "architecturalHighlights": [
+      "Torre contemporanea di 36 piani su una penisola verde del Dubai Water Canal",
+      "Vetrate a tutta altezza con pannelli verticali e corona illuminata",
+      "Parte dell'enclave pedonale di Select Group con parchi, retail e passeggiata"
+    ],
+    "historicalNote": "Consegnata nel Q4 2024 da Select Group come progetto di punta di Peninsula Business Bay."
+  },
+  "regalia-by-deyaar": {
+    "name": "Regalia by Deyaar",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "Business Bay",
+    "type": "Residenziale",
+    "structuralSystem": "Nucleo centrale in calcestruzzo armato con pareti outrigger",
+    "description": "Sviluppata da Deyaar e progettata da National Engineering Bureau (NEB), Regalia by Deyaar è un grattacielo residenziale di 70 piani e 331 metri a Business Bay, il più alto mai realizzato da Deyaar. Ospita oltre 900 unità smart-home e una piscina a sfioro olimpionica con vista su Downtown Dubai.",
+    "architecturalHighlights": [
+      "Grattacielo di 70 piani e 331 metri — la torre residenziale più alta di Deyaar",
+      "Domotica smart-home integrata in oltre 900 residenze",
+      "Terrazza panoramica con piscina a sfioro olimpionica verso Downtown Dubai"
+    ],
+    "historicalNote": "Progettata da National Engineering Bureau e completata da Deyaar nel 2026 a Business Bay."
+  },
   "the-lana-residences": {
     "name": "The Lana Residences",
     "architect": "Foster + Partners",
@@ -5994,6 +6174,36 @@ export const LOCALIZED_BUILDINGS_TR: Record<string, LocalizedBuildingData> = {
       "12 adet zonlu Toshiba ELBRIGHT asansör ve sahil sonsuzluk havuzu"
     ],
     "historicalNote": "DAMAC Properties tarafından geliştirildi, Aedas tarafından tasarlandı ve 2018'de tamamlandı."
+  },
+  "peninsula-five": {
+    "name": "Peninsula Five",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "Business Bay",
+    "type": "Konut",
+    "structuralSystem": "Destek duvarlarına (outrigger) sahip betonarme merkezi çekirdek",
+    "description": "Select Group tarafından Business Bay'de Dubai Water Canal üzerindeki Peninsula ada master projesinde geliştirilen Peninsula Five (The Signature Collection), 2024 sonunda teslim edilen 36 katlı bir sahil konut kulesidir. Yaklaşık 381 daire ve dubleks ile yüksek kira getirisi sunar.",
+    "architecturalHighlights": [
+      "Dubai Water Canal yarımadasında yer alan 36 katlı çağdaş su kenarı kulesi",
+      "Dikey paneller ve aydınlatmalı taçla çerçevelenmiş boydan boya güneş kontrollü camlar",
+      "Parklar, mağazalar ve kanal yürüyüş yoluna sahip yaya dostu topluluk"
+    ],
+    "historicalNote": "2024'ün son çeyreğinde Select Group tarafından Peninsula projesinin amiral gemisi olarak teslim edilmiştir."
+  },
+  "regalia-by-deyaar": {
+    "name": "Regalia by Deyaar",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "Business Bay",
+    "type": "Konut",
+    "structuralSystem": "Destek duvarlarına (outrigger) sahip betonarme merkezi çekirdek",
+    "description": "Deyaar tarafından geliştirilen ve National Engineering Bureau (NEB) tarafından tasarlanan Regalia by Deyaar, Business Bay'de 70 katlı ve 331 metre yüksekliğinde bir konut gökdelenidir — Deyaar'ın inşa ettiği en yüksek kule. 900'den fazla akıllı ev konutu ve olimpik sonsuzluk havuzu sunar.",
+    "architecturalHighlights": [
+      "70 katlı, 331 metrelik simge yapı — Deyaar'ın en yüksek konut gökdeleni",
+      "Stüdyolardan çatı katlarına 900'den fazla dairede akıllı ev otomasyonu",
+      "Downtown Dubai manzaralı olimpik sonsuzluk havuzlu yüksek teras"
+    ],
+    "historicalNote": "National Engineering Bureau tarafından tasarlanmış ve 2026'da Deyaar tarafından tamamlanmıştır."
   },
   "the-lana-residences": {
     "name": "The Lana Residences",
@@ -6973,6 +7183,36 @@ export const LOCALIZED_BUILDINGS_HI: Record<string, LocalizedBuildingData> = {
     ],
     "historicalNote": "DAMAC Properties द्वारा विकसित और Aedas द्वारा डिज़ाइन किया गया, 2018 में पूर्ण।"
   },
+  "peninsula-five": {
+    "name": "पेनिनसुला फाइव (Peninsula Five)",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "बिजनेस बे",
+    "type": "आवासीय",
+    "structuralSystem": "आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Select Group द्वारा बिजनेस बे में दुबई वाटर कैनाल पर Peninsula मास्टर कम्युनिटी के भीतर विकसित, पेनिनसुला फाइव (The Signature Collection) Q4 2024 में पूरा हुआ 36 मंजिला वाटरफ्रंट आवासीय टावर है। लगभग 381 अपार्टमेंट और डुप्लेक्स के साथ यह उच्च किराया रिटर्न प्रदान करता है।",
+    "architecturalHighlights": [
+      "दुबई वाटर कैनाल प्रायद्वीप पर स्थित 36 मंजिला आधुनिक वाटरफ्रंट टावर",
+      "ऊर्ध्वाधर पैनलों और प्रबुद्ध क्राउन से घिरी फ्लोर-टू-सीलिंग सोलर-कंट्रोल ग्लेज़िंग",
+      "पार्क, रिटेल और कैनाल प्रोमेनेड के साथ Select Group का पैदल चलने योग्य एन्क्लेव"
+    ],
+    "historicalNote": "Q4 2024 में Select Group द्वारा Peninsula बिजनेस बे कम्युनिटी के प्रमुख टावर के रूप में सौंपा गया।"
+  },
+  "regalia-by-deyaar": {
+    "name": "रेगलिया बाय देयार (Regalia by Deyaar)",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "बिजनेस बे",
+    "type": "आवासीय",
+    "structuralSystem": "आउट्रिगर दीवारों के साथ प्रबलित कंक्रीट सेंट्रल कोर",
+    "description": "Deyaar द्वारा विकसित और National Engineering Bureau (NEB) द्वारा डिज़ाइन किया गया, रेगलिया बाय देयार बिजनेस बे में 70 मंजिला, 331 मीटर ऊंचा सुपरटॉल आवासीय टावर है—जो Deyaar द्वारा निर्मित अब तक की सबसे ऊंची इमारत है। इसमें 900 से अधिक स्मार्ट-होम आवास और ओलंपिक आकार का इन्फिनिटी पूल है।",
+    "architecturalHighlights": [
+      "70 मंजिला, 331 मीटर ऊंचा लैंडमार्क — Deyaar का सबसे ऊंचा आवासीय गगनचुंबी इमारत",
+      "स्टूडियो से पेंटहाउस तक 900 से अधिक आवासों में स्मार्ट-होम ऑटोमेशन",
+      "डाउनटाउन दुबई के दृश्य वाला ओलंपिक आकार का इन्फिनिटी पूल डेक"
+    ],
+    "historicalNote": "National Engineering Bureau द्वारा डिज़ाइन और 2026 में Deyaar द्वारा बिजनेस बे में पूरा किया गया।"
+  },
   "the-lana-residences": {
     "name": "द लाना रेसिडेंसेस (The Lana Residences)",
     "architect": "Foster + Partners",
@@ -7950,6 +8190,36 @@ export const LOCALIZED_BUILDINGS_UR: Record<string, LocalizedBuildingData> = {
       "12 زونڈ Toshiba ELBRIGHT لفٹیں اور واٹر فرنٹ انفینٹی پول"
     ],
     "historicalNote": "DAMAC Properties کی تیار کردہ اور Aedas کی ڈیزائن کردہ عمارت، 2018 میں مکمل ہوئی۔"
+  },
+  "peninsula-five": {
+    "name": "پیننسولا فائیو (Peninsula Five)",
+    "architect": "Select Group Design Studio",
+    "developer": "Select Group",
+    "district": "بزنس بے",
+    "type": "رہائشی",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Select Group کی جانب سے بزنس بے میں دبئی واٹر کینال پر پیننسولا ماسٹر کمیونٹی میں تیار کردہ، پیننسولا فائیو (The Signature Collection) Q4 2024 میں مکمل ہونے والا 36 منزلہ واٹر فرنٹ رہائشی ٹاور ہے۔ تقریباً 381 اپارٹمنٹس اور ڈوپلیکس کے ساتھ یہ بہترین کرایہ منافع فراہم کرتا ہے۔",
+    "architecturalHighlights": [
+      "دبئی واٹر کینال کے جزیرہ نما پر واقع 36 منزلہ جدید واٹر فرنٹ ٹاور",
+      "عمودی پینلز اور روشن کراؤن کے ساتھ فرش تا چھت سولر کنٹرول شیشہ",
+      "پارکس، ریٹیل اور کینال واک کے ساتھ پیدل چلنے کے قابل ماسٹر کمیونٹی"
+    ],
+    "historicalNote": "Q4 2024 میں Select Group کی جانب سے بزنس بے کی پیننسولا کمیونٹی کے فلیگ شپ منصوبے کے طور پر حوالے کیا گیا۔"
+  },
+  "regalia-by-deyaar": {
+    "name": "ریگالیا بائی دیار (Regalia by Deyaar)",
+    "architect": "National Engineering Bureau",
+    "developer": "Deyaar",
+    "district": "بزنس بے",
+    "type": "رہائشی",
+    "structuralSystem": "آؤٹ ٹریگر دیواروں کے ساتھ مضبوط کنکریٹ کا مرکزی کور",
+    "description": "Deyaar کا تیار کردہ اور National Engineering Bureau (NEB) کا ڈیزائن کردہ ریگالیا بائی دیار بزنس بے میں 70 منزلہ، 331 میٹر بلند رہائشی فلک بوس عمارت ہے — جو Deyaar کا بلند ترین ٹاور ہے۔ اس میں 900 سے زائد اسمارٹ ہوم یونٹس اور اولمپک سائز انفینٹی پول موجود ہے۔",
+    "architecturalHighlights": [
+      "70 منزلہ، 331 میٹر بلند لینڈ مارک — Deyaar کی بلند ترین رہائشی عمارت",
+      "اسٹوڈیوز سے پینٹ ہاؤسز تک 900 سے زائد رہائش گاہوں میں اسمارٹ ہوم آٹومیشن",
+      "ڈاؤن ٹاؤن دبئی کے نظارے والا اولمپک سائز انفینٹی پول ڈیک"
+    ],
+    "historicalNote": "National Engineering Bureau کا ڈیزائن کردہ اور 2026 میں Deyaar کی جانب سے بزنس بے میں مکمل کیا گیا۔"
   },
   "the-lana-residences": {
     "name": "دی لانا ریذیڈنسز (The Lana Residences)",

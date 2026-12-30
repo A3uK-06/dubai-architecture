@@ -178,6 +178,8 @@ function computeUrlPriorityScore(url) {
     "forte-towers",
     "grande-downtown",
     "the-lana-residences",
+    "peninsula-five",
+    "regalia-by-deyaar",
     "d1-tower",
     "rose-rayhaan",
   ];

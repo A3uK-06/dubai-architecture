@@ -14,7 +14,7 @@ Key principles:
 - Multi-jurisdictional accessibility: Fully localized across 10 languages: English (en), Russian (ru), Arabic (ar), Hindi (hi), Chinese (zh), German (de), French (fr), Urdu (ur), Italian (it), and Turkish (tr).
 
 ================================================================================
-2. SKYSCRAPERS & TOWERS CATALOG (64 TOWERS)
+2. SKYSCRAPERS & TOWERS CATALOG (66 TOWERS)
 ================================================================================
 
 ---
@@ -1040,6 +1040,38 @@ Estimated Gross Yield: 5.8% - 7.1%
 Service Charge (Mollak): 48 AED/sq.ft
 District Cooling: Consumption-Billed (Empower)
 Description: Developed by Omniyat and designed by Foster + Partners with interiors by Gilles & Boissier, The Lana Residences is an ultra-luxury waterfront twin-tower complex managed by Dorchester Collection on the Dubai Water Canal in Business Bay. Completed in early 2024, it pairs just 39 private residences with a 225-key five-star hotel.
+
+---
+Tower: Peninsula Five
+Slug: peninsula-five
+URL: https://dubai-architecture.info/buildings/peninsula-five/
+Architectural Height: 135 m (443 ft)
+Floors: 36
+Completion Year: 2024
+District: Business Bay
+Architect: Select Group Design Studio
+Developer: Select Group
+Structural System: Reinforced concrete central core with outrigger walls
+Estimated Gross Yield: 7.2% - 8.8%
+Service Charge (Mollak): 19 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Select Group within the island-style Peninsula master community on the Dubai Water Canal in Business Bay, Peninsula Five (The Signature Collection) is a 36-story waterfront residential tower completed in Q4 2024. With roughly 381 apartments and canal-front duplexes, it blends high rental yields with direct promenade access and Burj Khalifa skyline views.
+
+---
+Tower: Regalia by Deyaar
+Slug: regalia-by-deyaar
+URL: https://dubai-architecture.info/buildings/regalia-by-deyaar/
+Architectural Height: 331 m (1086 ft)
+Floors: 70
+Completion Year: 2026
+District: Business Bay
+Architect: National Engineering Bureau
+Developer: Deyaar
+Structural System: Reinforced concrete central core with outrigger walls
+Estimated Gross Yield: 7.0% - 8.5%
+Service Charge (Mollak): 18 AED/sq.ft
+District Cooling: Consumption-Billed (Empower)
+Description: Developed by Deyaar and engineered by National Engineering Bureau (NEB), Regalia by Deyaar is a 70-story, 331-meter supertall residential skyscraper in Business Bay—the tallest tower ever built by Deyaar. Housing over 900 smart-home-enabled residences, it features an Olympic-size infinity pool podium and panoramic views across Downtown Dubai and the Dubai Water Canal.
 
 ================================================================================
 3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)
