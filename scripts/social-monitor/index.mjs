@@ -36,7 +36,7 @@ loadEnv();
 
 const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_URL || "";
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
-const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 const MAX_ITEMS_PER_RUN = Number(process.env.MAX_ITEMS_PER_RUN || "5");
 const DRY_RUN = process.argv.includes("--dry-run");
 
