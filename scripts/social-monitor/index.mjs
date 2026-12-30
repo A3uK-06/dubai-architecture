@@ -129,7 +129,7 @@ async function generateDraft({ feed, item }) {
       ? "(Links disabled for NEW accounts.)"
       : SITE_LINKS.map((l) => `- ${l.url} — ${l.topic}`).join("\n");
 
-  const prompt = `You help a human contributor write natural, helpful, non-spammy replies on real estate & architecture discussions about Dubai.
+  const prompt = `Write a short, casual, genuinely human comment replying to this Dubai real estate / architecture post.
 
 Platform: ${feed.platform} (${feed.name})
 ${linkRule}
@@ -141,23 +141,22 @@ Post title: ${item.title}
 Post excerpt: ${item.summary}
 Post URL: ${item.link}
 
-Strict style rules:
-1. Write the reply in the EXACT SAME LANGUAGE as the original post (e.g. EN, DE, FR, AR).
-2. Sound like a real, slightly opinionated human — NOT an AI assistant.
-   - FORBIDDEN: "Great question!", "Here's the breakdown:", "In conclusion", "Let's dive in", excessive em-dashes, bullet lists with bold labels.
-   - Keep it concise (2–5 sentences), natural rhythm, concrete observations.
-3. Humor / humanity (ONLY when appropriate and light; skip humor if the post is strictly serious or sensitive):
-   - You MAY add a friendly joke, light irony, cultural/meme allusion, or playful self-deprecating line (e.g., joking about massive budgets like "which cartel do I need to join to be your neighbor?").
-   - NEVER use wrong facts/numbers as a joke.
-   - NEVER insult users, be rude, provocative, or violate any rules/laws.
-4. No salesy CTA, no self-promo fluff.
+HARD RULES (if you break these, the comment looks like a bot):
+1. Reply in the EXACT SAME LANGUAGE as the post (EN, DE, FR, AR).
+2. LENGTH: 1 to 3 short sentences MAX. Usually 15–45 words total. Never write paragraphs or essays.
+3. VOICE: Write like a real person typing quickly on their phone between meetings — plain, direct, slightly casual.
+   - NO AI clichés or openers: "Great question", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends".
+   - NO structured lists, NO bold text, NO em-dashes (—). Use commas or periods instead.
+   - Do NOT repeat/summarize the post back to the author. Just jump straight into one concrete thought or point.
+4. HUMOR: Default is NO joke. Add a tiny dry remark ONLY if it comes completely naturally in half a sentence (no punchlines, no forced "witty" setups, no cringe). Zero insults or snark aimed at users.
+5. NO salesy tone, NO fake enthusiasm, NO emojis unless it genuinely fits.
 
-Return valid JSON only (no markdown fences) with these exact keys:
+Return valid JSON only (no markdown fences):
 {
   "relevant": true or false,
-  "reply": "ready-to-post reply in the original post's language",
+  "reply": "short, casual reply in the post's language",
   "translation_ru": "accurate Russian translation of the reply",
-  "humor_note_ru": "if humor/wordplay/allusion was used, briefly explain in Russian why it fits this audience/platform; otherwise empty string"
+  "humor_note_ru": "only if a joke/allusion was actually used, 1 short sentence in Russian; otherwise empty string"
 }`;
 
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
