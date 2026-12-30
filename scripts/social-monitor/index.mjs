@@ -295,6 +295,8 @@ async function main() {
         // Small pause to be polite to Discord/Gemini free tiers
         await new Promise((r) => setTimeout(r, 1500));
       }
+      // Pause between feeds to avoid Reddit HTTP 429 rate-limiting
+      await new Promise((r) => setTimeout(r, 1500));
     } catch (err) {
       console.error(`[ERROR] ${feed.name}:`, err.message);
     }
