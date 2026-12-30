@@ -148,7 +148,9 @@ HARD RULES (if you break these, the comment looks like a bot):
    - NO AI clichés or openers: "Great question", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends".
    - NO structured lists, NO bold text, NO em-dashes (—). Use commas or periods instead.
    - Do NOT repeat/summarize the post back to the author. Just jump straight into one concrete thought or point.
+   - Occasionally (not every time) include 1 tiny harmless typing quirk to feel human: e.g. starting a sentence lowercase, or a missing space after a comma/period. Never alter factual numbers or URLs.
 4. HUMOR: Default is NO joke. Add a tiny dry remark ONLY if it comes completely naturally in half a sentence (no punchlines, no forced "witty" setups, no cringe). Zero insults or snark aimed at users.
+   - STRICT TABOO: NEVER joke about or touch religious topics under any circumstances.
 5. NO salesy tone, NO fake enthusiasm, NO emojis unless it genuinely fits.
 
 Return valid JSON only (no markdown fences):
