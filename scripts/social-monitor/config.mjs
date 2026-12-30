@@ -109,103 +109,113 @@ export const SITE_LINKS = [
 // create free alerts at https://www.google.com/alerts with "Deliver to: RSS feed"
 // and paste the generated feed URL below.
 export const FEEDS = [
-  // --- Reddit (direct native RSS — works out of the box) ---
+  // --- Reddit (via Google Alerts RSS — avoids HTTP 429 on VPS datacenter IP) ---
+  {
+    name: "Reddit (Google Alerts EN)",
+    platform: "reddit",
+    // Query: site:reddit.com ("dubai marina" OR "business bay" OR "golden visa" OR "dubai property" OR "dld fee")
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/17582656500815050972",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
+
+  // --- Reddit direct native RSS (disabled: Reddit returns HTTP 429 on VPS IP) ---
   {
     name: "Reddit r/dubairealestate (new)",
     platform: "reddit",
     url: "https://www.reddit.com/r/dubairealestate/new/.rss",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: true, // Almost every post in this subreddit is relevant
   },
   {
     name: "Reddit r/DubaiProperty (new)",
     platform: "reddit",
     url: "https://www.reddit.com/r/DubaiProperty/new/.rss",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: true,
   },
   {
     name: "Reddit r/dubai (real estate search)",
     platform: "reddit",
     url: "https://www.reddit.com/r/dubai/search.rss?q=property+OR+apartment+OR+marina+OR+business+bay+OR+golden+visa+OR+dld+OR+emaar+OR+damac&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/UAE (real estate search)",
     platform: "reddit",
     url: "https://www.reddit.com/r/UAE/search.rss?q=dubai+property+OR+apartment+OR+golden+visa+OR+real+estate+OR+rent+vs+buy&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/expats (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/expats/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/realestateinvesting (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/realestateinvesting/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/personalfinanceindia (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/personalfinanceindia/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/IndianStreetBets (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/IndianStreetBets/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/NRI (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/NRI/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/FIREPakistan (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/FIREPakistan/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/UKPersonalFinance (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/UKPersonalFinance/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/Finanzen (dubai DE)",
     platform: "reddit",
     url: "https://www.reddit.com/r/Finanzen/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/vosfinances (dubai FR)",
     platform: "reddit",
     url: "https://www.reddit.com/r/vosfinances/search.rss?q=dubai&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
   {
     name: "Reddit r/Egypt (dubai)",
     platform: "reddit",
     url: "https://www.reddit.com/r/Egypt/search.rss?q=dubai+property+OR+real+estate+OR+apartment&restrict_sr=1&sort=new",
-    enabled: true,
+    enabled: false,
     skipKeywordFilter: false,
   },
 
