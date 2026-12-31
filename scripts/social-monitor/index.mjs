@@ -144,10 +144,6 @@ Post excerpt: ${item.summary}
 Post URL: ${item.link}
 
 HARD RULES (if you break these, the comment looks like a bot):
-0. STRICT RELEVANCE FILTER: Set "relevant": false and skip the post if it is:
-   - A job posting / hiring ad (e.g., "WE ARE HIRING", chef, commis, bartender, waiter, driver, recruiter, salary listings) that only mentions a district as a workplace.
-   - A generic B2B/service promo (digital marketing agency, salon, clinic, restaurant menu, visa/PRO service) that only uses "Business Bay" / "Dubai Marina" / "Downtown" as an address or SEO tag.
-   - Anything NOT genuinely about Dubai architecture, skyscrapers, real estate, investing, city views, urban life, or living/visiting those districts.
 1. Reply in the EXACT SAME LANGUAGE as the post (EN, DE, FR, AR).
 2. DATE AWARENESS: Always compare any dates/events in the post against today's date (${todayStr}). Never write "book early", "save for later", "good list to bookmark", or "before prices go up" if the event is today, tomorrow, or already passed. React as if it's happening now/soon/recently.
 3. PICK THE STRONGEST HOOK: Do NOT latch onto a random minor item from the middle of a list. Focus on the most notable, surprising, practical, or debatable detail (prices, crowds, road closures, an outlier venue, a contradiction).
