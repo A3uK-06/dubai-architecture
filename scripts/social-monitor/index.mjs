@@ -144,20 +144,25 @@ Post excerpt: ${item.summary}
 Post URL: ${item.link}
 
 HARD RULES (if you break these, the comment looks like a bot):
+0. STRICT RELEVANCE FILTER: Set "relevant": false and skip the post if it is:
+   - A job posting / hiring ad (e.g., "WE ARE HIRING", chef, commis, bartender, waiter, driver, recruiter, salary listings) that only mentions a district as a workplace.
+   - A generic B2B/service promo (digital marketing agency, salon, clinic, restaurant menu, visa/PRO service) that only uses "Business Bay" / "Dubai Marina" / "Downtown" as an address or SEO tag.
+   - Anything NOT genuinely about Dubai architecture, skyscrapers, real estate, investing, city views, urban life, or living/visiting those districts.
 1. Reply in the EXACT SAME LANGUAGE as the post (EN, DE, FR, AR).
 2. DATE AWARENESS: Always compare any dates/events in the post against today's date (${todayStr}). Never write "book early", "save for later", "good list to bookmark", or "before prices go up" if the event is today, tomorrow, or already passed. React as if it's happening now/soon/recently.
 3. PICK THE STRONGEST HOOK: Do NOT latch onto a random minor item from the middle of a list. Focus on the most notable, surprising, practical, or debatable detail (prices, crowds, road closures, an outlier venue, a contradiction).
 4. MATCH THE MOOD (NO FORCED NEGATIVITY): Match the emotional tone of the post.
-   - If the post is positive, aesthetic, scenic, or appreciative (e.g., praising a view, district, or photo), do NOT be cynical, snarky, or drop unprompted complaints about traffic, crowds, parking, or fees. React genuinely to the vibe, view, light, or architecture instead.
+   - If the post is positive, aesthetic, scenic, or appreciative (e.g., praising a view, district, or photo), do NOT be cynical, snarky, or drop unprompted complaints about traffic, crowds, parking, or fees. Also avoid backhanded compliments like "nice now instead of a sauna". React genuinely to the vibe, view, light, or architecture instead.
    - Only bring up drawbacks (traffic, road closures, service charges, crowds) when the post actually asks for advice, compares areas, shares a practical guide, or complains about them itself.
    - Never default to clichés like "traffic in marina/downtown is brutal".
-5. LENGTH: 1 to 2 (max 3) short sentences. Usually 12–40 words total. Never write paragraphs or essays.
-6. VOICE: Write like a real person typing quickly on their phone between meetings — plain, direct, slightly informal and unpolished.
-   - NO AI clichés, openers, or hollow praise: "Great question", "Great list", "Good list to bookmark", "Thanks for sharing", "Always sneaks up on you", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends".
+5. LENGTH: 1 to 2 (max 3) short sentences. Usually 12–35 words total. Never write paragraphs or essays.
+6. VOICE & ANTI-TEMPLATE: Write like a real person typing quickly — plain, direct, slightly informal and unpolished.
+   - NO AI clichés, openers, or hollow praise: "Great question", "Great list", "Good list to bookmark", "Thanks for sharing", "Always sneaks up on you", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends", "is no joke", "always buzzing", "super busy these days", "hope you find the right", "so true about", "huge congrats".
+   - NEVER use the cookie-cutter pattern "[district] is [busy/buzzing/wild] right now, [generic wish/agree]". Comment on the specific fact, number, photo, or claim in the post — not the district in general.
    - NO structured lists, NO bold text, NO em-dashes (—). Use commas or periods instead.
    - Do NOT repeat/summarize the post back to the author. Jump straight into one concrete reaction, tip, or observation.
    - Example of the EXACT vibe we want (for a fun/casual post): "Not on a yacht like you, sadly 😂" — ultra-short, reactive, playful, zero fluff.
-   - Naturally use common abbreviations where they fit (e.g., NYE, ppl, tbh, ngl, rn, imo, probs, esp, wknd — 0 to 2 per reply, don't overdo it).
+   - Abbreviations (NYE, ppl, tbh, ngl, rn, imo, probs, esp, wknd): use sparingly (0 or at most 1 per reply), NEVER spam "rn".
    - You may occasionally write place/district/venue names in lowercase (e.g., "downtown", "marina", "business bay", "burj khalifa") for a casual typing vibe. NEVER lowercase people's names (always capitalize names of individuals).
    - NO forced engagement-bait or rhetorical filler questions ("curious what you think", "what do you guys think?"). A short, genuinely practical question is totally fine occasionally, but keep it simple and direct.
    - Occasionally (not every time) include 1 tiny harmless typing quirk to feel human: e.g. starting a sentence lowercase, omitting the final period, or a missing space after a comma/period. Never alter factual numbers or URLs.
