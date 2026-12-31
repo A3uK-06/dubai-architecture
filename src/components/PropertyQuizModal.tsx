@@ -313,6 +313,29 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
     return encodeURIComponent(lines.filter(Boolean).join("\n"));
   };
 
+  const buildQrSummaryText = () => {
+    const fullName = [name.trim(), lastName.trim()].filter(Boolean).join(" ");
+    const lines =
+      siteLang === "ru"
+        ? [
+            "Заявка Dubai Architecture",
+            targetTower ? `Объект: ${targetTower}` : "",
+            propertyType ? `Тип: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
+            budget ? `Бюджет: ${budget.trim()} ${currency}` : "",
+            fullName ? `Имя: ${fullName}` : "",
+            phone.trim() ? `Тел: ${phone.trim()}` : "",
+          ]
+        : [
+            "Dubai Architecture Inquiry",
+            targetTower ? `Tower: ${targetTower}` : "",
+            propertyType ? `Type: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
+            budget ? `Budget: ${budget.trim()} ${currency}` : "",
+            fullName ? `Name: ${fullName}` : "",
+            phone.trim() ? `Phone: ${phone.trim()}` : "",
+          ];
+    return encodeURIComponent(lines.filter(Boolean).join("\n"));
+  };
+
   const handleMessengerClick = (channel: "whatsapp" | "telegram") => {
     trackEvent("quiz_messenger_click", { channel });
     const envWhatsApp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387";
@@ -1061,8 +1084,8 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                   <div className="hidden sm:flex items-center gap-4 pt-3 border-t border-[#25D366]/20 text-left">
                     <div className="relative w-[104px] h-[104px] rounded-xl bg-white border border-[#25D366]/30 shadow-xs shrink-0 p-1 flex items-center justify-center">
                       <img
-                        src={`https://api.qrserver.com/v1/create-qr-code/?ecc=H&size=200x200&margin=6&data=${encodeURIComponent(
-                          `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${buildSummaryText()}`
+                        src={`https://api.qrserver.com/v1/create-qr-code/?ecc=M&size=200x200&margin=6&data=${encodeURIComponent(
+                          `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${buildQrSummaryText()}`
                         )}`}
                         alt={getQrCodeAlt(siteLang)}
                         width={96}
@@ -1070,8 +1093,8 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                         className="w-24 h-24 rounded-lg"
                       />
                       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-                        <div className="w-8 h-8 rounded-full bg-[#25D366] border-2 border-white shadow-sm flex items-center justify-center">
-                          <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
+                        <div className="w-7 h-7 rounded-full bg-[#25D366] border-2 border-white shadow-sm flex items-center justify-center">
+                          <svg className="w-3.5 h-3.5 fill-white" viewBox="0 0 24 24">
                             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.49 0-2.95-.4-4.22-1.16l-.3-.18-3.13.82.84-3.05-.2-.31a8.17 8.17 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.24zm4.49-6.15c-.25-.12-1.46-.72-1.68-.81-.23-.08-.39-.12-.56.12-.17.25-.65.81-.8 1-.15.19-.3.21-.55.08-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44s-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.98.68.46-.05 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.18-.48-.3z" />
                           </svg>
                         </div>
