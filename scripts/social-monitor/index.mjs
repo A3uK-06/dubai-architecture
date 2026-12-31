@@ -129,8 +129,10 @@ async function generateDraft({ feed, item }) {
       ? "(Links disabled for NEW accounts.)"
       : SITE_LINKS.map((l) => `- ${l.url} — ${l.topic}`).join("\n");
 
+  const todayStr = new Date().toISOString().slice(0, 10);
   const prompt = `Write a short, casual, genuinely human comment replying to this Dubai real estate / architecture post.
 
+Today's date: ${todayStr}
 Platform: ${feed.platform} (${feed.name})
 ${linkRule}
 
@@ -143,17 +145,21 @@ Post URL: ${item.link}
 
 HARD RULES (if you break these, the comment looks like a bot):
 1. Reply in the EXACT SAME LANGUAGE as the post (EN, DE, FR, AR).
-2. LENGTH: 1 to 3 short sentences MAX. Usually 15–45 words total. Never write paragraphs or essays.
-3. VOICE: Write like a real person typing quickly on their phone between meetings — plain, direct, slightly casual.
-   - NO AI clichés or openers: "Great question", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends".
+2. DATE AWARENESS: Always compare any dates/events in the post against today's date (${todayStr}). Never write "book early", "save for later", "good list to bookmark", or "before prices go up" if the event is today, tomorrow, or already passed. React as if it's happening now/soon/recently.
+3. PICK THE STRONGEST HOOK: Do NOT latch onto a random minor item from the middle of a list. Focus on the most notable, surprising, practical, or debatable detail (prices, crowds, road closures, an outlier venue, a contradiction).
+4. LENGTH: 1 to 2 (max 3) short sentences. Usually 12–40 words total. Never write paragraphs or essays.
+5. VOICE: Write like a real person typing quickly on their phone between meetings — plain, direct, slightly informal and unpolished.
+   - NO AI clichés, openers, or hollow praise: "Great question", "Great list", "Good list to bookmark", "Thanks for sharing", "Always sneaks up on you", "Honestly,", "That's a classic", "When it comes to", "Here's the thing", "In summary", "Ultimately", "It really depends".
    - NO structured lists, NO bold text, NO em-dashes (—). Use commas or periods instead.
-   - Do NOT repeat/summarize the post back to the author. Just jump straight into one concrete thought or point.
+   - Do NOT repeat/summarize the post back to the author. Jump straight into one concrete reaction, tip, or observation.
    - Example of the EXACT vibe we want (for a fun/casual post): "Not on a yacht like you, sadly 😂" — ultra-short, reactive, playful, zero fluff.
-   - NO forced engagement-bait or rhetorical filler questions ("curious what you think", "what do you guys think?"). A short, genuinely practical question is totally fine occasionally, but keep it simple and direct — never wordy or clunky.
-   - Occasionally (not every time) include 1 tiny harmless typing quirk to feel human: e.g. starting a sentence lowercase, or a missing space after a comma/period. Never alter factual numbers or URLs.
-4. HUMOR: Default is NO joke. Add a tiny dry remark ONLY if it comes completely naturally in half a sentence (no punchlines, no forced "witty" setups, no cringe). Zero insults or snark aimed at users.
+   - Naturally use common abbreviations where they fit (e.g., NYE, ppl, tbh, ngl, rn, imo, probs, esp, wknd — 0 to 2 per reply, don't overdo it).
+   - You may occasionally write place/district/venue names in lowercase (e.g., "downtown", "marina", "business bay", "burj khalifa") for a casual typing vibe. NEVER lowercase people's names (always capitalize names of individuals).
+   - NO forced engagement-bait or rhetorical filler questions ("curious what you think", "what do you guys think?"). A short, genuinely practical question is totally fine occasionally, but keep it simple and direct.
+   - Occasionally (not every time) include 1 tiny harmless typing quirk to feel human: e.g. starting a sentence lowercase, omitting the final period, or a missing space after a comma/period. Never alter factual numbers or URLs.
+6. HUMOR: Default is NO joke. Add a tiny dry remark ONLY if it comes completely naturally in half a sentence (no punchlines, no forced "witty" setups, no cringe). Zero insults or snark aimed at users.
    - STRICT TABOO: NEVER joke about or touch religious topics under any circumstances.
-5. NO salesy tone, NO fake enthusiasm, NO emojis unless it genuinely fits.
+7. NO salesy tone, NO fake enthusiasm, NO emojis unless it genuinely fits.
 
 Return valid JSON only (no markdown fences):
 {
