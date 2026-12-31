@@ -92,6 +92,22 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href={`${langPrefix}/compare/`} className="hover:text-amber-400 transition-colors">
+                    {({
+                      en: "Compare",
+                      ru: "Сравнения",
+                      ar: "مقارنات",
+                      zh: "对比",
+                      de: "Vergleich",
+                      fr: "Comparatifs",
+                      it: "Confronti",
+                      tr: "Karşılaştır",
+                      hi: "तुलना",
+                      ur: "موازنہ",
+                    }[lang] || "Compare")}
+                  </Link>
+                </li>
+                <li>
                   <Link href={`${langPrefix}/developers/`} className="hover:text-amber-400 transition-colors">
                     {tF.developersLink}
                   </Link>

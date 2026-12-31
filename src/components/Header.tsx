@@ -15,9 +15,23 @@ export default function Header() {
   const homeUrl = langPrefix ? `${langPrefix}/` : "/";
   const catalogUrl = `${langPrefix}/buildings/`;
   const districtsUrl = `${langPrefix}/districts/`;
+  const compareUrl = `${langPrefix}/compare/`;
   const calculatorUrl = `${langPrefix}/calculator/`;
   const goldenVisaUrl = `${langPrefix}/golden-visa/`;
   const developersUrl = `${langPrefix}/developers/`;
+  const compareLabel =
+    {
+      en: "Compare",
+      ru: "Сравнения",
+      ar: "مقارنات",
+      zh: "对比",
+      de: "Vergleich",
+      fr: "Comparatifs",
+      it: "Confronti",
+      tr: "Karşılaştır",
+      hi: "तुलना",
+      ur: "موازنہ",
+    }[lang] || "Compare";
 
   return (
     <>
@@ -71,12 +85,6 @@ export default function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-3.5 xl:gap-6 text-xs xl:text-[14px] font-semibold text-[#475569] whitespace-nowrap">
             <Link
-              href={homeUrl}
-              className="hover:text-[#0F172A] transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#0F172A] after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
-            >
-              {t.nav.home}
-            </Link>
-            <Link
               href={catalogUrl}
               className="hover:text-[#0F172A] transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#0F172A] after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
             >
@@ -87,6 +95,12 @@ export default function Header() {
               className="hover:text-[#0F172A] transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#0F172A] after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
             >
               {t.nav.districts}
+            </Link>
+            <Link
+              href={compareUrl}
+              className="hover:text-[#0F172A] transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#0F172A] after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
+            >
+              {compareLabel}
             </Link>
             <Link
               href={calculatorUrl}
@@ -162,13 +176,6 @@ export default function Header() {
       {mobileMenuOpen && (
         <div className="lg:hidden border-t border-[#E2E8F0] bg-white/95 backdrop-blur-[16px] px-4 pt-4 pb-6 space-y-3 shadow-lg">
           <Link
-            href={homeUrl}
-            onClick={() => setMobileMenuOpen(false)}
-            className="block px-3 py-2 text-base font-semibold text-[#0F172A] rounded-lg hover:bg-[#F1F5F9]"
-          >
-            {t.nav.home}
-          </Link>
-          <Link
             href={catalogUrl}
             onClick={() => setMobileMenuOpen(false)}
             className="block px-3 py-2 text-base font-semibold text-[#0F172A] rounded-lg hover:bg-[#F1F5F9]"
@@ -181,6 +188,13 @@ export default function Header() {
             className="block px-3 py-2 text-base font-semibold text-[#0F172A] rounded-lg hover:bg-[#F1F5F9]"
           >
             {t.nav.districts}
+          </Link>
+          <Link
+            href={compareUrl}
+            onClick={() => setMobileMenuOpen(false)}
+            className="block px-3 py-2 text-base font-semibold text-[#0F172A] rounded-lg hover:bg-[#F1F5F9]"
+          >
+            {compareLabel}
           </Link>
           <Link
             href={calculatorUrl}
