@@ -210,38 +210,54 @@ export default function PropertyQuizStandalone() {
         ? (siteLang === "ru" ? "Через представителя" : "Via representative")
         : (siteLang === "ru" ? "Напрямую" : "Direct");
 
-    const lines =
-      siteLang === "ru"
-        ? [
-            "Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.",
-            finalPropertyTypeLabel ? `Тип сделки: ${finalPropertyTypeLabel}` : "",
-            finalAreaLabel ? `Формат / площадь: ${finalAreaLabel}` : "",
-            finalHandoverLabel ? `Срок сдачи: ${finalHandoverLabel}` : "",
-            budget ? `Бюджет: ${budget.trim()} ${currency}` : "",
-            finalCountry ? `Страна: ${finalCountry}` : "",
-            finalLangName ? `Язык общения: ${finalLangName}` : "",
-            fullName ? `Имя: ${fullName}` : "",
-            phone.trim() ? `Телефон: ${phone.trim()}` : "",
-            email.trim() ? `Email: ${email.trim()}` : "",
-            `Формат связи: ${contactPrefLabel}`,
-            commPreferences.trim() ? `Удобное время / связь: ${commPreferences.trim()}` : "",
-            comment.trim() ? `Комментарий: ${comment.trim()}` : "",
-          ]
-        : [
-            "Hello! I submitted a property inquiry on Dubai Architecture.",
-            finalPropertyTypeLabel ? `Type: ${finalPropertyTypeLabel}` : "",
-            finalAreaLabel ? `Format / area: ${finalAreaLabel}` : "",
-            finalHandoverLabel ? `Handover: ${finalHandoverLabel}` : "",
-            budget ? `Budget: ${budget.trim()} ${currency}` : "",
-            finalCountry ? `Country: ${finalCountry}` : "",
-            finalLangName ? `Language: ${finalLangName}` : "",
-            fullName ? `Name: ${fullName}` : "",
-            phone.trim() ? `Phone: ${phone.trim()}` : "",
-            email.trim() ? `Email: ${email.trim()}` : "",
-            `Contact mode: ${contactPrefLabel}`,
-            commPreferences.trim() ? `Preferred time / channel: ${commPreferences.trim()}` : "",
-            comment.trim() ? `Comment: ${comment.trim()}` : "",
-          ];
+    const waLabels = (
+      {
+        ru: {
+          greeting: "Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.",
+          type: "Тип сделки",
+          area: "Формат / площадь",
+          handover: "Срок сдачи",
+          budget: "Бюджет",
+          country: "Страна",
+          lang: "Язык общения",
+          name: "Имя",
+          phone: "Телефон",
+          contactPref: "Формат связи",
+          commPref: "Удобное время / связь",
+          comment: "Комментарий",
+        },
+        en: {
+          greeting: "Hello! I submitted a property inquiry on Dubai Architecture.",
+          type: "Type",
+          area: "Format / area",
+          handover: "Handover",
+          budget: "Budget",
+          country: "Country",
+          lang: "Language",
+          name: "Name",
+          phone: "Phone",
+          contactPref: "Contact mode",
+          commPref: "Preferred time / channel",
+          comment: "Comment",
+        },
+      } as const
+    )[siteLang === "ru" ? "ru" : "en"];
+
+    const lines = [
+      waLabels.greeting,
+      finalPropertyTypeLabel ? `${waLabels.type}: ${finalPropertyTypeLabel}` : "",
+      finalAreaLabel ? `${waLabels.area}: ${finalAreaLabel}` : "",
+      finalHandoverLabel ? `${waLabels.handover}: ${finalHandoverLabel}` : "",
+      budget ? `${waLabels.budget}: ${budget.trim()} ${currency}` : "",
+      finalCountry ? `${waLabels.country}: ${finalCountry}` : "",
+      finalLangName ? `${waLabels.lang}: ${finalLangName}` : "",
+      fullName ? `${waLabels.name}: ${fullName}` : "",
+      phone.trim() ? `${waLabels.phone}: ${phone.trim()}` : "",
+      email.trim() ? `Email: ${email.trim()}` : "",
+      `${waLabels.contactPref}: ${contactPrefLabel}`,
+      commPreferences.trim() ? `${waLabels.commPref}: ${commPreferences.trim()}` : "",
+      comment.trim() ? `${waLabels.comment}: ${comment.trim()}` : "",
+    ];
 
     return encodeURIComponent(lines.filter(Boolean).join("\n"));
   };
