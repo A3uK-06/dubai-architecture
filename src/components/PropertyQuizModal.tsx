@@ -925,7 +925,7 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
                           </span>
                         </div>
                         <p className="text-[10px] sm:text-[11px] text-[#64748B]">
-                          {siteLang === "ru" ? "Мгновенное досье и расчет в чат" : "Instant dossier & ROI in chat"}
+                          {siteLang === "ru" ? "Консультация брокера в мессенджере" : "Direct broker message"}
                         </p>
                       </div>
                     </div>

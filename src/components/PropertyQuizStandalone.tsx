@@ -851,7 +851,7 @@ export default function PropertyQuizStandalone() {
                         </span>
                       </div>
                       <p className="text-xs text-[#64748B]">
-                        {siteLang === "ru" ? "Мгновенное досье и расчет в чат" : "Instant dossier & ROI in chat"}
+                        {siteLang === "ru" ? "Консультация брокера в мессенджере" : "Direct broker message"}
                       </p>
                     </div>
                   </div>
