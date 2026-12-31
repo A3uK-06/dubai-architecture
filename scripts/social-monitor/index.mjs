@@ -169,6 +169,7 @@ HARD RULES (if you break these, the comment looks like a bot):
 Return valid JSON only (no markdown fences):
 {
   "relevant": true or false,
+  "post_translation_ru": "accurate, concise Russian translation of the original post title and excerpt",
   "reply": "short, casual reply in the post's language",
   "translation_ru": "accurate Russian translation of the reply",
   "humor_note_ru": "only if a joke/allusion was actually used, 1 short sentence in Russian; otherwise empty string"
@@ -204,16 +205,23 @@ function truncate(str, max) {
 
 async function sendToDiscord({ feed, item, draft }) {
   const warmup = WARMUP_LEVELS[feed.platform] || "new";
-  const fields = [
+  const fields = [];
+  if (draft.post_translation_ru) {
+    fields.push({
+      name: "Пост (перевод RU)",
+      value: truncate(draft.post_translation_ru, 1020),
+    });
+  }
+  fields.push(
     {
       name: "Ответ (готов к копированию)",
       value: truncate(draft.reply, 1020) || "—",
     },
     {
-      name: "Перевод (RU)",
+      name: "Перевод ответа (RU)",
       value: truncate(draft.translation_ru, 1020) || "—",
-    },
-  ];
+    }
+  );
   if (draft.humor_note_ru) {
     fields.push({
       name: "Почему это зайдёт (юмор / контекст)",
