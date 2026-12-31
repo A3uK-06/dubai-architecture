@@ -202,11 +202,52 @@ export default function PropertyQuizStandalone() {
     const envWhatsApp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387";
     const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA";
 
-    const summaryText = encodeURIComponent(
+    const isOther = clientCountry.includes("Other") || clientCountry.startsWith("Другая страна");
+    const finalCountry = isOther ? customCountry.trim() : clientCountry;
+    const finalPropertyTypeLabel = propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType;
+    const finalAreaLabel = areaItems.find((a) => a.id === area)?.label || area;
+    const finalHandoverLabel = handoverItems.find((h) => h.id === handoverTimeline)?.label || handoverTimeline;
+    const finalLangName = LANGUAGES.find((l) => l.code === selectedLanguage)?.name || selectedLanguage.toUpperCase();
+    const fullName = [name.trim(), lastName.trim()].filter(Boolean).join(" ");
+    const contactPrefLabel =
+      contactPreference === "representative"
+        ? (siteLang === "ru" ? "Через представителя" : "Via representative")
+        : (siteLang === "ru" ? "Напрямую" : "Direct");
+
+    const lines =
       siteLang === "ru"
-        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
-        : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
-    );
+        ? [
+            "Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.",
+            finalPropertyTypeLabel ? `Тип сделки: ${finalPropertyTypeLabel}` : "",
+            finalAreaLabel ? `Формат / площадь: ${finalAreaLabel}` : "",
+            finalHandoverLabel ? `Срок сдачи: ${finalHandoverLabel}` : "",
+            budget ? `Бюджет: ${budget.trim()} ${currency}` : "",
+            finalCountry ? `Страна: ${finalCountry}` : "",
+            finalLangName ? `Язык общения: ${finalLangName}` : "",
+            fullName ? `Имя: ${fullName}` : "",
+            phone.trim() ? `Телефон: ${phone.trim()}` : "",
+            email.trim() ? `Email: ${email.trim()}` : "",
+            `Формат связи: ${contactPrefLabel}`,
+            commPreferences.trim() ? `Удобное время / связь: ${commPreferences.trim()}` : "",
+            comment.trim() ? `Комментарий: ${comment.trim()}` : "",
+          ]
+        : [
+            "Hello! I submitted a property inquiry on Dubai Architecture.",
+            finalPropertyTypeLabel ? `Type: ${finalPropertyTypeLabel}` : "",
+            finalAreaLabel ? `Format / area: ${finalAreaLabel}` : "",
+            finalHandoverLabel ? `Handover: ${finalHandoverLabel}` : "",
+            budget ? `Budget: ${budget.trim()} ${currency}` : "",
+            finalCountry ? `Country: ${finalCountry}` : "",
+            finalLangName ? `Language: ${finalLangName}` : "",
+            fullName ? `Name: ${fullName}` : "",
+            phone.trim() ? `Phone: ${phone.trim()}` : "",
+            email.trim() ? `Email: ${email.trim()}` : "",
+            `Contact mode: ${contactPrefLabel}`,
+            commPreferences.trim() ? `Preferred time / channel: ${commPreferences.trim()}` : "",
+            comment.trim() ? `Comment: ${comment.trim()}` : "",
+          ];
+
+    const summaryText = encodeURIComponent(lines.filter(Boolean).join("\n"));
 
     if (channel === "whatsapp" && envWhatsApp && envWhatsApp !== "971500000000") {
       window.open(`https://wa.me/${envWhatsApp}?text=${summaryText}`, "_blank");
