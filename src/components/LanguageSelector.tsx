@@ -51,20 +51,9 @@ export default function LanguageSelector() {
     }
   };
 
-  // 1. English (Global), 2. Arabic (UAE/GCC/Egypt), then ordered by Dubai buyer share
-  const LANGUAGE_ORDER: LanguageCode[] = [
-    "en",
-    "ar",
-    "hi",
-    "ur",
-    "de",
-    "fr",
-    "zh",
-    "it",
-    "tr",
-    "ru",
-  ];
-  const languageList = LANGUAGE_ORDER.map((code) => LANGUAGES[code]);
+  const languageList = Object.values(LANGUAGES).sort((a, b) =>
+    a.name.localeCompare(b.name, "en")
+  );
 
   return (
     <div className="relative inline-block text-left" ref={dropdownRef}>
