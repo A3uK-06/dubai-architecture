@@ -8,6 +8,7 @@ import { useRouter } from "next/navigation";
 import { useLang } from "@/context/LangContext";
 import { BUILDINGS } from "@/data/buildings";
 import { DISTRICTS } from "@/data/districts";
+import { DISTRICT_COMPARISONS } from "@/data/comparisons";
 import { getLocalizedBuilding, getLocalizedDistrict } from "@/data/localizedContent";
 import PropertyQuizModal from "@/components/PropertyQuizModal";
 import { trackEvent } from "@/lib/analytics";
@@ -584,7 +585,107 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. SHOWCASE: Top 6 Iconic Skyscrapers (Concise, not 37) */}
+      {/* 3. SHOWCASE: District Comparisons (High-intent SEO hub, placed above Buildings & Districts) */}
+      <section id="compare" className="py-14 md:py-16 bg-white border-b border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span className="text-xs font-bold text-[#8C6A48] tracking-wider uppercase block">
+                {({
+                  en: "Side-by-Side Analytics",
+                  ru: "Сравнительная аналитика",
+                  ar: "تحليلات مقارنة",
+                  zh: "横向对比分析",
+                  de: "Direktvergleich",
+                  fr: "Analyses comparatives",
+                  it: "Analisi comparative",
+                  tr: "Karşılaştırmalı Analiz",
+                  hi: "तुलनात्मक विश्लेषण",
+                  ur: "موازنہ جاتی تجزیہ",
+                }[lang] || "Side-by-Side Analytics")}
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] font-heading mt-1">
+                {({
+                  en: "Compare Dubai Districts",
+                  ru: "Сравнение районов Дубая",
+                  ar: "مقارنة مناطق دبي",
+                  zh: "迪拜区域对比",
+                  de: "Dubai Bezirke vergleichen",
+                  fr: "Comparer les quartiers de Dubaï",
+                  it: "Confronta i quartieri di Dubai",
+                  tr: "Dubai Bölgelerini Karşılaştır",
+                  hi: "दुबई के जिलों की तुलना",
+                  ur: "دبئی کے اضلاع کا موازنہ",
+                }[lang] || "Compare Dubai Districts")}
+              </h2>
+            </div>
+            <Link
+              href={`${langPrefix}/compare/`}
+              className="text-sm font-bold text-[#8C6A48] hover:text-[#78593A] underline decoration-dotted underline-offset-4 flex items-center gap-1.5 self-start sm:self-end"
+            >
+              <span>
+                {({
+                  en: "View All Comparisons",
+                  ru: "Все сравнения",
+                  ar: "عرض جميع المقارنات",
+                  zh: "查看全部对比",
+                  de: "Alle Vergleiche",
+                  fr: "Tous les comparatifs",
+                  it: "Tutti i confronti",
+                  tr: "Tüm Karşılaştırmalar",
+                  hi: "सभी तुलनाएँ देखें",
+                  ur: "تمام موازنے دیکھیں",
+                }[lang] || "View All Comparisons")}
+              </span>
+              <span>→</span>
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {DISTRICT_COMPARISONS.map((cmp) => {
+              const rawLeft = DISTRICTS.find((d) => d.slug === cmp.leftSlug);
+              const rawRight = DISTRICTS.find((d) => d.slug === cmp.rightSlug);
+              if (!rawLeft || !rawRight) return null;
+              const left = getLocalizedDistrict(rawLeft, lang);
+              const right = getLocalizedDistrict(rawRight, lang);
+              return (
+                <Link
+                  key={cmp.slug}
+                  href={`${langPrefix}/compare/${cmp.slug}/`}
+                  className="group p-5 rounded-2xl border border-[#E2E8F0] bg-[#FDFBF7] hover:bg-[#F9F5EE] hover:border-[#8C6A48]/40 transition-all shadow-sm hover:shadow-md flex flex-col justify-between gap-3"
+                >
+                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#8C6A48]">
+                    <span>ROI</span>
+                    <span>•</span>
+                    <span>Service Charge</span>
+                    <span>•</span>
+                    <span>DLD</span>
+                  </div>
+                  <h3 className="text-base sm:text-lg font-bold text-[#0F172A] group-hover:text-[#8C6A48] transition-colors leading-snug">
+                    {left.name} <span className="text-[#8C6A48] font-normal">vs</span> {right.name}
+                  </h3>
+                  <span className="text-xs font-bold text-[#8C6A48] group-hover:underline">
+                    {({
+                      en: "Open comparison →",
+                      ru: "Открыть сравнение →",
+                      ar: "افتح المقارنة ←",
+                      zh: "查看对比 →",
+                      de: "Vergleich öffnen →",
+                      fr: "Voir le comparatif →",
+                      it: "Apri confronto →",
+                      tr: "Karşılaştırmayı aç →",
+                      hi: "तुलना खोलें →",
+                      ur: "موازنہ کھولیں ←",
+                    }[lang] || "Open comparison →")}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. SHOWCASE: Top 6 Iconic Skyscrapers (Concise, not 37) */}
       <section id="catalog" className="py-16 md:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">

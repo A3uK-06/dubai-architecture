@@ -82,6 +82,22 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href={`${langPrefix}/compare/`} className="hover:text-amber-400 transition-colors">
+                    {({
+                      en: "Compare",
+                      ru: "Сравнения",
+                      ar: "مقارنات",
+                      zh: "对比",
+                      de: "Vergleiche",
+                      fr: "Comparatifs",
+                      it: "Confronti",
+                      tr: "Karşılaştır",
+                      hi: "तुलना",
+                      ur: "موازنہ",
+                    }[lang] || "Compare")}
+                  </Link>
+                </li>
+                <li>
                   <Link href={`${langPrefix}/buildings/`} className="hover:text-amber-400 transition-colors">
                     {t.nav.catalog}
                   </Link>
@@ -89,22 +105,6 @@ export default function Footer() {
                 <li>
                   <Link href={`${langPrefix}/districts/`} className="hover:text-amber-400 transition-colors">
                     {t.nav.districts}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={`${langPrefix}/compare/`} className="hover:text-amber-400 transition-colors">
-                    {({
-                      en: "Compare",
-                      ru: "Сравнения",
-                      ar: "مقارنات",
-                      zh: "对比",
-                      de: "Vergleich",
-                      fr: "Comparatifs",
-                      it: "Confronti",
-                      tr: "Karşılaştır",
-                      hi: "तुलना",
-                      ur: "موازنہ",
-                    }[lang] || "Compare")}
                   </Link>
                 </li>
                 <li>
