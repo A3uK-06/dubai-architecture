@@ -34,6 +34,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Git Workflow
 
 - **Auto-Commit & Push**: After making any changes to the repository, automatically stage the modified files, create a commit with a clear, descriptive message, and **execute `git push origin main` yourself** before finishing your turn. NEVER leave unpushed commits or tell the user to run `git push`. Never stage or commit secrets/credentials (e.g., `.env*`, `4me/Контент план.xlsx` unless explicitly requested).
+- **Verify Deploy Status After Push**: After every `git push origin main`, check the GitHub Actions run status yourself (via `gh run list` or the public API `https://api.github.com/repos/A3uK-06/dubai-architecture/actions/runs?per_page=3`). Never finish by assuming the deploy succeeded; report the actual status (`in_progress` / `success` / `failure`), and if a run failed, inspect and fix the cause right away.
 
 ## Communication & Links
 
