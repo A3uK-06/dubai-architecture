@@ -51,9 +51,11 @@ export default function LanguageSelector() {
     }
   };
 
-  const languageList = Object.values(LANGUAGES).sort((a, b) =>
-    a.name.localeCompare(b.name, "en")
-  );
+  const languageList = Object.values(LANGUAGES).sort((a, b) => {
+    if (a.code === "en") return -1;
+    if (b.code === "en") return 1;
+    return a.name.localeCompare(b.name, "en");
+  });
 
   return (
     <div className="relative inline-block text-left" ref={dropdownRef}>
