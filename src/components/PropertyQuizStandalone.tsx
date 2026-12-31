@@ -197,11 +197,7 @@ export default function PropertyQuizStandalone() {
     }
   };
 
-  const handleMessengerClick = (channel: "whatsapp" | "telegram") => {
-    trackEvent("quiz_messenger_click", { channel });
-    const envWhatsApp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387";
-    const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA";
-
+  const buildSummaryText = () => {
     const isOther = clientCountry.includes("Other") || clientCountry.startsWith("Другая страна");
     const finalCountry = isOther ? customCountry.trim() : clientCountry;
     const finalPropertyTypeLabel = propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType;
@@ -247,7 +243,15 @@ export default function PropertyQuizStandalone() {
             comment.trim() ? `Comment: ${comment.trim()}` : "",
           ];
 
-    const summaryText = encodeURIComponent(lines.filter(Boolean).join("\n"));
+    return encodeURIComponent(lines.filter(Boolean).join("\n"));
+  };
+
+  const handleMessengerClick = (channel: "whatsapp" | "telegram") => {
+    trackEvent("quiz_messenger_click", { channel });
+    const envWhatsApp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387";
+    const envTelegram = process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA";
+
+    const summaryText = buildSummaryText();
 
     if (channel === "whatsapp" && envWhatsApp && envWhatsApp !== "971500000000") {
       window.open(`https://wa.me/${envWhatsApp}?text=${summaryText}`, "_blank");
@@ -950,72 +954,69 @@ export default function PropertyQuizStandalone() {
                 {tq.messengerChoiceLabel}
               </p>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                {/* WhatsApp Primary */}
+              {/* Unified WhatsApp Card: Primary Button + Desktop QR Code */}
+              <div className="rounded-2xl border-2 border-[#25D366]/40 bg-[#25D366]/[0.06] p-4 sm:p-5 space-y-4">
                 <a
-                  href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${encodeURIComponent(
-                    siteLang === "ru"
-                      ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
-                      : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
-                  )}`}
+                  href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${buildSummaryText()}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("quiz_messenger_click", { channel: "whatsapp" })}
-                  className="w-full sm:flex-1 py-4 px-6 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-base shadow-md flex items-center justify-center gap-3 transition-all transform hover:scale-[1.02] active:scale-95 cursor-pointer"
+                  className="w-full py-4 px-6 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-base shadow-md flex items-center justify-center gap-3 transition-all transform hover:scale-[1.01] active:scale-95 cursor-pointer"
                 >
-                  <svg className="w-6 h-6 fill-white" viewBox="0 0 24 24">
+                  <svg className="w-6 h-6 fill-white shrink-0" viewBox="0 0 24 24">
                     <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.49 0-2.95-.4-4.22-1.16l-.3-.18-3.13.82.84-3.05-.2-.31a8.17 8.17 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.24zm4.49-6.15c-.25-.12-1.46-.72-1.68-.81-.23-.08-.39-.12-.56.12-.17.25-.65.81-.8 1-.15.19-.3.21-.55.08-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44s-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.98.68.46-.05 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.18-.48-.3z" />
                   </svg>
                   <span>{tq.whatsappBtn}</span>
                 </a>
 
-                {/* Telegram Secondary (Smaller) */}
-                <a
-                  href={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA"}?text=${encodeURIComponent(
-                    siteLang === "ru"
-                      ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
-                      : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => trackEvent("quiz_messenger_click", { channel: "telegram" })}
-                  className="w-full sm:w-auto py-3.5 px-5 rounded-2xl bg-[#229ED9] hover:bg-[#1e8ec3] text-white font-semibold text-sm shadow-sm flex items-center justify-center gap-2.5 transition-all transform hover:scale-[1.02] active:scale-95 cursor-pointer"
-                >
-                  <svg className="w-5 h-5 fill-white -ml-0.5" viewBox="0 0 24 24">
-                    <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701v.001l-.316 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.432z" />
-                  </svg>
-                  <span>{tq.telegramBtn}</span>
-                </a>
-              </div>
-
-              {/* Desktop-only QR Code for WhatsApp */}
-              <div className="hidden sm:flex items-center gap-4 p-4 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] text-left">
-                <img
-                  src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=6&data=${encodeURIComponent(
-                    `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${encodeURIComponent(
-                      siteLang === "ru"
-                        ? `Здравствуйте! Я оставил заявку на подбор недвижимости на сайте Dubai Architecture.\nБюджет: ${budget} ${currency}\nТип: ${propertyType}\nИмя: ${name}`
-                        : `Hello! I submitted a property inquiry on Dubai Architecture.\nBudget: ${budget} ${currency}\nType: ${propertyType}\nName: ${name}`
-                    )}`
-                  )}`}
-                  alt={getQrCodeAlt(siteLang)}
-                  width={92}
-                  height={92}
-                  className="w-[92px] h-[92px] rounded-lg bg-white border border-[#E2E8F0] shrink-0"
-                />
-                <div className="space-y-1">
-                  <div className="text-sm font-bold text-[#0F172A]">
-                    {siteLang === "ru"
-                      ? "Удобнее с телефона?"
-                      : "Prefer your phone?"}
+                {/* Desktop-only QR Code with WhatsApp Badge in Center */}
+                <div className="hidden sm:flex items-center gap-4 pt-3.5 border-t border-[#25D366]/20 text-left">
+                  <div className="relative w-[108px] h-[108px] rounded-xl bg-white border border-[#25D366]/30 shadow-xs shrink-0 p-1 flex items-center justify-center">
+                    <img
+                      src={`https://api.qrserver.com/v1/create-qr-code/?ecc=H&size=200x200&margin=6&data=${encodeURIComponent(
+                        `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "79184263387"}?text=${buildSummaryText()}`
+                      )}`}
+                      alt={getQrCodeAlt(siteLang)}
+                      width={100}
+                      height={100}
+                      className="w-[100px] h-[100px] rounded-lg"
+                    />
+                    <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+                      <div className="w-8 h-8 rounded-full bg-[#25D366] border-2 border-white shadow-sm flex items-center justify-center">
+                        <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
+                          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.49 0-2.95-.4-4.22-1.16l-.3-.18-3.13.82.84-3.05-.2-.31a8.17 8.17 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.24zm4.49-6.15c-.25-.12-1.46-.72-1.68-.81-.23-.08-.39-.12-.56.12-.17.25-.65.81-.8 1-.15.19-.3.21-.55.08-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44s-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.98.68.46-.05 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.18-.48-.3z" />
+                        </svg>
+                      </div>
+                    </div>
                   </div>
-                  <p className="text-xs leading-snug text-[#64748B]">
-                    {siteLang === "ru"
-                      ? "Отсканируйте QR-код камерой — сразу откроется чат в WhatsApp с готовым текстом вашей заявки."
-                      : "Scan the QR code with your camera to open WhatsApp with your inquiry pre-filled."}
-                  </p>
+                  <div className="space-y-1">
+                    <div className="text-sm font-bold text-[#0F172A]">
+                      {siteLang === "ru"
+                        ? "Отправить в WhatsApp с телефона"
+                        : "Send to WhatsApp from your phone"}
+                    </div>
+                    <p className="text-xs leading-snug text-[#334155]">
+                      {siteLang === "ru"
+                        ? "Отсканируйте QR-код камерой — сразу откроется чат в WhatsApp с готовым текстом вашей заявки."
+                        : "Scan the QR code with your camera to open WhatsApp with your inquiry pre-filled."}
+                    </p>
+                  </div>
                 </div>
               </div>
+
+              {/* Telegram Secondary */}
+              <a
+                href={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_USERNAME || "NZT48_LA"}?text=${buildSummaryText()}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent("quiz_messenger_click", { channel: "telegram" })}
+                className="w-full py-3.5 px-5 rounded-2xl bg-[#229ED9] hover:bg-[#1e8ec3] text-white font-semibold text-sm shadow-sm flex items-center justify-center gap-2.5 transition-all transform hover:scale-[1.01] active:scale-95 cursor-pointer"
+              >
+                <svg className="w-5 h-5 fill-white -ml-0.5" viewBox="0 0 24 24">
+                  <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701v.001l-.316 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.432z" />
+                </svg>
+                <span>{tq.telegramBtn}</span>
+              </a>
             </div>
           </div>
         )}
