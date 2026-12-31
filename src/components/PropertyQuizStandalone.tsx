@@ -264,22 +264,30 @@ export default function PropertyQuizStandalone() {
 
   const buildQrSummaryText = () => {
     const fullName = [name.trim(), lastName.trim()].filter(Boolean).join(" ");
-    const lines =
-      siteLang === "ru"
-        ? [
-            "Заявка Dubai Architecture",
-            propertyType ? `Тип: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
-            budget ? `Бюджет: ${budget.trim()} ${currency}` : "",
-            fullName ? `Имя: ${fullName}` : "",
-            phone.trim() ? `Тел: ${phone.trim()}` : "",
-          ]
-        : [
-            "Dubai Architecture Inquiry",
-            propertyType ? `Type: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
-            budget ? `Budget: ${budget.trim()} ${currency}` : "",
-            fullName ? `Name: ${fullName}` : "",
-            phone.trim() ? `Phone: ${phone.trim()}` : "",
-          ];
+    const labels = siteLang === "ru"
+      ? {
+          ru: {
+            title: "Заявка Dubai Architecture",
+            type: "Тип",
+            budget: "Бюджет",
+            name: "Имя",
+            phone: "Тел",
+          },
+        }.ru
+      : {
+          title: "Dubai Architecture Inquiry",
+          type: "Type",
+          budget: "Budget",
+          name: "Name",
+          phone: "Phone",
+        };
+    const lines = [
+      labels.title,
+      propertyType ? `${labels.type}: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
+      budget ? `${labels.budget}: ${budget.trim()} ${currency}` : "",
+      fullName ? `${labels.name}: ${fullName}` : "",
+      phone.trim() ? `${labels.phone}: ${phone.trim()}` : "",
+    ];
     return encodeURIComponent(lines.filter(Boolean).join("\n"));
   };
 

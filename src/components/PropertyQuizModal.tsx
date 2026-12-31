@@ -315,24 +315,33 @@ export default function PropertyQuizModal({ isOpen, onClose, targetTower }: Prop
 
   const buildQrSummaryText = () => {
     const fullName = [name.trim(), lastName.trim()].filter(Boolean).join(" ");
-    const lines =
-      siteLang === "ru"
-        ? [
-            "Заявка Dubai Architecture",
-            targetTower ? `Объект: ${targetTower}` : "",
-            propertyType ? `Тип: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
-            budget ? `Бюджет: ${budget.trim()} ${currency}` : "",
-            fullName ? `Имя: ${fullName}` : "",
-            phone.trim() ? `Тел: ${phone.trim()}` : "",
-          ]
-        : [
-            "Dubai Architecture Inquiry",
-            targetTower ? `Tower: ${targetTower}` : "",
-            propertyType ? `Type: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
-            budget ? `Budget: ${budget.trim()} ${currency}` : "",
-            fullName ? `Name: ${fullName}` : "",
-            phone.trim() ? `Phone: ${phone.trim()}` : "",
-          ];
+    const labels = siteLang === "ru"
+      ? {
+          ru: {
+            title: "Заявка Dubai Architecture",
+            tower: "Объект",
+            type: "Тип",
+            budget: "Бюджет",
+            name: "Имя",
+            phone: "Тел",
+          },
+        }.ru
+      : {
+          title: "Dubai Architecture Inquiry",
+          tower: "Tower",
+          type: "Type",
+          budget: "Budget",
+          name: "Name",
+          phone: "Phone",
+        };
+    const lines = [
+      labels.title,
+      targetTower ? `${labels.tower}: ${targetTower}` : "",
+      propertyType ? `${labels.type}: ${propertyTypeItems.find((p) => p.id === propertyType)?.label || propertyType}` : "",
+      budget ? `${labels.budget}: ${budget.trim()} ${currency}` : "",
+      fullName ? `${labels.name}: ${fullName}` : "",
+      phone.trim() ? `${labels.phone}: ${phone.trim()}` : "",
+    ];
     return encodeURIComponent(lines.filter(Boolean).join("\n"));
   };
 
