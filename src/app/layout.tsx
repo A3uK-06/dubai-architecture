@@ -116,6 +116,17 @@ export default function RootLayout({
                     localStorage.getItem('twin_ignore_analytics') === 'true'
                   );
                   var ck = !isUnflag && /(?:^|;\\s*)(da_ignore_analytics|ignore_analytics)=true/i.test(document.cookie || '');
+                  if (isFlag) {
+                    localStorage.setItem('da_ignore_analytics', 'true');
+                    localStorage.setItem('ignore_analytics', 'true');
+                    document.cookie = 'da_ignore_analytics=true; path=/; max-age=315360000; SameSite=Lax';
+                    document.cookie = 'ignore_analytics=true; path=/; max-age=315360000; SameSite=Lax';
+                  } else if (isUnflag) {
+                    localStorage.removeItem('da_ignore_analytics');
+                    localStorage.removeItem('ignore_analytics');
+                    document.cookie = 'da_ignore_analytics=; path=/; max-age=0; SameSite=Lax';
+                    document.cookie = 'ignore_analytics=; path=/; max-age=0; SameSite=Lax';
+                  }
                   if (isFlag || ls || ck) {
                     window['ga-disable-G-S9Q49RFJE1'] = true;
                     window['ga-disable-GTM-P5QVMKMB'] = true;
