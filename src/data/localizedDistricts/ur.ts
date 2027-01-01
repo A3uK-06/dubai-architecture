@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_UR: Record<string, LocalizedDistrictData> = {
       "chillerType": "اکثر عمارات میں اپنی انفرادی ایئر کنڈیشننگ (Chiller-Free عمارتیں)۔",
       "stormwaterResilience": "بہتر: دبئی میونسپلٹی کی طرف سے مکمل کردہ نئے ڈرینج چینلز۔",
       "serviceChargeRangeAed": "10 - 16 درہم / مربع فٹ (دبئی کے کم ترین مینٹیننس چارجز)",
-      "occupancyRate": "95% - 98% (متحدہ عرب امارات میں سب سے زیادہ کارپوریٹ برقرار رکھنے کی شرح)",
+      "occupancyRate": "95% - 98%",
       "targetTenantProfile": "مڈل کلاس پروفیشنلز، نوجوان فیملیز، ریٹیل اور ایوی ایشن اسٹاف۔"
     },
     "investmentRisks": [

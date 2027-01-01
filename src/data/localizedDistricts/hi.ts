@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_HI: Record<string, LocalizedDistrictData> = {
       "chillerType": "अधिकांश इमारतों में स्वतंत्र एयर कंडीशनिंग (चिलर-फ्री)।",
       "stormwaterResilience": "अच्छी: दुबई नगर पालिका द्वारा निर्मित नए तूफानी जल निकासी चैनल।",
       "serviceChargeRangeAed": "10 - 16 AED/वर्ग फुट (दुबई में सबसे कम सेवा शुल्क)",
-      "occupancyRate": "95% - 98% (यूएई में उच्चतम कॉर्पोरेट किरायेदार प्रतिधारण)",
+      "occupancyRate": "95% - 98%",
       "targetTenantProfile": "मध्यम वर्ग के पेशेवर, युवा परिवार, विमानन और खुदरा क्षेत्र के कर्मचारी।"
     },
     "investmentRisks": [

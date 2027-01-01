@@ -50,6 +50,22 @@ export const DISTRICT_COMPARISONS: DistrictComparison[] = [
     chooseLeftKey: "marina",
     chooseRightKey: "jbr",
   },
+  {
+    slug: "jlt-vs-dubai-marina",
+    leftSlug: "jlt",
+    rightSlug: "dubai-marina",
+    category: "district",
+    chooseLeftKey: "jlt",
+    chooseRightKey: "marina",
+  },
+  {
+    slug: "business-bay-vs-jvc",
+    leftSlug: "business-bay",
+    rightSlug: "jvc",
+    category: "district",
+    chooseLeftKey: "businessBay",
+    chooseRightKey: "jvc",
+  },
 ];
 
 export interface CompareUiLabels {

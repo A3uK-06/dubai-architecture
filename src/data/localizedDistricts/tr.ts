@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "chillerType": "Binaların büyük kısmında bağımsız klima (Chiller-Free altyapı).",
       "stormwaterResilience": "İyi: Dubai Belediyesi tarafından tamamlanan yeni yağmur suyu drenaj kanalları.",
       "serviceChargeRangeAed": "10 - 16 AED/sq.ft (Dubai'nin en düşük aidat oranları)",
-      "occupancyRate": "95% - 98% (BAE'deki en yüksek kurumsal kiracı tutma oranı)",
+      "occupancyRate": "95% - 98%",
       "targetTenantProfile": "Orta sınıf profesyoneller, genç aileler, havacılık ve perakende personeli."
     },
     "investmentRisks": [

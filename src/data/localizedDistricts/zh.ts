@@ -251,7 +251,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower 集中式高效区域供冷为主；部分独立塔楼采用自主节能制冷。",
       "stormwaterResilience": "全区雨水通过专设工程管网重力自流直排迪拜深水人工运河，排水通畅。",
-      "targetTenantProfile": "金融科技公司创业者、跨国咨询顾问、高管精英及追求前沿都会生活的青年专业人士。"
+      "targetTenantProfile": "金融科技公司创业者、跨国咨询顾问、高管精英及追求前沿都会生活的青年专业人士。",
+      "serviceChargeRangeAed": "14 - 26 迪拉姆 / 平方英尺（较市中心更具性价比）",
+      "occupancyRate": "94% - 96%（全年高入住率）"
     },
     "investmentRisks": [
       "南部运河沿岸仍有部分地块在分期建设中，需留意周围具体地块施工周期。",
@@ -351,7 +353,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Palma / Empower 联合供给的高效稳定区域供冷网络。",
       "stormwaterResilience": "雨水收集系统直连区内四大人工湖泊调节池，配备自动化高功率排涝泵站。",
-      "targetTenantProfile": "DMCC 自由贸易区超过24,000家注册企业的白领高管、跨国贸易商及亲子家庭。"
+      "targetTenantProfile": "DMCC 自由贸易区超过24,000家注册企业的白领高管、跨国贸易商及亲子家庭。",
+      "serviceChargeRangeAed": "13 - 22 迪拉姆 / 平方英尺（对房东极具性价比）",
+      "occupancyRate": "95% - 98%（迪拜最高居住入住率之一）"
     },
     "investmentRisks": [
       "2007–2009年早期交付的个别老楼在大堂装潢与电梯保养水平上与新楼存在一定差距。",
@@ -401,7 +405,9 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "绝大部分项目实行免中央空调制冷费政策 (Chiller-Free，采用 DEWA 独立节能分体空调)，对租客具有极大吸引力！",
       "stormwaterResilience": "2024年全面完成现代化排水管网深度翻新扩建，铺设全新大口径地下排水涵管。",
-      "targetTenantProfile": "年轻家庭、自由职业创作者以及看重超高居住性价比与宽敞空间的中产精英。"
+      "targetTenantProfile": "年轻家庭、自由职业创作者以及看重超高居住性价比与宽敞空间的中产精英。",
+      "serviceChargeRangeAed": "10 - 16 迪拉姆 / 平方英尺（迪拜最低物业费之一）",
+      "occupancyRate": "95% - 98%"
     },
     "investmentRisks": [
       "高峰期 Hessa 街路段可能遭遇短暂拥堵（官方新立交工程正在快速交付改善）。",

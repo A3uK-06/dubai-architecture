@@ -251,7 +251,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Réseau de froid urbain Empower dans la plupart des secteurs ; centrales dédiées sur certains immeubles.",
       "stormwaterResilience": "Évacuation immédiate des eaux pluviales vers le canal navigable profond.",
-      "targetTenantProfile": "Entrepreneurs de la tech, consultants, directeurs et jeunes professionnels dynamiques."
+      "targetTenantProfile": "Entrepreneurs de la tech, consultants, directeurs et jeunes professionnels dynamiques.",
+      "serviceChargeRangeAed": "14 - 26 AED / sq. ft. (très avantageux face à Downtown)",
+      "occupancyRate": "94% - 96% toute l'année"
     },
     "investmentRisks": [
       "Chantiers en cours sur certaines parcelles longeant la rive sud du canal.",
@@ -351,7 +353,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Réseau urbain de refroidissement Palma / Empower.",
       "stormwaterResilience": "Évacuation des eaux pluviales vers les lacs de rétention avec stations de pompage régulées.",
-      "targetTenantProfile": "Employés des 24 000 entreprises du DMCC, jeunes cadres et familles avec enfants."
+      "targetTenantProfile": "Employés des 24 000 entreprises du DMCC, jeunes cadres et familles avec enfants.",
+      "serviceChargeRangeAed": "13 - 22 AED / sq. ft. (très compétitif pour les propriétaires)",
+      "occupancyRate": "95% - 98% (l'un des meilleurs taux d'occupation de Dubaï)"
     },
     "investmentRisks": [
       "Qualité de finition et de maintenance variable dans les immeubles construits en 2007–2009.",
@@ -401,7 +405,9 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Majoritairement Chiller-Free (climatisation individuelle DEWA), un avantage décisif pour les locataires !",
       "stormwaterResilience": "Réseau pluvial entièrement modernisé en 2024 avec bassins de rétention élargis.",
-      "targetTenantProfile": "Jeunes couples, freelances et professionnels recherchant de beaux volumes à prix modéré."
+      "targetTenantProfile": "Jeunes couples, freelances et professionnels recherchant de beaux volumes à prix modéré.",
+      "serviceChargeRangeAed": "10 - 16 AED / sq. ft. (charges parmi les plus basses de Dubaï)",
+      "occupancyRate": "95% - 98%"
     },
     "investmentRisks": [
       "Embouteillages aux heures d'entrée/sortie sur Hessa Street (en cours de résolution par les nouveaux échangeurs RTA).",

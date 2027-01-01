@@ -438,7 +438,7 @@ export const LOCALIZED_DISTRICTS_IT: Record<string, LocalizedDistrictData> = {
       "chillerType": "Aria condizionata autonoma (Chiller-Free) nella gran parte dei palazzi.",
       "stormwaterResilience": "Buona: opere di canalizzazione recente eseguite dalla municipalità.",
       "serviceChargeRangeAed": "10 - 16 AED/sq.ft (Tra le più basse di Dubai)",
-      "occupancyRate": "95% - 98% (massima fidelizzazione corporate negli EAU)",
+      "occupancyRate": "95% - 98%",
       "targetTenantProfile": "Professionisti della classe media, giovani famiglie, dipendenti del commercio e del settore aereo."
     },
     "investmentRisks": [

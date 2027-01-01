@@ -251,7 +251,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Empower Fernkälte in den meisten Sektoren; einzelne freistehende Chiller-Türme.",
       "stormwaterResilience": "Direkte Regenwasserableitung in den Tiefwasserkanal.",
-      "targetTenantProfile": "Fintech-Gründer, Berater, Führungskräfte und junge Fachkräfte."
+      "targetTenantProfile": "Fintech-Gründer, Berater, Führungskräfte und junge Fachkräfte.",
+      "serviceChargeRangeAed": "14 - 26 AED / sq. ft. (günstiger als Downtown)",
+      "occupancyRate": "94% - 96% ganzjährig"
     },
     "investmentRisks": [
       "Fortlaufende Bautätigkeit auf einzelnen Baufeldern entlang der südlichen Kanalseite.",
@@ -351,7 +353,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Palma / Empower Fernkältenetzwerk.",
       "stormwaterResilience": "Regenwasserableitung in die Seen des Distrikts mit regulierten Pumpstationen.",
-      "targetTenantProfile": "Angestellte der über 24.000 im DMCC registrierten Firmen, junge Paare und Familien."
+      "targetTenantProfile": "Angestellte der über 24.000 im DMCC registrierten Firmen, junge Paare und Familien.",
+      "serviceChargeRangeAed": "13 - 22 AED / sq. ft. (besonders vermieterfreundlich)",
+      "occupancyRate": "95% - 98% (eine der höchsten Wohnauslastungen Dubais)"
     },
     "investmentRisks": [
       "Unterschiedliche Standards bei Lobby- und Aufzugspflege in Gebäuden der Baujahre 2007–2009.",
@@ -401,7 +405,9 @@ export const LOCALIZED_DISTRICTS_DE: Record<string, LocalizedDistrictData> = {
     "infrastructureAudit": {
       "chillerType": "Überwiegend Chiller-Free (individuelle DEWA-Klimasysteme) – ein starkes Argument für Mieter!",
       "stormwaterResilience": "2024 umfassend ausgebautes städtisches Rohrsystem mit vergrößerten Auffangbecken.",
-      "targetTenantProfile": "Junge Familien, Selbstständige und Berufseinsteiger, die viel Wohnfläche fürs Geld schätzen."
+      "targetTenantProfile": "Junge Familien, Selbstständige und Berufseinsteiger, die viel Wohnfläche fürs Geld schätzen.",
+      "serviceChargeRangeAed": "10 - 16 AED / sq. ft. (sehr niedrige Nebenkosten)",
+      "occupancyRate": "95% - 98%"
     },
     "investmentRisks": [
       "Morgenstaus an der Ausfahrt zur Hessa Street (wird durch neue Anschlussstellen der RTA behoben).",

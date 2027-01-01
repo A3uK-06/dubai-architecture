@@ -1403,7 +1403,7 @@ Total Projects in Dubai: 45
 Description: Established in 1976, Tiger Group is one of the UAE's longest-standing development and construction conglomerates. Renowned for fully self-funded delivery across 270+ projects, Tiger is pioneering vertical megatall architecture with the 532-meter Tiger Sky Tower in Business Bay, holding five Guinness World Records including the world's highest residential rainforest.
 
 ================================================================================
-5. DISTRICT COMPARISONS (5 GUIDES)
+5. DISTRICT COMPARISONS (7 GUIDES)
 ================================================================================
 Hub URL: https://dubai-architecture.info/compare/
 
@@ -1440,6 +1440,20 @@ Comparison: dubai-marina-vs-jbr
 Slug: dubai-marina-vs-jbr
 URL: https://dubai-architecture.info/compare/dubai-marina-vs-jbr/
 Districts: dubai-marina vs jbr
+Summary: 
+
+---
+Comparison: jlt-vs-dubai-marina
+Slug: jlt-vs-dubai-marina
+URL: https://dubai-architecture.info/compare/jlt-vs-dubai-marina/
+Districts: jlt vs dubai-marina
+Summary: 
+
+---
+Comparison: business-bay-vs-jvc
+Slug: business-bay-vs-jvc
+URL: https://dubai-architecture.info/compare/business-bay-vs-jvc/
+Districts: business-bay vs jvc
 Summary: 
 
 ================================================================================
