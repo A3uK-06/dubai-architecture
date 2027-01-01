@@ -262,4 +262,32 @@ export const FEEDS = [
     enabled: true,
     skipKeywordFilter: false,
   },
+  {
+    name: "Google Alerts (Burj Azizi / Tiger Sky / Burj Binghatti)",
+    platform: "web",
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/8088532510287878341",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
+  {
+    name: "Google Alerts (Dubai off-plan / Marina vs Business Bay)",
+    platform: "web",
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/1268083301459453686",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
+  {
+    name: "Google Alerts (FR: immobilier Dubaï)",
+    platform: "web",
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/10868326858264612268",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
+  {
+    name: "Google Alerts (DE: Dubai Immobilien)",
+    platform: "web",
+    url: "https://www.google.com/alerts/feeds/04903177130703458879/5501690545581666717",
+    enabled: true,
+    skipKeywordFilter: true,
+  },
 ];
