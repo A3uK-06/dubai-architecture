@@ -4,8 +4,9 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { getBuildingImageAlt, getDistrictImageAlt } from "@/lib/imageAlt";
-import { District } from "@/data/districts";
+import { District, DISTRICTS } from "@/data/districts";
 import { BUILDINGS } from "@/data/buildings";
+import { DISTRICT_COMPARISONS, COMPARE_UI_LABELS } from "@/data/comparisons";
 import { useLang } from "@/context/LangContext";
 import { localeHref } from "@/i18n/languages";
 import { getLocalizedDistrict, getLocalizedBuilding } from "@/data/localizedContent";
@@ -435,6 +436,50 @@ export default function DistrictDetailClient({
             </div>
           )}
         </section>
+
+        {/* Related District Comparisons */}
+        {(() => {
+          const relatedComparisons = DISTRICT_COMPARISONS.filter(
+            (c) => c.leftSlug === initialDistrict.slug || c.rightSlug === initialDistrict.slug
+          );
+          if (relatedComparisons.length === 0) return null;
+          const cmpLabels = COMPARE_UI_LABELS[lang] || COMPARE_UI_LABELS.en;
+          return (
+            <section className="space-y-4">
+              <div className="border-b border-[#E5DFD3] pb-3">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#8C6A48]">
+                  {cmpLabels.hubBadge}
+                </span>
+                <h2 className="text-xl font-bold text-[#1C1917] mt-0.5">
+                  {cmpLabels.hubTitle}
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {relatedComparisons.map((c) => {
+                  const leftRaw = DISTRICTS.find((d) => d.slug === c.leftSlug);
+                  const rightRaw = DISTRICTS.find((d) => d.slug === c.rightSlug);
+                  if (!leftRaw || !rightRaw) return null;
+                  const left = getLocalizedDistrict(leftRaw, lang);
+                  const right = getLocalizedDistrict(rightRaw, lang);
+                  return (
+                    <Link
+                      key={c.slug}
+                      href={localeHref(`/compare/${c.slug}/`, lang)}
+                      className="p-5 rounded-2xl border border-[#E5DFD3] bg-white hover:border-[#8C6A48] shadow-soft-tint transition-all flex items-center justify-between gap-4 group"
+                    >
+                      <span className="text-sm font-bold text-[#1C1917] group-hover:text-[#8C6A48] transition-colors">
+                        {left.name} <span className="text-[#8C6A48] font-mono text-xs mx-1">{cmpLabels.vsLabel}</span> {right.name}
+                      </span>
+                      <span className="text-xs font-bold text-[#8C6A48] shrink-0 group-hover:translate-x-1 transition-transform">
+                        {cmpLabels.openComparison} &rarr;
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })()}
 
         {/* Contextual Quiz Bridge */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-5 px-6 rounded-2xl border border-[#E5DFD3] bg-[#FAF8F5]">
