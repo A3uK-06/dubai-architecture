@@ -57,6 +57,36 @@ export default function DeveloperDetailClient({
       .map((b) => getLocalizedBuilding(b, lang));
   }, [buildings, developer.shortName, lang]);
 
+  const relatedDistricts = useMemo(() => {
+    const map = new Map<string, { slug: string; name: string; count: number }>();
+    for (const b of relatedBuildings) {
+      if (!b.districtSlug) continue;
+      const existing = map.get(b.districtSlug);
+      if (existing) {
+        existing.count += 1;
+      } else {
+        map.set(b.districtSlug, { slug: b.districtSlug, name: b.district, count: 1 });
+      }
+    }
+    return [...map.values()].sort((a, b) => b.count - a.count);
+  }, [relatedBuildings]);
+
+  const districtsLabel = useMemo(() => {
+    const map: Record<string, string> = {
+      en: "Districts with Audited Towers",
+      ru: "Районы присутствия (объекты в архиве)",
+      ar: "المناطق التي تضم أبراجاً مدققة",
+      zh: "已审核项目所在区域",
+      de: "Bezirke mit geprüften Projekten",
+      fr: "Quartiers avec tours auditées",
+      it: "Quartieri con torri verificate",
+      tr: "İncelenen kulelerin bulunduğu bölgeler",
+      hi: "सत्यापित टावरों वाले जिले",
+      ur: "آڈٹ شدہ ٹاورز والے اضلاع",
+    };
+    return map[lang] || map.en;
+  }, [lang]);
+
   return (
     <article className="min-h-screen bg-transparent text-[#0F172A] pb-24">
       {/* Header Banner */}
@@ -136,6 +166,25 @@ export default function DeveloperDetailClient({
                   </strong>
                 </div>
               </div>
+              {relatedDistricts.length > 0 && (
+                <div className="pt-3 border-t border-[#E5DFD3] space-y-2">
+                  <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#78716C]">
+                    {districtsLabel}
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {relatedDistricts.map((dist) => (
+                      <Link
+                        key={dist.slug}
+                        href={localeHref(`/districts/${dist.slug}/`, lang)}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-[#DDD7CA] text-[#1C1917] hover:border-[#8C6A48] hover:text-[#8C6A48] transition-colors"
+                      >
+                        <span>{dist.name}</span>
+                        <span className="text-[10px] font-mono text-[#8C6A48]">({dist.count})</span>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
 
             {/* 2. Developer Key Highlights */}
