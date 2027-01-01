@@ -910,5 +910,58 @@ export const LOCALIZED_DISTRICTS_TR: Record<string, LocalizedDistrictData> = {
       "Hafta sonları The Walk'ta trafik yoğun olabilir.",
       "2007–2010 kulelerinde tadilat durumu kontrol edilmelidir."
     ]
+  },
+  "rashid-yachts-and-marina": {
+    "name": "Rashid Yachts & Marina",
+    "developer": "Emaar Properties",
+    "overview": "Tarihi Port Rashid'in Emaar Properties ve P&O Marinas tarafından 430 bağlama kapasiteli süperyat marinası ve 500 metrelik kanal havuzuna dönüştürülmüş sahil yaşam merkezi.",
+    "description": "Rashid Yachts & Marina, eski Dubai'nin denizcilik mirasını modern yat yaşamıyla birleştirerek Downtown Dubai ve DXB Havalimanı'na sadece 15 dakika mesafede konumlanır.",
+    "keyLandmarks": [
+      "Tam donanımlı marina (100 m'ye kadar 430 yat yeri)",
+      "Tarihi yüzer otel Queen Elizabeth 2 (QE2)",
+      "500 metrelik Venedik tarzı kanal havuzu",
+      "Sahil yürüyüş yolu, mağazalar ve restoranlar",
+      "Seagate ve Seascape konut bölgeleri"
+    ],
+    "investmentPros": [
+      "Güçlü değer artışı potansiyeline sahip Emaar sahil dönüşüm projesi",
+      "Downtown ve DXB'ye 15 dk mesafede 430 yatlık süperyat marinası",
+      "Palm Jumeirah ve Bluewaters'a göre daha erişilebilir giriş fiyatları"
+    ],
+    "urbanConcept": "Tarihi kıyı şeridi boyunca alçak ve orta katlı modern konutlar, palmiyeli sahil yürüyüş yolu ve süperyat marinası bir arada planlanmıştır.",
+    "subZones": [
+      {
+        "name": "Seagate ve Seascape",
+        "character": "500 m kanal havuzu çevresinde teslim edilen ilk binalar.",
+        "bestFor": "Erken teslim ve istikrarlı kira getirisi."
+      },
+      {
+        "name": "Marina Views ve Bayline",
+        "character": "Süperyat rıhtımlarına doğrudan bakan orta katlı bloklar.",
+        "bestFor": "Yat sahipleri ve değer artışı odaklı yatırımcılar."
+      },
+      {
+        "name": "QE2 ve Heritage Quay",
+        "character": "QE2 yüzer oteli çevresindeki tarihi denizcilik bölgesi.",
+        "bestFor": "Otantik liman atmosferi."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Al Mina Road ve Sheikh Rashid Road'a doğrudan erişim, E11'e 10 dk.",
+      "rushHourBottleneck": "Akşam saatlerinde Al Shindagha koridorunda orta düzey trafik.",
+      "publicTransit": "RTA otobüsleri ve 8–10 dk mesafedeki Al Ghubaiba metro istasyonu.",
+      "walkabilityScore": "Çok yüksek (kesintisiz sahil yürüyüş yolu)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Yeni Emaar etaplarında modern bölgesel soğutma.",
+      "stormwaterResilience": "Yüksek: yeni kıyı drenaj sistemi ve yükseltilmiş rıhtımlar.",
+      "serviceChargeRangeAed": "18 - 25 AED/sq.ft",
+      "occupancyRate": "88% - 94%",
+      "targetTenantProfile": "Yat sahipleri, denizcilik yöneticileri, Avrupalı aileler ve Downtown/DIFC çalışanları."
+    },
+    "investmentRisks": [
+      "Masterplan geliştikçe komşu parsellerde süren aşamalı inşaatlar.",
+      "Bölge içinde henüz doğrudan metro istasyonu bulunmaması."
+    ]
   }
 };

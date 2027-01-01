@@ -869,5 +869,58 @@ export const LOCALIZED_DISTRICTS_FR: Record<string, LocalizedDistrictData> = {
       "Circulation dense sur The Walk le week-end.",
       "Tours anciennes (2007–2010) nécessitant une vérification de rénovation."
     ]
+  },
+  "rashid-yachts-and-marina": {
+    "name": "Rashid Yachts & Marina",
+    "developer": "Emaar Properties",
+    "overview": "Le port historique de Mina Rashid réinventé par Emaar Properties et P&O Marinas en destination résidentielle et port de superyachts de 430 postes avec piscine-canal de 500 mètres.",
+    "description": "Rashid Yachts & Marina allie le patrimoine maritime du vieux Dubaï à un art de vivre nautique contemporain, à 15 minutes de Downtown Dubai et de l'aéroport DXB.",
+    "keyLandmarks": [
+      "Marina complète (430 places pour yachts jusqu'à 100 m)",
+      "Hôtel flottant historique Queen Elizabeth 2 (QE2)",
+      "Piscine-canal de 500 mètres",
+      "Promenade commerçante et restaurants au bord de l'eau",
+      "Quartiers résidentiels Seagate et Seascape"
+    ],
+    "investmentPros": [
+      "Régénération côtière signée Emaar à fort potentiel de plus-value",
+      "Marina de superyachts à 15 minutes de Downtown et DXB",
+      "Prix d'entrée plus accessibles que Palm Jumeirah ou Bluewaters"
+    ],
+    "urbanConcept": "Des résidences contemporaines de faible et moyenne hauteur longeant une promenade continue bordée de palmiers face à la marina.",
+    "subZones": [
+      {
+        "name": "Seagate et Seascape",
+        "character": "Premiers immeubles livrés autour de la piscine-canal de 500 m.",
+        "bestFor": "Livraisons rapides et rendements locatifs réguliers."
+      },
+      {
+        "name": "Marina Views et Bayline",
+        "character": "Résidences face aux postes d'amarrage des superyachts.",
+        "bestFor": "Propriétaires de yachts et investisseurs patrimoniaux."
+      },
+      {
+        "name": "QE2 et Heritage Quay",
+        "character": "Secteur historique autour de l'hôtel flottant QE2.",
+        "bestFor": "Atmosphère maritime authentique."
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "Accès direct à Al Mina Road et Sheikh Rashid Road, à 10 min de la E11.",
+      "rushHourBottleneck": "Trafic modéré vers le corridor Al Shindagha en soirée.",
+      "publicTransit": "Bus RTA et station de métro Al Ghubaiba à 8–10 minutes.",
+      "walkabilityScore": "Très élevée (promenade maritime continue)"
+    },
+    "infrastructureAudit": {
+      "chillerType": "Réseau moderne de refroidissement urbain dans toutes les phases Emaar.",
+      "stormwaterResilience": "Élevée : drainage côtier moderne et promenades surélevées.",
+      "serviceChargeRangeAed": "18 - 25 AED / sq. ft.",
+      "occupancyRate": "88% - 94% (en hausse avec les nouvelles livraisons)",
+      "targetTenantProfile": "Propriétaires de yachts, cadres maritimes, familles européennes et actifs de Downtown/DIFC."
+    },
+    "investmentRisks": [
+      "Travaux phasés en cours sur les parcelles voisines.",
+      "Pas encore de station de métro dédiée sur site."
+    ]
   }
 };

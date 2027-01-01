@@ -1106,4 +1106,68 @@ export const DISTRICTS: District[] = [
       "Older towers (2007–2010) require unit-by-unit renovation due diligence to maximize short-term rental rates.",
     ],
   },
+  {
+    id: "rashid-yachts-and-marina",
+    slug: "rashid-yachts-and-marina",
+    image: "/images/districts/rashid-yachts-and-marina.webp",
+    name: "Rashid Yachts & Marina",
+    developer: "Emaar Properties",
+    overview:
+      "Historic Port Rashid reimagined by Emaar Properties and P&O Marinas into a premier waterfront residential and superyacht destination featuring 430 wet berths, a 500-meter canal pool, and direct proximity to Downtown Dubai.",
+    urbanConcept:
+      "Master-planned along Dubai's heritage maritime coastline, Rashid Yachts & Marina blends low- and mid-rise contemporary residences (Seagate, Seascape, Marina Views, Bayline) with a full-service superyacht marina, floating dining, the iconic QE2 hotel, and a continuous palm-lined promenade overlooking the Arabian Gulf.",
+    keyLandmarks: [
+      "Full-Service Marina (430 Wet Berths for Yachts up to 100 m)",
+      "Queen Elizabeth 2 (QE2) Historic Floating Hotel",
+      "500-Meter Venetian-Style Canal Pool",
+      "Waterfront Retail Promenade & Fine Dining",
+      "Seagate & Seascape Residential Enclaves",
+    ],
+    averageRoi: "6.5% - 8.2%",
+    iconicTowersCount: 16,
+    description:
+      "Rashid Yachts & Marina (formerly Mina Rashid) is Emaar Properties' coastal regeneration flagship linking Old Dubai's maritime heritage with modern superyacht living. Located 15 minutes from Downtown Dubai and DXB Airport, it offers lower entry prices per sq.ft than Palm Jumeirah or JBR while delivering protected sea views and strong long-term capital appreciation.",
+    subZones: [
+      {
+        name: "Seagate & Seascape (Canal Pool Core)",
+        character: "First-wave completed waterfront buildings wrapped around the 500-meter canal pool and palm-lined promenade.",
+        pricePerSqFtAed: "1,950 - 2,700 AED/sq.ft",
+        bestFor: "Early handovers, end-user waterfront living, and steady rental yields.",
+      },
+      {
+        name: "Marina Views & Bayline (Promenade Front)",
+        character: "Elevated mid-rise clusters directly facing the superyacht berths and Arabian Gulf sunsets.",
+        pricePerSqFtAed: "2,100 - 2,900 AED/sq.ft",
+        bestFor: "Yacht owners and investors seeking direct marina-front capital appreciation.",
+      },
+      {
+        name: "QE2 & Heritage Quay",
+        character: "Historic maritime precinct surrounding the Queen Elizabeth 2 floating hotel and museum.",
+        pricePerSqFtAed: "1,850 - 2,500 AED/sq.ft",
+        bestFor: "Hospitality-adjacent living and heritage waterfront character.",
+      },
+    ],
+    transitAnalysis: {
+      highwayAccess: "Direct access to Al Mina Road and Sheikh Rashid Road connecting to Sheikh Zayed Road (E11) in 10 minutes.",
+      rushHourBottleneck: "Moderate congestion near Al Shindagha corridor during peak weekday evenings.",
+      publicTransit: "Served by RTA buses and nearby Al Ghubaiba Metro/Marine Station (8–10 minutes by car).",
+      walkabilityScore: "Very High (Continuous Waterfront Promenade)",
+    },
+    infrastructureAudit: {
+      chillerType: "Modern District Cooling integrated across Emaar's new residential phases.",
+      stormwaterResilience: "High: Newly engineered coastal drainage and elevated waterfront promenades.",
+      serviceChargeRangeAed: "18 - 25 AED / sq.ft (Competitive for new Emaar waterfront master communities).",
+      occupancyRate: "88% - 94% (Rising rapidly as initial residential phases hand over).",
+      targetTenantProfile: "Yacht owners, maritime executives, European families, and Downtown/DIFC commuters.",
+    },
+    investmentPros: [
+      "Emaar master-planned waterfront regeneration with strong long-term capital appreciation potential.",
+      "Direct superyacht marina with 430 berths just 15 minutes from Downtown Dubai and DXB Airport.",
+      "More accessible entry prices than Palm Jumeirah, Dubai Harbour, or Bluewaters Island.",
+    ],
+    investmentRisks: [
+      "Ongoing phased construction across adjacent plots as the wider masterplan matures.",
+      "No direct on-site Metro station yet; relies on road and nearby Al Ghubaiba transit links.",
+    ],
+  },
 ];

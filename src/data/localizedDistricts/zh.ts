@@ -869,5 +869,58 @@ export const LOCALIZED_DISTRICTS_ZH: Record<string, LocalizedDistrictData> = {
       "周末及冬季晚间 The Walk 地面交通较繁忙。",
       "2007–2010 年老楼需逐套核查装修状况以提升租金。"
     ]
+  },
+  "rashid-yachts-and-marina": {
+    "name": "拉希德游艇与码头 (Rashid Yachts & Marina)",
+    "developer": "伊玛尔地产 (Emaar Properties)",
+    "overview": "由伊玛尔地产与 P&O Marinas 联手重塑的历史名港拉希德港，拥有 430 个超级游艇泊位与 500 米运河泳池的滨海住宅目的地。",
+    "description": "拉希德游艇与码头（原 Mina Rashid）是伊玛尔融合老迪拜航海遗产与现代游艇生活的旗舰滨海再生项目，距迪拜市中心与 DXB 机场仅 15 分钟。",
+    "keyLandmarks": [
+      "全功能超级游艇码头（430 个泊位，可停靠 100 米游艇）",
+      "伊丽莎白女王二号 (QE2) 历史浮动酒店",
+      "500 米威尼斯风格运河泳池",
+      "滨海商业步道与精致餐饮",
+      "Seagate 与 Seascape 住宅组团"
+    ],
+    "investmentPros": [
+      "伊玛尔总体规划滨海再生项目，长期资本增值潜力强劲",
+      "430 泊位超级游艇码头，距市中心与机场仅 15 分钟",
+      "较朱美拉棕榈岛、迪拜港与蓝水岛入市门槛更亲民"
+    ],
+    "urbanConcept": "沿迪拜历史海岸线布局低至中层现代住宅、全功能游艇码头、QE2 酒店与连续棕榈树滨海步道。",
+    "subZones": [
+      {
+        "name": "Seagate 与 Seascape",
+        "character": "首批交付的滨水组团，环绕 500 米运河泳池。",
+        "bestFor": "早期交付、水岸自住与稳定租金回报。"
+      },
+      {
+        "name": "Marina Views 与 Bayline",
+        "character": "直面超级游艇泊位与海湾日落的中层住宅。",
+        "bestFor": "游艇船东与追求滨海升值的投资者。"
+      },
+      {
+        "name": "QE2 与 Heritage Quay",
+        "character": "环绕 QE2 浮动酒店的历史航海街区。",
+        "bestFor": "人文海港氛围与酒店配套生活。"
+      }
+    ],
+    "transitAnalysis": {
+      "highwayAccess": "直通 Al Mina 路与 Sheikh Rashid 路，10 分钟可达谢赫扎耶德路 (E11)。",
+      "rushHourBottleneck": "工作日傍晚 Al Shindagha 走廊车流中等。",
+      "publicTransit": "配备 RTA 公交，距 Al Ghubaiba 地铁/水运站约 8–10 分钟车程。",
+      "walkabilityScore": "极高（连续滨海步行道）"
+    },
+    "infrastructureAudit": {
+      "chillerType": "伊玛尔新建住宅各期均配备现代区域供冷系统。",
+      "stormwaterResilience": "高：新建海岸排水工程与抬高滨海步道。",
+      "serviceChargeRangeAed": "18 - 25 迪拉姆 / 平方英尺",
+      "occupancyRate": "88% - 94%（随首批交付稳步提升）",
+      "targetTenantProfile": "游艇船东、航运高管、欧美家庭及市中心/DIFC 通勤白领。"
+    },
+    "investmentRisks": [
+      "周边地块随总体规划推进分阶段施工中。",
+      "暂无直达站内地铁，依赖道路及 Al Ghubaiba 换乘。"
+    ]
   }
 };

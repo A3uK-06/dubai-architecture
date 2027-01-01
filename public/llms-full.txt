@@ -1074,7 +1074,7 @@ District Cooling: Consumption-Billed (Empower)
 Description: Developed by Deyaar and engineered by National Engineering Bureau (NEB), Regalia by Deyaar is a 70-story, 331-meter supertall residential skyscraper in Business Bay—the tallest tower ever built by Deyaar. Housing over 900 smart-home-enabled residences, it features an Olympic-size infinity pool podium and panoramic views across Downtown Dubai and the Dubai Water Canal.
 
 ================================================================================
-3. DUBAI DISTRICTS & MASTER COMMUNITIES (17 DISTRICTS)
+3. DUBAI DISTRICTS & MASTER COMMUNITIES (18 DISTRICTS)
 ================================================================================
 
 ---
@@ -1229,6 +1229,15 @@ Master Developer: Dubai Properties
 Average Net ROI: 7.5% - 9.2%
 Key Landmarks: The Walk at JBR (1.7 km Open-Air Shopping & Dining Promenade), The Beach by Meraas (Direct Public Beachfront, Cinema & Water Sports), Bluewaters Pedestrian Bridge (Direct Link to Ain Dubai), Six Residential Clusters (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan), Five-Star Beachfront Hotels (Rixos Premium, Hilton, Sofitel, Ritz-Carlton)
 Overview: Dubai's flagship 1.7-kilometer beachfront residential corridor developed by Dubai Properties, anchored by The Walk and The Beach, and renowned for the emirate's highest year-round short-term holiday rental demand.
+
+---
+District: Rashid Yachts & Marina
+Slug: rashid-yachts-and-marina
+URL: https://dubai-architecture.info/districts/rashid-yachts-and-marina/
+Master Developer: Emaar Properties
+Average Net ROI: 6.5% - 8.2%
+Key Landmarks: Full-Service Marina (430 Wet Berths for Yachts up to 100 m), Queen Elizabeth 2 (QE2) Historic Floating Hotel, 500-Meter Venetian-Style Canal Pool, Waterfront Retail Promenade & Fine Dining, Seagate & Seascape Residential Enclaves
+Overview: Historic Port Rashid reimagined by Emaar Properties and P&O Marinas into a premier waterfront residential and superyacht destination featuring 430 wet berths, a 500-meter canal pool, and direct proximity to Downtown Dubai.
 
 ================================================================================
 4. MASTER DEVELOPERS REGISTRY (12 DEVELOPERS)
