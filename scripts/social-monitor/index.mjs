@@ -124,10 +124,23 @@ async function generateDraft({ feed, item }) {
         ? "Account warmup level is WARMING: Do NOT include a URL unless the post explicitly asks for a comparison table, calculator, or Golden Visa breakdown (at most ~1 in 5 replies)."
         : "Account warmup level is TRUSTED: You may naturally include ONE relevant URL from the list below as a data source, never as a sales pitch.";
 
+  const utmSource = encodeURIComponent((feed.platform || "social").toLowerCase());
+  const utmContent = encodeURIComponent(
+    String(item.title || item.id || "post")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "")
+      .slice(0, 48) || "post"
+  );
+  const withUtm = (rawUrl) => {
+    const sep = rawUrl.includes("?") ? "&" : "?";
+    return `${rawUrl}${sep}utm_source=${utmSource}&utm_medium=referral&utm_campaign=seeding&utm_content=${utmContent}`;
+  };
+
   const linksBlock =
     warmup === "new"
       ? "(Links disabled for NEW accounts.)"
-      : SITE_LINKS.map((l) => `- ${l.url} — ${l.topic}`).join("\n");
+      : SITE_LINKS.map((l) => `- ${withUtm(l.url)} — ${l.topic}`).join("\n");
 
   const todayStr = new Date().toISOString().slice(0, 10);
   const prompt = `Write a short, casual, genuinely human comment replying to this Dubai real estate / architecture post.
