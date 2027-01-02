@@ -8,6 +8,7 @@ import { Building, BUILDINGS } from "@/data/buildings";
 import { getDeveloperForBuilding } from "@/data/developers";
 import { getLocalizedBuildingAuditReview, AUDIT_UI_LABELS } from "@/data/localizedAuditReview";
 import { useLang } from "@/context/LangContext";
+import LinkedText from "@/components/LinkedText";
 import { LanguageCode, localeHref } from "@/i18n/languages";
 import { getLocalizedBuilding } from "@/data/localizedContent";
 import SchemaOrg from "@/components/SchemaOrg";
@@ -514,7 +515,7 @@ export default function BuildingDetailClient({
               </div>
 
               <p className="text-base text-[#57534E] leading-relaxed max-w-prose">
-                {building.description}
+                <LinkedText text={building.description} lang={lang} excludeSlug={building.slug} />
               </p>
               {building.historicalNote && (
                 <div className="p-4 rounded-xl bg-[#EFECE4] border border-[#DDD7CA] text-[#57534E] text-sm leading-relaxed">
