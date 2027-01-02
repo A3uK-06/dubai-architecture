@@ -11,7 +11,6 @@ import { localeHref } from "@/i18n/languages";
 import { useCurrency } from "@/context/CurrencyContext";
 import { getLocalizedBuilding } from "@/data/localizedContent";
 import { DEVELOPERS_PAGE_I18N } from "@/data/localizedDevelopersPage";
-import LinkedText from "@/components/LinkedText";
 import PropertyQuizModal from "@/components/PropertyQuizModal";
 import { trackEvent } from "@/lib/analytics";
 
@@ -118,7 +117,7 @@ export default function DeveloperDetailClient({
             {developer.name}
           </h1>
           <p className="text-base sm:text-lg text-[#57534E] max-w-3xl leading-relaxed">
-            <LinkedText text={developer.description} lang={lang} excludeSlug={developer.slug} />
+            {developer.description}
           </p>
         </div>
       </div>
