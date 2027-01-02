@@ -1240,7 +1240,7 @@ Key Landmarks: Full-Service Marina (430 Wet Berths for Yachts up to 100 m), Quee
 Overview: Historic Port Rashid reimagined by Emaar Properties and P&O Marinas into a premier waterfront residential and superyacht destination featuring 430 wet berths, a 500-meter canal pool, and direct proximity to Downtown Dubai.
 
 ================================================================================
-4. MASTER DEVELOPERS REGISTRY (12 DEVELOPERS)
+4. MASTER DEVELOPERS REGISTRY (13 DEVELOPERS)
 ================================================================================
 
 ---
@@ -1410,6 +1410,20 @@ Tier: Tier-1 Master Developer
 Average Net Portfolio ROI: 7.9%
 Total Projects in Dubai: 45
 Description: Established in 1976, Tiger Group is one of the UAE's longest-standing development and construction conglomerates. Renowned for fully self-funded delivery across 270+ projects, Tiger is pioneering vertical megatall architecture with the 532-meter Tiger Sky Tower in Business Bay, holding five Guinness World Records including the world's highest residential rainforest.
+
+---
+Developer: Select Group (Select Group)
+Slug: select-group
+URL: https://dubai-architecture.info/developers/select-group/
+Official Website: https://www.select-group.ae/
+Founding Year: 2002
+Headquarters: Dubai Marina, Dubai, UAE
+DLD Escrow Rating: AAA (Prime Track Record)
+On-Time Delivery Rate: 96.4%
+Tier: Tier-1 Master Developer
+Average Net Portfolio ROI: 7.6%
+Total Projects in Dubai: 20
+Description: Founded in 2002 and headquartered in Dubai Marina, Select Group is one of the region's premier private real estate developers, acclaimed for landmark waterfront communities and high-yield residential skyscrapers. Its Dubai portfolio spans Marina Gate, The Torch, Six Senses Residences Dubai Marina, and the Peninsula master community in Business Bay.
 
 ================================================================================
 5. DISTRICT COMPARISONS (7 GUIDES)

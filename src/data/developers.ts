@@ -300,6 +300,29 @@ export const DEVELOPERS: Developer[] = [
     startingPriceAed: "2,200,000 AED",
     website: "https://tigerproperties.ae/",
   },
+  {
+    id: "DEV-SELECT",
+    slug: "select-group",
+    name: "Select Group",
+    shortName: "Select Group",
+    foundingYear: 2002,
+    headquarters: "Dubai Marina, Dubai, UAE",
+    tier: "Tier-1 Master Developer",
+    dldEscrowRating: "AAA (Prime Track Record)",
+    onTimeDeliveryRate: "96.4%",
+    description:
+      "Founded in 2002 and headquartered in Dubai Marina, Select Group is one of the region's premier private real estate developers, acclaimed for landmark waterfront communities and high-yield residential skyscrapers. Its Dubai portfolio spans Marina Gate, The Torch, Six Senses Residences Dubai Marina, and the Peninsula master community in Business Bay.",
+    highlights: [
+      "Over 20 years delivering prime waterfront residential towers across Dubai Marina and Business Bay",
+      "Developer of The Residences at Marina Gate, The Torch, and the 517m Six Senses Residences Dubai Marina",
+      "Master developer of Peninsula — the island-style waterfront enclave on the Dubai Water Canal",
+      "Strong rental yields (6.8%–8.8%) backed by enduring tenant demand and disciplined execution",
+    ],
+    totalProjectsDubai: 20,
+    averageNetRoi: "7.6%",
+    startingPriceAed: "1,650,000 AED",
+    website: "https://www.select-group.ae/",
+  },
 ];
 
 export function getDeveloperBySlug(slug: string): Developer | undefined {
@@ -313,6 +336,7 @@ export function getDeveloperForBuilding(developerName: string): Developer | unde
   if (lower.includes("nakheel")) return getDeveloperBySlug("nakheel");
   if (lower.includes("omniyat")) return getDeveloperBySlug("omniyat");
   if (lower.includes("binghatti")) return getDeveloperBySlug("binghatti");
+  if (lower.includes("select group") || lower.includes("select-group")) return getDeveloperBySlug("select-group");
   if (lower.includes("meraas")) return getDeveloperBySlug("meraas");
   if (lower.includes("icd") || lower.includes("investment corporation of dubai")) return getDeveloperBySlug("icd");
   if (lower.includes("dmcc")) return getDeveloperBySlug("dmcc");

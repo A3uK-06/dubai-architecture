@@ -184,6 +184,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "التزام كامل بضوابط حسابات الضمان لدى دائرة الأراضي والأملاك بدبي",
       ],
     },
+    "select-group": {
+      description: "تأسست سيليكت جروب عام 2002 ومقرها دبي مارينا، وهي من أبرز شركات التطوير العقاري الخاصة في المنطقة، وتشتهر بمشاريعها الساحلية البارزة مثل مارينا جيت وذا تورش وسيكس سينسز ريزيدنسز دبي مارينا وبينينسولا في الخليج التجاري.",
+      highlights: [
+        "أكثر من 20 عاماً في تطوير الأبراج السكنية الساحلية في دبي مارينا والخليج التجاري",
+        "مطور أبراج مارينا جيت وذا تورش وبرج Six Senses بارتفاع 517 متراً",
+        "المطور الرئيسي لمجتمع Peninsula الجزيري على قناة دبي المائية",
+        "عوائد إيجارية قوية (6.8%–8.8%) وطلب مستدام من المستأجرين",
+      ],
+    },
     "tiger-properties": {
       description: "مجموعة بناء وتطوير عقاري خاصة رائدة في الإمارات تأسست عام 1976، أنجزت أكثر من 270 مشروعاً. تطور حالياً برج تايغر سكاي تاور (532 متراً) في الخليج التجاري.",
       highlights: [
@@ -292,6 +301,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "打造 MBR 城 Riviera 与迪拜南城 Venice 大型水岸社区",
         "在迪拜核心地段累计交付及在建逾30,000套住宅",
         "全面符合迪拜土地局（DLD）信托监管账户规范",
+      ],
+    },
+    "select-group": {
+      description: "成立于 2002 年、总部位于迪拜码头的 Select Group 是中东领先的私营房地产开发商之一，代表作涵盖 Marina Gate、The Torch、517 米高的 Six Senses Residences Dubai Marina 以及商业湾 Peninsula 滨水总体规划社区。",
+      highlights: [
+        "深耕迪拜码头与商业湾滨水高层住宅逾 20 年",
+        "打造 Marina Gate、The Torch 及 517 米 Six Senses Residences Dubai Marina",
+        "商业湾迪拜水运河畔 Peninsula 总体规划开发商",
+        "租金回报率稳健（6.8%–8.8%），租赁需求持续强劲",
       ],
     },
     "tiger-properties": {
@@ -404,6 +422,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "Volle Einhaltung der DLD-Treuhandkontovorschriften",
       ],
     },
+    "select-group": {
+      description: "Die 2002 gegründete Select Group mit Sitz in Dubai Marina zählt zu den führenden privaten Immobilienentwicklern der Region. Ihr Portfolio umfasst Marina Gate, The Torch, die 517 m hohen Six Senses Residences Dubai Marina sowie die Peninsula-Community in Business Bay.",
+      highlights: [
+        "Über 20 Jahre Erfahrung mit erstklassigen Uferprojekten in Dubai Marina und Business Bay",
+        "Entwickler von Marina Gate, The Torch und Six Senses Residences Dubai Marina (517 m)",
+        "Masterentwickler der Insel-Community Peninsula am Dubai Water Canal",
+        "Starke Mietrenditen (6,8 %–8,8 %) bei konstant hoher Nachfrage",
+      ],
+    },
     "tiger-properties": {
       description: "1976 gegründeter privater Baukonzern der VAE mit über 270 realisierten Projekten. Baut derzeit den 532 m hohen Tiger Sky Tower in Business Bay.",
       highlights: [
@@ -512,6 +539,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "Créateur des communautés aquatiques Riviera (MBR City) et Venice (Dubai South)",
         "Plus de 30 000 logements livrés et en cours de réalisation",
         "Conformité totale aux comptes séquestres réglementés par le DLD",
+      ],
+    },
+    "select-group": {
+      description: "Fondé en 2002 et basé à Dubai Marina, Select Group est l'un des principaux promoteurs privés de la région, reconnu pour Marina Gate, The Torch, Six Senses Residences Dubai Marina (517 m) et la communauté Peninsula à Business Bay.",
+      highlights: [
+        "Plus de 20 ans de réalisations emblématiques sur les fronts d'eau de Dubai Marina et Business Bay",
+        "Promoteur de Marina Gate, The Torch et Six Senses Residences Dubai Marina (517 m)",
+        "Développeur principal du quartier insulaire Peninsula sur le Dubai Water Canal",
+        "Rendements locatifs solides (6,8 %–8,8 %) soutenus par une forte demande",
       ],
     },
     "tiger-properties": {
@@ -624,6 +660,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "Piena conformità ai conti vincolati regolamentati dal DLD",
       ],
     },
+    "select-group": {
+      description: "Fondato nel 2002 con sede a Dubai Marina, Select Group è uno dei principali sviluppatori privati della regione, celebre per Marina Gate, The Torch, Six Senses Residences Dubai Marina (517 m) e Peninsula a Business Bay.",
+      highlights: [
+        "Oltre 20 anni di esperienza in torri residenziali lungomare a Dubai Marina e Business Bay",
+        "Sviluppatore di Marina Gate, The Torch e Six Senses Residences Dubai Marina (517 m)",
+        "Master developer della comunità insulare Peninsula sul Dubai Water Canal",
+        "Rendimenti da locazione elevati (6,8%–8,8%) e domanda costante",
+      ],
+    },
     "tiger-properties": {
       description: "Storico conglomerato edilizio privato degli EAU fondato nel 1976 con oltre 270 progetti completati. Sta realizzando la Tiger Sky Tower (532 m) a Business Bay.",
       highlights: [
@@ -732,6 +777,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "MBR City'de Riviera ve Dubai South'ta Venice su kenarı yaşam alanları",
         "Dubai genelinde teslim edilmiş ve yapım aşamasında 30.000'den fazla konut",
         "DLD emanet (escrow) hesap yönetmeliklerine tam uyum",
+      ],
+    },
+    "select-group": {
+      description: "2002 yılında kurulan ve merkezi Dubai Marina'da bulunan Select Group, Marina Gate, The Torch, 517 metrelik Six Senses Residences Dubai Marina ve Business Bay'deki Peninsula projeleriyle tanınan bölgenin önde gelen özel geliştiricilerindendir.",
+      highlights: [
+        "Dubai Marina ve Business Bay'de 20 yılı aşkın sahil kulesi deneyimi",
+        "Marina Gate, The Torch ve 517 m Six Senses Residences Dubai Marina geliştiricisi",
+        "Dubai Water Canal üzerindeki Peninsula ada projesinin ana geliştiricisi",
+        "Güçlü kira getirileri (%6,8–%8,8) ve sürdürülebilir kiracı talebi",
       ],
     },
     "tiger-properties": {
@@ -844,6 +898,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "डीएलडी एस्क्रो खाता नियमों का पूर्ण अनुपालन",
       ],
     },
+    "select-group": {
+      description: "2002 में स्थापित और दुबई मरीना में मुख्यालय वाला Select Group क्षेत्र के प्रमुख निजी रियल एस्टेट डेवलपर्स में से एक है, जिसके पोर्टफोलियो में Marina Gate, The Torch, Six Senses Residences Dubai Marina (517 मी) और बिजनेस बे में Peninsula शामिल हैं।",
+      highlights: [
+        "दुबई मरीना और बिजनेस बे में 20+ वर्षों से प्रमुख वाटरफ्रंट टावरों का निर्माण",
+        "Marina Gate, The Torch और 517 मी Six Senses Residences Dubai Marina का डेवलपर",
+        "दुबई वाटर कैनाल पर Peninsula मास्टर कम्युनिटी का निर्माता",
+        "मजबूत किराया रिटर्न (6.8%–8.8%) और निरंतर किरायेदार मांग",
+      ],
+    },
     "tiger-properties": {
       description: "1976 में स्थापित यूएई का प्रतिष्ठित निजी निर्माण समूह जिसने 270 से अधिक परियोजनाएं पूरी की हैं। वर्तमान में बिजनेस बे में 532 मीटर ऊंचा टाइगर स्काई टावर बना रहा है।",
       highlights: [
@@ -952,6 +1015,15 @@ export const LOCALIZED_DEVELOPERS: Partial<Record<LanguageCode, Record<string, L
         "MBR سٹی میں رویرا اور دبئی ساؤتھ میں وینس واٹر فرنٹ کمیونٹیز",
         "دبئی میں 30,000 سے زائد مکمل اور زیر تعمیر رہائشی یونٹس",
         "ڈی ایل ڈی ایسکرو اکاؤنٹ قوانین کی مکمل پابندی",
+      ],
+    },
+    "select-group": {
+      description: "2002 میں قائم اور دبئی مرینا میں ہیڈ کوارٹر کے ساتھ Select Group خطے کے سرکردہ نجی ڈویلپرز میں سے ایک ہے، جس کے منصوبوں میں Marina Gate، The Torch، Six Senses Residences Dubai Marina (517 میٹر) اور بزنس بے میں Peninsula شامل ہیں۔",
+      highlights: [
+        "دبئی مرینا اور بزنس بے میں 20 سال سے زائد عرصے سے واٹر فرنٹ ٹاورز کی تعمیر",
+        "Marina Gate، The Torch اور 517 میٹر Six Senses Residences Dubai Marina کا ڈویلپر",
+        "دبئی واٹر کینال پر Peninsula ماسٹر کمیونٹی کا خالق",
+        "مضبوط کرایہ منافع (6.8%–8.8%) اور مستقل کرائے دار طلب",
       ],
     },
     "tiger-properties": {
