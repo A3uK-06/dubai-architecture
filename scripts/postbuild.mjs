@@ -13,16 +13,8 @@ if (fs.existsSync(outDir)) {
   fs.writeFileSync(path.join(outDir, "CNAME"), "dubai-architecture.info\n");
   console.log("Successfully ensured out/.nojekyll and out/CNAME for GitHub Pages.");
 
-  // Generate Multilingual Static Pages for Google/Yandex indexation
-  try {
-    console.log("Generating static multilingual subdirectories (ru, ar, hi, zh, de, fr, ur, it, tr)...");
-    execSync("npx tsx scripts/generate-multilingual-static-pages.mjs", {
-      cwd: rootDir,
-      stdio: "inherit",
-    });
-  } catch (err) {
-    console.error("Warning: Failed to generate multilingual static pages:", err.message);
-  }
+  // Multilingual pages are now natively pre-rendered by Next.js via src/app/[lang]/...
+  // (Legacy generate-multilingual-static-pages.mjs HTML copy step removed.)
 
   // Generate Partitioned Sitemap Index and sub-sitemaps
   try {

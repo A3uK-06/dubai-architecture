@@ -87,19 +87,28 @@ function getServerLanguageSnapshot(): LanguageCode {
   return DEFAULT_LANGUAGE;
 }
 
-export function LangProvider({ children }: { children: ReactNode }) {
+export function LangProvider({
+  children,
+  initialLang,
+}: {
+  children: ReactNode;
+  initialLang?: LanguageCode;
+}) {
+  const getServerSnapshot = useCallback(
+    () => initialLang || DEFAULT_LANGUAGE,
+    [initialLang]
+  );
+
   const lang = useSyncExternalStore(
     subscribe,
     getClientLanguageSnapshot,
-    getServerLanguageSnapshot
+    getServerSnapshot
   );
 
   useEffect(() => {
     applyDocumentAttributes(lang);
     if (typeof document !== "undefined") {
-      requestAnimationFrame(() => {
-        document.documentElement.classList.remove("i18n-hydrating");
-      });
+      document.documentElement.classList.remove("i18n-hydrating");
     }
   }, [lang]);
 

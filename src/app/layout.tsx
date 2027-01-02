@@ -100,10 +100,9 @@ export default function RootLayout({
       className={`h-full antialiased ${manrope.variable} ${montserrat.variable}`}
     >
       <head>
-        {/* Synchronous i18n anti-flash guard: hide English SSR HTML until client language hydrates */}
-        <style>{`html.i18n-hydrating body{opacity:0!important;}`}</style>
+        {/* Synchronous html lang/dir sync for instant RTL layout on pre-rendered /[lang]/ pages */}
         <script
-          id="i18n-anti-flash"
+          id="i18n-html-attrs"
           dangerouslySetInnerHTML={{
             __html: `
               (function(){
@@ -114,8 +113,6 @@ export default function RootLayout({
                     var r = document.documentElement;
                     r.lang = seg;
                     r.dir = (seg === 'ar' || seg === 'ur') ? 'rtl' : 'ltr';
-                    r.classList.add('i18n-hydrating');
-                    setTimeout(function(){ r.classList.remove('i18n-hydrating'); }, 600);
                   }
                 } catch(e) {}
               })();
