@@ -93,16 +93,16 @@ export async function runGa4Report({
   const rows = (data.rows || []).map((r) => {
     const rowObj = {};
     dimensionHeaders.forEach((name, i) => {
-      rowObj[name] = r.dimensionValues[i]?.value;
+      rowObj[name] = r.dimensionValues?.[i]?.value;
     });
     metricHeaders.forEach((name, i) => {
-      rowObj[name] = Number(r.metricValues[i]?.value) || 0;
+      rowObj[name] = Number(r.metricValues?.[i]?.value) || 0;
     });
     return rowObj;
   });
 
   const totals = {};
-  if (data.totals && data.totals[0]) {
+  if (data.totals?.[0]?.metricValues) {
     metricHeaders.forEach((name, i) => {
       totals[name] = Number(data.totals[0].metricValues[i]?.value) || 0;
     });
@@ -159,16 +159,16 @@ export async function runGa4RealtimeReport({
   const rows = (data.rows || []).map((r) => {
     const rowObj = {};
     dimensionHeaders.forEach((name, i) => {
-      rowObj[name] = r.dimensionValues[i]?.value;
+      rowObj[name] = r.dimensionValues?.[i]?.value;
     });
     metricHeaders.forEach((name, i) => {
-      rowObj[name] = Number(r.metricValues[i]?.value) || 0;
+      rowObj[name] = Number(r.metricValues?.[i]?.value) || 0;
     });
     return rowObj;
   });
 
   const totals = {};
-  if (data.totals && data.totals[0]) {
+  if (data.totals?.[0]?.metricValues) {
     metricHeaders.forEach((name, i) => {
       totals[name] = Number(data.totals[0].metricValues[i]?.value) || 0;
     });
