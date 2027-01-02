@@ -101,6 +101,7 @@ export default function RootLayout({
     >
       <head>
         {/* Synchronous i18n anti-flash guard: hide English SSR HTML until client language hydrates */}
+        <style>{`html.i18n-hydrating body{opacity:0!important;}`}</style>
         <script
           id="i18n-anti-flash"
           dangerouslySetInnerHTML={{
