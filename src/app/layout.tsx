@@ -71,6 +71,9 @@ export const metadata: Metadata = {
       ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
         ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION }
         : {}),
+      ...(process.env.NEXT_PUBLIC_BAIDU_VERIFICATION
+        ? { "baidu-site-verification": process.env.NEXT_PUBLIC_BAIDU_VERIFICATION }
+        : {}),
     },
   },
 };
