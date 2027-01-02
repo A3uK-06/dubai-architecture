@@ -456,6 +456,15 @@ const DEVELOPERS_RU: Record<string, Partial<Developer>> = {
       "Собственный генеральный подрядчик (Tiger Contracting) и производство стройматериалов",
     ],
   },
+  "select-group": {
+    description: "Основанный в 2002 году со штаб-квартирой в Дубай Марине, Select Group — один из ведущих частных девелоперов региона, известный знаковыми прибрежными кварталами и высокодоходными небоскрёбами: Marina Gate, The Torch, Six Senses Residences Dubai Marina и Peninsula в Бизнес-Бэй.",
+    highlights: [
+      "Более 20 лет успешной реализации прибрежных проектов в Дубай Марине и Бизнес-Бэй",
+      "Девелопер The Residences at Marina Gate, The Torch и 517-метровой Six Senses Residences Dubai Marina",
+      "Мастер-девелопер островного прибрежного квартала Peninsula на канале Dubai Water Canal",
+      "Высокая арендная доходность (6,8%–8,8%) и устойчивый спрос арендаторов",
+    ],
+  },
 };
 
 export function getLocalizedDeveloper(developer: Developer, lang: string): Developer {
