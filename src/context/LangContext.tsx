@@ -97,7 +97,9 @@ export function LangProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     applyDocumentAttributes(lang);
     if (typeof document !== "undefined") {
-      document.documentElement.classList.remove("i18n-hydrating");
+      requestAnimationFrame(() => {
+        document.documentElement.classList.remove("i18n-hydrating");
+      });
     }
   }, [lang]);
 
