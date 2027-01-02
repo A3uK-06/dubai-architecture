@@ -100,6 +100,27 @@ export default function RootLayout({
       className={`h-full antialiased ${manrope.variable} ${montserrat.variable}`}
     >
       <head>
+        {/* Synchronous i18n anti-flash guard: hide English SSR HTML until client language hydrates */}
+        <script
+          id="i18n-anti-flash"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function(){
+                try {
+                  var seg = (window.location.pathname || '/').split('/').filter(Boolean)[0];
+                  var supported = ['ru','ar','zh','de','fr','it','tr','hi','ur'];
+                  if (seg && supported.indexOf(seg) !== -1) {
+                    var r = document.documentElement;
+                    r.lang = seg;
+                    r.dir = (seg === 'ar' || seg === 'ur') ? 'rtl' : 'ltr';
+                    r.classList.add('i18n-hydrating');
+                    setTimeout(function(){ r.classList.remove('i18n-hydrating'); }, 600);
+                  }
+                } catch(e) {}
+              })();
+            `,
+          }}
+        />
         {/* Google Tag Manager (Ghost-Mode Aware Synchronous Guard) */}
         <script
           id="google-tag-init"

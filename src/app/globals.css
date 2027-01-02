@@ -4,6 +4,10 @@ html {
   font-size: 16px;
 }
 
+html.i18n-hydrating body {
+  opacity: 0;
+}
+
 /* 2K and High-Resolution 27"+ desktop monitors scaling */
 @media (min-width: 1440px) {
   html {
