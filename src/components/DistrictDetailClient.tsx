@@ -8,7 +8,6 @@ import { District, DISTRICTS } from "@/data/districts";
 import { BUILDINGS } from "@/data/buildings";
 import { DISTRICT_COMPARISONS, COMPARE_UI_LABELS } from "@/data/comparisons";
 import { useLang } from "@/context/LangContext";
-import LinkedText from "@/components/LinkedText";
 import { localeHref } from "@/i18n/languages";
 import { getLocalizedDistrict, getLocalizedBuilding } from "@/data/localizedContent";
 import SchemaOrg from "@/components/SchemaOrg";
@@ -114,7 +113,7 @@ export default function DistrictDetailClient({
               </h1>
 
               <p className="text-base sm:text-lg text-[#57534E] max-w-3xl leading-relaxed">
-                <LinkedText text={district.overview} lang={lang} excludeSlug={district.slug} />
+                {district.overview}
               </p>
             </div>
 
@@ -178,7 +177,7 @@ export default function DistrictDetailClient({
             <span className="text-xs font-mono text-[#78716C]">{dd.masterDeveloperAnalysis}</span>
           </div>
           <p className="text-base text-[#57534E] leading-relaxed max-w-4xl">
-            <LinkedText text={district.urbanConcept || district.description} lang={lang} excludeSlug={district.slug} />
+            {district.urbanConcept || district.description}
           </p>
           <div className="pt-2">
             <div className="text-xs font-bold text-[#78716C] uppercase tracking-wider mb-2">
